@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://kshetraka.org/sitemap-index.xml
+Sitemap: https://www.kshetraka.in/sitemap-index.xml

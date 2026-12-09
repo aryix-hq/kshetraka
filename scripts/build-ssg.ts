@@ -14,7 +14,7 @@ function buildShell(
   templateHtml: string,
   opts: { title: string; description: string; canonicalPath: string; jsonLd: unknown; gscToken?: string }
 ): string {
-  const canonicalUrl = `https://kshetraka.org${opts.canonicalPath}`;
+  const canonicalUrl = `https://www.kshetraka.in${opts.canonicalPath}`;
   const gscMeta = opts.gscToken
     ? `<meta name="google-site-verification" content="${opts.gscToken}" />`
     : "";
@@ -127,13 +127,13 @@ function main() {
     }
   }
 
-  const urls: string[] = ["https://kshetraka.org/"];
+  const urls: string[] = ["https://www.kshetraka.in/"];
   for (const r of routes) {
     const outPath = path.join(distDir, r.file);
     fs.mkdirSync(path.dirname(outPath), { recursive: true });
     fs.writeFileSync(outPath, buildShell(templateHtml, { ...r, gscToken }));
     if (r.file !== "404.html") {
-      urls.push(`https://kshetraka.org${r.canonicalPath}`);
+      urls.push(`https://www.kshetraka.in${r.canonicalPath}`);
     }
   }
 
@@ -142,7 +142,7 @@ function main() {
     .join("\n")}\n</urlset>\n`;
   fs.writeFileSync(path.join(distDir, "sitemap.xml"), sitemapXml);
 
-  const sitemapIndexXml = `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <sitemap><loc>https://kshetraka.org/sitemap.xml</loc></sitemap>\n</sitemapindex>\n`;
+  const sitemapIndexXml = `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <sitemap><loc>https://www.kshetraka.in/sitemap.xml</loc></sitemap>\n</sitemapindex>\n`;
   fs.writeFileSync(path.join(distDir, "sitemap-index.xml"), sitemapIndexXml);
 
   console.log(`build:ssg generated ${routes.length} flat HTML shells + sitemap-index.xml`);
