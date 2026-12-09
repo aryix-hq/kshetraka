@@ -1,0 +1,120 @@
+import type {
+  CulturalDataset,
+  CulturalRegionRecord,
+  TemporalDataset,
+  TemporalRegionSlice
+} from "../../types/plugin";
+
+interface TemporalCardProps {
+  dataset: TemporalDataset;
+  slices: TemporalRegionSlice[];
+}
+
+export function TemporalPolityCard({ dataset, slices }: TemporalCardProps) {
+  const sorted = [...slices].sort((a, b) => b.areaShareBps - a.areaShareBps);
+  const primary = sorted[0];
+  const primaryPolity = dataset.polities[primary.polityId];
+
+  return (
+    <div className="space-y-3 rounded-lg border border-[var(--border-subtle)] bg-elevated p-3">
+      <div className="flex items-start justify-between gap-2">
+        <div>
+          <p className="text-xs font-medium uppercase tracking-wide text-muted">
+            {primaryPolity?.category ?? "Polity"}
+          </p>
+          <h3 className="text-base font-semibold text-primary">
+            {primaryPolity?.name ?? primary.polityId}
+          </h3>
+        </div>
+        <span className="rounded bg-subtle px-2 py-0.5 font-mono text-xs text-secondary">
+          {primary.sovereigntyStatus}
+        </span>
+      </div>
+
+      <dl className="grid grid-cols-1 gap-2 text-xs">
+        <div>
+          <dt className="text-muted">Ruling Entity</dt>
+          <dd className="font-medium text-primary">{primary.rulingEntity}</dd>
+        </div>
+        <div>
+          <dt className="text-muted">Snapshot Date</dt>
+          <dd className="font-mono text-secondary">{dataset.snapshotDate}</dd>
+        </div>
+      </dl>
+
+      {primary.transitionNote && (
+        <p className="text-xs leading-relaxed text-secondary">{primary.transitionNote}</p>
+      )}
+
+      {sorted.length > 1 && (
+        <div className="space-y-1.5 pt-1">
+          <p className="text-xs font-medium text-muted">Proportional Territorial Split</p>
+          <div className="flex h-2.5 w-full overflow-hidden rounded-full bg-subtle">
+            {sorted.map((s) => (
+              <div
+                key={s.polityId}
+                style={{ width: `${s.areaShareBps / 100}%` }}
+                className="h-full border-r border-canvas last:border-r-0 bg-accent"
+                title={`${dataset.polities[s.polityId]?.name ?? s.polityId}: ${(s.areaShareBps / 100).toFixed(1)}%`}
+              />
+            ))}
+          </div>
+          <ul className="space-y-1">
+            {sorted.map((s) => (
+              <li key={s.polityId} className="flex items-center justify-between text-xs text-secondary">
+                <span>{dataset.polities[s.polityId]?.name ?? s.polityId}</span>
+                <span className="font-mono">{(s.areaShareBps / 100).toFixed(1)}%</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </div>
+  );
+}
+
+interface CulturalCardProps {
+  dataset: CulturalDataset;
+  record: CulturalRegionRecord;
+}
+
+export function CulturalDetailCard({ dataset, record }: CulturalCardProps) {
+  const category = dataset.categories[record.primaryCategoryId];
+
+  return (
+    <div className="space-y-3 rounded-lg border border-[var(--border-subtle)] bg-elevated p-3">
+      <div>
+        <p className="text-xs font-medium uppercase tracking-wide text-evergreen">
+          {category?.label ?? record.primaryCategoryId}
+        </p>
+        <p className="mt-1 text-sm leading-relaxed text-primary">{record.summary}</p>
+      </div>
+
+      {record.tags.length > 0 && (
+        <div className="flex flex-wrap gap-1.5">
+          {record.tags.map((tag) => (
+            <span
+              key={tag}
+              className="rounded-md bg-subtle px-2 py-0.5 text-xs text-secondary"
+            >
+              {tag}
+            </span>
+          ))}
+        </div>
+      )}
+
+      {Object.keys(record.details).length > 0 && (
+        <dl className="grid grid-cols-1 gap-2 border-t border-[var(--border-subtle)] pt-2 text-xs">
+          {Object.entries(record.details).map(([k, v]) => (
+            <div key={k} className="flex flex-col gap-0.5">
+              <dt className="capitalize text-muted">{k.replace(/([A-Z])/g, " $1")}</dt>
+              <dd className="font-medium text-primary">
+                {Array.isArray(v) ? v.join(", ") : String(v)}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      )}
+    </div>
+  );
+}

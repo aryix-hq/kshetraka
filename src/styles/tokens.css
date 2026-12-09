@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark light;
+  --bg-canvas: #12110F;
+  --bg-surface: #1B1916;
+  --bg-elevated: #24211D;
+  --bg-subtle: #2E2A24;
+  --bg-scrim: rgba(12, 11, 9, 0.72);
+  --text-primary: #F3EFE6;
+  --text-secondary: #C4BBAE;
+  --text-muted: #A19788;
+  --text-inverse: #12110F;
+  --border-subtle: #332E27;
+  --border-strong: #786E60;
+  --accent-primary: #E09F3E;
+  --accent-primary-hover: #EAB35C;
+  --accent-secondary: #3FA796;
+  --focus-ring: #F4C16B;
+
+  --map-district-stroke: #4A4339;
+  --map-district-hover: #F3EFE6;
+  --map-external-boundary: #D8D0C0;
+  --map-control-line: #E09F3E;
+  --map-disputed-fill: rgba(217, 119, 87, 0.22);
+  --map-nodata-fill: #1F1D19;
+
+  --font-serif: "Source Serif 4", "Iowan Old Style", Georgia, serif;
+  --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root[data-theme="light"] {
+  --bg-canvas: #EFECE4;
+  --bg-surface: #FAF8F3;
+  --bg-elevated: #FFFFFF;
+  --bg-subtle: #E6E1D6;
+  --bg-scrim: rgba(28, 25, 21, 0.48);
+  --text-primary: #1C1915;
+  --text-secondary: #4A433B;
+  --text-muted: #635B51;
+  --text-inverse: #FAF8F3;
+  --border-subtle: #DDD6C8;
+  --border-strong: #7A7064;
+  --accent-primary: #9E5A14;
+  --accent-primary-hover: #844A0E;
+  --accent-secondary: #176B5E;
+  --focus-ring: #9E5A14;
+
+  --map-district-stroke: #8E8577;
+  --map-district-hover: #1C1915;
+  --map-external-boundary: #2E2821;
+  --map-control-line: #9E5A14;
+  --map-disputed-fill: rgba(179, 71, 38, 0.16);
+  --map-nodata-fill: #E2DDD1;
+}
+
+@theme inline {
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-elevated: var(--bg-elevated);
+  --color-subtle: var(--bg-subtle);
+  --color-primary: var(--text-primary);
+  --color-secondary: var(--text-secondary);
+  --color-muted: var(--text-muted);
+  --color-accent: var(--accent-primary);
+  --color-evergreen: var(--accent-secondary);
+  --font-display: var(--font-serif);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+}

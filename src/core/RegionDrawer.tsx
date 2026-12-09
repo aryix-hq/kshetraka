@@ -1,0 +1,207 @@
+import { useEffect, useState } from "react";
+import {
+  getCulturalRecord,
+  getTemporalSlices,
+  isTemporalDataset,
+  type LoadedDataset
+} from "../plugins/loader";
+import type {
+  PluginManifest,
+  RegionIndexEntry,
+  SourceCitation,
+  SourceWork
+} from "../types/plugin";
+import { CulturalDetailCard, TemporalPolityCard } from "./cards/CardRenderer";
+
+interface RegionDrawerProps {
+  region: RegionIndexEntry | null;
+  activeManifest: PluginManifest | null;
+  dataset: LoadedDataset | null;
+  allPlugins: Array<PluginManifest & { dataUrl: string }>;
+  sourcesRegistry: Record<string, SourceWork>;
+  onClose: () => void;
+  onSelectPlugin: (pluginId: string) => void;
+}
+
+export function RegionDrawer({
+  region,
+  activeManifest,
+  dataset,
+  allPlugins,
+  sourcesRegistry,
+  onClose,
+  onSelectPlugin
+}: RegionDrawerProps) {
+  const [copied, setCopied] = useState(false);
+
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape" && region) {
+        onClose();
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [region, onClose]);
+
+  if (!region) return null;
+
+  const temporalSlices =
+    dataset && isTemporalDataset(dataset)
+      ? getTemporalSlices(dataset, region.regionId, region.stateCode)
+      : null;
+  const culturalRecord =
+    dataset && !isTemporalDataset(dataset)
+      ? getCulturalRecord(dataset, region.regionId)
+      : null;
+
+  const citations: SourceCitation[] =
+    temporalSlices?.[0]?.sources ?? culturalRecord?.sources ?? activeManifest?.sources ?? [];
+
+  const isDisputed =
+    temporalSlices?.some((s) => s.sovereigntyStatus === "disputed") ||
+    citations.some((c) => c.confidence === "disputed");
+
+  const confidenceLabel = isDisputed
+    ? "Disputed / Transitional"
+    : citations.some((c) => c.confidence === "medium")
+      ? "Medium Confidence"
+      : "High Confidence";
+
+  const copyLink = async () => {
+    const url = new URL(window.location.href);
+    url.searchParams.set("region", region.regionId);
+    if (activeManifest) url.searchParams.set("theme", activeManifest.id);
+    await navigator.clipboard.writeText(url.toString());
+    setCopied(true);
+    setTimeout(() => setCopied(false), 2000);
+  };
+
+  const issueUrl = `https://github.com/aryix-hq/kshetraka/issues/new?template=data-correction.yml&title=${encodeURIComponent(
+    `[Data]: ${region.name} (${region.regionId})`
+  )}`;
+
+  return (
+    <aside
+      aria-label={`Details for ${region.name}`}
+      className="pointer-events-auto fixed right-0 bottom-0 left-0 z-40 flex max-h-[65dvh] flex-col rounded-t-2xl border border-[var(--border-subtle)] bg-surface p-4 shadow-2xl md:top-20 md:right-4 md:bottom-12 md:left-auto md:max-h-none md:w-[340px] md:rounded-xl lg:w-[400px]"
+    >
+      <div className="flex items-start justify-between gap-2 border-b border-[var(--border-subtle)] pb-3">
+        <div>
+          <h2 className="font-display text-xl font-semibold text-primary">
+            {region.name}
+          </h2>
+          <p className="text-xs text-secondary">
+            {region.stateName} ·{" "}
+            <span className="font-mono text-muted">{region.regionId}</span> ·{" "}
+            <span className="font-mono text-muted">
+              {region.areaSqKm.toLocaleString()} km²
+            </span>
+          </p>
+        </div>
+        <button
+          type="button"
+          onClick={onClose}
+          aria-label="Close region drawer"
+          className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-[var(--border-subtle)] bg-elevated text-sm text-primary hover:bg-subtle"
+        >
+          ✕
+        </button>
+      </div>
+
+      <div className="mt-3 flex-1 space-y-4 overflow-y-auto pr-1">
+        {dataset && (
+          <div className="flex items-center gap-2">
+            <span
+              className={`rounded-full px-2.5 py-0.5 text-xs font-medium ${
+                isDisputed
+                  ? "bg-[#3B1C19] text-[#F28474]"
+                  : "bg-[#163329] text-[#5CD6A9]"
+              }`}
+            >
+              {confidenceLabel}
+            </span>
+          </div>
+        )}
+
+        {!dataset && (
+          <div className="space-y-3 rounded-lg border border-[var(--border-subtle)] bg-elevated p-3">
+            <p className="text-sm font-medium text-primary">
+              Blank Canvas — District Overview
+            </p>
+            <p className="text-xs text-secondary">
+              Select a dataset below to explore historical, cultural, or geological records for{" "}
+              <strong>{region.name}</strong>.
+            </p>
+            <div className="flex flex-wrap gap-2">
+              {allPlugins.map((p) => (
+                <button
+                  key={p.id}
+                  type="button"
+                  onClick={() => onSelectPlugin(p.id)}
+                  className="min-h-11 rounded-lg border border-[var(--border-strong)] bg-subtle px-3 py-1.5 text-xs font-medium text-primary hover:border-[var(--accent-primary)]"
+                >
+                  {p.name}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {dataset && isTemporalDataset(dataset) && temporalSlices && (
+          <TemporalPolityCard dataset={dataset} slices={temporalSlices} />
+        )}
+
+        {dataset && !isTemporalDataset(dataset) && culturalRecord && (
+          <CulturalDetailCard dataset={dataset} record={culturalRecord} />
+        )}
+
+        {dataset && !temporalSlices && !culturalRecord && (
+          <div className="rounded-lg border border-[var(--border-subtle)] bg-elevated p-3 text-xs text-secondary">
+            No record mapped yet for <strong>{region.name}</strong> in{" "}
+            <strong>{activeManifest?.name}</strong>.
+          </div>
+        )}
+
+        {citations.length > 0 && (
+          <details open={isDisputed} className="rounded-lg border border-[var(--border-subtle)] bg-elevated p-3">
+            <summary className="cursor-pointer text-xs font-semibold text-primary">
+              Sources &amp; Citations ({citations.length})
+            </summary>
+            <ul className="mt-2 space-y-2 text-xs text-secondary">
+              {citations.map((c, idx) => {
+                const work = sourcesRegistry[c.sourceId];
+                return (
+                  <li key={`${c.sourceId}-${idx}`} className="border-t border-[var(--border-subtle)] pt-2">
+                    <p className="font-medium text-primary">{work?.title ?? c.sourceId}</p>
+                    {work?.author && <p className="text-muted">{work.author}</p>}
+                    {c.pageOrSection && <p className="font-mono text-[11px] text-muted">{c.pageOrSection}</p>}
+                    {c.note && <p className="mt-1 text-secondary">{c.note}</p>}
+                  </li>
+                );
+              })}
+            </ul>
+          </details>
+        )}
+      </div>
+
+      <div className="mt-3 flex items-center gap-2 border-t border-[var(--border-subtle)] pt-3">
+        <button
+          type="button"
+          onClick={copyLink}
+          className="min-h-11 flex-1 rounded-lg border border-[var(--border-strong)] bg-elevated px-3 text-xs font-medium text-primary hover:bg-subtle"
+        >
+          {copied ? "Copied ✓" : "Copy Link"}
+        </button>
+        <a
+          href={issueUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="flex min-h-11 flex-1 items-center justify-center rounded-lg bg-[var(--accent-primary)] px-3 text-xs font-semibold text-[var(--text-inverse)] hover:bg-[var(--accent-primary-hover)]"
+        >
+          Help Map This District →
+        </a>
+      </div>
+    </aside>
+  );
+}

@@ -1,0 +1,137 @@
+import fs from "node:fs";
+import path from "node:path";
+import type { PluginsCatalogFile } from "../src/types/plugin";
+import { readJson, ROOT } from "./shared";
+
+function escapeJsonLd(obj: unknown): string {
+  return JSON.stringify(obj)
+    .replace(/</g, "\\u003c")
+    .replace(/>/g, "\\u003e")
+    .replace(/&/g, "\\u0026");
+}
+
+function buildShell(
+  templateHtml: string,
+  opts: { title: string; description: string; canonicalPath: string; jsonLd: unknown; gscToken?: string }
+): string {
+  const canonicalUrl = `https://kshetraka.org${opts.canonicalPath}`;
+  const gscMeta = opts.gscToken
+    ? `<meta name="google-site-verification" content="${opts.gscToken}" />`
+    : "";
+  const extraHead = `
+    <link rel="canonical" href="${canonicalUrl}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="${opts.title}" />
+    <meta property="og:description" content="${opts.description}" />
+    <meta property="og:url" content="${canonicalUrl}" />
+    ${gscMeta}
+    <script type="application/ld+json">${escapeJsonLd(opts.jsonLd)}</script>
+  `;
+
+  return templateHtml
+    .replace(/<title>.*?<\/title>/, `<title>${opts.title}</title>`)
+    .replace(/<meta\s+name="description"[^>]*>/, `<meta name="description" content="${opts.description}" />`)
+    .replace("</head>", `${extraHead}\n  </head>`);
+}
+
+function main() {
+  const distDir = path.join(ROOT, "dist");
+  const indexHtmlPath = path.join(distDir, "index.html");
+  if (!fs.existsSync(indexHtmlPath)) {
+    throw new Error("dist/index.html missing — run vite build first");
+  }
+  const templateHtml = fs.readFileSync(indexHtmlPath, "utf-8");
+  const catalog = readJson<PluginsCatalogFile>(path.join(ROOT, "public", "data", "plugins-catalog.json"));
+  const gscToken = process.env.VITE_GSC_VERIFICATION || undefined;
+
+  const routes: Array<{
+    file: string;
+    canonicalPath: string;
+    title: string;
+    description: string;
+    jsonLd: unknown;
+  }> = [
+    {
+      file: "sources.html",
+      canonicalPath: "/sources",
+      title: "Authoritative Sources & Bibliography — Kshetraka Atlas",
+      description: "Verifiable Tier 1 and Tier 2 geospatial, historical, and cultural sources.",
+      jsonLd: { "@context": "https://schema.org", "@type": "WebPage", name: "Sources — Kshetraka Atlas" }
+    },
+    {
+      file: "privacy.html",
+      canonicalPath: "/privacy",
+      title: "Privacy & DPDP Compliance — Kshetraka Atlas",
+      description: "Zero-PII architecture, DPDP Act 2023 notice, and Grievance Officer details.",
+      jsonLd: { "@context": "https://schema.org", "@type": "WebPage", name: "Privacy — Kshetraka Atlas" }
+    },
+    {
+      file: "support.html",
+      canonicalPath: "/support",
+      title: "Commercial Support & Sponsorships — Kshetraka Atlas",
+      description: "Support open-source Indian cartography and cultural datasets via ARYIX Pvt. Ltd. (OPC).",
+      jsonLd: { "@context": "https://schema.org", "@type": "WebPage", name: "Support — Kshetraka Atlas" }
+    },
+    {
+      file: "404.html",
+      canonicalPath: "/404",
+      title: "Page Not Found — Kshetraka Atlas",
+      description: "The requested map route could not be found.",
+      jsonLd: { "@context": "https://schema.org", "@type": "WebPage", name: "404 — Kshetraka Atlas" }
+    }
+  ];
+
+  for (const p of catalog.plugins) {
+    if (p.temporalMode === "time-series" && p.year) {
+      routes.push({
+        file: path.join("year", `${p.year}.html`),
+        canonicalPath: `/year/${p.year}`,
+        title: `${p.name} — Kshetraka Atlas`,
+        description: p.description,
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "Dataset",
+          name: p.name,
+          description: p.description,
+          license: p.licenseMetadata.licenseUrl
+        }
+      });
+    } else {
+      routes.push({
+        file: path.join("layer", `${p.id}.html`),
+        canonicalPath: `/layer/${p.id}`,
+        title: `${p.name} — Kshetraka Atlas`,
+        description: p.description,
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "Dataset",
+          name: p.name,
+          description: p.description,
+          license: p.licenseMetadata.licenseUrl
+        }
+      });
+    }
+  }
+
+  const urls: string[] = ["https://kshetraka.org/"];
+  for (const r of routes) {
+    const outPath = path.join(distDir, r.file);
+    fs.mkdirSync(path.dirname(outPath), { recursive: true });
+    fs.writeFileSync(outPath, buildShell(templateHtml, { ...r, gscToken }));
+    if (r.file !== "404.html") {
+      urls.push(`https://kshetraka.org${r.canonicalPath}`);
+    }
+  }
+
+  const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
+    .map((u) => `  <url><loc>${u}</loc></url>`)
+    .join("\n")}\n</urlset>\n`;
+  fs.writeFileSync(path.join(distDir, "sitemap.xml"), sitemapXml);
+
+  const sitemapIndexXml = `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <sitemap><loc>https://kshetraka.org/sitemap.xml</loc></sitemap>\n</sitemapindex>\n`;
+  fs.writeFileSync(path.join(distDir, "sitemap-index.xml"), sitemapIndexXml);
+
+  console.log(`build:ssg generated ${routes.length} flat HTML shells + sitemap-index.xml`);
+}
+
+main();

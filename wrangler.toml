@@ -1,0 +1,9 @@
+name = "kshetraka"
+compatibility_date = "2026-01-01"
+pages_build_output_dir = "dist"
+
+# Phase 3: Uncomment & bind Cloudflare D1 database IDs once provisioned
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "kshetraka-db"
+# database_id = "<D1_DATABASE_ID>"

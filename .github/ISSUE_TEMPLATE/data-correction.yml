@@ -1,0 +1,47 @@
+name: "Submit District Correction or Dataset Record"
+description: "Suggest a correction or new regional entry without writing code."
+title: "[Data]: "
+labels: ["data-contribution"]
+body:
+  - type: input
+    id: region_id
+    attributes:
+      label: "District / Region Name or regionId"
+      placeholder: "e.g., Bengaluru Urban (IN-KA-525)"
+    validations:
+      required: true
+  - type: input
+    id: layer_domain
+    attributes:
+      label: "Dataset Domain / Layer"
+      placeholder: "e.g., art-forms, polities, languages, stones-and-rocks"
+    validations:
+      required: true
+  - type: input
+    id: year
+    attributes:
+      label: "Year (only if time-series, leave blank if evergreen)"
+      placeholder: "e.g., 1956"
+    validations:
+      required: false
+  - type: textarea
+    id: proposed_change
+    attributes:
+      label: "Proposed Record or Correction (facts only, no personal data)"
+      placeholder: "Describe the factual change cleanly..."
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: "Authoritative Source Citation / URL (https://)"
+      placeholder: "https://gsi.gov.in/... or archival citation"
+    validations:
+      required: true
+  - type: checkboxes
+    id: license_consent
+    attributes:
+      label: "Open License & Clean-Room Confirmation"
+      options:
+        - label: "I confirm this submission uses factual/open sources (no copied textbooks/websites, no personal data) and I release it under CC BY 4.0 (or CC0 1.0) to Project Kshetraka Atlas."
+          required: true

@@ -1,0 +1,60 @@
+{
+  "version": "1.0.0",
+  "works": {
+    "datameet-india": {
+      "sourceId": "datameet-india",
+      "tier": "tier-2-open-data",
+      "title": "DataMeet India Community Spatial Data (District Boundaries)",
+      "author": "DataMeet Community",
+      "publication": "DataMeet GitHub",
+      "url": "https://github.com/datameet/maps"
+    },
+    "survey-of-india": {
+      "sourceId": "survey-of-india",
+      "tier": "tier-1-primary",
+      "title": "Official International Boundaries of India",
+      "author": "Survey of India",
+      "publication": "Department of Science & Technology, Government of India",
+      "url": "https://surveyofindia.gov.in/"
+    },
+    "gsi-home": {
+      "sourceId": "gsi-home",
+      "tier": "tier-1-primary",
+      "title": "Geological & Mineral Resources of India",
+      "author": "Geological Survey of India (GSI)",
+      "publication": "Ministry of Mines, Government of India",
+      "url": "https://gsi.gov.in/home/"
+    },
+    "isro-nrsc": {
+      "sourceId": "isro-nrsc",
+      "tier": "tier-1-primary",
+      "title": "Bhuvan / National Remote Sensing Centre Geospatial Datasets",
+      "author": "ISRO National Remote Sensing Centre (NRSC)",
+      "publication": "Department of Space, Government of India",
+      "url": "https://www.nrsc.gov.in/"
+    },
+    "moes-india": {
+      "sourceId": "moes-india",
+      "tier": "tier-1-primary",
+      "title": "Earth System, Climate & Monsoon Datasets",
+      "author": "Ministry of Earth Sciences (MoES)",
+      "publication": "Government of India",
+      "url": "https://www.moes.gov.in/"
+    },
+    "schwartzberg-1992": {
+      "sourceId": "schwartzberg-1992",
+      "tier": "tier-1-academic",
+      "title": "A Historical Atlas of South Asia",
+      "author": "Joseph E. Schwartzberg",
+      "publication": "Oxford University Press",
+      "year": 1992
+    },
+    "majumdar-hcip": {
+      "sourceId": "majumdar-hcip",
+      "tier": "tier-1-academic",
+      "title": "The History and Culture of the Indian People (11 Volumes)",
+      "author": "R. C. Majumdar (ed.)",
+      "publication": "Bharatiya Vidya Bhavan"
+    }
+  }
+}

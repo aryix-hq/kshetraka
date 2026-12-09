@@ -1,0 +1,78 @@
+interface LegendItem {
+  id: string;
+  label: string;
+  color: string;
+  category?: string;
+}
+
+interface DynamicLegendProps {
+  items: LegendItem[];
+  activeFilterIds: Set<string>;
+  onToggleFilter: (id: string) => void;
+  onClearFilters: () => void;
+  collapsed?: boolean;
+}
+
+export function DynamicLegend({
+  items,
+  activeFilterIds,
+  onToggleFilter,
+  onClearFilters,
+  collapsed = false
+}: DynamicLegendProps) {
+  if (items.length === 0) return null;
+
+  return (
+    <aside
+      aria-label="Map Legend"
+      className={`pointer-events-auto z-20 rounded-xl border border-[var(--border-subtle)] bg-surface/95 p-3 shadow-md ${
+        collapsed ? "max-w-[220px]" : "w-[260px]"
+      }`}
+    >
+      <div className="mb-2 flex items-center justify-between">
+        <h2 className="text-xs font-semibold uppercase tracking-wider text-secondary">
+          Legend
+        </h2>
+        {activeFilterIds.size > 0 && (
+          <button
+            type="button"
+            onClick={onClearFilters}
+            className="min-h-11 px-2 text-xs font-medium text-accent hover:underline"
+          >
+            Clear
+          </button>
+        )}
+      </div>
+
+      <ul className="max-h-56 space-y-1 overflow-y-auto pr-1">
+        {items.map((item) => {
+          const isSelected = activeFilterIds.has(item.id);
+          const isDimmed = activeFilterIds.size > 0 && !isSelected;
+          return (
+            <li key={item.id}>
+              <button
+                type="button"
+                onClick={() => onToggleFilter(item.id)}
+                aria-pressed={isSelected}
+                className={`flex min-h-11 w-full items-center gap-2.5 rounded-lg px-2 py-1 text-left text-xs transition ${
+                  isSelected
+                    ? "bg-subtle font-semibold text-primary ring-1 ring-[var(--accent-primary)]"
+                    : isDimmed
+                      ? "text-muted opacity-60 hover:bg-subtle/60"
+                      : "text-secondary hover:bg-subtle"
+                }`}
+              >
+                <span
+                  aria-hidden="true"
+                  className="h-3.5 w-3.5 shrink-0 rounded-sm border border-[var(--border-strong)]"
+                  style={{ backgroundColor: item.color }}
+                />
+                <span className="truncate">{item.label}</span>
+              </button>
+            </li>
+          );
+        })}
+      </ul>
+    </aside>
+  );
+}

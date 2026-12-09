@@ -1,0 +1,160 @@
+import sourcesJson from "../data/sources.json";
+import type { SourceWork } from "../types/plugin";
+
+export type InfoRoute = "sources" | "privacy" | "support";
+
+interface InfoPagesProps {
+  route: InfoRoute;
+  onClose: () => void;
+}
+
+export function InfoPages({ route, onClose }: InfoPagesProps) {
+  const works = Object.values(sourcesJson.works as Record<string, SourceWork>);
+
+  return (
+    <div
+      role="dialog"
+      aria-modal="true"
+      aria-label={`Kshetraka Atlas — ${route}`}
+      className="fixed inset-0 z-50 flex items-center justify-center bg-[var(--bg-scrim)] p-4"
+    >
+      <div className="flex max-h-[88dvh] w-full max-w-2xl flex-col rounded-2xl border border-[var(--border-subtle)] bg-surface p-6 text-primary shadow-2xl">
+        <div className="flex items-center justify-between border-b border-[var(--border-subtle)] pb-3">
+          <h1 className="font-display text-2xl font-semibold capitalize">
+            {route === "sources"
+              ? "Authoritative Sources & Bibliography"
+              : route === "privacy"
+                ? "Privacy, DPDP 2023 & Grievance Redressal"
+                : "Commercial Support & Sponsorships"}
+          </h1>
+          <button
+            type="button"
+            onClick={onClose}
+            aria-label="Close page"
+            className="flex h-11 w-11 items-center justify-center rounded-lg border border-[var(--border-subtle)] bg-elevated text-sm hover:bg-subtle"
+          >
+            ✕
+          </button>
+        </div>
+
+        <div className="mt-4 flex-1 space-y-4 overflow-y-auto pr-1 text-sm leading-relaxed text-secondary">
+          {route === "sources" && (
+            <>
+              <p>
+                Every historical, cultural, and earth-science record in Kshetraka Atlas cites
+                verifiable Tier 1 primary/agency works or Tier 2 open-licensed datasets.
+              </p>
+              <ul className="space-y-3">
+                {works.map((w) => (
+                  <li
+                    key={w.sourceId}
+                    className="rounded-lg border border-[var(--border-subtle)] bg-elevated p-3"
+                  >
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="font-semibold text-primary">{w.title}</span>
+                      <span className="rounded bg-subtle px-2 py-0.5 font-mono text-[11px] text-accent">
+                        {w.tier}
+                      </span>
+                    </div>
+                    <p className="mt-1 text-xs text-muted">
+                      {w.author} · {w.publication} {w.year ? `(${w.year})` : ""}
+                    </p>
+                    {w.url && (
+                      <a
+                        href={w.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="mt-1 inline-block text-xs text-accent underline"
+                      >
+                        {w.url}
+                      </a>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
+
+          {route === "privacy" && (
+            <>
+              <section className="space-y-2">
+                <h2 className="text-base font-semibold text-primary">Zero-PII Architecture (DPDP Act, 2023)</h2>
+                <p>
+                  Kshetraka Atlas requires no user accounts, sets zero tracking cookies by default,
+                  and stores zero raw IP addresses. Theme preferences and quiz streaks live strictly
+                  in your browser&apos;s <code className="font-mono text-xs">localStorage</code>.
+                </p>
+                <p>
+                  Baseline traffic telemetry uses cookieless Cloudflare Web Analytics. Optional
+                  Google Analytics 4 is gated behind Cookiebot (Google Consent Mode v2) and remains
+                  disabled unless you explicitly grant consent.
+                </p>
+              </section>
+
+              <section className="space-y-2 border-t border-[var(--border-subtle)] pt-3">
+                <h2 className="text-base font-semibold text-primary">
+                  Grievance Officer &amp; DMCA Designated Agent
+                </h2>
+                <p className="text-xs text-secondary">
+                  Operating Entity: <strong>ARYIX (OPC) PRIVATE LIMITED</strong> · CIN:{" "}
+                  <span className="font-mono">U70200KA2025OPC206792</span> · Jurisdiction:{" "}
+                  <span>RoC Bangalore, Karnataka, India</span>
+                </p>
+                <p className="text-xs text-secondary">
+                  For DPDP erasure requests, IT Rules 2021 grievances, or DMCA / attribution
+                  notices, contact:{" "}
+                  <a href="mailto:contact@aryix.co.in" className="font-mono text-primary underline">
+                    contact@aryix.co.in
+                  </a>
+                </p>
+              </section>
+            </>
+          )}
+
+          {route === "support" && (
+            <>
+              <section className="space-y-2">
+                <h2 className="text-base font-semibold text-primary">
+                  Open-Source Stewardship by ARYIX (OPC) PRIVATE LIMITED
+                </h2>
+                <p>
+                  Kshetraka Atlas&apos;s core code (<code className="font-mono text-xs">CC0 1.0</code>)
+                  and curated datasets (<code className="font-mono text-xs">CC BY 4.0</code>) are
+                  permanently free for learners, educators, and researchers.
+                </p>
+                <p>
+                  Organizations and patrons can back ongoing curation, server-free edge tooling,
+                  and multilingual open-source TTS generation through{" "}
+                  <strong>commercial sponsorships and support tiers</strong> (with sponsor attribution,
+                  priority dataset curation, or hosted institutional API access).
+                </p>
+                <p className="rounded-lg border border-[var(--border-subtle)] bg-elevated p-3 text-xs text-muted">
+                  <strong>Tax &amp; Legal Notice:</strong> ARYIX (OPC) PRIVATE LIMITED (CIN:{" "}
+                  <span className="font-mono">U70200KA2025OPC206792</span>, RoC Bangalore,
+                  Karnataka, India) is a for-profit One Person Company. Commercial sponsorships and
+                  patron tiers are invoiced as business services (not charitable donations and not
+                  eligible for Section 80G tax deductions). Inquiries:{" "}
+                  <a href="mailto:contact@aryix.co.in" className="font-mono underline">
+                    contact@aryix.co.in
+                  </a>
+                  .
+                </p>
+              </section>
+
+              <div className="flex flex-wrap gap-3 pt-2">
+                <a
+                  href="https://github.com/aryix-hq/kshetraka"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex min-h-11 items-center rounded-lg bg-[var(--accent-primary)] px-4 text-xs font-semibold text-[var(--text-inverse)] hover:bg-[var(--accent-primary-hover)]"
+                >
+                  Star &amp; Sponsor on GitHub →
+                </a>
+              </div>
+            </>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+}

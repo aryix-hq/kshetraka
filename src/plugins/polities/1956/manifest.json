@@ -1,0 +1,24 @@
+{
+  "id": "polities-1956",
+  "domain": "polities",
+  "temporalMode": "time-series",
+  "name": "States Reorganisation (1956)",
+  "description": "Linguistic reorganisation of Indian states and Union Territories under the States Reorganisation Act, 1956.",
+  "year": 1956,
+  "snapshotDate": "1956-11-01",
+  "cardLayout": "temporal-polity",
+  "keywords": ["1956", "states reorganisation", "mysore", "madras", "bombay", "andhra pradesh"],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kshetraka Atlas Curators",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "schwartzberg-1992",
+      "pageOrSection": "Post-Independence States Reorganisation (1956)",
+      "confidence": "high"
+    }
+  ]
+}

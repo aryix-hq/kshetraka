@@ -1,0 +1,15 @@
+# Core architecture, CI/CD, security headers, and canonical geo require maintainer sign-off
+* @aryix-hq/maintainers
+/src/core/ @aryix-hq/maintainers
+/src/types/ @aryix-hq/maintainers
+/scripts/ @aryix-hq/maintainers
+/functions/ @aryix-hq/maintainers
+/public/_headers @aryix-hq/maintainers
+/public/_routes.json @aryix-hq/maintainers
+/public/geo/ @aryix-hq/maintainers
+/src/data/sources.json @aryix-hq/maintainers
+/src/data/media-lock.json @aryix-hq/maintainers
+/.github/ @aryix-hq/maintainers
+/wrangler.toml @aryix-hq/maintainers
+/package.json @aryix-hq/maintainers
+/package-lock.json @aryix-hq/maintainers

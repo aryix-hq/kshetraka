@@ -1,0 +1,22 @@
+{
+  "id": "art-forms",
+  "domain": "art-forms",
+  "temporalMode": "evergreen",
+  "name": "Regional Art Forms & Performing Arts",
+  "description": "Timeless regional painting, craft, and classical/folk performing art traditions across Indian districts.",
+  "cardLayout": "thematic-kv",
+  "keywords": ["art", "painting", "dance", "craft", "yakshagana", "bharatanatyam", "kathak", "warli"],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kshetraka Atlas Curators",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "majumdar-hcip",
+      "pageOrSection": "Regional Cultural Traditions",
+      "confidence": "high"
+    }
+  ]
+}
