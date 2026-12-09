@@ -54,7 +54,7 @@ export function RegionDrawer({
       : null;
   const culturalRecord =
     dataset && !isTemporalDataset(dataset)
-      ? getCulturalRecord(dataset, region.regionId)
+      ? getCulturalRecord(dataset, region.regionId, region.stateCode)
       : null;
 
   const citations: SourceCitation[] =

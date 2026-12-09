@@ -1,42 +1,56 @@
 {
   "coverageMode": "partial",
   "categories": {
-    "unesco": {
-      "categoryId": "unesco",
-      "label": "UNESCO World Heritage",
-      "paletteToken": "turmeric-gold"
-    },
-    "fort": {
-      "categoryId": "fort",
-      "label": "Historic Forts & Palaces",
-      "paletteToken": "vermilion-terracotta"
-    },
-    "temple": {
-      "categoryId": "temple",
-      "label": "Monumental Temples",
-      "paletteToken": "ochre-saffron"
-    }
+    "unesco": { "categoryId": "unesco", "label": "UNESCO World Heritage", "paletteToken": "turmeric-gold" },
+    "fort": { "categoryId": "fort", "label": "Historic Forts & Palaces", "paletteToken": "vermilion-terracotta" },
+    "temple": { "categoryId": "temple", "label": "Monumental Temples & Shrines", "paletteToken": "ochre-saffron" }
   },
   "records": {
+    "IN-09-146": {
+      "regionId": "IN-09-146",
+      "primaryCategoryId": "unesco",
+      "summary": "Agra hosts three UNESCO World Heritage Sites: the Taj Mahal, Agra Fort, and Fatehpur Sikri.",
+      "tags": ["Taj Mahal", "Agra Fort", "Fatehpur Sikri"],
+      "keywords": ["agra", "taj mahal", "mughal", "unesco"],
+      "details": { "heritageType": "unesco", "era": "16th–17th Century", "coordinates": [78.0421, 27.1751] },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Mughal Architecture", "confidence": "high" }]
+    },
+    "IN-27-515": {
+      "regionId": "IN-27-515",
+      "primaryCategoryId": "unesco",
+      "summary": "Chhatrapati Sambhajinagar (Aurangabad) is home to the UNESCO rock-cut caves of Ajanta and Ellora (Kailasa Temple).",
+      "tags": ["Ellora Caves", "Ajanta Caves", "Rock-Cut"],
+      "keywords": ["aurangabad", "ellora", "ajanta", "kailasa", "unesco"],
+      "details": { "heritageType": "unesco", "era": "2nd C. BCE – 10th C. CE", "coordinates": [75.179, 20.0268] },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Deccan Rock-Cut Architecture", "confidence": "high" }]
+    },
+    "IN-33-620": {
+      "regionId": "IN-33-620",
+      "primaryCategoryId": "unesco",
+      "summary": "The Great Living Chola Temple of Brihadisvara at Thanjavur (1010 CE) is a landmark of Dravida granite architecture.",
+      "tags": ["Brihadisvara", "Chola Temple", "UNESCO"],
+      "keywords": ["thanjavur", "chola", "brihadisvara", "unesco"],
+      "details": { "heritageType": "unesco", "era": "11th Century CE", "coordinates": [79.1318, 10.7828] },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Imperial Chola Temples", "confidence": "high" }]
+    },
+    "IN-21-387": {
+      "regionId": "IN-21-387",
+      "primaryCategoryId": "unesco",
+      "summary": "Puri district features the 13th-century Konark Sun Temple (UNESCO) and the Jagannath Temple of Puri.",
+      "tags": ["Konark Sun Temple", "Jagannath Puri", "Kalinga"],
+      "keywords": ["puri", "konark", "sun temple", "kalinga", "unesco"],
+      "details": { "heritageType": "unesco", "era": "12th–13th Century CE", "coordinates": [86.0945, 19.8876] },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Kalinga Temple Architecture", "confidence": "high" }]
+    },
     "IN-29-577": {
       "regionId": "IN-29-577",
       "primaryCategoryId": "fort",
       "summary": "Mysore Palace (Amba Vilas) exemplifies Indo-Saracenic royal architecture and hosts the historic Dasara celebrations.",
       "tags": ["Mysore Palace", "Indo-Saracenic", "Dasara"],
       "keywords": ["mysore", "amba vilas", "wadiyar"],
-      "details": {
-        "heritageType": "fort",
-        "era": "1912 CE (Current Structure)",
-        "coordinates": [76.6552, 12.3052]
-      },
+      "details": { "heritageType": "fort", "era": "1912 CE (Current Structure)", "coordinates": [76.6552, 12.3052] },
       "storyIds": ["mysore-painting"],
-      "sources": [
-        {
-          "sourceId": "majumdar-hcip",
-          "pageOrSection": "Deccan & Mysore Architecture",
-          "confidence": "high"
-        }
-      ]
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Deccan & Mysore Architecture", "confidence": "high" }]
     },
     "IN-08-110": {
       "regionId": "IN-08-110",
@@ -44,18 +58,8 @@
       "summary": "Jaipur's walled Pink City and Amber Fort combine Rajput defensive engineering with astronomical precision at Jantar Mantar.",
       "tags": ["Amber Fort", "Jantar Mantar", "Pink City"],
       "keywords": ["jaipur", "unesco", "jantar mantar", "amber"],
-      "details": {
-        "heritageType": "unesco",
-        "era": "16th–18th Century",
-        "coordinates": [75.8513, 26.9855]
-      },
-      "sources": [
-        {
-          "sourceId": "majumdar-hcip",
-          "pageOrSection": "Rajputana Monuments",
-          "confidence": "high"
-        }
-      ]
+      "details": { "heritageType": "unesco", "era": "16th–18th Century", "coordinates": [75.8513, 26.9855] },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Rajputana Monuments", "confidence": "high" }]
     },
     "IN-07-094": {
       "regionId": "IN-07-094",
@@ -63,18 +67,80 @@
       "summary": "New Delhi spans Humayun's Tomb, Qutb Minar, Red Fort, and early 20th-century Lutyens civic architecture.",
       "tags": ["Qutb Minar", "Humayun Tomb", "Red Fort"],
       "keywords": ["delhi", "unesco", "qutb", "red fort"],
-      "details": {
-        "heritageType": "unesco",
-        "era": "12th–20th Century",
-        "coordinates": [77.209, 28.6139]
-      },
-      "sources": [
-        {
-          "sourceId": "majumdar-hcip",
-          "pageOrSection": "Delhi Sultanate & Mughal Monuments",
-          "confidence": "high"
-        }
-      ]
+      "details": { "heritageType": "unesco", "era": "12th–20th Century", "coordinates": [77.209, 28.6139] },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Delhi Sultanate & Mughal Monuments", "confidence": "high" }]
+    },
+    "IN-03-049": {
+      "regionId": "IN-03-049",
+      "primaryCategoryId": "temple",
+      "summary": "Sri Harmandir Sahib (Golden Temple) in Amritsar is the spiritual heart of Sikhism, surrounded by the sacred Amrit Sarovar.",
+      "tags": ["Harmandir Sahib", "Golden Temple", "Amritsar"],
+      "keywords": ["amritsar", "golden temple", "harmandir sahib", "punjab"],
+      "details": { "heritageType": "temple", "era": "1604 CE", "coordinates": [74.8765, 31.62] },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Sikh Heritage & Punjab", "confidence": "high" }]
+    },
+    "IN-09-197": {
+      "regionId": "IN-09-197",
+      "primaryCategoryId": "temple",
+      "summary": "Varanasi's riverfront ghats and nearby Sarnath (site of the Buddha's first sermon) span three millennia of living heritage.",
+      "tags": ["Kashi Ghats", "Sarnath", "Dhamek Stupa"],
+      "keywords": ["varanasi", "sarnath", "kashi", "ghats"],
+      "details": { "heritageType": "temple", "era": "Ancient – Modern", "coordinates": [83.0104, 25.3176] },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Sacred Centres of the Ganga", "confidence": "high" }]
+    },
+    "IN-30-585": {
+      "regionId": "IN-30-585",
+      "primaryCategoryId": "unesco",
+      "summary": "Churches and Convents of Old Goa (Basilica of Bom Jesus, Sé Cathedral) are UNESCO World Heritage Baroque landmarks.",
+      "tags": ["Basilica of Bom Jesus", "Old Goa", "UNESCO"],
+      "keywords": ["goa", "bom jesus", "unesco", "old goa"],
+      "details": { "heritageType": "unesco", "era": "16th–17th Century", "coordinates": [73.9116, 15.5009] },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Coastal & Colonial Architecture", "confidence": "high" }]
+    },
+    "IN-18-321": {
+      "regionId": "IN-18-321",
+      "primaryCategoryId": "temple",
+      "summary": "Kamakhya Temple atop Nilachal Hill in Guwahati is one of India's oldest Shakti Peetha shrines in Nilachala architectural style.",
+      "tags": ["Kamakhya", "Nilachal Hill", "Assam"],
+      "keywords": ["kamrup", "guwahati", "kamakhya", "assam"],
+      "details": { "heritageType": "temple", "era": "8th–17th Century", "coordinates": [91.7055, 26.1664] },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Kamarupa Sacred Architecture", "confidence": "high" }]
+    },
+    "IN-02-033": {
+      "regionId": "IN-02-033",
+      "primaryCategoryId": "unesco",
+      "summary": "The Kalka–Shimla Mountain Railway (UNESCO) climbs 96 km through 102 tunnels across the Himalayan foothills.",
+      "tags": ["Kalka-Shimla Railway", "Mountain Railway", "UNESCO"],
+      "keywords": ["shimla", "kalka", "mountain railway", "unesco"],
+      "details": { "heritageType": "unesco", "era": "1903 CE", "coordinates": [77.1734, 31.1048] },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Himalayan Heritage", "confidence": "high" }]
+    },
+    "IN-01-010": {
+      "regionId": "IN-01-010",
+      "primaryCategoryId": "fort",
+      "summary": "Srinagar preserves Mughal Charbagh gardens (Shalimar, Nishat), Hari Parbat Fort, and wooden Kashmiri mosque architecture.",
+      "tags": ["Shalimar Bagh", "Hari Parbat", "Dal Lake"],
+      "keywords": ["srinagar", "kashmir", "shalimar", "mughal garden"],
+      "details": { "heritageType": "fort", "era": "16th–18th Century", "coordinates": [74.7973, 34.0837] },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Kashmir Valley Monuments", "confidence": "high" }]
+    },
+    "IN-32-595": {
+      "regionId": "IN-32-595",
+      "primaryCategoryId": "fort",
+      "summary": "Fort Kochi & Mattancherry Palace preserve Chinese fishing nets, Pardesi Synagogue (1568), and Kerala mural traditions.",
+      "tags": ["Fort Kochi", "Mattancherry", "Pardesi Synagogue"],
+      "keywords": ["kochi", "ernakulam", "kerala", "mattancherry"],
+      "details": { "heritageType": "fort", "era": "16th Century", "coordinates": [76.2429, 9.9658] },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Malabar Maritime Heritage", "confidence": "high" }]
+    },
+    "IN-28-548": {
+      "regionId": "IN-28-548",
+      "primaryCategoryId": "temple",
+      "summary": "Amaravati and Nagarjunakonda in Guntur preserve classical Satavahana–Ikshvaku Buddhist stupa sculptural heritage.",
+      "tags": ["Amaravati Stupa", "Buddhist Heritage", "Satavahana"],
+      "keywords": ["guntur", "amaravati", "stupa", "buddhist"],
+      "details": { "heritageType": "temple", "era": "2nd C. BCE – 3rd C. CE", "coordinates": [80.3575, 16.573] },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Amaravati School of Art", "confidence": "high" }]
     }
   }
 }

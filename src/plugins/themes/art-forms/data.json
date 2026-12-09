@@ -1,26 +1,10 @@
 {
   "coverageMode": "partial",
   "categories": {
-    "classical-performing": {
-      "categoryId": "classical-performing",
-      "label": "Classical Performing Arts",
-      "paletteToken": "ochre-saffron"
-    },
-    "folk-performing": {
-      "categoryId": "folk-performing",
-      "label": "Folk Theatre & Dance",
-      "paletteToken": "peacock-teal"
-    },
-    "traditional-painting": {
-      "categoryId": "traditional-painting",
-      "label": "Traditional Painting & Mural",
-      "paletteToken": "sandstone-rose"
-    },
-    "craft-and-textile": {
-      "categoryId": "craft-and-textile",
-      "label": "Sculpture, Craft & Textile",
-      "paletteToken": "turmeric-gold"
-    }
+    "classical-performing": { "categoryId": "classical-performing", "label": "Classical Performing Arts", "paletteToken": "ochre-saffron" },
+    "folk-performing": { "categoryId": "folk-performing", "label": "Folk Theatre & Dance", "paletteToken": "peacock-teal" },
+    "traditional-painting": { "categoryId": "traditional-painting", "label": "Traditional Painting & Mural", "paletteToken": "sandstone-rose" },
+    "craft-and-textile": { "categoryId": "craft-and-textile", "label": "Sculpture, Craft & Textile", "paletteToken": "turmeric-gold" }
   },
   "records": {
     "IN-29-577": {
@@ -29,19 +13,9 @@
       "summary": "Mysore Painting is renowned for its intricate gesso work, muted natural pigments, and delicate gold-leaf ornamentation.",
       "tags": ["Mysore Painting", "Gesso", "Gold Leaf"],
       "keywords": ["mysore", "karnataka", "painting", "gesso"],
-      "details": {
-        "artFormName": "Mysore Traditional Painting",
-        "discipline": "visual",
-        "giStatus": "Registered GI"
-      },
+      "details": { "artFormName": "Mysore Traditional Painting", "discipline": "visual", "giStatus": "Registered GI" },
       "storyIds": ["mysore-painting"],
-      "sources": [
-        {
-          "sourceId": "majumdar-hcip",
-          "pageOrSection": "Deccan & Mysore Court Arts",
-          "confidence": "high"
-        }
-      ]
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Deccan & Mysore Court Arts", "confidence": "high" }]
     },
     "IN-33-603": {
       "regionId": "IN-33-603",
@@ -49,94 +23,134 @@
       "summary": "Chennai serves as a premier global hub for Bharatanatyam and Carnatic music traditions rooted in Tamil temple heritage.",
       "tags": ["Bharatanatyam", "Carnatic Music", "Sabha"],
       "keywords": ["chennai", "madras", "bharatanatyam", "carnatic"],
-      "details": {
-        "artFormName": "Bharatanatyam & Carnatic Music",
-        "discipline": "performing",
-        "traditionAge": "Classical / Sangam roots"
-      },
-      "sources": [
-        {
-          "sourceId": "majumdar-hcip",
-          "pageOrSection": "South Indian Classical Performing Traditions",
-          "confidence": "high"
-        }
-      ]
+      "details": { "artFormName": "Bharatanatyam & Carnatic Music", "discipline": "performing", "traditionAge": "Classical / Sangam roots" },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "South Indian Classical Performing Traditions", "confidence": "high" }]
+    },
+    "IN-33-620": {
+      "regionId": "IN-33-620",
+      "primaryCategoryId": "traditional-painting",
+      "summary": "Thanjavur (Tanjore) Painting features rich surface relief, gold foil, and inlaid semi-precious stones alongside Chola bronze casting.",
+      "tags": ["Tanjore Painting", "Chola Bronze", "GI Craft"],
+      "keywords": ["thanjavur", "tanjore", "gold foil", "bronze"],
+      "details": { "artFormName": "Thanjavur Painting & Bronze Craft", "discipline": "visual", "giStatus": "Registered GI" },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Chola & Nayaka Arts", "confidence": "high" }]
+    },
+    "IN-32-595": {
+      "regionId": "IN-32-595",
+      "primaryCategoryId": "classical-performing",
+      "summary": "Central Kerala sustains Kathakali, Kutiyattam (UNESCO Intangible Heritage), and Mohiniyattam classical dance-drama.",
+      "tags": ["Kathakali", "Kutiyattam", "Mohiniyattam"],
+      "keywords": ["kerala", "ernakulam", "kochi", "kathakali", "kutiyattam"],
+      "details": { "artFormName": "Kathakali & Kutiyattam", "discipline": "performing", "traditionAge": "Ancient Sanskrit Theatre" },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Kerala Performing Traditions", "confidence": "high" }]
+    },
+    "IN-28-548": {
+      "regionId": "IN-28-548",
+      "primaryCategoryId": "classical-performing",
+      "summary": "Andhra's coastal belt is the birthplace of Kuchipudi classical dance and Kalamkari hand-painted/block-printed textiles.",
+      "tags": ["Kuchipudi", "Kalamkari", "Kondapalli"],
+      "keywords": ["guntur", "andhra", "kuchipudi", "kalamkari"],
+      "details": { "artFormName": "Kuchipudi & Kalamkari", "discipline": "performing", "giStatus": "Kalamkari GI" },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Andhra Classical Dance & Textiles", "confidence": "high" }]
+    },
+    "IN-10-207": {
+      "regionId": "IN-10-207",
+      "primaryCategoryId": "traditional-painting",
+      "summary": "Madhubani (Mithila) Painting uses natural dyes, geometric borders, and folk motifs painted traditionally on mud walls and paper.",
+      "tags": ["Madhubani", "Mithila Art", "GI Craft"],
+      "keywords": ["madhubani", "mithila", "bihar", "painting"],
+      "details": { "artFormName": "Madhubani (Mithila) Painting", "discipline": "visual", "giStatus": "Registered GI" },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Mithila Folk Traditions", "confidence": "high" }]
+    },
+    "IN-21-387": {
+      "regionId": "IN-21-387",
+      "primaryCategoryId": "traditional-painting",
+      "summary": "Puri & Raghurajpur are the heartland of Pattachitra scroll painting, Odissi classical dance, and Gotipua acrobatics.",
+      "tags": ["Pattachitra", "Odissi", "Raghurajpur"],
+      "keywords": ["puri", "odisha", "pattachitra", "odissi"],
+      "details": { "artFormName": "Pattachitra & Odissi", "discipline": "visual", "giStatus": "Registered GI" },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Odisha Temple & Folk Arts", "confidence": "high" }]
+    },
+    "IN-18-321": {
+      "regionId": "IN-18-321",
+      "primaryCategoryId": "classical-performing",
+      "summary": "Assam's Brahmaputra valley is home to Sattriya classical dance (founded by Srimanta Sankardev), Bihu folk dance, and Muga silk.",
+      "tags": ["Sattriya", "Bihu", "Muga Silk"],
+      "keywords": ["assam", "kamrup", "guwahati", "sattriya", "bihu"],
+      "details": { "artFormName": "Sattriya & Bihu", "discipline": "performing", "giStatus": "Muga Silk GI" },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Assam Vaishnava Performing Arts", "confidence": "high" }]
+    },
+    "IN-14-277": {
+      "regionId": "IN-14-277",
+      "primaryCategoryId": "classical-performing",
+      "summary": "Imphal is the center of Manipuri (Jagoi & Cholom) classical dance, Pung Cholom drum choreography, and Thang-Ta martial art.",
+      "tags": ["Manipuri Dance", "Pung Cholom", "Thang-Ta"],
+      "keywords": ["imphal", "manipur", "manipuri", "ras lila"],
+      "details": { "artFormName": "Manipuri Classical Dance", "discipline": "performing", "traditionAge": "18th Century Ras Lila" },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Northeast Classical Traditions", "confidence": "high" }]
     },
     "IN-09-157": {
       "regionId": "IN-09-157",
       "primaryCategoryId": "classical-performing",
-      "summary": "Lucknow is the cradle of the Lucknow Gharana of Kathak, celebrated for expressive abhinaya and graceful rhythmic footwork.",
+      "summary": "Lucknow is the cradle of the Lucknow Gharana of Kathak, celebrated for expressive abhinaya and Chikankari embroidery.",
       "tags": ["Kathak", "Lucknow Gharana", "Chikankari"],
       "keywords": ["lucknow", "kathak", "awadh", "chikankari"],
-      "details": {
-        "artFormName": "Kathak (Lucknow Gharana)",
-        "discipline": "performing",
-        "giStatus": "Chikankari GI"
-      },
-      "sources": [
-        {
-          "sourceId": "majumdar-hcip",
-          "pageOrSection": "North Indian Courtly Dance & Craft",
-          "confidence": "high"
-        }
-      ]
+      "details": { "artFormName": "Kathak (Lucknow Gharana)", "discipline": "performing", "giStatus": "Chikankari GI" },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "North Indian Courtly Dance & Craft", "confidence": "high" }]
+    },
+    "IN-09-197": {
+      "regionId": "IN-09-197",
+      "primaryCategoryId": "craft-and-textile",
+      "summary": "Varanasi (Banaras) is globally famed for Banarasi brocade silk weaving, Benares Gharana Hindustani music, and Ramlila.",
+      "tags": ["Banarasi Brocade", "Benares Gharana", "Ramlila"],
+      "keywords": ["varanasi", "banaras", "kashi", "silk", "saree"],
+      "details": { "artFormName": "Banarasi Silk Weaving & Music", "discipline": "textile", "giStatus": "Registered GI" },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Gangetic Craft Guilds", "confidence": "high" }]
     },
     "IN-08-110": {
       "regionId": "IN-08-110",
       "primaryCategoryId": "craft-and-textile",
-      "summary": "Jaipur is celebrated for Blue Pottery, Sanganeri & Bagru block-printing, and Rajput miniature painting ateliers.",
-      "tags": ["Blue Pottery", "Block Printing", "Miniature"],
+      "summary": "Jaipur is celebrated for Blue Pottery, Sanganeri & Bagru block-printing, and Jaipur Gharana Kathak.",
+      "tags": ["Blue Pottery", "Block Printing", "Jaipur Kathak"],
       "keywords": ["jaipur", "rajasthan", "blue pottery", "sanganeri"],
-      "details": {
-        "artFormName": "Jaipur Blue Pottery & Sanganeri Print",
-        "discipline": "craft",
-        "giStatus": "Registered GI"
-      },
-      "sources": [
-        {
-          "sourceId": "majumdar-hcip",
-          "pageOrSection": "Rajputana Crafts & Miniatures",
-          "confidence": "high"
-        }
-      ]
+      "details": { "artFormName": "Jaipur Blue Pottery & Sanganeri Print", "discipline": "craft", "giStatus": "Registered GI" },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Rajputana Crafts & Miniatures", "confidence": "high" }]
+    },
+    "IN-24-468": {
+      "regionId": "IN-24-468",
+      "primaryCategoryId": "craft-and-textile",
+      "summary": "Kachchh preserves Rogan cloth painting, Ajrakh resist block-printing, Bandhani tie-dye, and intricate mirror embroidery.",
+      "tags": ["Rogan Art", "Ajrakh", "Bandhani"],
+      "keywords": ["kachchh", "kutch", "gujarat", "rogan", "ajrakh"],
+      "details": { "artFormName": "Rogan Painting & Ajrakh", "discipline": "craft", "giStatus": "Kutch Embroidery GI" },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Western Indian Textile Crafts", "confidence": "high" }]
     },
     "IN-19-342": {
       "regionId": "IN-19-342",
       "primaryCategoryId": "traditional-painting",
-      "summary": "Kalighat Painting evolved in 19th-century Kolkata with bold sweeping brushwork and satirical social commentary on mill-made paper.",
+      "summary": "Kalighat Painting evolved in 19th-century Kolkata with bold sweeping brushwork and satirical social commentary.",
       "tags": ["Kalighat Patachitra", "Patua", "Terracotta"],
       "keywords": ["kolkata", "calcutta", "kalighat", "patachitra"],
-      "details": {
-        "artFormName": "Kalighat Painting",
-        "discipline": "visual",
-        "traditionAge": "19th Century"
-      },
-      "sources": [
-        {
-          "sourceId": "majumdar-hcip",
-          "pageOrSection": "Bengal Folk & Urban Visual Traditions",
-          "confidence": "high"
-        }
-      ]
+      "details": { "artFormName": "Kalighat Painting", "discipline": "visual", "traditionAge": "19th Century" },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Bengal Folk & Urban Visual Traditions", "confidence": "high" }]
     },
     "IN-27-519": {
       "regionId": "IN-27-519",
       "primaryCategoryId": "folk-performing",
-      "summary": "Maharashtra's coastal and Konkan belt sustains Lavani folk theatre alongside nearby Warli tribal geometric wall painting.",
+      "summary": "Maharashtra's coastal and Konkan belt sustains Lavani folk theatre alongside Warli tribal geometric wall painting.",
       "tags": ["Lavani", "Tamasha", "Warli"],
       "keywords": ["mumbai", "maharashtra", "lavani", "warli"],
-      "details": {
-        "artFormName": "Lavani & Warli Traditions",
-        "discipline": "performing",
-        "giStatus": "Warli GI (region)"
-      },
-      "sources": [
-        {
-          "sourceId": "majumdar-hcip",
-          "pageOrSection": "Western Indian Folk Arts",
-          "confidence": "high"
-        }
-      ]
+      "details": { "artFormName": "Lavani & Warli Traditions", "discipline": "performing", "giStatus": "Warli GI (region)" },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Western Indian Folk Arts", "confidence": "high" }]
+    },
+    "IN-01-010": {
+      "regionId": "IN-01-010",
+      "primaryCategoryId": "craft-and-textile",
+      "summary": "Srinagar is renowned for Pashmina & Kani shawl weaving, Papier-mâché, walnut wood carving, and Sufiana Kalam.",
+      "tags": ["Pashmina", "Kani Shawl", "Papier-Mache"],
+      "keywords": ["srinagar", "kashmir", "pashmina", "kani"],
+      "details": { "artFormName": "Kashmiri Pashmina & Kani Weaving", "discipline": "textile", "giStatus": "Registered GI" },
+      "sources": [{ "sourceId": "majumdar-hcip", "pageOrSection": "Kashmir Valley Crafts", "confidence": "high" }]
     }
   }
 }

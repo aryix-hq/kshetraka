@@ -133,6 +133,7 @@ export interface CulturalDataset<TDetails = Record<string, unknown>> {
   year?: number;
   snapshotDate?: string;
   categories: Record<string, CulturalCategory>;
+  stateDefaults?: Record<string, Omit<CulturalRegionRecord<TDetails>, "regionId">>;
   records: Record<string, CulturalRegionRecord<TDetails>>;
 }
 

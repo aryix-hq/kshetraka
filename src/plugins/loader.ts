@@ -116,10 +116,14 @@ export function getTemporalSlices(
 
 export function getCulturalRecord(
   ds: CulturalDataset,
-  regionId: string
+  regionId: string,
+  stateCode?: string
 ): CulturalRegionRecord | null {
   if (Object.hasOwn(ds.records, regionId)) {
     return ds.records[regionId];
+  }
+  if (stateCode && ds.stateDefaults && Object.hasOwn(ds.stateDefaults, stateCode)) {
+    return { regionId, ...ds.stateDefaults[stateCode] };
   }
   return null;
 }
@@ -187,7 +191,7 @@ export function resolveRegionPaint(
     };
   }
 
-  const record = getCulturalRecord(dataset, regionId);
+  const record = getCulturalRecord(dataset, regionId, stateCode);
   if (!record) {
     return { primaryColor: unmappedFill, pattern: "solid" };
   }
