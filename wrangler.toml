@@ -6,6 +6,8 @@ directory = "./dist"
 html_handling = "drop-trailing-slash"
 not_found_handling = "404-page"
 
+[previews]
+
 # Phase 3: Uncomment & bind Cloudflare D1 database IDs once provisioned
 # [[d1_databases]]
 # binding = "DB"
