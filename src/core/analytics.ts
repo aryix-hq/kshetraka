@@ -1,24 +1,35 @@
 declare global {
   interface Window {
-    dataLayer?: Array<Record<string, unknown>>;
+    dataLayer?: unknown[];
+    gtag?: (...args: unknown[]) => void;
   }
 }
 
 /**
  * Initializes Google Consent Mode v2 (denied by default per DPDP 2023)
- * and loads Google Tag Manager when VITE_GTM_ID is configured.
+ * and boots Google Tag Manager (gtm.start) when VITE_GTM_ID is configured.
  */
 export function initAnalyticsAndConsent(): void {
   const gtmId = import.meta.env.VITE_GTM_ID as string | undefined;
   if (!gtmId) return;
 
-  window.dataLayer = window.dataLayer || [];
-  window.dataLayer.push({
-    event: "consent_default",
+  const dataLayer = (window.dataLayer = window.dataLayer || []);
+  function gtag(...args: unknown[]) {
+    dataLayer.push(args);
+  }
+  window.gtag = gtag;
+
+  gtag("consent", "default", {
     ad_storage: "denied",
     ad_user_data: "denied",
     ad_personalization: "denied",
-    analytics_storage: "denied"
+    analytics_storage: "denied",
+    wait_for_update: 500
+  });
+
+  dataLayer.push({
+    "gtm.start": Date.now(),
+    event: "gtm.js"
   });
 
   if (document.getElementById("kshetraka-gtm")) return;
