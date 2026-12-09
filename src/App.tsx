@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
 import type { Topology } from "topojson-specification";
-import { initAnalyticsAndConsent } from "./core/analytics";
 import { AttributionBar } from "./core/AttributionBar";
 import { DynamicLegend } from "./core/DynamicLegend";
 import { LayerSwitcher } from "./core/LayerSwitcher";
@@ -78,7 +77,6 @@ export function App() {
   const [loadError, setLoadError] = useState<string | null>(null);
 
   useEffect(() => {
-    initAnalyticsAndConsent();
     const onPopState = () => {
       setInMapView(detectInitialMapView());
       setInfoRoute(detectInitialInfoRoute());
