@@ -1,6 +1,10 @@
 name = "kshetraka"
 compatibility_date = "2026-01-01"
-pages_build_output_dir = "dist"
+
+[assets]
+directory = "./dist"
+html_handling = "drop-trailing-slash"
+not_found_handling = "404-page"
 
 # Phase 3: Uncomment & bind Cloudflare D1 database IDs once provisioned
 # [[d1_databases]]

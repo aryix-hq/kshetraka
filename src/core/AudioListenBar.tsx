@@ -1,0 +1,161 @@
+import { useEffect, useRef, useState } from "react";
+import type { AudioTrack } from "../types/plugin";
+
+interface AudioTrackWithInline extends AudioTrack {
+  inlineText?: string;
+}
+
+interface AudioListenBarProps {
+  defaultLocale: string;
+  tracks: AudioTrackWithInline[];
+  regionKey: string;
+}
+
+export function AudioListenBar({ defaultLocale, tracks, regionKey }: AudioListenBarProps) {
+  const [selectedLocale, setSelectedLocale] = useState(
+    () => tracks.find((t) => t.locale === defaultLocale)?.locale ?? tracks[0]?.locale ?? ""
+  );
+  const [playing, setPlaying] = useState(false);
+  const [speed, setSpeed] = useState<1 | 1.25 | 1.5>(1);
+  const [statusMsg, setStatusMsg] = useState<string | null>(null);
+  const audioRef = useRef<HTMLAudioElement | null>(null);
+
+  const activeTrack = tracks.find((t) => t.locale === selectedLocale) ?? tracks[0];
+
+  const stopPlayback = () => {
+    setPlaying(false);
+    if (audioRef.current) {
+      audioRef.current.pause();
+      audioRef.current.currentTime = 0;
+    }
+    if (typeof window !== "undefined" && "speechSynthesis" in window) {
+      window.speechSynthesis.cancel();
+    }
+  };
+
+  useEffect(() => {
+    stopPlayback();
+    setStatusMsg(null);
+  }, [regionKey, selectedLocale]);
+
+  useEffect(() => {
+    return () => {
+      stopPlayback();
+    };
+  }, []);
+
+  if (!activeTrack) return null;
+
+  const cycleSpeed = () => {
+    const next: 1 | 1.25 | 1.5 = speed === 1 ? 1.25 : speed === 1.25 ? 1.5 : 1;
+    setSpeed(next);
+    if (audioRef.current) {
+      audioRef.current.playbackRate = next;
+    }
+  };
+
+  const togglePlay = async () => {
+    if (playing) {
+      stopPlayback();
+      return;
+    }
+
+    setStatusMsg(null);
+    if (activeTrack.audioUrl || activeTrack.fallbackAudioUrl) {
+      const src = activeTrack.audioUrl ?? activeTrack.fallbackAudioUrl;
+      if (src) {
+        const el = audioRef.current ?? new Audio();
+        audioRef.current = el;
+        el.src = src;
+        el.playbackRate = speed;
+        el.onended = () => setPlaying(false);
+        el.onerror = () => {
+          setPlaying(false);
+          setStatusMsg("Audio stream unavailable.");
+        };
+        try {
+          await el.play();
+          setPlaying(true);
+          return;
+        } catch {
+          setStatusMsg("Playback blocked or unavailable.");
+        }
+      }
+    }
+
+    if ((activeTrack.transcriptUrl || activeTrack.inlineText) && typeof window !== "undefined" && "speechSynthesis" in window) {
+      const voices = window.speechSynthesis.getVoices();
+      const baseLang = activeTrack.locale.split("-")[0].toLowerCase();
+      const matchVoice = voices.find((v) => v.lang.toLowerCase().startsWith(baseLang));
+      if (voices.length > 0 && !matchVoice) {
+        setStatusMsg(`No device voice for ${activeTrack.languageLabel}.`);
+        return;
+      }
+
+      try {
+        let text = activeTrack.inlineText ?? "";
+        if (!text && activeTrack.transcriptUrl) {
+          const res = await fetch(activeTrack.transcriptUrl);
+          if (!res.ok) throw new Error("Transcript unavailable");
+          text = (await res.text()).slice(0, 4000);
+        }
+        if (!text) throw new Error("Empty narration");
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = activeTrack.locale;
+        utter.rate = speed;
+        if (matchVoice) utter.voice = matchVoice;
+        utter.onend = () => setPlaying(false);
+        utter.onerror = () => setPlaying(false);
+        window.speechSynthesis.cancel();
+        window.speechSynthesis.speak(utter);
+        setPlaying(true);
+      } catch {
+        setStatusMsg("Narration script unavailable.");
+      }
+      return;
+    }
+
+    setStatusMsg("Audio coming soon for this language.");
+  };
+
+  return (
+    <div className="rounded-lg border border-[var(--border-subtle)] bg-elevated p-2.5">
+      <div className="flex flex-wrap items-center gap-2">
+        <button
+          type="button"
+          onClick={togglePlay}
+          aria-label={playing ? "Pause narration" : "Listen to narration"}
+          className="flex min-h-11 items-center gap-1.5 rounded-lg bg-[var(--accent-primary)] px-3 text-xs font-semibold text-[var(--text-inverse)] hover:bg-[var(--accent-primary-hover)]"
+        >
+          <span>{playing ? "❚❚ Pause" : "▶ Listen"}</span>
+        </button>
+
+        <label htmlFor="audio-lang-select" className="sr-only">
+          Narration language
+        </label>
+        <select
+          id="audio-lang-select"
+          value={selectedLocale}
+          onChange={(e) => setSelectedLocale(e.target.value)}
+          className="min-h-11 flex-1 rounded-lg border border-[var(--border-strong)] bg-surface px-2 text-xs text-primary"
+        >
+          {tracks.map((t) => (
+            <option key={t.locale} value={t.locale}>
+              {t.languageLabel} {t.audioUrl ? "• Studio TTS" : "• Browser Voice"}
+            </option>
+          ))}
+        </select>
+
+        <button
+          type="button"
+          onClick={cycleSpeed}
+          aria-label={`Playback speed ${speed}x`}
+          className="min-h-11 min-w-11 rounded-lg border border-[var(--border-subtle)] bg-surface px-2 font-mono text-xs text-secondary hover:bg-subtle"
+        >
+          {speed}x
+        </button>
+      </div>
+      {statusMsg && <p className="mt-1.5 text-[11px] text-muted">{statusMsg}</p>}
+    </div>
+  );
+}

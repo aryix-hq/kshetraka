@@ -11,7 +11,9 @@ import type {
   SourceCitation,
   SourceWork
 } from "../types/plugin";
+import { AudioListenBar } from "./AudioListenBar";
 import { CulturalDetailCard, TemporalPolityCard } from "./cards/CardRenderer";
+import { StoryInfographicCard } from "./cards/StoryInfographicCard";
 
 interface RegionDrawerProps {
   region: RegionIndexEntry | null;
@@ -57,6 +59,17 @@ export function RegionDrawer({
 
   const citations: SourceCitation[] =
     temporalSlices?.[0]?.sources ?? culturalRecord?.sources ?? activeManifest?.sources ?? [];
+  const storyIds: string[] =
+    temporalSlices?.flatMap((s) => s.storyIds ?? []) ?? culturalRecord?.storyIds ?? [];
+
+  const inlineNarration =
+    dataset && isTemporalDataset(dataset) && temporalSlices?.[0]
+      ? `${region.name}, ${region.stateName}. ${
+          dataset.polities[temporalSlices[0].polityId]?.name ?? temporalSlices[0].polityId
+        }. ${temporalSlices[0].rulingEntity}. ${temporalSlices[0].transitionNote ?? ""}`
+      : culturalRecord
+        ? `${region.name}, ${region.stateName}. ${culturalRecord.summary}`
+        : null;
 
   const isDisputed =
     temporalSlices?.some((s) => s.sovereigntyStatus === "disputed") ||
@@ -148,6 +161,20 @@ export function RegionDrawer({
           </div>
         )}
 
+        {inlineNarration && (
+          <AudioListenBar
+            defaultLocale="en-IN"
+            regionKey={`${region.regionId}:${activeManifest?.id ?? "base"}`}
+            tracks={[
+              {
+                locale: "en-IN",
+                languageLabel: "English (India)",
+                inlineText: inlineNarration
+              }
+            ]}
+          />
+        )}
+
         {dataset && isTemporalDataset(dataset) && temporalSlices && (
           <TemporalPolityCard dataset={dataset} slices={temporalSlices} />
         )}
@@ -161,6 +188,10 @@ export function RegionDrawer({
             No record mapped yet for <strong>{region.name}</strong> in{" "}
             <strong>{activeManifest?.name}</strong>.
           </div>
+        )}
+
+        {storyIds.length > 0 && (
+          <StoryInfographicCard storyIds={storyIds} regionKey={region.regionId} />
         )}
 
         {citations.length > 0 && (

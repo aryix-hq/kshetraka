@@ -1,0 +1,15 @@
+# Kshetraka Atlas
+
+> An open-source, modular, interactive visual wiki and encyclopedia of India operated by ARYIX (OPC) PRIVATE LIMITED (CIN: U70200KA2025OPC206792).
+
+## Core Entrypoints
+- [Home & Overview](https://kshetraka.org/): Landing page with project overview, updates, and dataset index.
+- [Explore the Map](https://kshetraka.org/explore): Blank-canvas 641-district Albers Equal-Area interactive map of India.
+- [Sources & Bibliography](https://kshetraka.org/sources): Tier 1 primary/agency works (Survey of India, GSI, ISRO NRSC, MoES, Schwartzberg, Majumdar) and Tier 2 open datasets.
+- [Support & Sponsorships](https://kshetraka.org/support): Commercial sponsorships and patron tiers via ARYIX (OPC) PRIVATE LIMITED.
+- [Privacy & DPDP 2023](https://kshetraka.org/privacy): Zero-PII architecture and Grievance Officer / DMCA contact.
+
+## Datasets
+- [Regional Art Forms & Performing Arts](https://kshetraka.org/layer/art-forms): Evergreen cultural layer (`CC BY 4.0`).
+- [Dominion of India & Princely Accessions (1947)](https://kshetraka.org/year/1947): Time-series historical snapshot (`CC BY 4.0`).
+- [States Reorganisation (1956)](https://kshetraka.org/year/1956): Time-series historical snapshot (`CC BY 4.0`).

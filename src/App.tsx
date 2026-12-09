@@ -1,13 +1,14 @@
 import { useEffect, useMemo, useState } from "react";
 import type { Topology } from "topojson-specification";
+import { initAnalyticsAndConsent } from "./core/analytics";
 import { AttributionBar } from "./core/AttributionBar";
 import { DynamicLegend } from "./core/DynamicLegend";
 import { LayerSwitcher } from "./core/LayerSwitcher";
 import { MapCanvas } from "./core/MapCanvas";
 import type { ThemeMode } from "./core/palettes";
 import { RegionDrawer } from "./core/RegionDrawer";
+import { TimelineScrubber } from "./core/TimelineScrubber";
 import { UnifiedSearch } from "./core/UnifiedSearch";
-import { YearPill } from "./core/YearPill";
 import sourcesJson from "./data/sources.json";
 import { InfoPages, type InfoRoute } from "./pages/InfoPages";
 import { LandingPage } from "./pages/LandingPage";
@@ -30,6 +31,7 @@ function detectInitialInfoRoute(): InfoRoute | null {
   if (p === "/sources") return "sources";
   if (p === "/privacy") return "privacy";
   if (p === "/support") return "support";
+  if (p === "/correct-data") return "correct-data";
   return null;
 }
 
@@ -76,6 +78,7 @@ export function App() {
   const [loadError, setLoadError] = useState<string | null>(null);
 
   useEffect(() => {
+    initAnalyticsAndConsent();
     const onPopState = () => {
       setInMapView(detectInitialMapView());
       setInfoRoute(detectInitialInfoRoute());
@@ -295,6 +298,13 @@ export function App() {
           </button>
           <button
             type="button"
+            onClick={() => setInfoRoute("correct-data")}
+            className="min-h-11 rounded-lg px-2.5 text-xs font-medium text-accent hover:bg-subtle"
+          >
+            Correct Data
+          </button>
+          <button
+            type="button"
             onClick={() => setTheme((t) => (t === "dark" ? "light" : "dark"))}
             aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} theme`}
             className="min-h-11 min-w-11 rounded-lg border border-[var(--border-subtle)] bg-elevated px-3 text-xs font-medium text-primary hover:bg-subtle"
@@ -339,7 +349,7 @@ export function App() {
       </div>
 
       <div className="pointer-events-none fixed right-0 bottom-12 left-0 z-30 flex flex-col items-center gap-1.5">
-        <YearPill
+        <TimelineScrubber
           activeManifest={activeManifest}
           availableTimeSeries={timeSeriesPlugins}
           onSelectYearPlugin={(id) => handleSelectPlugin(id)}

@@ -1,0 +1,24 @@
+{
+  "id": "polities-1947",
+  "domain": "polities",
+  "temporalMode": "time-series",
+  "name": "Dominion of India & Princely Accessions (1947)",
+  "description": "Provinces of the Dominion of India and Princely States following the Indian Independence Act, August 1947.",
+  "year": 1947,
+  "snapshotDate": "1947-08-15",
+  "cardLayout": "temporal-polity",
+  "keywords": ["1947", "dominion of india", "princely states", "madras presidency", "bombay presidency", "mysore"],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kshetraka Atlas Curators",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "schwartzberg-1992",
+      "pageOrSection": "Partition & Integration of Princely States (1947)",
+      "confidence": "high"
+    }
+  ]
+}

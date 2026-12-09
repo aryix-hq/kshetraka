@@ -76,8 +76,15 @@ function main() {
       file: "support.html",
       canonicalPath: "/support",
       title: "Commercial Support & Sponsorships — Kshetraka Atlas",
-      description: "Support open-source Indian cartography and cultural datasets via ARYIX Pvt. Ltd. (OPC).",
+      description: "Support open-source Indian cartography and cultural datasets via ARYIX (OPC) PRIVATE LIMITED.",
       jsonLd: { "@context": "https://schema.org", "@type": "WebPage", name: "Support — Kshetraka Atlas" }
+    },
+    {
+      file: "correct-data.html",
+      canonicalPath: "/correct-data",
+      title: "Request a Data Correction — Kshetraka Atlas",
+      description: "Submit factual corrections or missing district records under CC BY 4.0.",
+      jsonLd: { "@context": "https://schema.org", "@type": "WebPage", name: "Correct Data — Kshetraka Atlas" }
     },
     {
       file: "404.html",

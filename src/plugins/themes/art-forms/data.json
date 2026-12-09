@@ -34,6 +34,7 @@
         "discipline": "visual",
         "giStatus": "Registered GI"
       },
+      "storyIds": ["mysore-painting"],
       "sources": [
         {
           "sourceId": "majumdar-hcip",
