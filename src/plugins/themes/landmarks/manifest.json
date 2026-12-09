@@ -1,0 +1,22 @@
+{
+  "id": "landmarks",
+  "domain": "landmarks",
+  "temporalMode": "evergreen",
+  "name": "Heritage Sites & Landmarks",
+  "description": "UNESCO World Heritage Sites, ancient temples, forts, and natural wonders across Indian districts.",
+  "cardLayout": "thematic-landmarks",
+  "keywords": ["landmarks", "heritage", "unesco", "forts", "temples", "monuments"],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kshetraka Atlas Curators",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "majumdar-hcip",
+      "pageOrSection": "Indian Architectural Heritage",
+      "confidence": "high"
+    }
+  ]
+}

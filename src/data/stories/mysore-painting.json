@@ -1,0 +1,60 @@
+{
+  "storyId": "mysore-painting",
+  "regionId": "IN-29-577",
+  "domain": "art-forms",
+  "title": "Mysore Traditional Painting & Gesso Craft",
+  "narrativeKind": "mixed",
+  "keywords": ["mysore", "gesso", "wadiyar", "vijayanagara", "painting"],
+  "keyFacts": [
+    { "label": "Origins", "value": "16th C. Vijayanagara" },
+    { "label": "Patronage", "value": "Wadiyar Dynasty" },
+    { "label": "Signature", "value": "Low-Relief Gesso + Gold" },
+    { "label": "Status", "value": "GI-Tagged Craft" }
+  ],
+  "timelineSteps": [
+    {
+      "eraLabel": "16th Century",
+      "title": "Vijayanagara Guild Dispersal",
+      "summary": "Following the fall of Hampi, Chitragara artist families migrated south to Srirangapatna and Mysore."
+    },
+    {
+      "eraLabel": "18th–19th Century",
+      "title": "Wadiyar Court Flourishing",
+      "summary": "Under Mummadi Krishnaraja Wadiyar, Mysore Painting evolved delicate lines, muted mineral pigments, and thin gold leaf."
+    },
+    {
+      "eraLabel": "Today",
+      "title": "GI-Protected Living Tradition",
+      "summary": "Protected with a Geographical Indication tag and practiced by master ateliers across Mysore and Bengaluru."
+    }
+  ],
+  "folkloreCallout": {
+    "label": "Oral Tradition / Guild Lore",
+    "summary": "Traditional Chitragara families recount preparing their own vegetable and mineral pigments from burnt tamarind twigs, yellow orpiment, and conch-shell white—passing secret gesso ratios down across generations."
+  },
+  "audio": {
+    "defaultLocale": "en-IN",
+    "tracks": [
+      {
+        "locale": "en-IN",
+        "languageLabel": "English (India)",
+        "transcriptUrl": "/data/transcripts/mysore-painting.en-IN.txt",
+        "ttsEngine": "web-speech-fallback",
+        "durationSec": 35
+      }
+    ]
+  },
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kshetraka Atlas Curators",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "majumdar-hcip",
+      "pageOrSection": "Deccan & Mysore Court Arts",
+      "confidence": "high"
+    }
+  ]
+}

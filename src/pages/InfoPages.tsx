@@ -1,7 +1,8 @@
+import { useState } from "react";
 import sourcesJson from "../data/sources.json";
 import type { SourceWork } from "../types/plugin";
 
-export type InfoRoute = "sources" | "privacy" | "support";
+export type InfoRoute = "sources" | "privacy" | "support" | "correct-data";
 
 interface InfoPagesProps {
   route: InfoRoute;
@@ -10,6 +11,34 @@ interface InfoPagesProps {
 
 export function InfoPages({ route, onClose }: InfoPagesProps) {
   const works = Object.values(sourcesJson.works as Record<string, SourceWork>);
+  const [corrRegion, setCorrRegion] = useState("");
+  const [corrLayer, setCorrLayer] = useState("art-forms");
+  const [corrValue, setCorrValue] = useState("");
+  const [corrSource, setCorrSource] = useState("");
+  const [corrConsent, setCorrConsent] = useState(false);
+  const [corrError, setCorrError] = useState<string | null>(null);
+
+  const handleCorrectSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    setCorrError(null);
+    if (!corrConsent) {
+      setCorrError("Please confirm the CC BY 4.0 open-license release.");
+      return;
+    }
+    // DPDP zero-PII scrubber: reject emails or phone numbers
+    if (/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i.test(corrValue) || /\b\d{10}\b/.test(corrValue)) {
+      setCorrError("Do not include personal emails or phone numbers in factual corrections.");
+      return;
+    }
+    const issueUrl = new URL("https://github.com/aryix-hq/kshetraka/issues/new");
+    issueUrl.searchParams.set("template", "data-correction.yml");
+    issueUrl.searchParams.set("title", `[Data]: ${corrRegion} (${corrLayer})`);
+    issueUrl.searchParams.set(
+      "body",
+      `Region: ${corrRegion}\nLayer: ${corrLayer}\nProposed Value: ${corrValue}\nSource: ${corrSource}`
+    );
+    window.open(issueUrl.toString(), "_blank", "noopener,noreferrer");
+  };
 
   return (
     <div
@@ -25,7 +54,9 @@ export function InfoPages({ route, onClose }: InfoPagesProps) {
               ? "Authoritative Sources & Bibliography"
               : route === "privacy"
                 ? "Privacy, DPDP 2023 & Grievance Redressal"
-                : "Commercial Support & Sponsorships"}
+                : route === "correct-data"
+                  ? "Request a Data Correction"
+                  : "Commercial Support & Sponsorships"}
           </h1>
           <button
             type="button"
@@ -160,6 +191,87 @@ export function InfoPages({ route, onClose }: InfoPagesProps) {
                 </a>
               </div>
             </>
+          )}
+
+          {route === "correct-data" && (
+            <form onSubmit={handleCorrectSubmit} className="space-y-3">
+              <p className="text-xs text-secondary">
+                Submit a factual correction or missing district record. Please do not enter personal
+                names, emails, or phone numbers.
+              </p>
+              <div>
+                <label htmlFor="corr-region" className="block text-xs font-medium text-primary">
+                  District / Region Name or regionId
+                </label>
+                <input
+                  id="corr-region"
+                  required
+                  value={corrRegion}
+                  onChange={(e) => setCorrRegion(e.target.value)}
+                  placeholder="e.g. Mysore (IN-29-577)"
+                  className="mt-1 min-h-11 w-full rounded-lg border border-[var(--border-strong)] bg-elevated px-3 text-xs text-primary"
+                />
+              </div>
+              <div>
+                <label htmlFor="corr-layer" className="block text-xs font-medium text-primary">
+                  Dataset Layer
+                </label>
+                <input
+                  id="corr-layer"
+                  required
+                  value={corrLayer}
+                  onChange={(e) => setCorrLayer(e.target.value)}
+                  className="mt-1 min-h-11 w-full rounded-lg border border-[var(--border-strong)] bg-elevated px-3 text-xs text-primary"
+                />
+              </div>
+              <div>
+                <label htmlFor="corr-value" className="block text-xs font-medium text-primary">
+                  Proposed Factual Correction (max 500 chars)
+                </label>
+                <textarea
+                  id="corr-value"
+                  required
+                  maxLength={500}
+                  rows={3}
+                  value={corrValue}
+                  onChange={(e) => setCorrValue(e.target.value)}
+                  className="mt-1 w-full rounded-lg border border-[var(--border-strong)] bg-elevated p-3 text-xs text-primary"
+                />
+              </div>
+              <div>
+                <label htmlFor="corr-source" className="block text-xs font-medium text-primary">
+                  Authoritative Source URL (https://)
+                </label>
+                <input
+                  id="corr-source"
+                  type="url"
+                  required
+                  value={corrSource}
+                  onChange={(e) => setCorrSource(e.target.value)}
+                  placeholder="https://gsi.gov.in/..."
+                  className="mt-1 min-h-11 w-full rounded-lg border border-[var(--border-strong)] bg-elevated px-3 text-xs text-primary"
+                />
+              </div>
+              <label className="flex items-start gap-2 text-xs text-secondary">
+                <input
+                  type="checkbox"
+                  checked={corrConsent}
+                  onChange={(e) => setCorrConsent(e.target.checked)}
+                  className="mt-0.5 h-4 w-4"
+                />
+                <span>
+                  I confirm this submission uses factual/open sources (no personal data) and I
+                  release it under CC BY 4.0 to Project Kshetraka Atlas.
+                </span>
+              </label>
+              {corrError && <p className="text-xs text-[#F28474]">{corrError}</p>}
+              <button
+                type="submit"
+                className="min-h-11 rounded-lg bg-[var(--accent-primary)] px-4 text-xs font-semibold text-[var(--text-inverse)] hover:bg-[var(--accent-primary-hover)]"
+              >
+                Open Pre-Filled Correction Issue →
+              </button>
+            </form>
           )}
         </div>
       </div>

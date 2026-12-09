@@ -1,0 +1,80 @@
+{
+  "coverageMode": "partial",
+  "categories": {
+    "unesco": {
+      "categoryId": "unesco",
+      "label": "UNESCO World Heritage",
+      "paletteToken": "turmeric-gold"
+    },
+    "fort": {
+      "categoryId": "fort",
+      "label": "Historic Forts & Palaces",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "temple": {
+      "categoryId": "temple",
+      "label": "Monumental Temples",
+      "paletteToken": "ochre-saffron"
+    }
+  },
+  "records": {
+    "IN-29-577": {
+      "regionId": "IN-29-577",
+      "primaryCategoryId": "fort",
+      "summary": "Mysore Palace (Amba Vilas) exemplifies Indo-Saracenic royal architecture and hosts the historic Dasara celebrations.",
+      "tags": ["Mysore Palace", "Indo-Saracenic", "Dasara"],
+      "keywords": ["mysore", "amba vilas", "wadiyar"],
+      "details": {
+        "heritageType": "fort",
+        "era": "1912 CE (Current Structure)",
+        "coordinates": [76.6552, 12.3052]
+      },
+      "storyIds": ["mysore-painting"],
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "Deccan & Mysore Architecture",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-110": {
+      "regionId": "IN-08-110",
+      "primaryCategoryId": "unesco",
+      "summary": "Jaipur's walled Pink City and Amber Fort combine Rajput defensive engineering with astronomical precision at Jantar Mantar.",
+      "tags": ["Amber Fort", "Jantar Mantar", "Pink City"],
+      "keywords": ["jaipur", "unesco", "jantar mantar", "amber"],
+      "details": {
+        "heritageType": "unesco",
+        "era": "16th–18th Century",
+        "coordinates": [75.8513, 26.9855]
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "Rajputana Monuments",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07-094": {
+      "regionId": "IN-07-094",
+      "primaryCategoryId": "unesco",
+      "summary": "New Delhi spans Humayun's Tomb, Qutb Minar, Red Fort, and early 20th-century Lutyens civic architecture.",
+      "tags": ["Qutb Minar", "Humayun Tomb", "Red Fort"],
+      "keywords": ["delhi", "unesco", "qutb", "red fort"],
+      "details": {
+        "heritageType": "unesco",
+        "era": "12th–20th Century",
+        "coordinates": [77.209, 28.6139]
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "Delhi Sultanate & Mughal Monuments",
+          "confidence": "high"
+        }
+      ]
+    }
+  }
+}

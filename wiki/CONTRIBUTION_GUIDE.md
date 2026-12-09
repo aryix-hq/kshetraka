@@ -17,7 +17,7 @@ You **do not** need to write React or TypeScript to contribute historical or cul
 
 - **Code & Schemas**: `CC0 1.0 Universal`
 - **Curated Datasets**: `CC BY 4.0`, `CC0 1.0`, or `GODL-India` (with mandatory upstream agency attribution)
-- **Media Assets**: `CC0 1.0`, `CC BY 4.0`, or `CC BY-SA 4.0` (mirrored to R2 `media.<domain>`, no `.svg`/`.html`, `shareAlikeRequired: true`)
+- **Media Assets**: `CC0 1.0`, `CC BY 4.0`, or `CC BY-SA 4.0` (raster images only—no `.svg`, mirrored to R2 `media.<domain>` or `/data/media/`, full TASL `creator`/`caption`/`sourceUrl`, `shareAlikeRequired: true` for `CC BY-SA 4.0`; verified on every `records[].media[]` by `verify:licenses`).
 
 > [!CAUTION]
 > **Blocked Licenses & Copy-Paste**:

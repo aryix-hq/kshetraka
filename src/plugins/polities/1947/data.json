@@ -1,0 +1,199 @@
+{
+  "year": 1947,
+  "snapshotDate": "1947-08-15",
+  "eraLabel": "Dominion of India — Independence (Aug 15, 1947)",
+  "geoScope": "republic-india",
+  "coverageMode": "partial",
+  "polities": {
+    "prov-madras": {
+      "polityId": "prov-madras",
+      "name": "Madras Province",
+      "category": "Dominion Province",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "ochre-saffron",
+      "capital": "Madras"
+    },
+    "prov-bombay": {
+      "polityId": "prov-bombay",
+      "name": "Bombay Province",
+      "category": "Dominion Province",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "ganga-cobalt",
+      "capital": "Bombay"
+    },
+    "prov-united-provinces": {
+      "polityId": "prov-united-provinces",
+      "name": "United Provinces",
+      "category": "Dominion Province",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "indus-cerulean",
+      "capital": "Lucknow"
+    },
+    "prov-west-bengal": {
+      "polityId": "prov-west-bengal",
+      "name": "West Bengal Province",
+      "category": "Dominion Province",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "cardamom-sage",
+      "capital": "Calcutta"
+    },
+    "princely-mysore": {
+      "polityId": "princely-mysore",
+      "name": "Kingdom of Mysore",
+      "category": "Princely State (Acceded)",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "peacock-teal",
+      "capital": "Mysore"
+    },
+    "princely-hyderabad": {
+      "polityId": "princely-hyderabad",
+      "name": "Hyderabad State (Standstill)",
+      "category": "Princely State (Transitional)",
+      "sovereignPower": "Nizam of Hyderabad",
+      "paletteToken": "marigold-amber",
+      "capital": "Hyderabad"
+    },
+    "princely-rajputana": {
+      "polityId": "princely-rajputana",
+      "name": "Rajputana Agency States",
+      "category": "Princely States",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "coral-rust",
+      "capital": "Ajmer / Jaipur"
+    },
+    "cc-delhi": {
+      "polityId": "cc-delhi",
+      "name": "Delhi Chief Commissioner's Province",
+      "category": "Chief Commissioner's Province",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "deccan-slate",
+      "capital": "Delhi"
+    }
+  },
+  "stateDefaults": {
+    "IN-29": [
+      {
+        "polityId": "princely-mysore",
+        "sovereigntyStatus": "princely-merger",
+        "rulingEntity": "Kingdom of Mysore (Instrument of Accession, Aug 1947)",
+        "areaShareBps": 10000,
+        "transitionNote": "Maharaja Jayachamarajendra Wadiyar signed the Instrument of Accession to the Dominion of India in August 1947.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Integration of Princely States (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-33": [
+      {
+        "polityId": "prov-madras",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Dominion of India (Madras Province)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Dominion Provinces (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-28": [
+      {
+        "polityId": "princely-hyderabad",
+        "sovereigntyStatus": "disputed",
+        "rulingEntity": "Asaf Jahi Dynasty (Standstill / Pre-Integration)",
+        "areaShareBps": 10000,
+        "transitionNote": "In August 1947, Hyderabad had not yet acceded to the Dominion of India (integrated in September 1948).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Hyderabad Integration (1947–1948)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-27": [
+      {
+        "polityId": "prov-bombay",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Dominion of India (Bombay Province)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Dominion Provinces (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-08": [
+      {
+        "polityId": "princely-rajputana",
+        "sovereigntyStatus": "princely-merger",
+        "rulingEntity": "Rajputana Princely States (Acceded to Dominion)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Integration of Rajputana (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-09": [
+      {
+        "polityId": "prov-united-provinces",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Dominion of India (United Provinces)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Dominion Provinces (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-19": [
+      {
+        "polityId": "prov-west-bengal",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Dominion of India (West Bengal Province)",
+        "areaShareBps": 10000,
+        "transitionNote": "Partitioned from Bengal Presidency on Aug 15, 1947.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Partition of Bengal (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-07": [
+      {
+        "polityId": "cc-delhi",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Dominion of India (Delhi Province)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Dominion Provinces (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ]
+  },
+  "records": {}
+}

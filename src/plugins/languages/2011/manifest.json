@@ -1,0 +1,24 @@
+{
+  "id": "languages-2011",
+  "domain": "languages",
+  "temporalMode": "time-series",
+  "name": "Major Spoken Languages (2011 Census)",
+  "description": "Dominant language families and primary spoken languages across Indian districts.",
+  "year": 2011,
+  "snapshotDate": "2011-03-01",
+  "cardLayout": "thematic-languages",
+  "keywords": ["languages", "dravidian", "indo-aryan", "kannada", "tamil", "hindi", "bengali", "marathi"],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kshetraka Atlas Curators",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "schwartzberg-1992",
+      "pageOrSection": "Linguistic Geography of South Asia",
+      "confidence": "high"
+    }
+  ]
+}

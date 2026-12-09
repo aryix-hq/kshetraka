@@ -17,7 +17,6 @@ function main() {
   const indexPath = path.join(ROOT, "public", "geo", "regions-index.json");
   const regionsIndex = readJson<RegionsIndexFile>(indexPath);
   const coreEntries: SearchIndexEntry[] = [];
-  const storyEntries: SearchIndexEntry[] = [];
 
   for (const r of Object.values(regionsIndex.regions)) {
     coreEntries.push({
@@ -79,11 +78,10 @@ function main() {
   const outDir = path.join(ROOT, "public", "data");
   fs.mkdirSync(outDir, { recursive: true });
   fs.writeFileSync(path.join(outDir, "search-core.json"), JSON.stringify(coreEntries));
-  fs.writeFileSync(path.join(outDir, "search-stories.json"), JSON.stringify(storyEntries));
   console.log(
     `build:search wrote ${coreEntries.length} core entries (${(
       fs.statSync(path.join(outDir, "search-core.json")).size / 1024
-    ).toFixed(1)} KB raw) and ${storyEntries.length} story entries`
+    ).toFixed(1)} KB raw)`
   );
 }
 
