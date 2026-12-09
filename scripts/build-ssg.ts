@@ -52,6 +52,13 @@ function main() {
     jsonLd: unknown;
   }> = [
     {
+      file: "explore.html",
+      canonicalPath: "/explore",
+      title: "Explore the Map — Kshetraka Atlas",
+      description: "Interactive blank-canvas map of India's 641 districts.",
+      jsonLd: { "@context": "https://schema.org", "@type": "WebApplication", name: "Kshetraka Atlas Map" }
+    },
+    {
       file: "sources.html",
       canonicalPath: "/sources",
       title: "Authoritative Sources & Bibliography — Kshetraka Atlas",
