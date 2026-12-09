@@ -96,8 +96,16 @@ export function InfoPages({ route, onClose }: InfoPagesProps) {
                   Grievance Officer &amp; DMCA Designated Agent
                 </h2>
                 <p className="text-xs text-secondary">
-                  Operating Entity: <strong>ARYIX (OPC) PRIVATE LIMITED</strong> · CIN:{" "}
-                  <span className="font-mono">U70200KA2025OPC206792</span> · Jurisdiction:{" "}
+                  Operating Entity:{" "}
+                  <a
+                    href="https://www.aryix.co.in/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-semibold text-primary underline"
+                  >
+                    ARYIX (OPC) PRIVATE LIMITED
+                  </a>{" "}
+                  · CIN: <span className="font-mono">U70200KA2025OPC206792</span> · Jurisdiction:{" "}
                   <span>RoC Bangalore, Karnataka, India</span>
                 </p>
                 <p className="text-xs text-secondary">

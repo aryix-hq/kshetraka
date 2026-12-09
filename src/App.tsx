@@ -10,6 +10,7 @@ import { UnifiedSearch } from "./core/UnifiedSearch";
 import { YearPill } from "./core/YearPill";
 import sourcesJson from "./data/sources.json";
 import { InfoPages, type InfoRoute } from "./pages/InfoPages";
+import { LandingPage } from "./pages/LandingPage";
 import {
   getDatasetLegendItems,
   loadPluginDataset,
@@ -30,6 +31,21 @@ function detectInitialInfoRoute(): InfoRoute | null {
   if (p === "/privacy") return "privacy";
   if (p === "/support") return "support";
   return null;
+}
+
+function detectInitialMapView(): boolean {
+  const p = window.location.pathname.replace(/\/$/, "");
+  const params = new URLSearchParams(window.location.search);
+  if (
+    p === "/explore" ||
+    p.startsWith("/layer/") ||
+    p.startsWith("/year/") ||
+    params.has("theme") ||
+    params.has("region")
+  ) {
+    return true;
+  }
+  return false;
 }
 
 export function App() {
@@ -56,7 +72,17 @@ export function App() {
   });
   const [activeFilterIds, setActiveFilterIds] = useState<Set<string>>(new Set());
   const [infoRoute, setInfoRoute] = useState<InfoRoute | null>(detectInitialInfoRoute);
+  const [inMapView, setInMapView] = useState<boolean>(detectInitialMapView);
   const [loadError, setLoadError] = useState<string | null>(null);
+
+  useEffect(() => {
+    const onPopState = () => {
+      setInMapView(detectInitialMapView());
+      setInfoRoute(detectInitialInfoRoute());
+    };
+    window.addEventListener("popstate", onPopState);
+    return () => window.removeEventListener("popstate", onPopState);
+  }, []);
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
@@ -184,6 +210,32 @@ export function App() {
   const pluginsList = catalog?.plugins ?? [];
   const timeSeriesPlugins = pluginsList.filter((p) => p.temporalMode === "time-series");
 
+  const enterExplore = (pluginId?: string) => {
+    setInMapView(true);
+    const url = new URL(window.location.href);
+    url.pathname = "/explore";
+    if (pluginId) {
+      setActivePluginId(pluginId);
+      url.searchParams.set("theme", pluginId);
+    }
+    window.history.pushState({}, "", url.toString());
+  };
+
+  if (!inMapView) {
+    return (
+      <>
+        <LandingPage
+          plugins={pluginsList}
+          theme={theme}
+          onToggleTheme={() => setTheme((t) => (t === "dark" ? "light" : "dark"))}
+          onExplore={enterExplore}
+          onOpenInfo={(r) => setInfoRoute(r)}
+        />
+        {infoRoute && <InfoPages route={infoRoute} onClose={() => setInfoRoute(null)} />}
+      </>
+    );
+  }
+
   return (
     <div className="relative h-dvh w-full overflow-hidden bg-canvas text-primary">
       <MapCanvas
@@ -198,9 +250,16 @@ export function App() {
 
       <header className="pointer-events-none fixed top-3 right-3 left-3 z-30 flex flex-wrap items-center justify-between gap-2 md:top-4 md:right-4 md:left-4">
         <div className="pointer-events-auto flex flex-wrap items-center gap-2 rounded-xl border border-[var(--border-subtle)] bg-surface/95 px-3 py-1.5 shadow-md">
-          <span className="font-display text-base font-semibold tracking-tight text-primary">
+          <button
+            type="button"
+            onClick={() => {
+              setInMapView(false);
+              window.history.pushState({}, "", "/");
+            }}
+            className="min-h-11 font-display text-base font-semibold tracking-tight text-primary hover:text-accent"
+          >
             Kshetraka
-          </span>
+          </button>
           <UnifiedSearch onSelectEntry={handleSearchSelect} />
           <LayerSwitcher
             plugins={pluginsList}
