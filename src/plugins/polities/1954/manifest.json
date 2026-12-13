@@ -1,0 +1,29 @@
+{
+  "id": "polities-1954",
+  "domain": "polities",
+  "temporalMode": "time-series",
+  "name": "Pondicherry & Dadra Integration (1954)",
+  "description": "De facto transfer of Pondicherry from France and liberation of Dadra & Nagar Haveli in 1954.",
+  "year": 1954,
+  "snapshotDate": "1954-11-01",
+  "cardLayout": "temporal-polity",
+  "keywords": [
+    "1954",
+    "pondicherry",
+    "dadra and nagar haveli",
+    "french india"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kshetraka Atlas Curators",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "schwartzberg-1992",
+      "pageOrSection": "Integration of Former Enclaves (1954)",
+      "confidence": "high"
+    }
+  ]
+}

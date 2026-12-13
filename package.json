@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Project Kshetraka Atlas — Open-source visual wiki & encyclopedia of India (ARYIX Pvt. Ltd. (OPC))",
+  "description": "Project Kshetraka Atlas — Open-source visual wiki & encyclopedia of India (ARYIX)",
   "scripts": {
     "dev": "tsx scripts/build-catalog.ts && tsx scripts/build-stories.ts && tsx scripts/build-search-index.ts && vite",
     "build": "tsx scripts/build-catalog.ts && tsx scripts/build-stories.ts && tsx scripts/build-search-index.ts && vite build && tsx scripts/build-ssg.ts",
@@ -15,8 +15,9 @@
     "verify:licenses": "tsx scripts/verify-licenses.ts",
     "verify:sources": "tsx scripts/verify-sources.ts",
     "verify:geo": "tsx scripts/verify-geo.ts",
+    "verify:completeness": "tsx scripts/verify-completeness.ts",
     "verify:bundle": "tsx scripts/verify-bundle.ts",
-    "verify:all": "npm run typecheck && npm run verify:schema && npm run verify:licenses && npm run verify:sources && npm run verify:geo && npm run build && npm run verify:bundle"
+    "verify:all": "npm run typecheck && npm run verify:schema && npm run verify:licenses && npm run verify:sources && npm run verify:geo && npm run verify:completeness && npm run build && npm run verify:bundle"
   },
   "dependencies": {
     "d3-geo": "^3.1.1",

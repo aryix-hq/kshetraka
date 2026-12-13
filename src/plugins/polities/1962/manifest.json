@@ -1,0 +1,32 @@
+{
+  "id": "polities-1962",
+  "domain": "polities",
+  "temporalMode": "time-series",
+  "name": "Goa, Daman & Diu & Puducherry (1961–1962)",
+  "description": "Liberation of Goa, Daman & Diu (1961) and de jure integration of Puducherry as a Union Territory (1962).",
+  "year": 1962,
+  "snapshotDate": "1962-08-16",
+  "cardLayout": "temporal-polity",
+  "keywords": [
+    "1961",
+    "1962",
+    "goa",
+    "daman",
+    "diu",
+    "puducherry",
+    "union territory"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kshetraka Atlas Curators",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "schwartzberg-1992",
+      "pageOrSection": "Integration of Goa, Daman & Diu (1961) and Puducherry (1962)",
+      "confidence": "high"
+    }
+  ]
+}

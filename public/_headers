@@ -1,5 +1,5 @@
 /*
-  Content-Security-Policy: default-src 'self'; script-src 'self' https://www.googletagmanager.com https://*.googletagmanager.com https://challenges.cloudflare.com https://static.cloudflareinsights.com; style-src 'self'; font-src 'self'; img-src 'self' https://*.google-analytics.com https://*.googletagmanager.com data:; media-src 'self' blob:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://cloudflareinsights.com; frame-src https://challenges.cloudflare.com; frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://github.com; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://www.googletagmanager.com https://*.googletagmanager.com https://challenges.cloudflare.com https://static.cloudflareinsights.com; style-src 'self'; font-src 'self'; img-src 'self' https://upload.wikimedia.org https://archive.org https://*.archive.org https://*.google-analytics.com https://*.googletagmanager.com data:; media-src 'self' blob:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://cloudflareinsights.com; frame-src https://challenges.cloudflare.com; frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://github.com; upgrade-insecure-requests
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
@@ -10,11 +10,11 @@
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
 
-/data/plugins/*
-  Cache-Control: public, max-age=31536000, immutable
+/data/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=86400
 
-/data/search-*
-  Cache-Control: public, max-age=31536000, immutable
+/audio/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 
 /index.html
   Cache-Control: public, max-age=60, stale-while-revalidate=3600

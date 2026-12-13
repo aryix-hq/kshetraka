@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { BRAND } from "../config/brand";
 import sourcesJson from "../data/sources.json";
 import type { SourceWork } from "../types/plugin";
 
@@ -129,21 +130,19 @@ export function InfoPages({ route, onClose }: InfoPagesProps) {
                 <p className="text-xs text-secondary">
                   Operating Entity:{" "}
                   <a
-                    href="https://www.aryix.co.in/"
+                    href={BRAND.url}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="font-semibold text-primary underline"
                   >
-                    ARYIX (OPC) PRIVATE LIMITED
-                  </a>{" "}
-                  · CIN: <span className="font-mono">U70200KA2025OPC206792</span> · Jurisdiction:{" "}
-                  <span>RoC Bangalore, Karnataka, India</span>
+                    {BRAND.name}
+                  </a>
                 </p>
                 <p className="text-xs text-secondary">
                   For DPDP erasure requests, IT Rules 2021 grievances, or DMCA / attribution
                   notices, contact:{" "}
-                  <a href="mailto:contact@aryix.co.in" className="font-mono text-primary underline">
-                    contact@aryix.co.in
+                  <a href={`mailto:${BRAND.email}`} className="font-mono text-primary underline">
+                    {BRAND.email}
                   </a>
                 </p>
               </section>
@@ -154,7 +153,15 @@ export function InfoPages({ route, onClose }: InfoPagesProps) {
             <>
               <section className="space-y-2">
                 <h2 className="text-base font-semibold text-primary">
-                  Open-Source Stewardship by ARYIX (OPC) PRIVATE LIMITED
+                  Open-Source Stewardship by{" "}
+                  <a
+                    href={BRAND.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline"
+                  >
+                    {BRAND.name}
+                  </a>
                 </h2>
                 <p>
                   Kshetraka Atlas&apos;s core code (<code className="font-mono text-xs">CC0 1.0</code>)
@@ -168,13 +175,19 @@ export function InfoPages({ route, onClose }: InfoPagesProps) {
                   priority dataset curation, or hosted institutional API access).
                 </p>
                 <p className="rounded-lg border border-[var(--border-subtle)] bg-elevated p-3 text-xs text-muted">
-                  <strong>Tax &amp; Legal Notice:</strong> ARYIX (OPC) PRIVATE LIMITED (CIN:{" "}
-                  <span className="font-mono">U70200KA2025OPC206792</span>, RoC Bangalore,
-                  Karnataka, India) is a for-profit One Person Company. Commercial sponsorships and
-                  patron tiers are invoiced as business services (not charitable donations and not
-                  eligible for Section 80G tax deductions). Inquiries:{" "}
-                  <a href="mailto:contact@aryix.co.in" className="font-mono underline">
-                    contact@aryix.co.in
+                  <strong>Tax &amp; Legal Notice:</strong>{" "}
+                  <a
+                    href={BRAND.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-semibold text-secondary underline hover:text-primary"
+                  >
+                    {BRAND.name}
+                  </a>{" "}
+                  offers commercial sponsorships and patron tiers invoiced as business services (not
+                  charitable donations and not eligible for Section 80G tax deductions). Inquiries:{" "}
+                  <a href={`mailto:${BRAND.email}`} className="font-mono underline">
+                    {BRAND.email}
                   </a>
                   .
                 </p>

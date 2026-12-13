@@ -128,11 +128,20 @@ export interface CulturalRegionRecord<TDetails = Record<string, unknown>> {
   sources: SourceCitation[];
 }
 
+export interface RiverCourse {
+  name: string;
+  categoryId: string;
+  waypoints?: string[];
+  points?: [number, number][];
+}
+
 export interface CulturalDataset<TDetails = Record<string, unknown>> {
   coverageMode: "complete" | "partial";
   year?: number;
   snapshotDate?: string;
   categories: Record<string, CulturalCategory>;
+  riverCourses?: RiverCourse[];
+  stateDefaults?: Record<string, Omit<CulturalRegionRecord<TDetails>, "regionId">>;
   records: Record<string, CulturalRegionRecord<TDetails>>;
 }
 
@@ -186,6 +195,8 @@ export interface SearchIndexEntry {
   subtitle: string;
   keywords: string[];
   targetRegionId?: string;
+  targetStateCode?: string;
+  targetStateName?: string;
   targetPluginId?: string;
   targetStoryId?: string;
   targetYear?: number;

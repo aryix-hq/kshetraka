@@ -1,0 +1,365 @@
+export interface TourStop {
+  regionId: string;
+  title: string;
+  story: string;
+  narrationText: string;
+}
+
+export interface DomainStory {
+  domain: string;
+  thesis: string;
+  calloutStat: string;
+  calloutLabel: string;
+  tourStops: TourStop[];
+}
+
+export interface YearChronicle {
+  year: number;
+  headline: string;
+  summary: string;
+  keyChanges: string[];
+  focusRegionId?: string;
+  narrationText: string;
+}
+
+export const DOMAIN_STORIES: Record<string, DomainStory> = {
+  polities: {
+    domain: "polities",
+    thesis:
+      "From 560+ princely states and British provinces in 1947 to 28 States and 8 Union Territories today, India's internal map was redrawn around language, culture, and governance.",
+    calloutStat: "1947 → 2026",
+    calloutLabel: "17 Constitutional Milestones",
+    tourStops: []
+  },
+  rivers: {
+    domain: "rivers",
+    thesis:
+      "Two distinct hydrological engines feed India: perennial snow-fed Himalayan systems in the north and monsoon-driven peninsular rivers carving ancient Deccan plateaus.",
+    calloutStat: "23",
+    calloutLabel: "Major River Courses Mapped",
+    tourStops: [
+      {
+        regionId: "IN-05-056",
+        title: "Gaumukh & Yamunotri Headwaters",
+        story: "High in Uttarkashi, glacial melt forms the Bhagirathi and Yamuna before descending into the Gangetic plain.",
+        narrationText: "High in Uttarkashi, Himalayan glacial melt forms the Bhagirathi and Yamuna before descending into the Gangetic plain."
+      },
+      {
+        regionId: "IN-18-321",
+        title: "Brahmaputra Braided Valley",
+        story: "Entering from Arunachal as the Siang, the Brahmaputra widens into one of the world's largest braided river valleys across Assam.",
+        narrationText: "Entering from Arunachal as the Siang, the Brahmaputra widens into a vast braided river valley across Assam."
+      },
+      {
+        regionId: "IN-27-516",
+        title: "Godavari at Trimbakeshwar",
+        story: "Rising in the Western Ghats near Nashik, the Godavari flows 1,465 kilometres eastward across the Deccan to the Bay of Bengal.",
+        narrationText: "Rising in the Western Ghats near Nashik, the Godavari flows eastward across the Deccan to the Bay of Bengal."
+      },
+      {
+        regionId: "IN-29-576",
+        title: "Kaveri at Talakaveri",
+        story: "Born in the misty Brahmagiri hills of Kodagu, the Kaveri sustains Karnataka's plateau and Tamil Nadu's fertile delta.",
+        narrationText: "Born in the Brahmagiri hills of Kodagu, the Kaveri sustains Karnataka's plateau and Tamil Nadu's fertile delta."
+      }
+    ]
+  },
+  languages: {
+    domain: "languages",
+    thesis:
+      "India's 22 Scheduled Languages and hundreds of regional tongues span four distinct language families, shaping state borders, scripts, and literary traditions.",
+    calloutStat: "21",
+    calloutLabel: "Primary Spoken Languages",
+    tourStops: [
+      {
+        regionId: "IN-29-572",
+        title: "Kannada & Coastal Multilingualism",
+        story: "Karnataka anchors Kannada's classical literary heritage alongside Tulu, Kodava, and Konkani along the western coast.",
+        narrationText: "Karnataka anchors Kannada's classical literary heritage alongside Tulu, Kodava, and Konkani along the western coast."
+      },
+      {
+        regionId: "IN-33-603",
+        title: "Tamil Classical Tradition",
+        story: "Tamil Nadu preserves one of the world's longest-running classical literary traditions, continuously spoken for over two millennia.",
+        narrationText: "Tamil Nadu preserves one of the world's longest-running classical literary traditions."
+      },
+      {
+        regionId: "IN-14-277",
+        title: "Meitei Mayek in Manipur",
+        story: "Manipur's official classical language, Meitei, is written in its indigenous Meitei Mayek script.",
+        narrationText: "Manipur's official classical language, Meitei, is written in its indigenous Meitei Mayek script."
+      }
+    ]
+  },
+  landmarks: {
+    domain: "landmarks",
+    thesis:
+      "Rock-cut caves, stepwells, astronomical observatories, and temple complexes record millennia of regional engineering and artistic patronage.",
+    calloutStat: "641",
+    calloutLabel: "Districts Indexed",
+    tourStops: [
+      {
+        regionId: "IN-29-572",
+        title: "Bengaluru & Deccan Heritage",
+        story: "From Kempegowda's 16th-century watchtowers to Lalbagh's botanical glasshouse, Bengaluru bridges Deccan history and modern science.",
+        narrationText: "From sixteenth-century watchtowers to Lalbagh's botanical glasshouse, Bengaluru bridges Deccan history and modern science."
+      },
+      {
+        regionId: "IN-08-110",
+        title: "Amber Fort & Jantar Mantar, Jaipur",
+        story: "Jaipur's Rajput-Mughal hill forts and Sawai Jai Singh's 18th-century stone astronomical instruments stand as UNESCO World Heritage marvels.",
+        narrationText: "Jaipur's Rajput hill forts and eighteenth-century stone astronomical instruments at Jantar Mantar stand as UNESCO World Heritage marvels."
+      },
+      {
+        regionId: "IN-27-515",
+        title: "Ajanta & Ellora Rock-Cut Caves",
+        story: "Carved into basalt cliffs near Aurangabad, Ajanta's murals and Ellora's monolithic Kailasa temple span Buddhist, Hindu, and Jain artistry.",
+        narrationText: "Carved into basalt cliffs near Aurangabad, Ajanta and Ellora showcase centuries of monolithic rock-cut architecture."
+      },
+      {
+        regionId: "IN-33-620",
+        title: "Brihadeeswarar Temple, Thanjavur",
+        story: "Completed in 1010 CE under Rajaraja Chola I, Thanjavur's granite vimana exemplifies Chola structural mastery.",
+        narrationText: "Completed in 1010 CE under Rajaraja Chola, Thanjavur's Brihadeeswarar Temple exemplifies Chola granite architecture."
+      }
+    ]
+  },
+  "art-forms": {
+    domain: "art-forms",
+    thesis:
+      "Regional performing arts, folk theatre, and textile crafts remain deeply rooted in local geography, temple patronage, and seasonal festivals.",
+    calloutStat: "Evergreen",
+    calloutLabel: "Living Cultural Traditions",
+    tourStops: [
+      {
+        regionId: "IN-29-577",
+        title: "Mysuru & Karnataka Folk Arts",
+        story: "Yakshagana, Dollu Kunitha, and Mysore gold-leaf painting reflect centuries of coastal and courtly artistic synthesis.",
+        narrationText: "Yakshagana, Dollu Kunitha, and Mysore painting reflect centuries of coastal and courtly artistic synthesis."
+      },
+      {
+        regionId: "IN-32-594",
+        title: "Kathakali & Thrissur Pooram",
+        story: "Thrissur anchors Kerala's classical Kathakali dance-drama, Koodiyattam Sanskrit theatre, and percussive Chenda Melam ensembles.",
+        narrationText: "Thrissur anchors Kerala's classical Kathakali dance-drama, Koodiyattam theatre, and percussive Chenda Melam ensembles."
+      },
+      {
+        regionId: "IN-24-468",
+        title: "Kutch Rogan Art & Embroidery",
+        story: "In arid Kachchh, artisan communities preserve Ajrakh block-printing, mirror-work embroidery, and rare Rogan castor-oil painting.",
+        narrationText: "In Kachchh, artisan communities preserve Ajrakh block-printing, mirror-work embroidery, and rare Rogan painting."
+      },
+      {
+        regionId: "IN-21-387",
+        title: "Pattachitra & Gotipua of Puri",
+        story: "Puri's Chitrakara guilds paint intricate cloth scrolls (Pattachitra) alongside classical Odissi and Gotipua dance traditions.",
+        narrationText: "Puri's artisan guilds paint intricate Pattachitra cloth scrolls alongside classical Odissi and Gotipua dance traditions."
+      }
+    ]
+  },
+  food: {
+    domain: "food",
+    thesis:
+      "India's culinary map follows soil, monsoon, and trade: coastal coconut-rice curries, Deccan millets, Himalayan ferments, and royal court confections.",
+    calloutStat: "36",
+    calloutLabel: "States & UTs Mapped",
+    tourStops: [
+      {
+        regionId: "IN-29-577",
+        title: "Mysuru Pak & Palace Kitchens",
+        story: "Created in the royal kitchens of Mysore Palace from gram flour, ghee, and sugar syrup, Mysuru Pak holds a Geographical Indication tag.",
+        narrationText: "Created in the royal kitchens of Mysore Palace, Mysuru Pak is one of Karnataka's most celebrated confections."
+      },
+      {
+        regionId: "IN-28-536",
+        title: "Hyderabadi Dum Biryani",
+        story: "Sealed with dough in heavy copper degs, Hyderabadi Dum Biryani marries Deccan spices with aromatic basmati rice.",
+        narrationText: "Sealed in heavy copper pots, Hyderabadi Dum Biryani marries Deccan spices with slow-cooked aromatic basmati rice."
+      },
+      {
+        regionId: "IN-09-157",
+        title: "Lucknow's Awadhi Dum Pukht",
+        story: "Lucknow's slow-cooked Awadhi traditions pair melt-in-the-mouth Galouti Kebabs with saffron-infused Sheermal.",
+        narrationText: "Lucknow's Awadhi Dum Pukht traditions pair delicate Galouti Kebabs with saffron-infused Sheermal."
+      },
+      {
+        regionId: "IN-19-342",
+        title: "Kolkata's Sweet Craft",
+        story: "From GI-tagged Banglar Rosogolla to Mishti Doi and Sandesh, Bengal's chhena confectionery evolved in 19th-century Kolkata.",
+        narrationText: "From Banglar Rosogolla to Mishti Doi, Bengal's chhena confectionery flourished in nineteenth-century Kolkata."
+      }
+    ]
+  },
+  crops: {
+    domain: "crops",
+    thesis:
+      "From Kashmir's saffron karewas and Assam's riverine tea gardens to Kodagu's shade-grown coffee, India's 15 agro-climatic zones shape global agriculture.",
+    calloutStat: "15",
+    calloutLabel: "Agro-Climatic Zones",
+    tourStops: [
+      {
+        regionId: "IN-29-576",
+        title: "Kodagu Shade-Grown Coffee",
+        story: "Nestled in the Western Ghats, Kodagu produces India's prized shade-grown Arabica and Robusta coffee intercropped with black pepper and cardamom.",
+        narrationText: "Nestled in the Western Ghats, Kodagu produces shade-grown coffee intercropped with black pepper and cardamom."
+      },
+      {
+        regionId: "IN-18-310",
+        title: "Upper Assam Tea Belt",
+        story: "Dibrugarh's humid Brahmaputra valley plains nurture bold, malty Assam Orthodox and CTC teas.",
+        narrationText: "Dibrugarh's humid Brahmaputra plains nurture bold, malty Assam Orthodox and CTC teas."
+      },
+      {
+        regionId: "IN-28-548",
+        title: "Guntur Chilli Corridor",
+        story: "Guntur hosts Asia's largest chilli market, famed for fiery, deep-red GI-tagged Guntur Sannam chillies.",
+        narrationText: "Guntur hosts Asia's largest chilli market, famed for deep-red Guntur Sannam chillies."
+      },
+      {
+        regionId: "IN-27-528",
+        title: "Ratnagiri Alphonso Orchards",
+        story: "Lateritic coastal hills of Ratnagiri yield GI-tagged Alphonso mangoes prized for their rich aroma and saffron-gold pulp.",
+        narrationText: "Lateritic coastal hills of Ratnagiri yield prized GI-tagged Alphonso mangoes."
+      }
+    ]
+  }
+};
+
+export const POLITIES_CHRONICLES: Record<number, YearChronicle> = {
+  1947: {
+    year: 1947,
+    headline: "Dominion of India & Princely Accessions",
+    summary: "British Indian provinces and over 560 princely states begin integrating into the Dominion of India on August 15, 1947.",
+    keyChanges: ["Provinces of British India", "Instrument of Accession for Princely States", "Standstill agreements in Hyderabad & J&K"],
+    focusRegionId: "IN-07-094",
+    narrationText: "August 1947. Following independence, British Indian provinces and over five hundred princely states begin integrating into the Dominion of India."
+  },
+  1950: {
+    year: 1950,
+    headline: "Republic of India Constitution (First Schedule)",
+    summary: "The Constitution of India classifies the union into Part A (9), Part B (8), Part C (10) states, and Part D (Andaman & Nicobar).",
+    keyChanges: ["9 Part A former Governor's provinces", "8 Part B princely unions", "10 Part C centrally administered states"],
+    focusRegionId: "IN-07-094",
+    narrationText: "January 1950. The Constitution of India establishes the Republic, organizing territories into Part A, Part B, Part C, and Part D states."
+  },
+  1953: {
+    year: 1953,
+    headline: "Andhra State — First Linguistic State",
+    summary: "Andhra State is carved out of Madras State on October 1, 1953, sparking the nationwide linguistic reorganisation movement.",
+    keyChanges: ["Telugu-speaking districts separated from Madras State", "Kurnool designated initial capital"],
+    focusRegionId: "IN-28-552",
+    narrationText: "October 1953. Andhra State is carved out of Madras State, becoming India's first linguistic state."
+  },
+  1954: {
+    year: 1954,
+    headline: "Pondicherry & Dadra Integration",
+    summary: "French settlements transfer de facto to India on November 1, 1954, following the liberation of Dadra & Nagar Haveli in August 1954.",
+    keyChanges: ["De facto transfer of Pondicherry, Karaikal, Yanam, Mahe", "Liberation of Dadra & Nagar Haveli"],
+    focusRegionId: "IN-34-635",
+    narrationText: "1954. Dadra and Nagar Haveli is liberated, and French settlements in Pondicherry transfer de facto to Indian administration."
+  },
+  1956: {
+    year: 1956,
+    headline: "States Reorganisation Act (Nov 1, 1956)",
+    summary: "Part A, B, and C distinctions are abolished, redrawing India along linguistic lines into 14 States and 6 Union Territories.",
+    keyChanges: ["14 States & 6 Union Territories created", "Kerala, enlarged Mysore, MP, Bombay, Rajasthan & Punjab formed", "Andhra merged with Telangana"],
+    focusRegionId: "IN-29-572",
+    narrationText: "November 1, 1956. The States Reorganisation Act abolishes Part A, B, and C classifications, creating 14 linguistic states and 6 Union Territories."
+  },
+  1960: {
+    year: 1960,
+    headline: "Bifurcation of Bombay State",
+    summary: "On May 1, 1960, Bombay State is divided into Maharashtra (Marathi-speaking) and Gujarat (Gujarati-speaking).",
+    keyChanges: ["Maharashtra created with Bombay (Mumbai) as capital", "Gujarat created as India's 15th State"],
+    focusRegionId: "IN-27-519",
+    narrationText: "May 1, 1960. Bombay State is bifurcated into Maharashtra and Gujarat."
+  },
+  1962: {
+    year: 1962,
+    headline: "Goa, Daman & Diu and De Jure Puducherry",
+    summary: "Goa, Daman & Diu are liberated in Dec 1961 and constituted as a Union Territory, followed by de jure integration of Puducherry in 1962.",
+    keyChanges: ["Goa, Daman & Diu integrated (UT)", "Dadra & Nagar Haveli becomes a UT", "Puducherry de jure transfer ratified"],
+    focusRegionId: "IN-30-585",
+    narrationText: "1961 to 1962. Goa, Daman, and Diu are liberated from Portuguese rule, and Puducherry's de jure integration is ratified."
+  },
+  1963: {
+    year: 1963,
+    headline: "Statehood of Nagaland",
+    summary: "Nagaland is carved out of Assam on December 1, 1963 as India's 16th State.",
+    keyChanges: ["Naga Hills & Tuensang area form Nagaland"],
+    focusRegionId: "IN-13-261",
+    narrationText: "December 1, 1963. Nagaland is carved out of Assam to become India's sixteenth state."
+  },
+  1966: {
+    year: 1966,
+    headline: "Punjab Reorganisation Act",
+    summary: "Haryana is carved out of Punjab as a new state, Chandigarh becomes a Union Territory and joint capital, and hill districts join Himachal Pradesh.",
+    keyChanges: ["Haryana becomes 17th State", "Chandigarh constituted as Union Territory", "Kangra & Shimla hills transferred to Himachal"],
+    focusRegionId: "IN-06-071",
+    narrationText: "November 1966. The Punjab Reorganisation Act creates Haryana as a state and Chandigarh as a Union Territory."
+  },
+  1971: {
+    year: 1971,
+    headline: "Himachal Pradesh Attains Statehood",
+    summary: "Himachal Pradesh is upgraded from a Union Territory to India's 18th State on January 25, 1971.",
+    keyChanges: ["Himachal Pradesh promoted from UT to full Statehood"],
+    focusRegionId: "IN-02-033",
+    narrationText: "January 1971. Himachal Pradesh is upgraded from a Union Territory to India's eighteenth state."
+  },
+  1972: {
+    year: 1972,
+    headline: "North-Eastern Areas Reorganisation",
+    summary: "Manipur, Tripura, and Meghalaya attain full Statehood, while Mizoram and Arunachal Pradesh (formerly NEFA) become Union Territories.",
+    keyChanges: ["Manipur, Tripura & Meghalaya become States", "Mizoram & Arunachal Pradesh become UTs"],
+    focusRegionId: "IN-17-298",
+    narrationText: "January 1972. Manipur, Tripura, and Meghalaya attain statehood, while Mizoram and Arunachal Pradesh become Union Territories."
+  },
+  1975: {
+    year: 1975,
+    headline: "Sikkim Becomes the 22nd State",
+    summary: "Following a referendum and the 36th Constitutional Amendment, Sikkim joins the Indian Union as the 22nd State on May 16, 1975.",
+    keyChanges: ["Protectorate status ends", "Sikkim integrated as 22nd State"],
+    focusRegionId: "IN-11-241",
+    narrationText: "May 1975. Sikkim joins the Indian Union as the twenty-second state."
+  },
+  1987: {
+    year: 1987,
+    headline: "Goa, Mizoram & Arunachal Statehood",
+    summary: "Mizoram, Arunachal Pradesh, and Goa are elevated to full Statehood, while Daman & Diu remains a separate Union Territory.",
+    keyChanges: ["Mizoram & Arunachal Pradesh become States (Feb 1987)", "Goa becomes 25th State (May 1987)", "Daman & Diu continues as UT"],
+    focusRegionId: "IN-30-585",
+    narrationText: "1987. Mizoram, Arunachal Pradesh, and Goa are elevated to full statehood, while Daman and Diu remains a Union Territory."
+  },
+  2000: {
+    year: 2000,
+    headline: "Three New States in November 2000",
+    summary: "Chhattisgarh (from MP), Uttarakhand (from UP), and Jharkhand (from Bihar) are created within 15 days in November 2000.",
+    keyChanges: ["Chhattisgarh formed (Nov 1)", "Uttarakhand / Uttaranchal formed (Nov 9)", "Jharkhand formed (Nov 15)"],
+    focusRegionId: "IN-22-412",
+    narrationText: "November 2000. Three new states are created: Chhattisgarh from Madhya Pradesh, Uttarakhand from Uttar Pradesh, and Jharkhand from Bihar."
+  },
+  2014: {
+    year: 2014,
+    headline: "Formation of Telangana",
+    summary: "Telangana is carved out of Andhra Pradesh on June 2, 2014 as India's 29th State.",
+    keyChanges: ["10 Telangana districts form new state", "Hyderabad serves as shared capital for 10 years"],
+    focusRegionId: "IN-28-536",
+    narrationText: "June 2, 2014. Telangana is carved out of Andhra Pradesh as India's twenty-ninth state."
+  },
+  2020: {
+    year: 2020,
+    headline: "J&K, Ladakh & UT Merger (2019–2020)",
+    summary: "Jammu & Kashmir is reorganised into two Union Territories (J&K and Ladakh), and Dadra & Nagar Haveli merges with Daman & Diu.",
+    keyChanges: ["UT of Jammu & Kashmir and UT of Ladakh formed (Oct 2019)", "DNH & Daman and Diu merged into 1 UT (Jan 2020)"],
+    focusRegionId: "IN-01-003",
+    narrationText: "2019 to 2020. Jammu and Kashmir is reorganised into the Union Territories of Jammu and Kashmir and Ladakh, and Dadra and Nagar Haveli merges with Daman and Diu."
+  },
+  2026: {
+    year: 2026,
+    headline: "Republic of India — 28 States & 8 UTs",
+    summary: "India's current constitutional structure comprises 28 States and 8 Union Territories across 641 mapped districts.",
+    keyChanges: ["28 States", "8 Union Territories", "Full pan-India district coverage"],
+    focusRegionId: "IN-07-094",
+    narrationText: "2026. India today comprises 28 States and 8 Union Territories across the Republic."
+  }
+};

@@ -71,13 +71,23 @@ export function StoryInfographicCard({ storyIds, regionKey }: StoryInfographicCa
             </span>
           </div>
 
-          {story.audio && story.audio.tracks.length > 0 && (
-            <AudioListenBar
-              defaultLocale={story.audio.defaultLocale}
-              tracks={story.audio.tracks}
-              regionKey={story.storyId}
-            />
-          )}
+          <AudioListenBar
+            defaultLocale={story.audio?.defaultLocale ?? "en-IN"}
+            tracks={
+              story.audio && story.audio.tracks.length > 0
+                ? story.audio.tracks
+                : [
+                    {
+                      locale: "en-IN",
+                      languageLabel: "English (India)",
+                      inlineText: `${story.title}. ${story.timelineSteps
+                        .map((s) => `${s.eraLabel}: ${s.title}. ${s.summary}`)
+                        .join(" ")}`
+                    }
+                  ]
+            }
+            regionKey={story.storyId}
+          />
 
           {story.keyFacts.length > 0 && (
             <div className="grid grid-cols-2 gap-2">

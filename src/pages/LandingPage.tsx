@@ -1,3 +1,4 @@
+import { BRAND } from "../config/brand";
 import type { PluginManifest } from "../types/plugin";
 import type { ThemeMode } from "../core/palettes";
 import type { InfoRoute } from "./InfoPages";
@@ -6,7 +7,7 @@ interface LandingPageProps {
   plugins: Array<PluginManifest & { dataUrl: string; recordCount?: number }>;
   theme: ThemeMode;
   onToggleTheme: () => void;
-  onExplore: (pluginId?: string) => void;
+  onExplore: (pluginId?: string, openStory?: boolean) => void;
   onOpenInfo: (route: InfoRoute) => void;
 }
 
@@ -95,6 +96,13 @@ export function LandingPage({
             >
               Explore the Map →
             </button>
+            <button
+              type="button"
+              onClick={() => onExplore("polities-1947", true)}
+              className="min-h-11 rounded-xl border border-[var(--accent-primary)] bg-elevated px-5 py-2.5 text-sm font-semibold text-accent hover:bg-subtle"
+            >
+              ▶ Guided Story: India 1947–2026
+            </button>
             <a
               href="https://github.com/aryix-hq/kshetraka"
               target="_blank"
@@ -126,58 +134,100 @@ export function LandingPage({
           </div>
         </section>
 
-        {plugins.length > 0 && (
-          <section aria-labelledby="datasets-heading" className="space-y-4">
-            <h2 id="datasets-heading" className="font-display text-2xl font-semibold text-primary">
-              Available Datasets
-            </h2>
-            <div className="grid gap-4 md:grid-cols-2">
-              {plugins.map((p) => (
-                <div
-                  key={p.id}
-                  className="flex flex-col justify-between rounded-xl border border-[var(--border-subtle)] bg-surface p-5"
-                >
-                  <div>
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="font-mono text-[11px] uppercase text-evergreen">
-                        {p.temporalMode}
-                      </span>
-                      <span className="font-mono text-[11px] text-muted">
-                        {p.licenseMetadata.licenseCode}
-                      </span>
+        {plugins.length > 0 && (() => {
+          const byDomain = new Map<string, typeof plugins>();
+          for (const p of plugins) {
+            const list = byDomain.get(p.domain) ?? [];
+            list.push(p);
+            byDomain.set(p.domain, list);
+          }
+          const volumes = Array.from(byDomain.entries()).map(([domain, list]) => {
+            const sorted = [...list].sort((a, b) => (a.year ?? 0) - (b.year ?? 0));
+            const rep = sorted[sorted.length - 1];
+            const isSeries = sorted.some((x) => x.temporalMode === "time-series") && sorted.length > 1;
+            return {
+              domain,
+              rep,
+              count: sorted.length,
+              isSeries,
+              span: isSeries ? `${sorted[0].year}–${rep.year}` : rep.temporalMode
+            };
+          });
+          return (
+            <section aria-labelledby="datasets-heading" className="space-y-4">
+              <div className="flex items-baseline justify-between">
+                <h2 id="datasets-heading" className="font-display text-2xl font-semibold text-primary">
+                  Atlas Volumes
+                </h2>
+                <span className="font-mono text-xs text-muted">{plugins.length} layers across {volumes.length} domains</span>
+              </div>
+              <div className="grid gap-4 md:grid-cols-2">
+                {volumes.map(({ domain, rep, count, isSeries, span }) => (
+                  <div
+                    key={domain}
+                    className="flex flex-col justify-between rounded-xl border border-[var(--border-subtle)] bg-surface p-5"
+                  >
+                    <div>
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="font-mono text-[11px] uppercase text-evergreen">
+                          {isSeries ? `${span} · ${count} eras` : span}
+                        </span>
+                        <span className="font-mono text-[11px] text-muted">
+                          {rep.licenseMetadata.licenseCode}
+                        </span>
+                      </div>
+                      <h3 className="mt-2 text-base font-semibold text-primary">
+                        {domain === "polities" ? "Polities & States Timeline" : rep.name}
+                      </h3>
+                      <p className="mt-1 text-xs leading-relaxed text-secondary">
+                        {domain === "polities"
+                          ? "Constitutional and territorial evolution of India from 1947 to 2026 across 17 chronological snapshots."
+                          : rep.description}
+                      </p>
                     </div>
-                    <h3 className="mt-2 text-base font-semibold text-primary">{p.name}</h3>
-                    <p className="mt-1 text-xs leading-relaxed text-secondary">{p.description}</p>
+                    <div className="mt-4 flex flex-wrap gap-2">
+                      <button
+                        type="button"
+                        onClick={() => onExplore(rep.id)}
+                        className="min-h-11 rounded-lg border border-[var(--border-strong)] bg-elevated px-4 text-xs font-medium text-primary hover:border-[var(--accent-primary)]"
+                      >
+                        Open in Map →
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => onExplore(isSeries ? rep.id : rep.id, true)}
+                        className="min-h-11 rounded-lg px-3 text-xs font-medium text-accent hover:bg-subtle"
+                      >
+                        ▶ Story Mode
+                      </button>
+                    </div>
                   </div>
-                  <div className="mt-4">
-                    <button
-                      type="button"
-                      onClick={() => onExplore(p.id)}
-                      className="min-h-11 rounded-lg border border-[var(--border-strong)] bg-elevated px-4 text-xs font-medium text-primary hover:border-[var(--accent-primary)]"
-                    >
-                      Open in Map →
-                    </button>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </section>
-        )}
+                ))}
+              </div>
+            </section>
+          );
+        })()}
       </main>
 
       <footer className="border-t border-[var(--border-subtle)] bg-surface/60 px-4 py-6 text-xs text-muted">
         <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3">
           <p>
             Stewarded by{" "}
+            <button
+              type="button"
+              onClick={() => onExplore("polities-1947", true)}
+              className="min-h-11 rounded-xl border border-[var(--accent-primary)] bg-elevated px-5 py-2.5 text-sm font-semibold text-accent hover:bg-subtle"
+            >
+              ▶ Guided Story: India 1947–2026
+            </button>
             <a
-              href="https://www.aryix.co.in/"
+              href={BRAND.url}
               target="_blank"
               rel="noopener noreferrer"
               className="font-semibold text-secondary underline hover:text-primary"
             >
-              ARYIX (OPC) PRIVATE LIMITED
-            </a>{" "}
-            · CIN: <span className="font-mono">U70200KA2025OPC206792</span>
+              {BRAND.name}
+            </a>
           </p>
           <div className="flex items-center gap-4">
             <button type="button" onClick={() => onOpenInfo("sources")} className="min-h-11 hover:text-primary">

@@ -1,0 +1,29 @@
+{
+  "id": "polities-1971",
+  "domain": "polities",
+  "temporalMode": "time-series",
+  "name": "Himachal Pradesh Statehood (1971)",
+  "description": "Himachal Pradesh upgraded from a Union Territory to India's 18th State on January 25, 1971.",
+  "year": 1971,
+  "snapshotDate": "1971-01-25",
+  "cardLayout": "temporal-polity",
+  "keywords": [
+    "1971",
+    "himachal pradesh",
+    "statehood",
+    "18th state"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kshetraka Atlas Curators",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "schwartzberg-1992",
+      "pageOrSection": "State of Himachal Pradesh Act, 1970 (Effective Jan 1971)",
+      "confidence": "high"
+    }
+  ]
+}

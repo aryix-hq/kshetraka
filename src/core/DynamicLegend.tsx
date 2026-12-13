@@ -1,3 +1,5 @@
+import { useState } from "react";
+
 interface LegendItem {
   id: string;
   label: string;
@@ -20,31 +22,38 @@ export function DynamicLegend({
   onClearFilters,
   collapsed = false
 }: DynamicLegendProps) {
+  const [isCollapsed, setIsCollapsed] = useState(collapsed);
+
   if (items.length === 0) return null;
 
   return (
     <aside
       aria-label="Map Legend"
-      className={`pointer-events-auto z-20 rounded-xl border border-[var(--border-subtle)] bg-surface/95 p-3 shadow-md ${
-        collapsed ? "max-w-[220px]" : "w-[260px]"
-      }`}
+      className="pointer-events-auto shrink-0 rounded-xl border border-[var(--border-subtle)] bg-surface/95 p-3 shadow-md"
     >
-      <div className="mb-2 flex items-center justify-between">
-        <h2 className="text-xs font-semibold uppercase tracking-wider text-secondary">
-          Legend
-        </h2>
+      <div className="flex items-center justify-between gap-2">
+        <button
+          type="button"
+          onClick={() => setIsCollapsed((c) => !c)}
+          aria-expanded={!isCollapsed}
+          className="flex min-h-9 items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-secondary hover:text-primary"
+        >
+          <span>Legend ({items.length})</span>
+          <span aria-hidden="true">{isCollapsed ? "▴" : "▾"}</span>
+        </button>
         {activeFilterIds.size > 0 && (
           <button
             type="button"
             onClick={onClearFilters}
-            className="min-h-11 px-2 text-xs font-medium text-accent hover:underline"
+            className="min-h-9 px-2 text-xs font-medium text-accent hover:underline"
           >
             Clear
           </button>
         )}
       </div>
 
-      <ul className="max-h-56 space-y-1 overflow-y-auto pr-1">
+      {!isCollapsed && (
+        <ul className="mt-2 max-h-40 space-y-1 overflow-y-auto pr-1">
         {items.map((item) => {
           const isSelected = activeFilterIds.has(item.id);
           const isDimmed = activeFilterIds.size > 0 && !isSelected;
@@ -72,7 +81,8 @@ export function DynamicLegend({
             </li>
           );
         })}
-      </ul>
+        </ul>
+      )}
     </aside>
   );
 }

@@ -76,7 +76,7 @@ function main() {
       file: "support.html",
       canonicalPath: "/support",
       title: "Commercial Support & Sponsorships — Kshetraka Atlas",
-      description: "Support open-source Indian cartography and cultural datasets via ARYIX (OPC) PRIVATE LIMITED.",
+      description: "Support open-source Indian cartography and cultural datasets via ARYIX.",
       jsonLd: { "@context": "https://schema.org", "@type": "WebPage", name: "Support — Kshetraka Atlas" }
     },
     {

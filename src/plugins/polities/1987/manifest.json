@@ -1,0 +1,30 @@
+{
+  "id": "polities-1987",
+  "domain": "polities",
+  "temporalMode": "time-series",
+  "name": "Goa, Mizoram & Arunachal Statehood (1987)",
+  "description": "Goa, Mizoram, and Arunachal Pradesh upgraded to full Statehood while Daman & Diu remained a UT.",
+  "year": 1987,
+  "snapshotDate": "1987-05-30",
+  "cardLayout": "temporal-polity",
+  "keywords": [
+    "1987",
+    "goa",
+    "mizoram",
+    "arunachal pradesh",
+    "daman and diu"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kshetraka Atlas Curators",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "survey-of-india",
+      "pageOrSection": "Statehood of Goa, Mizoram & Arunachal Pradesh (1987)",
+      "confidence": "high"
+    }
+  ]
+}

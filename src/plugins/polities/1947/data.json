@@ -3,95 +3,329 @@
   "snapshotDate": "1947-08-15",
   "eraLabel": "Dominion of India — Independence (Aug 15, 1947)",
   "geoScope": "republic-india",
-  "coverageMode": "partial",
+  "coverageMode": "complete",
   "polities": {
-    "prov-madras": {
-      "polityId": "prov-madras",
-      "name": "Madras Province",
-      "category": "Dominion Province",
+    "entity-jammu-kashmir-acceded-oct-26-1947": {
+      "polityId": "entity-jammu-kashmir-acceded-oct-26-1947",
+      "name": "Jammu & Kashmir (Acceded Oct 26, 1947)",
+      "category": "Transitional (1947–1948)",
+      "sovereignPower": "Transitional",
+      "paletteToken": "indus-cerulean"
+    },
+    "entity-punjab-hill-states-kangra": {
+      "polityId": "entity-punjab-hill-states-kangra",
+      "name": "Punjab Hill States & Kangra",
+      "category": "Princely State",
       "sovereignPower": "Dominion of India",
-      "paletteToken": "ochre-saffron",
-      "capital": "Madras"
+      "paletteToken": "cardamom-sage"
     },
-    "prov-bombay": {
-      "polityId": "prov-bombay",
-      "name": "Bombay Province",
-      "category": "Dominion Province",
+    "entity-east-punjab-province-pepsu-states": {
+      "polityId": "entity-east-punjab-province-pepsu-states",
+      "name": "East Punjab Province & PEPSU States",
+      "category": "Dominion of India",
       "sovereignPower": "Dominion of India",
-      "paletteToken": "ganga-cobalt",
-      "capital": "Bombay"
+      "paletteToken": "cardamom-sage"
     },
-    "prov-united-provinces": {
-      "polityId": "prov-united-provinces",
-      "name": "United Provinces",
-      "category": "Dominion Province",
+    "entity-east-punjab-province-ambala-div": {
+      "polityId": "entity-east-punjab-province-ambala-div",
+      "name": "East Punjab Province (Ambala Div.)",
+      "category": "Dominion of India",
       "sovereignPower": "Dominion of India",
-      "paletteToken": "indus-cerulean",
-      "capital": "Lucknow"
+      "paletteToken": "cardamom-sage"
     },
-    "prov-west-bengal": {
-      "polityId": "prov-west-bengal",
-      "name": "West Bengal Province",
-      "category": "Dominion Province",
+    "entity-united-provinces-tehri-garhwal": {
+      "polityId": "entity-united-provinces-tehri-garhwal",
+      "name": "United Provinces & Tehri-Garhwal",
+      "category": "Dominion of India",
       "sovereignPower": "Dominion of India",
-      "paletteToken": "cardamom-sage",
-      "capital": "Calcutta"
+      "paletteToken": "peacock-teal"
     },
-    "princely-mysore": {
-      "polityId": "princely-mysore",
-      "name": "Kingdom of Mysore",
-      "category": "Princely State (Acceded)",
+    "entity-east-punjab-province": {
+      "polityId": "entity-east-punjab-province",
+      "name": "East Punjab Province",
+      "category": "Dominion of India",
       "sovereignPower": "Dominion of India",
-      "paletteToken": "peacock-teal",
-      "capital": "Mysore"
+      "paletteToken": "cardamom-sage"
     },
-    "princely-hyderabad": {
-      "polityId": "princely-hyderabad",
-      "name": "Hyderabad State (Standstill)",
-      "category": "Princely State (Transitional)",
-      "sovereignPower": "Nizam of Hyderabad",
-      "paletteToken": "marigold-amber",
-      "capital": "Hyderabad"
-    },
-    "princely-rajputana": {
-      "polityId": "princely-rajputana",
-      "name": "Rajputana Agency States",
-      "category": "Princely States",
-      "sovereignPower": "Dominion of India",
-      "paletteToken": "coral-rust",
-      "capital": "Ajmer / Jaipur"
-    },
-    "cc-delhi": {
-      "polityId": "cc-delhi",
+    "entity-delhi-chief-commissioner-s-province": {
+      "polityId": "entity-delhi-chief-commissioner-s-province",
       "name": "Delhi Chief Commissioner's Province",
-      "category": "Chief Commissioner's Province",
+      "category": "Dominion Territory",
       "sovereignPower": "Dominion of India",
-      "paletteToken": "deccan-slate",
-      "capital": "Delhi"
+      "paletteToken": "vermilion-terracotta"
+    },
+    "entity-rajputana-agency-states-ajmer-merwara": {
+      "polityId": "entity-rajputana-agency-states-ajmer-merwara",
+      "name": "Rajputana Agency States & Ajmer-Merwara",
+      "category": "Princely State",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "sandstone-rose"
+    },
+    "entity-united-provinces-of-agra-and-oudh": {
+      "polityId": "entity-united-provinces-of-agra-and-oudh",
+      "name": "United Provinces of Agra and Oudh",
+      "category": "Dominion of India",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "ganga-cobalt"
+    },
+    "entity-bihar-province": {
+      "polityId": "entity-bihar-province",
+      "name": "Bihar Province",
+      "category": "Dominion of India",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "turmeric-gold"
+    },
+    "entity-chogyal-of-sikkim-standstill-agreement": {
+      "polityId": "entity-chogyal-of-sikkim-standstill-agreement",
+      "name": "Chogyal of Sikkim (Standstill Agreement)",
+      "category": "Protectorate",
+      "sovereignPower": "Kingdom of Sikkim",
+      "paletteToken": "sandstone-rose"
+    },
+    "entity-north-east-frontier-tracts-assam": {
+      "polityId": "entity-north-east-frontier-tracts-assam",
+      "name": "North-East Frontier Tracts (Assam)",
+      "category": "Dominion of India",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "cardamom-sage"
+    },
+    "entity-naga-hills-district-assam-province": {
+      "polityId": "entity-naga-hills-district-assam-province",
+      "name": "Naga Hills District (Assam Province)",
+      "category": "Dominion of India",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "cardamom-sage"
+    },
+    "entity-kingdom-of-manipur-acceded-aug-1947": {
+      "polityId": "entity-kingdom-of-manipur-acceded-aug-1947",
+      "name": "Kingdom of Manipur (Acceded Aug 1947)",
+      "category": "Princely State",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "entity-lushai-hills-district-assam-province": {
+      "polityId": "entity-lushai-hills-district-assam-province",
+      "name": "Lushai Hills District (Assam Province)",
+      "category": "Dominion of India",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "cardamom-sage"
+    },
+    "entity-kingdom-of-tripura-acceded-aug-1947": {
+      "polityId": "entity-kingdom-of-tripura-acceded-aug-1947",
+      "name": "Kingdom of Tripura (Acceded Aug 1947)",
+      "category": "Princely State",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "ochre-saffron"
+    },
+    "entity-assam-province-khasi-states": {
+      "polityId": "entity-assam-province-khasi-states",
+      "name": "Assam Province & Khasi States",
+      "category": "Dominion of India",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "cardamom-sage"
+    },
+    "entity-assam-province": {
+      "polityId": "entity-assam-province",
+      "name": "Assam Province",
+      "category": "Dominion of India",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "cardamom-sage"
+    },
+    "entity-west-bengal-province-cooch-behar": {
+      "polityId": "entity-west-bengal-province-cooch-behar",
+      "name": "West Bengal Province & Cooch Behar",
+      "category": "Dominion of India",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "malabar-olive"
+    },
+    "entity-chota-nagpur-division-bihar-province": {
+      "polityId": "entity-chota-nagpur-division-bihar-province",
+      "name": "Chota Nagpur Division (Bihar Province)",
+      "category": "Dominion of India",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "turmeric-gold"
+    },
+    "entity-orissa-province-garhjat-states": {
+      "polityId": "entity-orissa-province-garhjat-states",
+      "name": "Orissa Province & Garhjat States",
+      "category": "Dominion of India",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "indus-cerulean"
+    },
+    "entity-central-provinces-eastern-states": {
+      "polityId": "entity-central-provinces-eastern-states",
+      "name": "Central Provinces & Eastern States",
+      "category": "Dominion of India",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "marigold-amber"
+    },
+    "entity-central-india-agency-central-provinces": {
+      "polityId": "entity-central-india-agency-central-provinces",
+      "name": "Central India Agency & Central Provinces",
+      "category": "Princely State",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "peacock-teal"
+    },
+    "entity-bombay-province-baroda-kathiawar-states": {
+      "polityId": "entity-bombay-province-baroda-kathiawar-states",
+      "name": "Bombay Province, Baroda & Kathiawar States",
+      "category": "Princely State",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "ochre-saffron"
+    },
+    "entity-estado-da-ndia-portugal": {
+      "polityId": "entity-estado-da-ndia-portugal",
+      "name": "Estado da Índia (Portugal)",
+      "category": "Foreign Enclave",
+      "sovereignPower": "Portugal",
+      "paletteToken": "coral-rust"
+    },
+    "entity-bombay-province-deccan-states": {
+      "polityId": "entity-bombay-province-deccan-states",
+      "name": "Bombay Province & Deccan States",
+      "category": "Dominion of India",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "cardamom-sage"
+    },
+    "entity-hyderabad-state-integrated-sept-1948-madras-andh": {
+      "polityId": "entity-hyderabad-state-integrated-sept-1948-madras-andh",
+      "name": "Hyderabad State (Integrated Sept 1948) & Madras Andhra",
+      "category": "Transitional (1947–1948)",
+      "sovereignPower": "Transitional",
+      "paletteToken": "sandstone-rose"
+    },
+    "entity-kingdom-of-mysore-bombay-madras-karnatak": {
+      "polityId": "entity-kingdom-of-mysore-bombay-madras-karnatak",
+      "name": "Kingdom of Mysore & Bombay/Madras Karnatak",
+      "category": "Princely State",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "ganga-cobalt"
+    },
+    "entity-estado-da-ndia-goa-portugal": {
+      "polityId": "entity-estado-da-ndia-goa-portugal",
+      "name": "Estado da Índia (Goa, Portugal)",
+      "category": "Foreign Enclave",
+      "sovereignPower": "Portugal",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "entity-madras-province-laccadive-minicoy": {
+      "polityId": "entity-madras-province-laccadive-minicoy",
+      "name": "Madras Province (Laccadive & Minicoy)",
+      "category": "Dominion of India",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "peacock-teal"
+    },
+    "entity-travancore-cochin-malabar-madras": {
+      "polityId": "entity-travancore-cochin-malabar-madras",
+      "name": "Travancore, Cochin & Malabar (Madras)",
+      "category": "Princely State",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "malabar-olive"
+    },
+    "entity-madras-province": {
+      "polityId": "entity-madras-province",
+      "name": "Madras Province",
+      "category": "Dominion of India",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "peacock-teal"
+    },
+    "entity-tablissements-fran-ais-dans-l-inde": {
+      "polityId": "entity-tablissements-fran-ais-dans-l-inde",
+      "name": "Établissements français dans l'Inde",
+      "category": "Foreign Enclave",
+      "sovereignPower": "French Fourth Republic",
+      "paletteToken": "coral-rust"
+    },
+    "entity-andaman-nicobar-chief-commissioner-s-province": {
+      "polityId": "entity-andaman-nicobar-chief-commissioner-s-province",
+      "name": "Andaman & Nicobar Chief Commissioner's Province",
+      "category": "Dominion Territory",
+      "sovereignPower": "Dominion of India",
+      "paletteToken": "deccan-slate"
     }
   },
   "stateDefaults": {
-    "IN-29": [
+    "IN-01": [
       {
-        "polityId": "princely-mysore",
-        "sovereigntyStatus": "princely-merger",
-        "rulingEntity": "Kingdom of Mysore (Instrument of Accession, Aug 1947)",
+        "polityId": "entity-jammu-kashmir-acceded-oct-26-1947",
+        "sovereigntyStatus": "disputed",
+        "rulingEntity": "Jammu & Kashmir (Acceded Oct 26, 1947)",
         "areaShareBps": 10000,
-        "transitionNote": "Maharaja Jayachamarajendra Wadiyar signed the Instrument of Accession to the Dominion of India in August 1947.",
+        "transitionNote": "Signed Standstill Agreement in Aug 1947; Maharaja Hari Singh signed Instrument of Accession on Oct 26, 1947.",
         "sources": [
           {
             "sourceId": "schwartzberg-1992",
-            "pageOrSection": "Integration of Princely States (1947)",
+            "pageOrSection": "Accession of Jammu & Kashmir (1947)",
             "confidence": "high"
           }
         ]
       }
     ],
-    "IN-33": [
+    "IN-99": [
       {
-        "polityId": "prov-madras",
+        "polityId": "entity-jammu-kashmir-acceded-oct-26-1947",
+        "sovereigntyStatus": "disputed",
+        "rulingEntity": "Jammu & Kashmir (Acceded Oct 26, 1947)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Accession of Jammu & Kashmir (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-02": [
+      {
+        "polityId": "entity-punjab-hill-states-kangra",
+        "sovereigntyStatus": "princely-merger",
+        "rulingEntity": "Punjab Hill States & Kangra",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Integration of Hill States (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-03": [
+      {
+        "polityId": "entity-east-punjab-province-pepsu-states",
         "sovereigntyStatus": "direct",
-        "rulingEntity": "Dominion of India (Madras Province)",
+        "rulingEntity": "East Punjab Province & PEPSU States",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Partition of Punjab (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-04": [
+      {
+        "polityId": "entity-east-punjab-province-ambala-div",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "East Punjab Province (Ambala Div.)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "East Punjab (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-05": [
+      {
+        "polityId": "entity-united-provinces-tehri-garhwal",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "United Provinces & Tehri-Garhwal",
         "areaShareBps": 10000,
         "sources": [
           {
@@ -102,27 +336,26 @@
         ]
       }
     ],
-    "IN-28": [
+    "IN-06": [
       {
-        "polityId": "princely-hyderabad",
-        "sovereigntyStatus": "disputed",
-        "rulingEntity": "Asaf Jahi Dynasty (Standstill / Pre-Integration)",
+        "polityId": "entity-east-punjab-province",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "East Punjab Province",
         "areaShareBps": 10000,
-        "transitionNote": "In August 1947, Hyderabad had not yet acceded to the Dominion of India (integrated in September 1948).",
         "sources": [
           {
             "sourceId": "schwartzberg-1992",
-            "pageOrSection": "Hyderabad Integration (1947–1948)",
+            "pageOrSection": "East Punjab (1947)",
             "confidence": "high"
           }
         ]
       }
     ],
-    "IN-27": [
+    "IN-07": [
       {
-        "polityId": "prov-bombay",
+        "polityId": "entity-delhi-chief-commissioner-s-province",
         "sovereigntyStatus": "direct",
-        "rulingEntity": "Dominion of India (Bombay Province)",
+        "rulingEntity": "Delhi Chief Commissioner's Province",
         "areaShareBps": 10000,
         "sources": [
           {
@@ -135,14 +368,14 @@
     ],
     "IN-08": [
       {
-        "polityId": "princely-rajputana",
+        "polityId": "entity-rajputana-agency-states-ajmer-merwara",
         "sovereigntyStatus": "princely-merger",
-        "rulingEntity": "Rajputana Princely States (Acceded to Dominion)",
+        "rulingEntity": "Rajputana Agency States & Ajmer-Merwara",
         "areaShareBps": 10000,
         "sources": [
           {
             "sourceId": "schwartzberg-1992",
-            "pageOrSection": "Integration of Rajputana (1947)",
+            "pageOrSection": "Rajputana Integration (1947)",
             "confidence": "high"
           }
         ]
@@ -150,9 +383,144 @@
     ],
     "IN-09": [
       {
-        "polityId": "prov-united-provinces",
+        "polityId": "entity-united-provinces-of-agra-and-oudh",
         "sovereigntyStatus": "direct",
-        "rulingEntity": "Dominion of India (United Provinces)",
+        "rulingEntity": "United Provinces of Agra and Oudh",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Dominion Provinces (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-10": [
+      {
+        "polityId": "entity-bihar-province",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bihar Province",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Dominion Provinces (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-11": [
+      {
+        "polityId": "entity-chogyal-of-sikkim-standstill-agreement",
+        "sovereigntyStatus": "protectorate",
+        "rulingEntity": "Chogyal of Sikkim (Standstill Agreement)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himalayan Protectorates (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-12": [
+      {
+        "polityId": "entity-north-east-frontier-tracts-assam",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "North-East Frontier Tracts (Assam)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Northeast Administration (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-13": [
+      {
+        "polityId": "entity-naga-hills-district-assam-province",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Naga Hills District (Assam Province)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Northeast Administration (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-14": [
+      {
+        "polityId": "entity-kingdom-of-manipur-acceded-aug-1947",
+        "sovereigntyStatus": "princely-merger",
+        "rulingEntity": "Kingdom of Manipur (Acceded Aug 1947)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Manipur Accession (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-15": [
+      {
+        "polityId": "entity-lushai-hills-district-assam-province",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Lushai Hills District (Assam Province)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Northeast Administration (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-16": [
+      {
+        "polityId": "entity-kingdom-of-tripura-acceded-aug-1947",
+        "sovereigntyStatus": "princely-merger",
+        "rulingEntity": "Kingdom of Tripura (Acceded Aug 1947)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Tripura Accession (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-17": [
+      {
+        "polityId": "entity-assam-province-khasi-states",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Assam Province & Khasi States",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Northeast Administration (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-18": [
+      {
+        "polityId": "entity-assam-province",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Assam Province",
         "areaShareBps": 10000,
         "sources": [
           {
@@ -165,11 +533,10 @@
     ],
     "IN-19": [
       {
-        "polityId": "prov-west-bengal",
+        "polityId": "entity-west-bengal-province-cooch-behar",
         "sovereigntyStatus": "direct",
-        "rulingEntity": "Dominion of India (West Bengal Province)",
+        "rulingEntity": "West Bengal Province & Cooch Behar",
         "areaShareBps": 10000,
-        "transitionNote": "Partitioned from Bengal Presidency on Aug 15, 1947.",
         "sources": [
           {
             "sourceId": "schwartzberg-1992",
@@ -179,16 +546,242 @@
         ]
       }
     ],
-    "IN-07": [
+    "IN-20": [
       {
-        "polityId": "cc-delhi",
+        "polityId": "entity-chota-nagpur-division-bihar-province",
         "sovereigntyStatus": "direct",
-        "rulingEntity": "Dominion of India (Delhi Province)",
+        "rulingEntity": "Chota Nagpur Division (Bihar Province)",
         "areaShareBps": 10000,
         "sources": [
           {
             "sourceId": "schwartzberg-1992",
             "pageOrSection": "Dominion Provinces (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-21": [
+      {
+        "polityId": "entity-orissa-province-garhjat-states",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Orissa Province & Garhjat States",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Orissa & Eastern States (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-22": [
+      {
+        "polityId": "entity-central-provinces-eastern-states",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Central Provinces & Eastern States",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Central Provinces (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23": [
+      {
+        "polityId": "entity-central-india-agency-central-provinces",
+        "sovereigntyStatus": "princely-merger",
+        "rulingEntity": "Central India Agency & Central Provinces",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Central India Integration (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-24": [
+      {
+        "polityId": "entity-bombay-province-baroda-kathiawar-states",
+        "sovereigntyStatus": "princely-merger",
+        "rulingEntity": "Bombay Province, Baroda & Kathiawar States",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Western India States (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-25": [
+      {
+        "polityId": "entity-estado-da-ndia-portugal",
+        "sovereigntyStatus": "enclave",
+        "rulingEntity": "Estado da Índia (Portugal)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Portuguese Enclaves (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-26": [
+      {
+        "polityId": "entity-estado-da-ndia-portugal",
+        "sovereigntyStatus": "enclave",
+        "rulingEntity": "Estado da Índia (Portugal)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Portuguese Enclaves (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-27": [
+      {
+        "polityId": "entity-bombay-province-deccan-states",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bombay Province & Deccan States",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Dominion Provinces (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-28": [
+      {
+        "polityId": "entity-hyderabad-state-integrated-sept-1948-madras-andh",
+        "sovereigntyStatus": "disputed",
+        "rulingEntity": "Hyderabad State (Integrated Sept 1948) & Madras Andhra",
+        "areaShareBps": 10000,
+        "transitionNote": "Telangana districts were under Hyderabad Standstill until Sept 1948; Coastal Andhra & Rayalaseema were in Madras Province.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Hyderabad Integration (1947–1948)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-29": [
+      {
+        "polityId": "entity-kingdom-of-mysore-bombay-madras-karnatak",
+        "sovereigntyStatus": "princely-merger",
+        "rulingEntity": "Kingdom of Mysore & Bombay/Madras Karnatak",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Mysore Accession (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-30": [
+      {
+        "polityId": "entity-estado-da-ndia-goa-portugal",
+        "sovereigntyStatus": "enclave",
+        "rulingEntity": "Estado da Índia (Goa, Portugal)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Portuguese Enclaves (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-31": [
+      {
+        "polityId": "entity-madras-province-laccadive-minicoy",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madras Province (Laccadive & Minicoy)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Madras Province (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-32": [
+      {
+        "polityId": "entity-travancore-cochin-malabar-madras",
+        "sovereigntyStatus": "princely-merger",
+        "rulingEntity": "Travancore, Cochin & Malabar (Madras)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Travancore-Cochin Accession (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-33": [
+      {
+        "polityId": "entity-madras-province",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madras Province",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Dominion Provinces (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-34": [
+      {
+        "polityId": "entity-tablissements-fran-ais-dans-l-inde",
+        "sovereigntyStatus": "enclave",
+        "rulingEntity": "Établissements français dans l'Inde",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "French India Enclaves (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-35": [
+      {
+        "polityId": "entity-andaman-nicobar-chief-commissioner-s-province",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Andaman & Nicobar Chief Commissioner's Province",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Island Territories (1947)",
             "confidence": "high"
           }
         ]

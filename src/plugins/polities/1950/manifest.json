@@ -1,0 +1,32 @@
+{
+  "id": "polities-1950",
+  "domain": "polities",
+  "temporalMode": "time-series",
+  "name": "Republic of India Constitution (1950)",
+  "description": "First Schedule of the Constitution of India: Part A (9), Part B (8), Part C (10), and Part D (1).",
+  "year": 1950,
+  "snapshotDate": "1950-01-26",
+  "cardLayout": "temporal-polity",
+  "keywords": [
+    "1950",
+    "constitution",
+    "first schedule",
+    "part a",
+    "part b",
+    "part c",
+    "part d"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kshetraka Atlas Curators",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "schwartzberg-1992",
+      "pageOrSection": "Constitution of India First Schedule (1950)",
+      "confidence": "high"
+    }
+  ]
+}

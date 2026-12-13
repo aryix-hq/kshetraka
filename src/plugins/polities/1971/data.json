@@ -1,0 +1,791 @@
+{
+  "year": 1971,
+  "snapshotDate": "1971-01-25",
+  "eraLabel": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+  "geoScope": "republic-india",
+  "coverageMode": "complete",
+  "polities": {
+    "entity-state-of-jammu-kashmir": {
+      "polityId": "entity-state-of-jammu-kashmir",
+      "name": "State of Jammu & Kashmir",
+      "category": "State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "indus-cerulean"
+    },
+    "entity-state-of-himachal-pradesh-statehood-jan-25-1971": {
+      "polityId": "entity-state-of-himachal-pradesh-statehood-jan-25-1971",
+      "name": "State of Himachal Pradesh (Statehood Jan 25, 1971)",
+      "category": "State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "ochre-saffron"
+    },
+    "entity-state-of-punjab": {
+      "polityId": "entity-state-of-punjab",
+      "name": "State of Punjab",
+      "category": "State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "cardamom-sage"
+    },
+    "entity-union-territory-of-chandigarh-1966": {
+      "polityId": "entity-union-territory-of-chandigarh-1966",
+      "name": "Union Territory of Chandigarh (1966)",
+      "category": "Union Territory",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "entity-state-of-uttar-pradesh-uttarakhand-hills": {
+      "polityId": "entity-state-of-uttar-pradesh-uttarakhand-hills",
+      "name": "State of Uttar Pradesh (Uttarakhand Hills)",
+      "category": "State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "ganga-cobalt"
+    },
+    "entity-state-of-haryana-formed-nov-1-1966": {
+      "polityId": "entity-state-of-haryana-formed-nov-1-1966",
+      "name": "State of Haryana (Formed Nov 1, 1966)",
+      "category": "State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "marigold-amber"
+    },
+    "entity-union-territory-of-delhi": {
+      "polityId": "entity-union-territory-of-delhi",
+      "name": "Union Territory of Delhi",
+      "category": "Union Territory",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "entity-state-of-rajasthan": {
+      "polityId": "entity-state-of-rajasthan",
+      "name": "State of Rajasthan",
+      "category": "State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "sandstone-rose"
+    },
+    "entity-state-of-uttar-pradesh": {
+      "polityId": "entity-state-of-uttar-pradesh",
+      "name": "State of Uttar Pradesh",
+      "category": "State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "ganga-cobalt"
+    },
+    "entity-state-of-bihar": {
+      "polityId": "entity-state-of-bihar",
+      "name": "State of Bihar",
+      "category": "State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "turmeric-gold"
+    },
+    "entity-kingdom-of-sikkim-protectorate": {
+      "polityId": "entity-kingdom-of-sikkim-protectorate",
+      "name": "Kingdom of Sikkim (Protectorate)",
+      "category": "Protectorate",
+      "sovereignPower": "Kingdom of Sikkim (1950 Treaty)",
+      "paletteToken": "sandstone-rose"
+    },
+    "entity-north-east-frontier-agency-nefa": {
+      "polityId": "entity-north-east-frontier-agency-nefa",
+      "name": "North-East Frontier Agency (NEFA)",
+      "category": "State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "peacock-teal"
+    },
+    "entity-state-of-nagaland-formed-dec-1-1963": {
+      "polityId": "entity-state-of-nagaland-formed-dec-1-1963",
+      "name": "State of Nagaland (Formed Dec 1, 1963)",
+      "category": "State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "marigold-amber"
+    },
+    "entity-union-territory-of-manipur": {
+      "polityId": "entity-union-territory-of-manipur",
+      "name": "Union Territory of Manipur",
+      "category": "Union Territory",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "entity-state-of-assam-mizo-district": {
+      "polityId": "entity-state-of-assam-mizo-district",
+      "name": "State of Assam (Mizo District)",
+      "category": "State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "cardamom-sage"
+    },
+    "entity-union-territory-of-tripura": {
+      "polityId": "entity-union-territory-of-tripura",
+      "name": "Union Territory of Tripura",
+      "category": "Union Territory",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "ochre-saffron"
+    },
+    "entity-state-of-assam-khasi-jaintia-garo-hills": {
+      "polityId": "entity-state-of-assam-khasi-jaintia-garo-hills",
+      "name": "State of Assam (Khasi, Jaintia & Garo Hills)",
+      "category": "State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "cardamom-sage"
+    },
+    "entity-state-of-assam": {
+      "polityId": "entity-state-of-assam",
+      "name": "State of Assam",
+      "category": "State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "cardamom-sage"
+    },
+    "entity-state-of-west-bengal": {
+      "polityId": "entity-state-of-west-bengal",
+      "name": "State of West Bengal",
+      "category": "State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "malabar-olive"
+    },
+    "entity-state-of-bihar-chota-nagpur": {
+      "polityId": "entity-state-of-bihar-chota-nagpur",
+      "name": "State of Bihar (Chota Nagpur)",
+      "category": "State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "turmeric-gold"
+    },
+    "entity-state-of-orissa": {
+      "polityId": "entity-state-of-orissa",
+      "name": "State of Orissa",
+      "category": "State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "indus-cerulean"
+    },
+    "entity-state-of-madhya-pradesh-eastern-region": {
+      "polityId": "entity-state-of-madhya-pradesh-eastern-region",
+      "name": "State of Madhya Pradesh (Eastern Region)",
+      "category": "State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "peacock-teal"
+    },
+    "entity-state-of-madhya-pradesh": {
+      "polityId": "entity-state-of-madhya-pradesh",
+      "name": "State of Madhya Pradesh",
+      "category": "State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "peacock-teal"
+    },
+    "entity-state-of-gujarat-formed-may-1-1960": {
+      "polityId": "entity-state-of-gujarat-formed-may-1-1960",
+      "name": "State of Gujarat (Formed May 1, 1960)",
+      "category": "State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "ochre-saffron"
+    },
+    "entity-union-territory-of-goa-daman-diu-liberated-1961": {
+      "polityId": "entity-union-territory-of-goa-daman-diu-liberated-1961",
+      "name": "Union Territory of Goa, Daman & Diu (Liberated 1961)",
+      "category": "Union Territory",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "coral-rust"
+    },
+    "entity-union-territory-of-dadra-nagar-haveli-1961": {
+      "polityId": "entity-union-territory-of-dadra-nagar-haveli-1961",
+      "name": "Union Territory of Dadra & Nagar Haveli (1961)",
+      "category": "Union Territory",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "coral-rust"
+    },
+    "entity-state-of-maharashtra-formed-may-1-1960": {
+      "polityId": "entity-state-of-maharashtra-formed-may-1-1960",
+      "name": "State of Maharashtra (Formed May 1, 1960)",
+      "category": "State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "cardamom-sage"
+    },
+    "entity-state-of-andhra-pradesh": {
+      "polityId": "entity-state-of-andhra-pradesh",
+      "name": "State of Andhra Pradesh",
+      "category": "State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "turmeric-gold"
+    },
+    "entity-state-of-mysore": {
+      "polityId": "entity-state-of-mysore",
+      "name": "State of Mysore",
+      "category": "State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "ganga-cobalt"
+    },
+    "entity-union-territory-of-laccadive-minicoy-amindivi-is": {
+      "polityId": "entity-union-territory-of-laccadive-minicoy-amindivi-is",
+      "name": "Union Territory of Laccadive, Minicoy & Amindivi Islands",
+      "category": "Union Territory",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "deccan-slate"
+    },
+    "entity-state-of-kerala": {
+      "polityId": "entity-state-of-kerala",
+      "name": "State of Kerala",
+      "category": "State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "malabar-olive"
+    },
+    "entity-state-of-tamil-nadu": {
+      "polityId": "entity-state-of-tamil-nadu",
+      "name": "State of Tamil Nadu",
+      "category": "State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "peacock-teal"
+    },
+    "entity-union-territory-of-puducherry-de-jure-transfer-1": {
+      "polityId": "entity-union-territory-of-puducherry-de-jure-transfer-1",
+      "name": "Union Territory of Puducherry (De Jure Transfer 1962)",
+      "category": "Union Territory",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "coral-rust"
+    },
+    "entity-union-territory-of-andaman-nicobar-islands": {
+      "polityId": "entity-union-territory-of-andaman-nicobar-islands",
+      "name": "Union Territory of Andaman & Nicobar Islands",
+      "category": "Union Territory",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "deccan-slate"
+    }
+  },
+  "stateDefaults": {
+    "IN-01": [
+      {
+        "polityId": "entity-state-of-jammu-kashmir",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Jammu & Kashmir",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-99": [
+      {
+        "polityId": "entity-state-of-jammu-kashmir",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Jammu & Kashmir",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-02": [
+      {
+        "polityId": "entity-state-of-himachal-pradesh-statehood-jan-25-1971",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Himachal Pradesh (Statehood Jan 25, 1971)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Upgraded from Union Territory to India's 18th State on Jan 25, 1971."
+      }
+    ],
+    "IN-03": [
+      {
+        "polityId": "entity-state-of-punjab",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Punjab",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-04": [
+      {
+        "polityId": "entity-union-territory-of-chandigarh-1966",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Union Territory of Chandigarh (1966)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-05": [
+      {
+        "polityId": "entity-state-of-uttar-pradesh-uttarakhand-hills",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Uttar Pradesh (Uttarakhand Hills)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-06": [
+      {
+        "polityId": "entity-state-of-haryana-formed-nov-1-1966",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Haryana (Formed Nov 1, 1966)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-07": [
+      {
+        "polityId": "entity-union-territory-of-delhi",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Union Territory of Delhi",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-08": [
+      {
+        "polityId": "entity-state-of-rajasthan",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Rajasthan",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-09": [
+      {
+        "polityId": "entity-state-of-uttar-pradesh",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Uttar Pradesh",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-10": [
+      {
+        "polityId": "entity-state-of-bihar",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Bihar",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-11": [
+      {
+        "polityId": "entity-kingdom-of-sikkim-protectorate",
+        "sovereigntyStatus": "protectorate",
+        "rulingEntity": "Kingdom of Sikkim (Protectorate)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-12": [
+      {
+        "polityId": "entity-north-east-frontier-agency-nefa",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "North-East Frontier Agency (NEFA)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-13": [
+      {
+        "polityId": "entity-state-of-nagaland-formed-dec-1-1963",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Nagaland (Formed Dec 1, 1963)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-14": [
+      {
+        "polityId": "entity-union-territory-of-manipur",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Union Territory of Manipur",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-15": [
+      {
+        "polityId": "entity-state-of-assam-mizo-district",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Assam (Mizo District)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-16": [
+      {
+        "polityId": "entity-union-territory-of-tripura",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Union Territory of Tripura",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-17": [
+      {
+        "polityId": "entity-state-of-assam-khasi-jaintia-garo-hills",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Assam (Khasi, Jaintia & Garo Hills)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-18": [
+      {
+        "polityId": "entity-state-of-assam",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Assam",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-19": [
+      {
+        "polityId": "entity-state-of-west-bengal",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of West Bengal",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-20": [
+      {
+        "polityId": "entity-state-of-bihar-chota-nagpur",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Bihar (Chota Nagpur)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-21": [
+      {
+        "polityId": "entity-state-of-orissa",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Orissa",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-22": [
+      {
+        "polityId": "entity-state-of-madhya-pradesh-eastern-region",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Madhya Pradesh (Eastern Region)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23": [
+      {
+        "polityId": "entity-state-of-madhya-pradesh",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Madhya Pradesh",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-24": [
+      {
+        "polityId": "entity-state-of-gujarat-formed-may-1-1960",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Gujarat (Formed May 1, 1960)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-25": [
+      {
+        "polityId": "entity-union-territory-of-goa-daman-diu-liberated-1961",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Union Territory of Goa, Daman & Diu (Liberated 1961)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-26": [
+      {
+        "polityId": "entity-union-territory-of-dadra-nagar-haveli-1961",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Union Territory of Dadra & Nagar Haveli (1961)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-27": [
+      {
+        "polityId": "entity-state-of-maharashtra-formed-may-1-1960",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Maharashtra (Formed May 1, 1960)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-28": [
+      {
+        "polityId": "entity-state-of-andhra-pradesh",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Andhra Pradesh",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-29": [
+      {
+        "polityId": "entity-state-of-mysore",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Mysore",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-30": [
+      {
+        "polityId": "entity-union-territory-of-goa-daman-diu-liberated-1961",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Union Territory of Goa, Daman & Diu (Liberated 1961)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-31": [
+      {
+        "polityId": "entity-union-territory-of-laccadive-minicoy-amindivi-is",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Union Territory of Laccadive, Minicoy & Amindivi Islands",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-32": [
+      {
+        "polityId": "entity-state-of-kerala",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Kerala",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-33": [
+      {
+        "polityId": "entity-state-of-tamil-nadu",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Tamil Nadu",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-34": [
+      {
+        "polityId": "entity-union-territory-of-puducherry-de-jure-transfer-1",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Union Territory of Puducherry (De Jure Transfer 1962)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-35": [
+      {
+        "polityId": "entity-union-territory-of-andaman-nicobar-islands",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Union Territory of Andaman & Nicobar Islands",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Himachal Pradesh Upgraded to Statehood (Jan 25, 1971)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ]
+  },
+  "records": {}
+}

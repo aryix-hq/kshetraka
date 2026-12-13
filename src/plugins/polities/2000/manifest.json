@@ -1,0 +1,30 @@
+{
+  "id": "polities-2000",
+  "domain": "polities",
+  "temporalMode": "time-series",
+  "name": "Creation of Chhattisgarh, Uttarakhand & Jharkhand (2000)",
+  "description": "Three new states created in November 2000: Chhattisgarh (from MP), Uttarakhand (from UP), and Jharkhand (from Bihar).",
+  "year": 2000,
+  "snapshotDate": "2000-11-15",
+  "cardLayout": "temporal-polity",
+  "keywords": [
+    "2000",
+    "chhattisgarh",
+    "uttarakhand",
+    "jharkhand",
+    "26th 27th 28th states"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kshetraka Atlas Curators",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "survey-of-india",
+      "pageOrSection": "Reorganisation Acts of 2000",
+      "confidence": "high"
+    }
+  ]
+}

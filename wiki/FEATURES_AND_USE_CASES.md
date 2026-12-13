@@ -20,10 +20,11 @@
 | **`FEAT-009`** | **Instagram & YouTube Media Pipeline** | Phase 4 | Deterministic Canvas 2D + HyperFrames/Remotion generator creating silent-first 9:16 Reels/Shorts and carousels with auto-attribution and `?ref=ig` / `?ref=yt` quiz funnels. |
 | **`FEAT-010`** | **Infographic Stories, History & Folk Tales** | Phase 2B | Wiki-encyclopedia storytelling per landmark, art form, dish, or polity rendered as scannable infographic blocks (stat pills, visual timeline, and clearly badged Folklore Callout), lazy-loaded on demand. |
 | **`FEAT-011`** | **Multilingual Open-Source Audio Narration** | Phase 2B | Lets users listen to any region or story card in **Indian and foreign languages** via an inline Audio Listen Bar—streaming pre-generated open-source TTS (`AI4Bharat IndicTTS`, `Kokoro-82M`, `Piper`) with zero-cost Web Speech API fallback. |
-| **`FEAT-012`** | **Public `/sources`, `/privacy`, `/support` & `/correct-data` Portal** | Phase 1 | Dedicated `/sources` bibliography rendered from `src/data/sources.json`, zero-PII `/privacy` notice (DPDP 2023), ARYIX Pvt. Ltd. (OPC) `/support` page (commercial sponsorships), and `/correct-data` guided form generating pre-filled GitHub Issue Forms for data corrections. |
+| **`FEAT-012`** | **Public `/sources`, `/privacy`, `/support` & `/correct-data` Portal** | Phase 1 | Dedicated `/sources` bibliography rendered from `src/data/sources.json`, zero-PII `/privacy` notice (DPDP 2023), ARYIX `/support` page (commercial sponsorships), and `/correct-data` guided form generating pre-filled GitHub Issue Forms for data corrections. |
 | **`FEAT-013`** | **Kshetraka MCP Server (AI & Developer Data API)** | Phase 3 | Exposes Kshetraka's verified open datasets (`regions`, `polities`, `art-forms`, `stories`, `sources`) via Model Context Protocol (MCP) — both as an open-source `stdio` package and a Cloudflare-hosted remote MCP endpoint so AI agents and apps can query the data. |
 | **`FEAT-014`** | **Technical & Agentic SEO (`INV-SEO-01`, `INV-SEO-02`)** | Phase 1–2A | Build-time SSG route shells, `sitemap-index.xml`, `robots.txt`, `/llms.txt`, **Google Search Console** verification, canonical/OpenGraph tags, sequential headings, and Schema.org JSON-LD (`WebApplication`, `Dataset`). |
 | **`FEAT-015`** | **Consent-Gated Analytics & CMP (GA4 + Cookiebot)** | Phase 1–2A | Modular provision for **Google Analytics 4** gated by **Cookiebot (Google Consent Mode v2)** using env placeholders (`VITE_GA_MEASUREMENT_ID`, `VITE_COOKIEBOT_CBID`, `VITE_GSC_VERIFICATION`). Defaults `analytics_storage` to `"denied"` until explicit consent. |
+| **`FEAT-016`** | **Scoped Cross-Entity Query Search (`<Topic> in <State/Region>`)** | Phase 2C–3 | Client-side deterministic intent parser in `UnifiedSearch` (`Cmd+K`) that decomposes relational queries like `"food in Karnataka"` or `"historic landmarks in Tamil Nadu"` into `(domain, stateCode)`, loads the target layer, zooms `MapCanvas` to the state's bounding box, dims out-of-scope states, and scopes `StoryRail` stops to that state (`?theme=<id>&state=<stateCode>`). |
 
 ---
 
@@ -139,7 +140,7 @@
 
 - **`UC-016`: Browse `/sources`, `/privacy`, `/support` & Request Data Correction (`/correct-data`) (`FEAT-012`)**
   - **Actor**: Researcher / Sponsor / Contributor
-  - **Flow**: User opens `/sources` to inspect Tier 1/Tier 2 citations, `/privacy` for DPDP zero-PII policy, `/support` for ARYIX Pvt. Ltd. (OPC) commercial sponsorship tiers, or `/correct-data` to pick a district, layer, and source citation and generate a pre-filled GitHub Issue Form for a data correction.
+  - **Flow**: User opens `/sources` to inspect Tier 1/Tier 2 citations, `/privacy` for DPDP zero-PII policy, `/support` for ARYIX commercial sponsorship tiers, or `/correct-data` to pick a district, layer, and source citation and generate a pre-filled GitHub Issue Form for a data correction.
   - **Expected Outcome**: All pages render statically with zero PII collected; `/correct-data` produces a structured, valid correction submission without requiring Git/Node knowledge.
   - **Test Case**: `TC-016` (`/sources` table render, `/support` wording check, and `/correct-data` pre-filled URL generation).
 
@@ -160,3 +161,13 @@
   - **Flow**: Visitor loads `/` for the first time; Cookiebot banner renders with explicit **Accept** and **Reject** options (`>= 44×44px`). Visitor either rejects or accepts.
   - **Expected Outcome**: Before consent (or on Reject), Consent Mode v2 keeps `analytics_storage: "denied"` and **zero** `_ga` cookies are set; on Accept, GA4 activates cleanly.
   - **Test Case**: `TC-028` (Consent Mode v2 default-denied check + post-accept `_ga` activation + button touch-target check).
+
+- **`UC-020`: Scoped Cross-Entity Search — `<Topic> in <State/Region>` (`FEAT-016`)**
+  - **Actor**: Learner / Traveler / Researcher
+  - **Flow**:
+    1. User opens `UnifiedSearch` (`Cmd+K`) and types a natural relational query such as `"food in Karnataka"` or `"historic landmarks in Tamil Nadu"`.
+    2. Client-side query parser resolves the topic/synonym (`food` / `landmarks`) and geographic scope (`Karnataka` → `IN-29` / `Tamil Nadu` → `IN-33`) in `< 5ms` with zero external API calls, lazily fetching the domain search shard if needed.
+    3. Search presents a pinned **Scoped Atlas Action Card** (e.g., `"Food in Karnataka — 6 featured districts"`) above individual district matches.
+    4. User selects the card; client loads the `food` (or `landmarks`) layer, flies `MapCanvas` to the state's bounding box, dims other states, updates URL to `?theme=food&state=IN-29`, and scopes `StoryRail` to that state's stops.
+  - **Expected Outcome**: Instant `< 100ms` transition to a state-focused interactive story & map view; clearing the state scope chip restores pan-India view.
+  - **Test Case**: `TC-029` (Parse `"food in Karnataka"` and `"historic landmarks in Tamil Nadu"`, verify state-scoped map bounding box, dimmed out-of-scope states, and filtered `StoryRail` stop count).

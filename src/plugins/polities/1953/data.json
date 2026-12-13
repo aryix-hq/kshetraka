@@ -1,0 +1,942 @@
+{
+  "year": 1953,
+  "snapshotDate": "1953-10-01",
+  "eraLabel": "Andhra State Carved Out of Madras State (Oct 1, 1953)",
+  "geoScope": "republic-india",
+  "coverageMode": "complete",
+  "polities": {
+    "entity-jammu-kashmir-part-b-state": {
+      "polityId": "entity-jammu-kashmir-part-b-state",
+      "name": "Jammu & Kashmir (Part B State)",
+      "category": "Part B State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "indus-cerulean"
+    },
+    "entity-himachal-pradesh-bilaspur-part-c-states": {
+      "polityId": "entity-himachal-pradesh-bilaspur-part-c-states",
+      "name": "Himachal Pradesh & Bilaspur (Part C States)",
+      "category": "Part C State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "ochre-saffron"
+    },
+    "entity-punjab-part-a-pepsu-part-b": {
+      "polityId": "entity-punjab-part-a-pepsu-part-b",
+      "name": "Punjab (Part A) & PEPSU (Part B)",
+      "category": "Part A State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "cardamom-sage"
+    },
+    "entity-punjab-part-a-state": {
+      "polityId": "entity-punjab-part-a-state",
+      "name": "Punjab (Part A State)",
+      "category": "Part A State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "cardamom-sage"
+    },
+    "entity-uttar-pradesh-part-a-state": {
+      "polityId": "entity-uttar-pradesh-part-a-state",
+      "name": "Uttar Pradesh (Part A State)",
+      "category": "Part A State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "ganga-cobalt"
+    },
+    "entity-delhi-part-c-state": {
+      "polityId": "entity-delhi-part-c-state",
+      "name": "Delhi (Part C State)",
+      "category": "Part C State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "entity-rajasthan-part-b-ajmer-part-c": {
+      "polityId": "entity-rajasthan-part-b-ajmer-part-c",
+      "name": "Rajasthan (Part B) & Ajmer (Part C)",
+      "category": "Part B State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "sandstone-rose"
+    },
+    "entity-bihar-part-a-state": {
+      "polityId": "entity-bihar-part-a-state",
+      "name": "Bihar (Part A State)",
+      "category": "Part A State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "turmeric-gold"
+    },
+    "entity-kingdom-of-sikkim-1950-indo-sikkim-treaty": {
+      "polityId": "entity-kingdom-of-sikkim-1950-indo-sikkim-treaty",
+      "name": "Kingdom of Sikkim (1950 Indo-Sikkim Treaty)",
+      "category": "Protectorate",
+      "sovereignPower": "Kingdom of Sikkim (1950 Treaty)",
+      "paletteToken": "sandstone-rose"
+    },
+    "entity-assam-nefa-frontier-tracts-part-a": {
+      "polityId": "entity-assam-nefa-frontier-tracts-part-a",
+      "name": "Assam (NEFA Frontier Tracts, Part A)",
+      "category": "Part A State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "cardamom-sage"
+    },
+    "entity-assam-naga-hills-district-part-a": {
+      "polityId": "entity-assam-naga-hills-district-part-a",
+      "name": "Assam (Naga Hills District, Part A)",
+      "category": "Part A State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "cardamom-sage"
+    },
+    "entity-manipur-part-c-state": {
+      "polityId": "entity-manipur-part-c-state",
+      "name": "Manipur (Part C State)",
+      "category": "Part C State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "entity-assam-lushai-hills-district-part-a": {
+      "polityId": "entity-assam-lushai-hills-district-part-a",
+      "name": "Assam (Lushai Hills District, Part A)",
+      "category": "Part A State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "cardamom-sage"
+    },
+    "entity-tripura-part-c-state": {
+      "polityId": "entity-tripura-part-c-state",
+      "name": "Tripura (Part C State)",
+      "category": "Part C State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "ochre-saffron"
+    },
+    "entity-assam-khasi-garo-hills-part-a": {
+      "polityId": "entity-assam-khasi-garo-hills-part-a",
+      "name": "Assam (Khasi & Garo Hills, Part A)",
+      "category": "Part A State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "cardamom-sage"
+    },
+    "entity-assam-part-a-state": {
+      "polityId": "entity-assam-part-a-state",
+      "name": "Assam (Part A State)",
+      "category": "Part A State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "cardamom-sage"
+    },
+    "entity-west-bengal-part-a-state": {
+      "polityId": "entity-west-bengal-part-a-state",
+      "name": "West Bengal (Part A State)",
+      "category": "Part A State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "malabar-olive"
+    },
+    "entity-bihar-chota-nagpur-part-a-state": {
+      "polityId": "entity-bihar-chota-nagpur-part-a-state",
+      "name": "Bihar (Chota Nagpur, Part A State)",
+      "category": "Part A State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "turmeric-gold"
+    },
+    "entity-orissa-part-a-state": {
+      "polityId": "entity-orissa-part-a-state",
+      "name": "Orissa (Part A State)",
+      "category": "Part A State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "indus-cerulean"
+    },
+    "entity-madhya-pradesh-eastern-chhattisgarh-plains-part-": {
+      "polityId": "entity-madhya-pradesh-eastern-chhattisgarh-plains-part-",
+      "name": "Madhya Pradesh (Eastern Chhattisgarh Plains, Part A)",
+      "category": "Part A State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "peacock-teal"
+    },
+    "entity-madhya-pradesh-part-a-madhya-bharat-part-b-bhopa": {
+      "polityId": "entity-madhya-pradesh-part-a-madhya-bharat-part-b-bhopa",
+      "name": "Madhya Pradesh (Part A), Madhya Bharat (Part B), Bhopal & Vindhya Pradesh (Part C)",
+      "category": "Part A State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "peacock-teal"
+    },
+    "entity-bombay-part-a-saurashtra-part-b-kutch-part-c": {
+      "polityId": "entity-bombay-part-a-saurashtra-part-b-kutch-part-c",
+      "name": "Bombay (Part A), Saurashtra (Part B) & Kutch (Part C)",
+      "category": "Part B State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "ochre-saffron"
+    },
+    "entity-portuguese-india-daman-diu": {
+      "polityId": "entity-portuguese-india-daman-diu",
+      "name": "Portuguese India (Daman & Diu)",
+      "category": "Foreign Enclave",
+      "sovereignPower": "Portugal",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "entity-portuguese-india-dadra-nagar-haveli": {
+      "polityId": "entity-portuguese-india-dadra-nagar-haveli",
+      "name": "Portuguese India (Dadra & Nagar Haveli)",
+      "category": "Foreign Enclave",
+      "sovereignPower": "Portugal",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "entity-bombay-state-part-a-hyderabad-marathwada-part-b": {
+      "polityId": "entity-bombay-state-part-a-hyderabad-marathwada-part-b",
+      "name": "Bombay State (Part A) & Hyderabad Marathwada (Part B)",
+      "category": "Part A State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "cardamom-sage"
+    },
+    "entity-andhra-state-part-a-carved-from-madras-oct-1953": {
+      "polityId": "entity-andhra-state-part-a-carved-from-madras-oct-1953",
+      "name": "Andhra State (Part A, Carved from Madras Oct 1953)",
+      "category": "Part A State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "turmeric-gold"
+    },
+    "entity-mysore-state-part-b-coorg-part-c": {
+      "polityId": "entity-mysore-state-part-b-coorg-part-c",
+      "name": "Mysore State (Part B) & Coorg (Part C)",
+      "category": "Part B State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "ganga-cobalt"
+    },
+    "entity-portuguese-india-goa": {
+      "polityId": "entity-portuguese-india-goa",
+      "name": "Portuguese India (Goa)",
+      "category": "Foreign Enclave",
+      "sovereignPower": "Portugal",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "entity-madras-state-laccadive-minicoy-amindivi-islands-": {
+      "polityId": "entity-madras-state-laccadive-minicoy-amindivi-islands-",
+      "name": "Madras State (Laccadive, Minicoy & Amindivi Islands, Part A)",
+      "category": "Part A State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "peacock-teal"
+    },
+    "entity-travancore-cochin-part-b-malabar-madras-part-a": {
+      "polityId": "entity-travancore-cochin-part-b-malabar-madras-part-a",
+      "name": "Travancore-Cochin (Part B) & Malabar (Madras Part A)",
+      "category": "Part B State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "malabar-olive"
+    },
+    "entity-madras-state-part-a": {
+      "polityId": "entity-madras-state-part-a",
+      "name": "Madras State (Part A)",
+      "category": "Part A State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "peacock-teal"
+    },
+    "entity-french-india-pondicherry": {
+      "polityId": "entity-french-india-pondicherry",
+      "name": "French India (Pondicherry)",
+      "category": "Foreign Enclave",
+      "sovereignPower": "France",
+      "paletteToken": "coral-rust"
+    },
+    "entity-andaman-nicobar-islands-part-d-territory": {
+      "polityId": "entity-andaman-nicobar-islands-part-d-territory",
+      "name": "Andaman & Nicobar Islands (Part D Territory)",
+      "category": "Part D Territory",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "deccan-slate"
+    },
+    "entity-hyderabad-state-telangana-region-part-b": {
+      "polityId": "entity-hyderabad-state-telangana-region-part-b",
+      "name": "Hyderabad State (Telangana Region, Part B)",
+      "category": "Part B State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "sandstone-rose"
+    }
+  },
+  "stateDefaults": {
+    "IN-01": [
+      {
+        "polityId": "entity-jammu-kashmir-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Jammu & Kashmir (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-99": [
+      {
+        "polityId": "entity-jammu-kashmir-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Jammu & Kashmir (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-02": [
+      {
+        "polityId": "entity-himachal-pradesh-bilaspur-part-c-states",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Himachal Pradesh & Bilaspur (Part C States)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-03": [
+      {
+        "polityId": "entity-punjab-part-a-pepsu-part-b",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Punjab (Part A) & PEPSU (Part B)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-04": [
+      {
+        "polityId": "entity-punjab-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Punjab (Part A State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-05": [
+      {
+        "polityId": "entity-uttar-pradesh-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Uttar Pradesh (Part A State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-06": [
+      {
+        "polityId": "entity-punjab-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Punjab (Part A State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-07": [
+      {
+        "polityId": "entity-delhi-part-c-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Delhi (Part C State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-08": [
+      {
+        "polityId": "entity-rajasthan-part-b-ajmer-part-c",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Rajasthan (Part B) & Ajmer (Part C)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-09": [
+      {
+        "polityId": "entity-uttar-pradesh-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Uttar Pradesh (Part A State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-10": [
+      {
+        "polityId": "entity-bihar-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bihar (Part A State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-11": [
+      {
+        "polityId": "entity-kingdom-of-sikkim-1950-indo-sikkim-treaty",
+        "sovereigntyStatus": "protectorate",
+        "rulingEntity": "Kingdom of Sikkim (1950 Indo-Sikkim Treaty)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-12": [
+      {
+        "polityId": "entity-assam-nefa-frontier-tracts-part-a",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Assam (NEFA Frontier Tracts, Part A)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-13": [
+      {
+        "polityId": "entity-assam-naga-hills-district-part-a",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Assam (Naga Hills District, Part A)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-14": [
+      {
+        "polityId": "entity-manipur-part-c-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Manipur (Part C State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-15": [
+      {
+        "polityId": "entity-assam-lushai-hills-district-part-a",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Assam (Lushai Hills District, Part A)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-16": [
+      {
+        "polityId": "entity-tripura-part-c-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Tripura (Part C State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-17": [
+      {
+        "polityId": "entity-assam-khasi-garo-hills-part-a",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Assam (Khasi & Garo Hills, Part A)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-18": [
+      {
+        "polityId": "entity-assam-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Assam (Part A State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-19": [
+      {
+        "polityId": "entity-west-bengal-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "West Bengal (Part A State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-20": [
+      {
+        "polityId": "entity-bihar-chota-nagpur-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bihar (Chota Nagpur, Part A State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-21": [
+      {
+        "polityId": "entity-orissa-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Orissa (Part A State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-22": [
+      {
+        "polityId": "entity-madhya-pradesh-eastern-chhattisgarh-plains-part-",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Pradesh (Eastern Chhattisgarh Plains, Part A)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23": [
+      {
+        "polityId": "entity-madhya-pradesh-part-a-madhya-bharat-part-b-bhopa",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Pradesh (Part A), Madhya Bharat (Part B), Bhopal & Vindhya Pradesh (Part C)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-24": [
+      {
+        "polityId": "entity-bombay-part-a-saurashtra-part-b-kutch-part-c",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bombay (Part A), Saurashtra (Part B) & Kutch (Part C)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-25": [
+      {
+        "polityId": "entity-portuguese-india-daman-diu",
+        "sovereigntyStatus": "enclave",
+        "rulingEntity": "Portuguese India (Daman & Diu)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-26": [
+      {
+        "polityId": "entity-portuguese-india-dadra-nagar-haveli",
+        "sovereigntyStatus": "enclave",
+        "rulingEntity": "Portuguese India (Dadra & Nagar Haveli)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-27": [
+      {
+        "polityId": "entity-bombay-state-part-a-hyderabad-marathwada-part-b",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bombay State (Part A) & Hyderabad Marathwada (Part B)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-28": [
+      {
+        "polityId": "entity-andhra-state-part-a-carved-from-madras-oct-1953",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Andhra State (Part A, Carved from Madras Oct 1953)",
+        "areaShareBps": 10000,
+        "transitionNote": "Andhra State carved out of Madras State on Oct 1, 1953 as India's first linguistic state.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Andhra State & Hyderabad State (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-29": [
+      {
+        "polityId": "entity-mysore-state-part-b-coorg-part-c",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mysore State (Part B) & Coorg (Part C)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-30": [
+      {
+        "polityId": "entity-portuguese-india-goa",
+        "sovereigntyStatus": "enclave",
+        "rulingEntity": "Portuguese India (Goa)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-31": [
+      {
+        "polityId": "entity-madras-state-laccadive-minicoy-amindivi-islands-",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madras State (Laccadive, Minicoy & Amindivi Islands, Part A)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-32": [
+      {
+        "polityId": "entity-travancore-cochin-part-b-malabar-madras-part-a",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Travancore-Cochin (Part B) & Malabar (Madras Part A)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-33": [
+      {
+        "polityId": "entity-madras-state-part-a",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madras State (Part A)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-34": [
+      {
+        "polityId": "entity-french-india-pondicherry",
+        "sovereigntyStatus": "enclave",
+        "rulingEntity": "French India (Pondicherry)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-35": [
+      {
+        "polityId": "entity-andaman-nicobar-islands-part-d-territory",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Andaman & Nicobar Islands (Part D Territory)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ]
+  },
+  "records": {
+    "IN-28-532": [
+      {
+        "polityId": "entity-hyderabad-state-telangana-region-part-b",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Hyderabad State (Telangana Region, Part B)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Andhra State & Hyderabad State (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-28-533": [
+      {
+        "polityId": "entity-hyderabad-state-telangana-region-part-b",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Hyderabad State (Telangana Region, Part B)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Andhra State & Hyderabad State (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-28-534": [
+      {
+        "polityId": "entity-hyderabad-state-telangana-region-part-b",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Hyderabad State (Telangana Region, Part B)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Andhra State & Hyderabad State (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-28-535": [
+      {
+        "polityId": "entity-hyderabad-state-telangana-region-part-b",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Hyderabad State (Telangana Region, Part B)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Andhra State & Hyderabad State (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-28-536": [
+      {
+        "polityId": "entity-hyderabad-state-telangana-region-part-b",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Hyderabad State (Telangana Region, Part B)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Andhra State & Hyderabad State (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-28-537": [
+      {
+        "polityId": "entity-hyderabad-state-telangana-region-part-b",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Hyderabad State (Telangana Region, Part B)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Andhra State & Hyderabad State (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-28-538": [
+      {
+        "polityId": "entity-hyderabad-state-telangana-region-part-b",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Hyderabad State (Telangana Region, Part B)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Andhra State & Hyderabad State (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-28-539": [
+      {
+        "polityId": "entity-hyderabad-state-telangana-region-part-b",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Hyderabad State (Telangana Region, Part B)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Andhra State & Hyderabad State (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-28-540": [
+      {
+        "polityId": "entity-hyderabad-state-telangana-region-part-b",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Hyderabad State (Telangana Region, Part B)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Andhra State & Hyderabad State (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-28-541": [
+      {
+        "polityId": "entity-hyderabad-state-telangana-region-part-b",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Hyderabad State (Telangana Region, Part B)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Andhra State & Hyderabad State (1953)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ]
+  }
+}

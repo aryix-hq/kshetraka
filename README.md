@@ -3,7 +3,7 @@
 An open-source, modular, interactive **visual wiki and encyclopedia of India** — mapping regional culture, art forms, languages, earth sciences, and historical eras on an Albers Equal-Area Canvas 2D map hosted on Cloudflare Edge.
 
 - **Repository**: [`https://github.com/aryix-hq/kshetraka`](https://github.com/aryix-hq/kshetraka)
-- **Operating Entity**: **ARYIX (OPC) PRIVATE LIMITED** (CIN: `U70200KA2025OPC206792`, RoC Bangalore, Karnataka, India)
+- **Operating Entity**: **[ARYIX](https://www.aryix.co.in/)**
 - **Contact**: `contact@aryix.co.in`
 
 ---

@@ -2,10 +2,11 @@ import { useEffect, useMemo, useState } from "react";
 import type { Topology } from "topojson-specification";
 import { AttributionBar } from "./core/AttributionBar";
 import { DynamicLegend } from "./core/DynamicLegend";
-import { LayerSwitcher } from "./core/LayerSwitcher";
+import { AtlasBrowser } from "./core/AtlasBrowser";
 import { MapCanvas } from "./core/MapCanvas";
 import type { ThemeMode } from "./core/palettes";
 import { RegionDrawer } from "./core/RegionDrawer";
+import { StoryRail } from "./core/StoryRail";
 import { TimelineScrubber } from "./core/TimelineScrubber";
 import { UnifiedSearch } from "./core/UnifiedSearch";
 import sourcesJson from "./data/sources.json";
@@ -74,7 +75,37 @@ export function App() {
   const [activeFilterIds, setActiveFilterIds] = useState<Set<string>>(new Set());
   const [infoRoute, setInfoRoute] = useState<InfoRoute | null>(detectInitialInfoRoute);
   const [inMapView, setInMapView] = useState<boolean>(detectInitialMapView);
+  const [initialStoryOpen, setInitialStoryOpen] = useState<boolean>(() => {
+    const params = new URLSearchParams(window.location.search);
+    return params.get("story") === "1";
+  });
+  const [flyToRegionId, setFlyToRegionId] = useState<string | null>(null);
+  const [stateScope, setStateScope] = useState<{ stateCode: string; stateName: string } | null>(null);
+  const [mapCanvasEl, setMapCanvasEl] = useState<HTMLCanvasElement | null>(null);
+  const [showStateBorders, setShowStateBorders] = useState<boolean>(() => {
+    try {
+      return localStorage.getItem("kshetraka-border-states") !== "false";
+    } catch {
+      return true;
+    }
+  });
+  const [showDistrictBorders, setShowDistrictBorders] = useState<boolean>(() => {
+    try {
+      return localStorage.getItem("kshetraka-border-districts") !== "false";
+    } catch {
+      return true;
+    }
+  });
   const [loadError, setLoadError] = useState<string | null>(null);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem("kshetraka-border-states", String(showStateBorders));
+      localStorage.setItem("kshetraka-border-districts", String(showDistrictBorders));
+    } catch {
+      // Ignore storage errors
+    }
+  }, [showStateBorders, showDistrictBorders]);
 
   useEffect(() => {
     const onPopState = () => {
@@ -150,6 +181,7 @@ export function App() {
 
   const handleSelectPlugin = (pluginId: string | null) => {
     setActivePluginId(pluginId);
+    setFlyToRegionId(null);
     const url = new URL(window.location.href);
     if (pluginId) {
       url.searchParams.set("theme", pluginId);
@@ -170,12 +202,31 @@ export function App() {
     window.history.replaceState({}, "", url.toString());
   };
 
+  const handleSelectStateScope = (scope: { stateCode: string; stateName: string } | null) => {
+    setStateScope(scope);
+    const url = new URL(window.location.href);
+    if (scope) {
+      url.searchParams.set("state", scope.stateCode);
+    } else {
+      url.searchParams.delete("state");
+    }
+    window.history.replaceState({}, "", url.toString());
+  };
+
   const handleSearchSelect = (entry: SearchIndexEntry) => {
     if (entry.targetPluginId) {
       handleSelectPlugin(entry.targetPluginId);
     }
+    if (entry.targetStateCode && entry.targetStateName) {
+      handleSelectStateScope({ stateCode: entry.targetStateCode, stateName: entry.targetStateName });
+      handleSelectRegion(null);
+      setFlyToRegionId(null);
+    } else {
+      handleSelectStateScope(null);
+    }
     if (entry.targetRegionId) {
       handleSelectRegion(entry.targetRegionId);
+      setFlyToRegionId(entry.targetRegionId);
     }
   };
 
@@ -187,6 +238,7 @@ export function App() {
       handleSelectPlugin(pluginsList[0].id);
     }
     handleSelectRegion(pick);
+    setFlyToRegionId(pick);
   };
 
   const legendItems = useMemo(
@@ -211,13 +263,28 @@ export function App() {
   const pluginsList = catalog?.plugins ?? [];
   const timeSeriesPlugins = pluginsList.filter((p) => p.temporalMode === "time-series");
 
-  const enterExplore = (pluginId?: string) => {
+  // Group quick-start pills by domain (1 pill per dataset domain instead of listing every year)
+  const quickStartPlugins = useMemo(() => {
+    const byDomain = new Map<string, (typeof pluginsList)[number]>();
+    for (const p of pluginsList) {
+      byDomain.set(p.domain, p);
+    }
+    return Array.from(byDomain.values());
+  }, [pluginsList]);
+
+  const enterExplore = (pluginId?: string, openStory = false) => {
     setInMapView(true);
+    setInitialStoryOpen(openStory);
     const url = new URL(window.location.href);
     url.pathname = "/explore";
     if (pluginId) {
       setActivePluginId(pluginId);
       url.searchParams.set("theme", pluginId);
+    }
+    if (openStory) {
+      url.searchParams.set("story", "1");
+    } else {
+      url.searchParams.delete("story");
     }
     window.history.pushState({}, "", url.toString());
   };
@@ -245,12 +312,17 @@ export function App() {
         dataset={dataset}
         theme={theme}
         selectedRegionId={selectedRegionId}
+        flyToRegionId={flyToRegionId}
+        stateScopeCode={stateScope?.stateCode ?? null}
         activeFilterIds={activeFilterIds}
+        showStateBorders={showStateBorders}
+        showDistrictBorders={showDistrictBorders}
         onSelectRegion={handleSelectRegion}
+        onCanvasReady={setMapCanvasEl}
       />
 
       <header className="pointer-events-none fixed top-3 right-3 left-3 z-30 flex flex-wrap items-center justify-between gap-2 md:top-4 md:right-4 md:left-4">
-        <div className="pointer-events-auto flex flex-wrap items-center gap-2 rounded-xl border border-[var(--border-subtle)] bg-surface/95 px-3 py-1.5 shadow-md">
+        <div className="pointer-events-auto flex max-w-full flex-wrap items-center gap-1.5 rounded-xl border border-[var(--border-subtle)] bg-surface/95 px-2.5 py-1 shadow-md">
           <button
             type="button"
             onClick={() => {
@@ -261,12 +333,39 @@ export function App() {
           >
             Kshetraka
           </button>
-          <UnifiedSearch onSelectEntry={handleSearchSelect} />
-          <LayerSwitcher
+          <UnifiedSearch activeDomain={activeManifest?.domain} plugins={pluginsList} onSelectEntry={handleSearchSelect} />
+          <AtlasBrowser
             plugins={pluginsList}
             activePluginId={activePluginId}
             onSelectPlugin={handleSelectPlugin}
+            onSurpriseMe={handleSurpriseMe}
           />
+          <div role="group" aria-label="Boundary layers" className="flex items-center gap-1">
+            <button
+              type="button"
+              onClick={() => setShowStateBorders((v) => !v)}
+              aria-pressed={showStateBorders}
+              className={`min-h-11 rounded-lg border px-2.5 text-xs font-medium transition ${
+                showStateBorders
+                  ? "border-[var(--accent-primary)] bg-subtle text-primary"
+                  : "border-[var(--border-subtle)] bg-elevated text-muted hover:text-primary"
+              }`}
+            >
+              States
+            </button>
+            <button
+              type="button"
+              onClick={() => setShowDistrictBorders((v) => !v)}
+              aria-pressed={showDistrictBorders}
+              className={`min-h-11 rounded-lg border px-2.5 text-xs font-medium transition ${
+                showDistrictBorders
+                  ? "border-[var(--accent-primary)] bg-subtle text-primary"
+                  : "border-[var(--border-subtle)] bg-elevated text-muted hover:text-primary"
+              }`}
+            >
+              Districts
+            </button>
+          </div>
         </div>
 
         <nav
@@ -312,19 +411,19 @@ export function App() {
         </nav>
       </header>
 
-      {!activePluginId && pluginsList.length > 0 && (
+      {!activePluginId && quickStartPlugins.length > 0 && (
         <div
           aria-label="Quick-Start Datasets"
           className="pointer-events-none fixed right-4 bottom-14 left-4 z-20 flex flex-wrap justify-center gap-2"
         >
-          {pluginsList.map((p) => (
+          {quickStartPlugins.map((p) => (
             <button
               key={p.id}
               type="button"
               onClick={() => handleSelectPlugin(p.id)}
               className="pointer-events-auto min-h-11 rounded-full border border-[var(--border-strong)] bg-surface/95 px-4 text-xs font-medium text-primary shadow-md hover:border-[var(--accent-primary)]"
             >
-              {p.name}
+              {p.domain === "polities" ? "Polities & States (1947–2026)" : p.name}
             </button>
           ))}
           <button
@@ -337,7 +436,29 @@ export function App() {
         </div>
       )}
 
-      <div className="pointer-events-none fixed bottom-12 left-3 z-20 md:bottom-14 md:left-4">
+      <div
+        className={`pointer-events-none fixed top-20 left-3 z-20 flex w-[min(92vw,340px)] flex-col justify-between gap-2 md:bottom-14 md:left-4 ${
+          activeManifest?.temporalMode === "time-series" ? "bottom-32" : "bottom-12"
+        }`}
+      >
+        <StoryRail
+          activeManifest={activeManifest}
+          dataset={dataset}
+          regionsIndex={regionsIndex}
+          timeSeriesPlugins={timeSeriesPlugins}
+          initialOpenStory={initialStoryOpen}
+          stateScope={stateScope}
+          onClearStateScope={() => handleSelectStateScope(null)}
+          mapCanvas={mapCanvasEl}
+          onSelectPlugin={(id) => handleSelectPlugin(id)}
+          onFocusRegion={(rid) => {
+            setFlyToRegionId(rid);
+          }}
+          onInspectRegion={(rid) => {
+            handleSelectRegion(rid);
+            setFlyToRegionId(rid);
+          }}
+        />
         <DynamicLegend
           items={legendItems}
           activeFilterIds={activeFilterIds}

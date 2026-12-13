@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { loadPluginDatasetIsolated } from "../plugins/loader";
 import type { PluginManifest } from "../types/plugin";
 
@@ -14,6 +14,7 @@ export function TimelineScrubber({
   onSelectYearPlugin
 }: TimelineScrubberProps) {
   const [playing, setPlaying] = useState(false);
+  const activeBtnRef = useRef<HTMLButtonElement | null>(null);
 
   const sameDomain = useMemo(() => {
     if (!activeManifest || activeManifest.temporalMode !== "time-series") return [];
@@ -45,6 +46,11 @@ export function TimelineScrubber({
     return () => clearInterval(timer);
   }, [playing, currentIdx, sameDomain, onSelectYearPlugin]);
 
+  // Keep active year pill scrolled into view
+  useEffect(() => {
+    activeBtnRef.current?.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+  }, [activeManifest?.id]);
+
   // Conditional Year UI: hidden on blank canvas and when an evergreen layer is active
   if (!activeManifest || activeManifest.temporalMode !== "time-series") {
     return null;
@@ -54,32 +60,33 @@ export function TimelineScrubber({
     <div
       role="region"
       aria-label="Time-Series Timeline Scrubber"
-      className="pointer-events-auto z-30 flex min-h-11 items-center gap-2 rounded-full border border-[var(--border-subtle)] bg-elevated/95 px-3 py-1 shadow-lg"
+      className="pointer-events-auto z-30 flex min-h-11 max-w-[calc(100vw-1.5rem)] items-center gap-2 rounded-full border border-[var(--border-subtle)] bg-elevated/95 px-3 py-1 shadow-lg"
     >
       {sameDomain.length > 1 && (
         <button
           type="button"
           onClick={() => setPlaying((p) => !p)}
           aria-label={playing ? "Pause timeline" : "Play timeline"}
-          className="flex h-11 w-11 items-center justify-center rounded-full text-xs font-semibold text-accent hover:bg-subtle"
+          className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-xs font-semibold text-accent hover:bg-subtle"
         >
           {playing ? "❚❚" : "▶"}
         </button>
       )}
 
-      <div className="flex items-center gap-1">
+      <div className="flex items-center gap-1 overflow-x-auto scroll-smooth py-0.5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
         {sameDomain.map((p) => {
           const isActive = p.id === activeManifest.id;
           return (
             <button
               key={p.id}
+              ref={isActive ? activeBtnRef : undefined}
               type="button"
               onClick={() => {
                 setPlaying(false);
                 onSelectYearPlugin(p.id);
               }}
               aria-current={isActive ? "step" : undefined}
-              className={`min-h-11 rounded-full px-3 font-mono text-xs font-semibold transition ${
+              className={`min-h-11 shrink-0 rounded-full px-3 font-mono text-xs font-semibold transition ${
                 isActive
                   ? "bg-[var(--accent-primary)] text-[var(--text-inverse)]"
                   : "text-secondary hover:bg-subtle hover:text-primary"
@@ -92,7 +99,7 @@ export function TimelineScrubber({
       </div>
 
       {activeManifest.snapshotDate && (
-        <span className="hidden pr-2 font-mono text-[11px] text-muted sm:inline">
+        <span className="hidden shrink-0 pr-2 font-mono text-[11px] text-muted md:inline">
           {activeManifest.snapshotDate}
         </span>
       )}
