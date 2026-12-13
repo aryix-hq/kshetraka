@@ -1,0 +1,24 @@
+{
+  "id": "polities-2026",
+  "domain": "polities",
+  "temporalMode": "time-series",
+  "name": "Republic of India (2026)",
+  "description": "Current constitutional structure of India comprising 28 States and 8 Union Territories.",
+  "year": 2026,
+  "snapshotDate": "2026-01-01",
+  "cardLayout": "temporal-polity",
+  "keywords": ["2026", "states", "union territories", "telangana", "ladakh", "jammu kashmir", "modern india"],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kshetraka Atlas Curators",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "survey-of-india",
+      "pageOrSection": "28 States and 8 Union Territories",
+      "confidence": "high"
+    }
+  ]
+}

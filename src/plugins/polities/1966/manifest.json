@@ -1,0 +1,29 @@
+{
+  "id": "polities-1966",
+  "domain": "polities",
+  "temporalMode": "time-series",
+  "name": "Punjab Reorganisation Act (1966)",
+  "description": "Creation of Haryana State and Chandigarh Union Territory under the Punjab Reorganisation Act, 1966.",
+  "year": 1966,
+  "snapshotDate": "1966-11-01",
+  "cardLayout": "temporal-polity",
+  "keywords": [
+    "1966",
+    "haryana",
+    "chandigarh",
+    "punjab reorganisation"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kshetraka Atlas Curators",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "schwartzberg-1992",
+      "pageOrSection": "Punjab Reorganisation Act, 1966",
+      "confidence": "high"
+    }
+  ]
+}

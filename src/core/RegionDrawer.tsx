@@ -1,10 +1,13 @@
 import { useEffect, useState } from "react";
+import audioManifestJson from "../data/audioManifest.json";
 import {
   getCulturalRecord,
   getTemporalSlices,
   isTemporalDataset,
   type LoadedDataset
 } from "../plugins/loader";
+
+const AUDIO_MANIFEST = audioManifestJson as Record<string, string>;
 import type {
   PluginManifest,
   RegionIndexEntry,
@@ -123,13 +126,13 @@ export function RegionDrawer({
       </div>
 
       <div className="mt-3 flex-1 space-y-4 overflow-y-auto pr-1">
-        {dataset && (
+        {dataset && (isDisputed || confidenceLabel === "Medium Confidence") && (
           <div className="flex items-center gap-2">
             <span
               className={`rounded-full px-2.5 py-0.5 text-xs font-medium ${
                 isDisputed
                   ? "bg-[#3B1C19] text-[#F28474]"
-                  : "bg-[#163329] text-[#5CD6A9]"
+                  : "bg-[#332A16] text-[#E6B84C]"
               }`}
             >
               {confidenceLabel}
@@ -147,14 +150,16 @@ export function RegionDrawer({
               <strong>{region.name}</strong>.
             </p>
             <div className="flex flex-wrap gap-2">
-              {allPlugins.map((p) => (
+              {Array.from(
+                allPlugins.reduce((acc, p) => acc.set(p.domain, p), new Map<string, (typeof allPlugins)[number]>()).values()
+              ).map((p) => (
                 <button
                   key={p.id}
                   type="button"
                   onClick={() => onSelectPlugin(p.id)}
                   className="min-h-11 rounded-lg border border-[var(--border-strong)] bg-subtle px-3 py-1.5 text-xs font-medium text-primary hover:border-[var(--accent-primary)]"
                 >
-                  {p.name}
+                  {p.domain === "polities" ? "Polities & States (1947–2026)" : p.name}
                 </button>
               ))}
             </div>
@@ -169,6 +174,11 @@ export function RegionDrawer({
               {
                 locale: "en-IN",
                 languageLabel: "English (India)",
+                audioUrl: activeManifest
+                  ? activeManifest.domain === "polities"
+                    ? AUDIO_MANIFEST[activeManifest.id]
+                    : AUDIO_MANIFEST[`stop-${activeManifest.domain}-${region.regionId}`]
+                  : undefined,
                 inlineText: inlineNarration
               }
             ]}

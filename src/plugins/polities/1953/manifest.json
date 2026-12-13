@@ -1,0 +1,29 @@
+{
+  "id": "polities-1953",
+  "domain": "polities",
+  "temporalMode": "time-series",
+  "name": "Creation of Andhra State (1953)",
+  "description": "Andhra State carved out of Madras State on October 1, 1953 as India's first linguistic state.",
+  "year": 1953,
+  "snapshotDate": "1953-10-01",
+  "cardLayout": "temporal-polity",
+  "keywords": [
+    "1953",
+    "andhra state",
+    "madras state",
+    "linguistic state"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kshetraka Atlas Curators",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "schwartzberg-1992",
+      "pageOrSection": "Creation of Andhra State (1953)",
+      "confidence": "high"
+    }
+  ]
+}

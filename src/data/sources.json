@@ -55,6 +55,30 @@
       "title": "The History and Culture of the Indian People (11 Volumes)",
       "author": "R. C. Majumdar (ed.)",
       "publication": "Bharatiya Vidya Bhavan"
+    },
+    "investindia-odop": {
+      "sourceId": "investindia-odop",
+      "tier": "tier-1-primary",
+      "title": "One District One Product (ODOP) National Product List",
+      "author": "Department for Promotion of Industry and Internal Trade (DPIIT) / Invest India",
+      "publication": "Government of India",
+      "url": "https://static.investindia.gov.in/s3fs-public/2026-02/odop_product_list.pdf"
+    },
+    "vikaspedia-odop": {
+      "sourceId": "vikaspedia-odop",
+      "tier": "tier-1-primary",
+      "title": "One District One Product (ODOP) Compendium",
+      "author": "Ministry of Electronics & Information Technology (MeitY) — Vikaspedia",
+      "publication": "Government of India",
+      "url": "https://socialwelfare.vikaspedia.in/viewcontent/social-welfare/entrepreneurship/one-district-one-product?lgn=en"
+    },
+    "odop-up": {
+      "sourceId": "odop-up",
+      "tier": "tier-1-primary",
+      "title": "One District One Product (ODOP) Uttar Pradesh District Directory",
+      "author": "Department of MSME & Export Promotion, Government of Uttar Pradesh",
+      "publication": "Government of Uttar Pradesh",
+      "url": "https://odopup.in/en/districts"
     }
   }
 }

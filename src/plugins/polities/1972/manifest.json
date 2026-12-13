@@ -1,0 +1,32 @@
+{
+  "id": "polities-1972",
+  "domain": "polities",
+  "temporalMode": "time-series",
+  "name": "North-Eastern Reorganisation (1972)",
+  "description": "Manipur, Tripura, and Meghalaya attain Statehood; Mizoram and Arunachal Pradesh become Union Territories.",
+  "year": 1972,
+  "snapshotDate": "1972-01-21",
+  "cardLayout": "temporal-polity",
+  "keywords": [
+    "1972",
+    "manipur",
+    "tripura",
+    "meghalaya",
+    "mizoram",
+    "arunachal pradesh",
+    "northeast"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kshetraka Atlas Curators",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "schwartzberg-1992",
+      "pageOrSection": "North-Eastern Areas (Reorganisation) Act, 1971 (Effective Jan 1972)",
+      "confidence": "high"
+    }
+  ]
+}

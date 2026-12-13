@@ -23,8 +23,13 @@ interface MapCanvasProps {
   dataset: LoadedDataset | null;
   theme: ThemeMode;
   selectedRegionId: string | null;
+  flyToRegionId?: string | null;
+  stateScopeCode?: string | null;
   activeFilterIds: Set<string>;
+  showStateBorders?: boolean;
+  showDistrictBorders?: boolean;
   onSelectRegion: (regionId: string | null) => void;
+  onCanvasReady?: (canvas: HTMLCanvasElement | null) => void;
 }
 
 function pointInRing(x: number, y: number, ring: number[][]): boolean {
@@ -66,15 +71,23 @@ export function MapCanvas({
   dataset,
   theme,
   selectedRegionId,
+  flyToRegionId,
+  stateScopeCode,
   activeFilterIds,
-  onSelectRegion
+  showStateBorders = true,
+  showDistrictBorders = true,
+  onSelectRegion,
+  onCanvasReady
 }: MapCanvasProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const svgGroupRef = useRef<SVGGElement>(null);
   const compiledRef = useRef<CompiledRegion[]>([]);
-  const externalSvgRef = useRef<string>("");
+  const externalPath2DRef = useRef<Path2D | null>(null);
+  const statePath2DRef = useRef<Path2D | null>(null);
+  const districtPath2DRef = useRef<Path2D | null>(null);
   const cameraRef = useRef({ k: 1, tx: 0, ty: 0 });
+  const flyAnimRef = useRef<number | null>(null);
   const dragRef = useRef<{ active: boolean; startX: number; startY: number; moved: boolean }>({
     active: false,
     startX: 0,
@@ -149,10 +162,52 @@ export function MapCanvas({
     }
 
     compiledRef.current = compiled;
+    const TELANGANA_IDS = new Set([
+      "IN-28-532", "IN-28-533", "IN-28-534", "IN-28-535", "IN-28-536",
+      "IN-28-537", "IN-28-538", "IN-28-539", "IN-28-540", "IN-28-541"
+    ]);
+    const LADAKH_IDS = new Set(["IN-01-003", "IN-01-004"]);
+
+    const normState = (
+      feat: { id?: string | number; properties?: Record<string, unknown> } | undefined
+    ) => {
+      const rid = String(feat?.id ?? feat?.properties?.regionId ?? "");
+      if (TELANGANA_IDS.has(rid)) return "IN-TG";
+      if (LADAKH_IDS.has(rid)) return "IN-LA";
+      const sc = regionsIndex?.regions[rid]?.stateCode ?? rid.slice(0, 5);
+      return sc === "IN-99" ? "IN-01" : sc;
+    };
+
     if (topology.objects.externalBoundary) {
       const ext = topojson.feature(topology, topology.objects.externalBoundary);
-      externalSvgRef.current = strGen(ext as unknown as GeoJSON.FeatureCollection) ?? "";
+      const extSvg = strGen(ext as unknown as GeoJSON.FeatureCollection) ?? "";
+      externalPath2DRef.current = extSvg ? new Path2D(extSvg) : null;
+    } else {
+      const extMesh = topojson.mesh(
+        topology,
+        districtsObj as unknown as Parameters<typeof topojson.mesh>[1],
+        (a, b) => a === b
+      );
+      const extSvg = strGen(extMesh) ?? "";
+      externalPath2DRef.current = extSvg ? new Path2D(extSvg) : null;
     }
+
+    const stateMesh = topojson.mesh(
+      topology,
+      districtsObj as unknown as Parameters<typeof topojson.mesh>[1],
+      (a, b) => a !== b && normState(a) !== normState(b)
+    );
+    const stateSvg = strGen(stateMesh) ?? "";
+    statePath2DRef.current = stateSvg ? new Path2D(stateSvg) : null;
+
+    const districtMesh = topojson.mesh(
+      topology,
+      districtsObj as unknown as Parameters<typeof topojson.mesh>[1],
+      (a, b) => a !== b && normState(a) === normState(b)
+    );
+    const districtSvg = strGen(districtMesh) ?? "";
+    districtPath2DRef.current = districtSvg ? new Path2D(districtSvg) : null;
+
     fitCamera();
     scheduleDraw();
   }, [topology, regionsIndex]);
@@ -198,6 +253,15 @@ export function MapCanvas({
 
     const hatchPattern = createHatchPattern(ctx, disputedStripe);
 
+    const isRiversLayer = Boolean(
+      dataset && "riverCourses" in dataset && Array.isArray(dataset.riverCourses)
+    );
+
+    ctx.lineWidth = (isRiversLayer ? 0.45 : 0.65) / k;
+    ctx.strokeStyle = strokeCol;
+
+    const normScope = stateScopeCode === "IN-99" ? "IN-01" : stateScopeCode;
+
     for (const r of compiledRef.current) {
       const paint = resolveRegionPaint(
         dataset,
@@ -208,8 +272,17 @@ export function MapCanvas({
         disputedStripe,
         activeFilterIds
       );
+      const rState = r.stateCode === "IN-99" ? "IN-01" : r.stateCode;
+      const dimmedByState = Boolean(normScope && rState !== normScope);
       ctx.fillStyle = paint.primaryColor;
-      ctx.fill(r.path2d);
+      if (isRiversLayer || dimmedByState) {
+        ctx.save();
+        ctx.globalAlpha = dimmedByState ? 0.18 : 0.28;
+        ctx.fill(r.path2d);
+        ctx.restore();
+      } else {
+        ctx.fill(r.path2d);
+      }
 
       if (paint.pattern === "split" && paint.sliceStops && paint.sliceStops.length > 1) {
         ctx.save();
@@ -230,13 +303,119 @@ export function MapCanvas({
         ctx.fill(r.path2d);
       }
 
-      ctx.stroke(r.path2d);
+      if (!showDistrictBorders && paint.pattern !== "split") {
+        // Prevent Canvas2D subpixel anti-aliasing seams when district borders are hidden
+        ctx.strokeStyle = paint.primaryColor;
+        ctx.lineWidth = 0.7 / k;
+        ctx.stroke(r.path2d);
+      }
     }
 
-    if (externalSvgRef.current) {
+    if (showDistrictBorders && districtPath2DRef.current) {
+      ctx.save();
+      ctx.strokeStyle = strokeCol;
+      ctx.globalAlpha = isRiversLayer ? 0.35 : 0.55;
+      ctx.lineWidth = (isRiversLayer ? 0.45 : 0.55) / k;
+      ctx.stroke(districtPath2DRef.current);
+      ctx.restore();
+    }
+
+    if (showStateBorders && statePath2DRef.current) {
+      ctx.save();
       ctx.strokeStyle = extStroke;
-      ctx.lineWidth = 1.5 / k;
-      ctx.stroke(new Path2D(externalSvgRef.current));
+      ctx.lineWidth = (isRiversLayer ? 1.1 : 1.5) / k;
+      ctx.globalAlpha = isRiversLayer ? 0.65 : 0.9;
+      ctx.stroke(statePath2DRef.current);
+      ctx.restore();
+    }
+
+    if (externalPath2DRef.current) {
+      ctx.strokeStyle = extStroke;
+      ctx.lineWidth = 1.6 / k;
+      ctx.stroke(externalPath2DRef.current);
+    }
+
+    // Render flowing river courses when a rivers dataset is active
+    if (dataset && "riverCourses" in dataset && Array.isArray(dataset.riverCourses)) {
+      const centroidMap = new Map<string, [number, number]>();
+      for (const r of compiledRef.current) {
+        centroidMap.set(r.regionId, r.centroidPx);
+      }
+
+      const riverStroke = theme === "dark" ? "#38BDF8" : "#0284C7";
+      const riverCore = theme === "dark" ? "#BAE6FD" : "#7DD3FC";
+      const riverGlow = theme === "dark" ? "rgba(56, 189, 248, 0.28)" : "rgba(2, 132, 199, 0.22)";
+      const labelBg = theme === "dark" ? "rgba(15, 23, 42, 0.85)" : "rgba(255, 255, 255, 0.9)";
+      const labelBorder = theme === "dark" ? "rgba(56, 189, 248, 0.45)" : "rgba(2, 132, 199, 0.35)";
+      const labelFill = theme === "dark" ? "#E0F2FE" : "#0C4A6E";
+
+      for (const course of dataset.riverCourses) {
+        if (activeFilterIds.size > 0 && !activeFilterIds.has(course.categoryId)) continue;
+        const pts: [number, number][] =
+          course.points && course.points.length >= 2
+            ? course.points
+            : (course.waypoints ?? [])
+                .map((id) => centroidMap.get(id))
+                .filter((pt): pt is [number, number] => Boolean(pt));
+        if (pts.length < 2) continue;
+
+        ctx.save();
+        ctx.lineCap = "round";
+        ctx.lineJoin = "round";
+        ctx.beginPath();
+        ctx.moveTo(pts[0][0], pts[0][1]);
+        for (let i = 1; i < pts.length - 1; i++) {
+          const xc = (pts[i][0] + pts[i + 1][0]) / 2;
+          const yc = (pts[i][1] + pts[i + 1][1]) / 2;
+          ctx.quadraticCurveTo(pts[i][0], pts[i][1], xc, yc);
+        }
+        const last = pts[pts.length - 1];
+        ctx.lineTo(last[0], last[1]);
+
+        ctx.strokeStyle = riverGlow;
+        ctx.lineWidth = 6 / k;
+        ctx.stroke();
+
+        ctx.strokeStyle = riverStroke;
+        ctx.lineWidth = 2.4 / k;
+        ctx.stroke();
+
+        ctx.strokeStyle = riverCore;
+        ctx.lineWidth = 0.8 / k;
+        ctx.stroke();
+
+        // Origin spring dot
+        ctx.beginPath();
+        ctx.arc(pts[0][0], pts[0][1], 2.5 / k, 0, Math.PI * 2);
+        ctx.fillStyle = riverCore;
+        ctx.fill();
+
+        // Clean pill label at river midpoint
+        const mid = pts[Math.floor(pts.length / 2)];
+        const fontSize = 10 / k;
+        ctx.font = `600 ${fontSize}px system-ui, -apple-system, sans-serif`;
+        const textW = ctx.measureText(course.name).width;
+        const padX = 5 / k;
+        const padY = 2.5 / k;
+        const boxW = textW + padX * 2;
+        const boxH = fontSize + padY * 2;
+        const boxX = mid[0] - boxW / 2;
+        const boxY = mid[1] - boxH - 4 / k;
+
+        ctx.fillStyle = labelBg;
+        ctx.strokeStyle = labelBorder;
+        ctx.lineWidth = 0.9 / k;
+        ctx.beginPath();
+        ctx.roundRect(boxX, boxY, boxW, boxH, 4 / k);
+        ctx.fill();
+        ctx.stroke();
+
+        ctx.fillStyle = labelFill;
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.fillText(course.name, mid[0], boxY + boxH / 2);
+        ctx.restore();
+      }
     }
 
     if (svgGroupRef.current) {
@@ -245,8 +424,105 @@ export function MapCanvas({
   };
 
   useEffect(() => {
+    onCanvasReady?.(canvasRef.current);
+    return () => onCanvasReady?.(null);
+  }, [onCanvasReady]);
+
+  useEffect(() => {
+    if (!flyToRegionId || !containerRef.current || compiledRef.current.length === 0) return;
+    const target = compiledRef.current.find((r) => r.regionId === flyToRegionId);
+    if (!target) return;
+    const el = containerRef.current;
+    const w = el.clientWidth || 1000;
+    const h = el.clientHeight || 800;
+    const [minX, minY, maxX, maxY] = target.bbox;
+    const dx = Math.max(12, maxX - minX);
+    const dy = Math.max(12, maxY - minY);
+    const targetK = Math.max(1.8, Math.min(5.2, Math.min((w * 0.36) / dx, (h * 0.36) / dy)));
+    const cx = (minX + maxX) / 2;
+    const cy = (minY + maxY) / 2;
+    const targetTx = w / 2 - cx * targetK;
+    const targetTy = h / 2 - cy * targetK;
+
+    const start = { ...cameraRef.current };
+    const startTs = performance.now();
+    const duration = 550;
+
+    if (flyAnimRef.current !== null) cancelAnimationFrame(flyAnimRef.current);
+    const step = (now: number) => {
+      const t = Math.min(1, (now - startTs) / duration);
+      const ease = 1 - Math.pow(1 - t, 3);
+      cameraRef.current = {
+        k: start.k + (targetK - start.k) * ease,
+        tx: start.tx + (targetTx - start.tx) * ease,
+        ty: start.ty + (targetTy - start.ty) * ease
+      };
+      drawCanvas();
+      if (t < 1) {
+        flyAnimRef.current = requestAnimationFrame(step);
+      } else {
+        flyAnimRef.current = null;
+      }
+    };
+    flyAnimRef.current = requestAnimationFrame(step);
+    return () => {
+      if (flyAnimRef.current !== null) cancelAnimationFrame(flyAnimRef.current);
+    };
+  }, [flyToRegionId]);
+
+  useEffect(() => {
+    if (!stateScopeCode || !containerRef.current || compiledRef.current.length === 0) return;
+    const normScope = stateScopeCode === "IN-99" ? "IN-01" : stateScopeCode;
+    const matching = compiledRef.current.filter(
+      (r) => (r.stateCode === "IN-99" ? "IN-01" : r.stateCode) === normScope
+    );
+    if (matching.length === 0) return;
+    let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+    for (const r of matching) {
+      if (r.bbox[0] < minX) minX = r.bbox[0];
+      if (r.bbox[1] < minY) minY = r.bbox[1];
+      if (r.bbox[2] > maxX) maxX = r.bbox[2];
+      if (r.bbox[3] > maxY) maxY = r.bbox[3];
+    }
+    const el = containerRef.current;
+    const w = el.clientWidth || 1000;
+    const h = el.clientHeight || 800;
+    const dx = Math.max(20, maxX - minX);
+    const dy = Math.max(20, maxY - minY);
+    const targetK = Math.max(1.2, Math.min(4.5, Math.min((w * 0.55) / dx, (h * 0.55) / dy)));
+    const cx = (minX + maxX) / 2;
+    const cy = (minY + maxY) / 2;
+    const targetTx = w / 2 - cx * targetK;
+    const targetTy = h / 2 - cy * targetK;
+
+    const start = { ...cameraRef.current };
+    const startTs = performance.now();
+    const duration = 550;
+    if (flyAnimRef.current !== null) cancelAnimationFrame(flyAnimRef.current);
+    const step = (now: number) => {
+      const t = Math.min(1, (now - startTs) / duration);
+      const ease = 1 - Math.pow(1 - t, 3);
+      cameraRef.current = {
+        k: start.k + (targetK - start.k) * ease,
+        tx: start.tx + (targetTx - start.tx) * ease,
+        ty: start.ty + (targetTy - start.ty) * ease
+      };
+      drawCanvas();
+      if (t < 1) {
+        flyAnimRef.current = requestAnimationFrame(step);
+      } else {
+        flyAnimRef.current = null;
+      }
+    };
+    flyAnimRef.current = requestAnimationFrame(step);
+    return () => {
+      if (flyAnimRef.current !== null) cancelAnimationFrame(flyAnimRef.current);
+    };
+  }, [stateScopeCode]);
+
+  useEffect(() => {
     scheduleDraw();
-  }, [dataset, theme, activeFilterIds]);
+  }, [dataset, theme, activeFilterIds, showStateBorders, showDistrictBorders, stateScopeCode]);
 
   useEffect(() => {
     const el = containerRef.current;
@@ -344,8 +620,9 @@ export function MapCanvas({
   const hoveredRegion = hoveredId
     ? compiledRef.current.find((r) => r.regionId === hoveredId)
     : null;
-  const selectedRegion = selectedRegionId
-    ? compiledRef.current.find((r) => r.regionId === selectedRegionId)
+  const activeHighlightId = selectedRegionId ?? flyToRegionId;
+  const selectedRegion = activeHighlightId
+    ? compiledRef.current.find((r) => r.regionId === activeHighlightId)
     : null;
   const hoveredMeta = hoveredId ? regionsIndex?.regions[hoveredId] : null;
 
@@ -387,6 +664,15 @@ export function MapCanvas({
         </g>
       </svg>
 
+      {hoveredMeta && (
+        <div
+          aria-live="polite"
+          className="pointer-events-none fixed right-4 bottom-3 z-20 hidden rounded-lg border border-[var(--border-subtle)] bg-surface/90 px-3 py-1 font-mono text-[11px] text-secondary shadow md:block"
+        >
+          {hoveredMeta.regionId} · {hoveredMeta.name.toUpperCase()} · {hoveredMeta.stateName.toUpperCase()}
+        </div>
+      )}
+
       {hoveredMeta && tooltipPos && (
         <div
           role="tooltip"
@@ -398,7 +684,11 @@ export function MapCanvas({
         </div>
       )}
 
-      <div className="pointer-events-auto absolute right-4 bottom-12 z-10 flex flex-col gap-2">
+      <div
+        onPointerDown={(e) => e.stopPropagation()}
+        onPointerUp={(e) => e.stopPropagation()}
+        className="pointer-events-auto absolute right-4 bottom-14 z-30 flex flex-col gap-2"
+      >
         <button
           type="button"
           onClick={() => zoomBy(1.3)}

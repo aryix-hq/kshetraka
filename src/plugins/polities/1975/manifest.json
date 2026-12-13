@@ -1,0 +1,29 @@
+{
+  "id": "polities-1975",
+  "domain": "polities",
+  "temporalMode": "time-series",
+  "name": "Sikkim Becomes 22nd State (1975)",
+  "description": "Sikkim integrated into the Indian Union as the 22nd State on May 16, 1975.",
+  "year": 1975,
+  "snapshotDate": "1975-05-16",
+  "cardLayout": "temporal-polity",
+  "keywords": [
+    "1975",
+    "sikkim",
+    "22nd state",
+    "36th amendment"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kshetraka Atlas Curators",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "schwartzberg-1992",
+      "pageOrSection": "36th Constitutional Amendment — Sikkim Statehood (1975)",
+      "confidence": "high"
+    }
+  ]
+}

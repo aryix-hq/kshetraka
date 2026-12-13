@@ -80,9 +80,34 @@ interface CulturalCardProps {
 
 export function CulturalDetailCard({ dataset, record }: CulturalCardProps) {
   const category = dataset.categories[record.primaryCategoryId];
+  const heroMedia = record.media?.[0];
 
   return (
     <div className="space-y-3 rounded-lg border border-[var(--border-subtle)] bg-elevated p-3">
+      {heroMedia && (
+        <figure className="overflow-hidden rounded-lg border border-[var(--border-subtle)] bg-surface">
+          <img
+            src={heroMedia.url}
+            alt={heroMedia.caption}
+            loading="lazy"
+            className="h-36 w-full object-cover"
+            onError={(e) => {
+              (e.currentTarget.parentElement as HTMLElement).style.display = "none";
+            }}
+          />
+          <figcaption className="flex items-center justify-between gap-2 px-2.5 py-1.5 text-[10px] text-muted">
+            <span className="truncate">{heroMedia.caption}</span>
+            <a
+              href={heroMedia.sourceUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="shrink-0 underline hover:text-primary"
+            >
+              {heroMedia.license.licenseCode}
+            </a>
+          </figcaption>
+        </figure>
+      )}
       <div>
         <p className="text-xs font-medium uppercase tracking-wide text-evergreen">
           {category?.label ?? record.primaryCategoryId}

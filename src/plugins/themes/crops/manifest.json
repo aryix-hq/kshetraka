@@ -1,0 +1,22 @@
+{
+  "id": "crops",
+  "domain": "crops",
+  "temporalMode": "evergreen",
+  "name": "Agro-Climatic Zones & Major Crops",
+  "description": "Staple grains, spice belts, plantation crops, and GI-tagged agricultural produce across India's agro-climatic zones.",
+  "cardLayout": "thematic-crops",
+  "keywords": ["crops", "agriculture", "rice", "wheat", "coffee", "tea", "saffron", "spices", "cotton", "millets"],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kshetraka Atlas Curators",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "survey-of-india",
+      "pageOrSection": "Agro-Climatic Regions & Crop Belts of India",
+      "confidence": "high"
+    }
+  ]
+}

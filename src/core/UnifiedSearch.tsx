@@ -1,18 +1,31 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import type { SearchIndexEntry } from "../types/plugin";
+import type { PluginManifest, SearchIndexEntry } from "../types/plugin";
 
 interface UnifiedSearchProps {
+  activeDomain?: string;
+  plugins?: Array<PluginManifest & { dataUrl: string }>;
   onSelectEntry: (entry: SearchIndexEntry) => void;
 }
+
+const DOMAIN_SYNONYMS: Record<string, string[]> = {
+  food: ["food", "foods", "cuisine", "cuisines", "dish", "dishes", "culinary", "sweet", "sweets", "thali", "gi food", "odop"],
+  landmarks: ["landmark", "landmarks", "historic", "historical", "monument", "monuments", "heritage", "temple", "temples", "fort", "forts", "unesco"],
+  "art-forms": ["art", "arts", "art form", "art forms", "dance", "dances", "craft", "crafts", "painting", "folk"],
+  rivers: ["river", "rivers", "basin", "basins", "water"],
+  languages: ["language", "languages", "spoken", "dialect", "dialects", "script"],
+  crops: ["crop", "crops", "agriculture", "farming", "spice", "spices", "tea", "coffee"],
+  polities: ["polity", "polities", "state", "states", "history", "borders", "reorganisation"]
+};
 
 function fold(s: string): string {
   return s.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
 }
 
-export function UnifiedSearch({ onSelectEntry }: UnifiedSearchProps) {
+export function UnifiedSearch({ activeDomain, plugins = [], onSelectEntry }: UnifiedSearchProps) {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const [entries, setEntries] = useState<SearchIndexEntry[] | null>(null);
+  const loadedShardsRef = useRef<Set<string>>(new Set());
   const [loading, setLoading] = useState(false);
   const [query, setQuery] = useState("");
   const [activeIdx, setActiveIdx] = useState(0);
@@ -20,16 +33,29 @@ export function UnifiedSearch({ onSelectEntry }: UnifiedSearchProps) {
   const openSearch = async () => {
     dialogRef.current?.showModal();
     setTimeout(() => inputRef.current?.focus(), 20);
-    if (!entries && !loading) {
+    let baseEntries = entries;
+    if (!baseEntries && !loading) {
       setLoading(true);
       try {
         const res = await fetch("/data/search-core.json");
         if (res.ok) {
-          const data = (await res.json()) as SearchIndexEntry[];
-          setEntries(data);
+          baseEntries = (await res.json()) as SearchIndexEntry[];
+          setEntries(baseEntries);
         }
       } finally {
         setLoading(false);
+      }
+    }
+    if (activeDomain && !loadedShardsRef.current.has(activeDomain)) {
+      loadedShardsRef.current.add(activeDomain);
+      try {
+        const shardRes = await fetch(`/data/search/${activeDomain}.json`);
+        if (shardRes.ok) {
+          const shardData = (await shardRes.json()) as SearchIndexEntry[];
+          setEntries((prev) => [...(prev ?? []), ...shardData]);
+        }
+      } catch {
+        // Optional domain shard
       }
     }
   };
@@ -48,10 +74,87 @@ export function UnifiedSearch({ onSelectEntry }: UnifiedSearchProps) {
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [entries, loading]);
 
+  const { statesList, domainMap } = useMemo(() => {
+    const sMap = new Map<string, { stateCode: string; stateName: string; folded: string }>();
+    if (entries) {
+      for (const e of entries) {
+        if (e.kind !== "region" || !e.targetRegionId) continue;
+        const sc = e.targetRegionId.slice(0, 5);
+        const stateName = e.subtitle.split(" · ")[0]?.trim();
+        if (sc && stateName && !sMap.has(sc)) {
+          sMap.set(sc, { stateCode: sc, stateName, folded: fold(stateName) });
+        }
+      }
+    }
+    const dMap = new Map<string, PluginManifest & { dataUrl: string }>();
+    for (const p of plugins) {
+      // Keep latest plugin per domain as default target
+      dMap.set(p.domain, p);
+    }
+    return { statesList: Array.from(sMap.values()), domainMap: dMap };
+  }, [entries, plugins]);
+
   const results = useMemo(() => {
     if (!entries) return [];
     const q = fold(query);
     if (!q) return entries.slice(0, 8);
+
+    const scopedResults: SearchIndexEntry[] = [];
+    const relMatch = q.match(/^(.+?)\s+(?:in|of|from|across)\s+(.+)$/);
+    if (relMatch) {
+      const topicPart = relMatch[1].trim();
+      const placePart = relMatch[2].trim();
+
+      // Resolve topic -> domain/plugin
+      let matchedPlugin: (PluginManifest & { dataUrl: string }) | null = null;
+      for (const [domain, plugin] of domainMap.entries()) {
+        const syns = DOMAIN_SYNONYMS[domain] ?? [];
+        const pName = fold(plugin.name);
+        const pKeywords = (plugin.keywords ?? []).map(fold);
+        if (
+          domain === topicPart ||
+          pName.includes(topicPart) ||
+          syns.some((s) => topicPart.includes(s) || s.includes(topicPart)) ||
+          pKeywords.some((k) => k === topicPart || topicPart.includes(k))
+        ) {
+          matchedPlugin = plugin;
+          break;
+        }
+      }
+
+      if (matchedPlugin && placePart.length >= 2) {
+        // Match states first
+        for (const st of statesList) {
+          if (st.folded.includes(placePart) || placePart.includes(st.folded)) {
+            scopedResults.push({
+              id: `scope:${matchedPlugin.id}:${st.stateCode}`,
+              kind: "theme-record",
+              title: `${matchedPlugin.domain === "polities" ? "Polities" : matchedPlugin.name} in ${st.stateName}`,
+              subtitle: `Filter map & stories to ${st.stateName} (${st.stateCode})`,
+              keywords: [topicPart, st.folded],
+              targetPluginId: matchedPlugin.id,
+              targetStateCode: st.stateCode,
+              targetStateName: st.stateName
+            });
+          }
+        }
+        // Also match specific districts
+        for (const e of entries) {
+          if (e.kind === "region" && fold(e.title).includes(placePart)) {
+            scopedResults.push({
+              id: `scope-dist:${matchedPlugin.id}:${e.targetRegionId}`,
+              kind: "theme-record",
+              title: `${matchedPlugin.name} in ${e.title}`,
+              subtitle: e.subtitle,
+              keywords: [topicPart, fold(e.title)],
+              targetPluginId: matchedPlugin.id,
+              targetRegionId: e.targetRegionId
+            });
+            if (scopedResults.length >= 6) break;
+          }
+        }
+      }
+    }
 
     const scored: Array<{ entry: SearchIndexEntry; score: number }> = [];
     for (const entry of entries) {
@@ -66,8 +169,8 @@ export function UnifiedSearch({ onSelectEntry }: UnifiedSearchProps) {
       if (score > 0) scored.push({ entry, score });
     }
     scored.sort((a, b) => b.score - a.score);
-    return scored.slice(0, 12).map((s) => s.entry);
-  }, [entries, query]);
+    return [...scopedResults.slice(0, 4), ...scored.slice(0, 10).map((s) => s.entry)].slice(0, 12);
+  }, [entries, query, statesList, domainMap]);
 
   const handleSelect = (entry: SearchIndexEntry) => {
     onSelectEntry(entry);

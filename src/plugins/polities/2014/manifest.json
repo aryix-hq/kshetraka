@@ -1,0 +1,29 @@
+{
+  "id": "polities-2014",
+  "domain": "polities",
+  "temporalMode": "time-series",
+  "name": "Formation of Telangana (2014)",
+  "description": "Telangana carved out of Andhra Pradesh as India's 29th State on June 2, 2014.",
+  "year": 2014,
+  "snapshotDate": "2014-06-02",
+  "cardLayout": "temporal-polity",
+  "keywords": [
+    "2014",
+    "telangana",
+    "andhra pradesh",
+    "hyderabad"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kshetraka Atlas Curators",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "survey-of-india",
+      "pageOrSection": "Andhra Pradesh Reorganisation Act, 2014",
+      "confidence": "high"
+    }
+  ]
+}

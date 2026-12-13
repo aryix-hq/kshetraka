@@ -29,6 +29,8 @@ function main() {
     });
   }
 
+  const domainShards: Record<string, SearchIndexEntry[]> = {};
+
   for (const dir of findPluginDirs()) {
     const manifest = readJson<PluginManifest>(path.join(dir, "manifest.json"));
     const data = readJson<TemporalDataset | CulturalDataset>(path.join(dir, "data.json"));
@@ -47,9 +49,11 @@ function main() {
       targetYear: manifest.year
     });
 
+    const shard = (domainShards[manifest.domain] ??= []);
+
     if ("polities" in data) {
       for (const p of Object.values(data.polities)) {
-        coreEntries.push({
+        shard.push({
           id: `pol:${manifest.id}:${p.polityId}`,
           kind: "polity",
           title: p.name,
@@ -62,7 +66,7 @@ function main() {
     } else {
       for (const [regionId, rec] of Object.entries(data.records)) {
         const reg = regionsIndex.regions[regionId];
-        coreEntries.push({
+        shard.push({
           id: `thm:${manifest.id}:${regionId}`,
           kind: "theme-record",
           title: `${reg?.name ?? regionId} — ${manifest.name}`,
@@ -76,12 +80,16 @@ function main() {
   }
 
   const outDir = path.join(ROOT, "public", "data");
-  fs.mkdirSync(outDir, { recursive: true });
+  const searchShardsDir = path.join(outDir, "search");
+  fs.mkdirSync(searchShardsDir, { recursive: true });
+  for (const [domain, list] of Object.entries(domainShards)) {
+    fs.writeFileSync(path.join(searchShardsDir, `${domain}.json`), JSON.stringify(list));
+  }
   fs.writeFileSync(path.join(outDir, "search-core.json"), JSON.stringify(coreEntries));
   console.log(
     `build:search wrote ${coreEntries.length} core entries (${(
       fs.statSync(path.join(outDir, "search-core.json")).size / 1024
-    ).toFixed(1)} KB raw)`
+    ).toFixed(1)} KB raw) + ${Object.keys(domainShards).length} domain shards`
   );
 }
 

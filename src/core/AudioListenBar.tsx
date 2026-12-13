@@ -19,16 +19,19 @@ export function AudioListenBar({ defaultLocale, tracks, regionKey }: AudioListen
   const [speed, setSpeed] = useState<1 | 1.25 | 1.5>(1);
   const [statusMsg, setStatusMsg] = useState<string | null>(null);
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  const playingRef = useRef(false);
 
   const activeTrack = tracks.find((t) => t.locale === selectedLocale) ?? tracks[0];
 
   const stopPlayback = () => {
+    const wasPlaying = playingRef.current;
+    playingRef.current = false;
     setPlaying(false);
     if (audioRef.current) {
       audioRef.current.pause();
       audioRef.current.currentTime = 0;
     }
-    if (typeof window !== "undefined" && "speechSynthesis" in window) {
+    if (wasPlaying && typeof window !== "undefined" && "speechSynthesis" in window) {
       window.speechSynthesis.cancel();
     }
   };
@@ -68,13 +71,18 @@ export function AudioListenBar({ defaultLocale, tracks, regionKey }: AudioListen
         audioRef.current = el;
         el.src = src;
         el.playbackRate = speed;
-        el.onended = () => setPlaying(false);
+        el.onended = () => {
+          playingRef.current = false;
+          setPlaying(false);
+        };
         el.onerror = () => {
+          playingRef.current = false;
           setPlaying(false);
           setStatusMsg("Audio stream unavailable.");
         };
         try {
           await el.play();
+          playingRef.current = true;
           setPlaying(true);
           return;
         } catch {
@@ -104,10 +112,17 @@ export function AudioListenBar({ defaultLocale, tracks, regionKey }: AudioListen
         utter.lang = activeTrack.locale;
         utter.rate = speed;
         if (matchVoice) utter.voice = matchVoice;
-        utter.onend = () => setPlaying(false);
-        utter.onerror = () => setPlaying(false);
+        utter.onend = () => {
+          playingRef.current = false;
+          setPlaying(false);
+        };
+        utter.onerror = () => {
+          playingRef.current = false;
+          setPlaying(false);
+        };
         window.speechSynthesis.cancel();
         window.speechSynthesis.speak(utter);
+        playingRef.current = true;
         setPlaying(true);
       } catch {
         setStatusMsg("Narration script unavailable.");

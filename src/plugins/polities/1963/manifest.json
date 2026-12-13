@@ -1,0 +1,29 @@
+{
+  "id": "polities-1963",
+  "domain": "polities",
+  "temporalMode": "time-series",
+  "name": "Statehood of Nagaland (1963)",
+  "description": "Nagaland carved out of Assam as India's 16th State on December 1, 1963.",
+  "year": 1963,
+  "snapshotDate": "1963-12-01",
+  "cardLayout": "temporal-polity",
+  "keywords": [
+    "1963",
+    "nagaland",
+    "assam",
+    "16th state"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kshetraka Atlas Curators",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "schwartzberg-1992",
+      "pageOrSection": "State of Nagaland Act, 1962 (Effective Dec 1963)",
+      "confidence": "high"
+    }
+  ]
+}

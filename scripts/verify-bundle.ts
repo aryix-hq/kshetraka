@@ -28,6 +28,21 @@ function main() {
   if (totalGzipJs > 350 * 1024) {
     throw new Error(`Compressed JS bundle (${totalGzipJs} bytes) exceeds 350 KB budget`);
   }
+
+  const atlasIndexPath = path.join(distDir, "data", "atlas-index.json");
+  if (fs.existsSync(atlasIndexPath)) {
+    const gz = zlib.gzipSync(fs.readFileSync(atlasIndexPath)).length;
+    if (gz > 25 * 1024) {
+      throw new Error(`atlas-index.json (${gz} bytes gz) exceeds 25 KB budget`);
+    }
+  }
+  const searchCorePath = path.join(distDir, "data", "search-core.json");
+  if (fs.existsSync(searchCorePath)) {
+    const gz = zlib.gzipSync(fs.readFileSync(searchCorePath)).length;
+    if (gz > 45 * 1024) {
+      throw new Error(`search-core.json (${gz} bytes gz) exceeds 45 KB budget`);
+    }
+  }
   console.log(`verify:bundle passed (${files.length} files, ${(totalGzipJs / 1024).toFixed(1)} KB gzipped JS)`);
 }
 

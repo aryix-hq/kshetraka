@@ -1,0 +1,32 @@
+{
+  "id": "polities-2020",
+  "domain": "polities",
+  "temporalMode": "time-series",
+  "name": "J&K, Ladakh & UT Merger (2019–2020)",
+  "description": "J&K Reorganisation Act (2019) creating UTs of J&K and Ladakh, and UT Merger of Dadra & Nagar Haveli and Daman & Diu (2020).",
+  "year": 2020,
+  "snapshotDate": "2020-01-26",
+  "cardLayout": "temporal-polity",
+  "keywords": [
+    "2019",
+    "2020",
+    "jammu and kashmir",
+    "ladakh",
+    "dadra",
+    "daman and diu",
+    "ut merger"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kshetraka Atlas Curators",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "survey-of-india",
+      "pageOrSection": "J&K Reorganisation Act (2019) & UT Merger Act (2020)",
+      "confidence": "high"
+    }
+  ]
+}

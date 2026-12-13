@@ -51,7 +51,7 @@ export async function loadRegionsIndex(): Promise<RegionsIndexFile> {
 
 export async function loadPluginsCatalog(): Promise<PluginsCatalogFile> {
   if (catalogCache) return catalogCache;
-  const res = await fetch("/data/plugins-catalog.json");
+  const res = await fetch("/data/plugins-catalog.json", { cache: "no-cache" });
   if (!res.ok) throw new Error(`Failed to load plugins catalog (${res.status})`);
   catalogCache = (await res.json()) as PluginsCatalogFile;
   return catalogCache;
@@ -72,7 +72,7 @@ export async function loadPluginDataset(
   const requestId = ++latestRequestId;
 
   const signal = opts?.signal ?? controller.signal;
-  const res = await fetch(manifest.dataUrl, { signal });
+  const res = await fetch(manifest.dataUrl, { signal, cache: "no-cache" });
   if (!res.ok) throw new Error(`Failed to load plugin ${manifest.id} (${res.status})`);
   const parsed = (await res.json()) as LoadedDataset;
 
@@ -155,7 +155,7 @@ export function resolveRegionPaint(
     const matchesFilter =
       !activeFilterIds ||
       activeFilterIds.size === 0 ||
-      sorted.some((s) => activeFilterIds.has(s.polityId));
+      sorted.some((s) => activeFilterIds.has(s.polityId) || activeFilterIds.has(s.rulingEntity));
 
     if (!matchesFilter) {
       return { primaryColor: unmappedFill, pattern: "solid" };
@@ -211,6 +211,25 @@ export function getDatasetLegendItems(
 ): Array<{ id: string; label: string; color: string; category?: string }> {
   if (!dataset) return [];
   if (isTemporalDataset(dataset)) {
+    const byEntity = new Map<string, { id: string; label: string; color: string; category?: string }>();
+    const allSlices = [
+      ...Object.values(dataset.stateDefaults ?? {}).flat(),
+      ...Object.values(dataset.records ?? {}).flat()
+    ];
+    for (const slice of allSlices) {
+      if (!slice.rulingEntity || byEntity.has(slice.rulingEntity)) continue;
+      const polity = dataset.polities[slice.polityId];
+      if (!polity) continue;
+      byEntity.set(slice.rulingEntity, {
+        id: slice.rulingEntity,
+        label: slice.rulingEntity,
+        category: polity.category,
+        color: resolvePaletteHex(polity.paletteToken, theme)
+      });
+    }
+    if (byEntity.size > 0) {
+      return Array.from(byEntity.values()).sort((a, b) => a.label.localeCompare(b.label));
+    }
     return Object.values(dataset.polities).map((p) => ({
       id: p.polityId,
       label: p.name,
