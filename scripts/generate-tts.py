@@ -56,14 +56,25 @@ def extract_narrations() -> dict[str, str]:
 
     items: dict[str, str] = {}
 
-    # 1. Polities chronicles: `1947: { ... narrationText: "..." }`
-    for m in re.finditer(
-        r"(\d{4}):\s*\{[^}]*?narrationText:\s*\"([^\"]+)\"",
-        src,
-        re.DOTALL,
+    # 1. Chronicles: POLITIES_CHRONICLES, CENTRE_ELECTIONS_CHRONICLES, STATE_ELECTIONS_CHRONICLES
+    for const_name, prefix in (
+        ("POLITIES_CHRONICLES", "polities"),
+        ("CENTRE_ELECTIONS_CHRONICLES", "centre-elections"),
+        ("STATE_ELECTIONS_CHRONICLES", "state-elections"),
     ):
-        year, text = m.group(1), m.group(2)
-        items[f"polities-{year}"] = text
+        block_m = re.search(
+            rf"export const {const_name}[^=]*=\s*\{{(.*?)\n\}};",
+            src,
+            re.DOTALL,
+        )
+        if block_m:
+            for m in re.finditer(
+                r"(\d{4}):\s*\{[^}]*?narrationText:\s*\"([^\"]+)\"",
+                block_m.group(1),
+                re.DOTALL,
+            ):
+                year, text = m.group(1), m.group(2)
+                items[f"{prefix}-{year}"] = text
 
     # 2. Domain-namespaced tourStops from DOMAIN_STORIES
     domain_blocks = re.findall(
@@ -96,6 +107,8 @@ def extract_narrations() -> dict[str, str]:
                 if isinstance(rec, dict) and rec.get("summary") and key not in items:
                     items[key] = rec["summary"]
             for sc, srec in (djson.get("stateDefaults") or {}).items():
+                if domain in ("centre-elections", "state-elections"):
+                    continue
                 skey = f"state-{domain}-{sc}"
                 if isinstance(srec, dict) and srec.get("summary") and skey not in items:
                     items[skey] = srec["summary"]

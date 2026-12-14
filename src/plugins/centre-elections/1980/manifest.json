@@ -1,0 +1,36 @@
+{
+  "id": "centre-elections-1980",
+  "domain": "centre-elections",
+  "temporalMode": "time-series",
+  "name": "Centre Elections: 7th Lok Sabha (1980)",
+  "description": "7th Lok Sabha (1980): Indira Gandhi INC(I) returns to power at the Centre with 353/529 seats.",
+  "year": 1980,
+  "snapshotDate": "1980-01-14",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "centre elections",
+    "lok sabha",
+    "rajya sabha",
+    "parliament",
+    "1980",
+    "indira gandhi"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "7th Lok Sabha (1980)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "General Election 1980",
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "coverageMode": "partial",
+  "coverageMode": "complete",
   "categories": {
     "classical-performing": {
       "categoryId": "classical-performing",
@@ -1832,6 +1832,669 @@
         "Cultural heritage",
         "Birdwatching",
         "Forts and temples"
+      ]
+    }
+  },
+  "stateDefaults": {
+    "IN-01": {
+      "primaryCategoryId": "craft-and-textile",
+      "summary": "Kashmiri Pashmina & Kani shawl weaving, Papier-mache, Walnut wood carving, and Rouf folk dance.",
+      "tags": [
+        "Pashmina",
+        "Papier-mache",
+        "Rouf"
+      ],
+      "details": {
+        "craft": "Kani & Sozni Shawls",
+        "dance": "Rouf"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-99": {
+      "primaryCategoryId": "folk-performing",
+      "summary": "Ladakhi Cham monastic mask dances, Thangka scroll painting, and Pashmina spinning.",
+      "tags": [
+        "Cham Dance",
+        "Thangka"
+      ],
+      "details": {
+        "dance": "Cham Mask Dance",
+        "painting": "Thangka"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-02": {
+      "primaryCategoryId": "traditional-painting",
+      "summary": "Kangra & Chamba Pahari miniature paintings, Chamba Rumal embroidery, and Nati folk dance.",
+      "tags": [
+        "Kangra Miniature",
+        "Nati"
+      ],
+      "details": {
+        "painting": "Kangra & Basohli",
+        "dance": "Kullu Nati"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03": {
+      "primaryCategoryId": "folk-performing",
+      "summary": "Bhangra and Giddha harvest dances alongside Phulkari geometric silk embroidery.",
+      "tags": [
+        "Bhangra",
+        "Giddha",
+        "Phulkari"
+      ],
+      "details": {
+        "dance": "Bhangra & Giddha",
+        "textile": "Phulkari"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04": {
+      "primaryCategoryId": "folk-performing",
+      "summary": "Punjabi Bhangra-Giddha traditions and modernist civic architectural heritage.",
+      "tags": [
+        "Bhangra",
+        "Modernist Craft"
+      ],
+      "details": {
+        "dance": "Bhangra",
+        "heritage": "Rock Garden Mosaic"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05": {
+      "primaryCategoryId": "traditional-painting",
+      "summary": "Aipan geometric floor art, Garhwali miniature painting, and Chholiya martial sword dance.",
+      "tags": [
+        "Aipan",
+        "Chholiya"
+      ],
+      "details": {
+        "art": "Aipan",
+        "dance": "Chholiya"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06": {
+      "primaryCategoryId": "folk-performing",
+      "summary": "Saang folk theatre, Phag and Dhamal dances, and Panipat handloom dhurries.",
+      "tags": [
+        "Saang Theatre",
+        "Panipat Dhurrie"
+      ],
+      "details": {
+        "theatre": "Saang",
+        "craft": "Panipat Handloom"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07": {
+      "primaryCategoryId": "classical-performing",
+      "summary": "Hindustani classical gharana music, Kathak Kendra, and Zardozi-Meenakari court crafts.",
+      "tags": [
+        "Kathak",
+        "Hindustani"
+      ],
+      "details": {
+        "classical": "Kathak & Hindustani",
+        "craft": "Zardozi"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08": {
+      "primaryCategoryId": "folk-performing",
+      "summary": "Ghoomar, Kalbeliya (UNESCO), and Kathputli puppetry alongside Phad and Kishangarh miniatures.",
+      "tags": [
+        "Kalbeliya",
+        "Ghoomar",
+        "Phad"
+      ],
+      "details": {
+        "dance": "Kalbeliya & Ghoomar",
+        "painting": "Phad & Bundi"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09": {
+      "primaryCategoryId": "classical-performing",
+      "summary": "Lucknow Kathak gharana, Banarasi brocade, Chikankari embroidery, and Ramlila.",
+      "tags": [
+        "Kathak",
+        "Banarasi",
+        "Chikankari"
+      ],
+      "details": {
+        "classical": "Lucknow Kathak",
+        "textile": "Banarasi Silk & Chikankari"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10": {
+      "primaryCategoryId": "traditional-painting",
+      "summary": "Madhubani (Mithila) line-and-pigment painting, Bhagalpur Tussar silk, and Chhath folk songs.",
+      "tags": [
+        "Madhubani",
+        "Tussar Silk"
+      ],
+      "details": {
+        "painting": "Madhubani",
+        "textile": "Bhagalpur Silk"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-11": {
+      "primaryCategoryId": "folk-performing",
+      "summary": "Singhi Chham snow-lion mask dance, Thangka art, and Lepcha-Bhutia handlooms.",
+      "tags": [
+        "Singhi Chham",
+        "Thangka"
+      ],
+      "details": {
+        "dance": "Singhi Chham",
+        "craft": "Lepcha Weave"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-12": {
+      "primaryCategoryId": "folk-performing",
+      "summary": "Aji Lamu and Ponung folk dances, Monpa wood-mask carving, and Apatani bamboo-cane crafts.",
+      "tags": [
+        "Aji Lamu",
+        "Bamboo Craft"
+      ],
+      "details": {
+        "dance": "Ponung & Aji Lamu",
+        "craft": "Cane & Bamboo"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13": {
+      "primaryCategoryId": "craft-and-textile",
+      "summary": "Naga tribal loin-loom shawl weaving, wood carving, and Hornbill festival warrior dances.",
+      "tags": [
+        "Naga Shawls",
+        "Hornbill"
+      ],
+      "details": {
+        "textile": "Chakhesang & Ao Shawls",
+        "festival": "Hornbill"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14": {
+      "primaryCategoryId": "classical-performing",
+      "summary": "Classical Manipuri Ras Leela dance, Thang-Ta martial art, and Moirang Phee textiles.",
+      "tags": [
+        "Manipuri",
+        "Thang-Ta"
+      ],
+      "details": {
+        "classical": "Manipuri Ras Leela",
+        "martial": "Thang-Ta"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-15": {
+      "primaryCategoryId": "folk-performing",
+      "summary": "Cheraw bamboo dance, Khuallam, and Puanchei handloom textiles.",
+      "tags": [
+        "Cheraw",
+        "Puanchei"
+      ],
+      "details": {
+        "dance": "Cheraw Bamboo Dance",
+        "textile": "Puanchei"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-16": {
+      "primaryCategoryId": "folk-performing",
+      "summary": "Hojagiri balancing dance, Garia, and split-bamboo basketry.",
+      "tags": [
+        "Hojagiri",
+        "Bamboo"
+      ],
+      "details": {
+        "dance": "Hojagiri",
+        "craft": "Risa & Bamboo"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17": {
+      "primaryCategoryId": "craft-and-textile",
+      "summary": "Wangala hundred-drum dance, Nongkrem, and Khasi-Jaintia Eri silk weaving.",
+      "tags": [
+        "Wangala",
+        "Eri Silk"
+      ],
+      "details": {
+        "dance": "Wangala & Nongkrem",
+        "textile": "Ryndia Eri Silk"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18": {
+      "primaryCategoryId": "classical-performing",
+      "summary": "Classical Sattriya dance-drama, Bihu harvest dance, and golden GI-tagged Muga silk.",
+      "tags": [
+        "Sattriya",
+        "Bihu",
+        "Muga Silk"
+      ],
+      "details": {
+        "classical": "Sattriya",
+        "textile": "Muga & Pat Silk"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19": {
+      "primaryCategoryId": "folk-performing",
+      "summary": "Purulia Chhau mask dance, Baul mystic music, Kalighat-Patachitra, and Dhakai-Baluchari weaves.",
+      "tags": [
+        "Purulia Chhau",
+        "Baul",
+        "Terracotta"
+      ],
+      "details": {
+        "dance": "Purulia Chhau",
+        "craft": "Bishnupur Terracotta"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20": {
+      "primaryCategoryId": "traditional-painting",
+      "summary": "Sohrai and Khovar tribal mural painting, Seraikela Chhau, and Dokra metal casting.",
+      "tags": [
+        "Sohrai",
+        "Seraikela Chhau",
+        "Dokra"
+      ],
+      "details": {
+        "painting": "Sohrai & Khovar",
+        "dance": "Seraikela Chhau"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21": {
+      "primaryCategoryId": "classical-performing",
+      "summary": "Classical Odissi dance, Pattachitra cloth scrolls, Sambalpuri Ikat, and Konark stone carving.",
+      "tags": [
+        "Odissi",
+        "Pattachitra",
+        "Sambalpuri"
+      ],
+      "details": {
+        "classical": "Odissi",
+        "painting": "Pattachitra"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22": {
+      "primaryCategoryId": "craft-and-textile",
+      "summary": "Bastar Dhokra lost-wax bronze, Pandavani balladry, and Kosa tussar silk weaving.",
+      "tags": [
+        "Dhokra",
+        "Pandavani",
+        "Kosa Silk"
+      ],
+      "details": {
+        "craft": "Bastar Dhokra",
+        "folk": "Pandavani"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23": {
+      "primaryCategoryId": "traditional-painting",
+      "summary": "Gond tribal painting, Bagh block prints, Chanderi-Maheshwari weaves, and Maihar gharana.",
+      "tags": [
+        "Gond Art",
+        "Chanderi",
+        "Bagh Print"
+      ],
+      "details": {
+        "painting": "Gond Art",
+        "textile": "Chanderi & Maheshwari"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24": {
+      "primaryCategoryId": "folk-performing",
+      "summary": "Garba and Dandiya Raas, Patan Patola double-ikat, and Kachchh Rogan-Ajrakh crafts.",
+      "tags": [
+        "Garba",
+        "Patola",
+        "Ajrakh"
+      ],
+      "details": {
+        "dance": "Garba & Raas",
+        "textile": "Patola & Bandhani"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25": {
+      "primaryCategoryId": "folk-performing",
+      "summary": "Portuguese-influenced Mando and Machhi folk dances alongside tortoiseshell-ivory crafts.",
+      "tags": [
+        "Mando",
+        "Coastal Folk"
+      ],
+      "details": {
+        "dance": "Machhi & Mando"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-26": {
+      "primaryCategoryId": "folk-performing",
+      "summary": "Tarpa wind-instrument circle dance and Warli rice-paste tribal painting.",
+      "tags": [
+        "Tarpa",
+        "Warli"
+      ],
+      "details": {
+        "dance": "Tarpa",
+        "painting": "Warli"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27": {
+      "primaryCategoryId": "folk-performing",
+      "summary": "Lavani and Tamasha folk theatre, Warli tribal painting, Paithani silk, and Kolhapuri craft.",
+      "tags": [
+        "Lavani",
+        "Warli",
+        "Paithani"
+      ],
+      "details": {
+        "dance": "Lavani",
+        "painting": "Warli"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28": {
+      "primaryCategoryId": "classical-performing",
+      "summary": "Classical Kuchipudi dance, Kalamkari textile painting, Pochampally Ikat, and Kondapalli toys.",
+      "tags": [
+        "Kuchipudi",
+        "Kalamkari",
+        "Pochampally"
+      ],
+      "details": {
+        "classical": "Kuchipudi",
+        "craft": "Kalamkari & Pochampally"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29": {
+      "primaryCategoryId": "folk-performing",
+      "summary": "Yakshagana theatre, Dollu Kunitha, Mysore Gold-leaf painting, and Channapatna lacquerware.",
+      "tags": [
+        "Yakshagana",
+        "Mysore Painting",
+        "Channapatna"
+      ],
+      "details": {
+        "theatre": "Yakshagana",
+        "craft": "Channapatna & Ilkal"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30": {
+      "primaryCategoryId": "folk-performing",
+      "summary": "Fugdi, Dekhni, and Shigmo folk dances alongside Azulejos ceramic tilework.",
+      "tags": [
+        "Fugdi",
+        "Shigmo",
+        "Azulejos"
+      ],
+      "details": {
+        "dance": "Fugdi & Dekhni",
+        "craft": "Azulejos Tiles"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-31": {
+      "primaryCategoryId": "folk-performing",
+      "summary": "Lava and Kolkali traditional island dances alongside coir and shell handicrafts.",
+      "tags": [
+        "Lava Dance",
+        "Kolkali"
+      ],
+      "details": {
+        "dance": "Lava & Kolkali"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32": {
+      "primaryCategoryId": "classical-performing",
+      "summary": "Classical Kathakali and Mohiniyattam, Koodiyattam (UNESCO), Theyyam, and Aranmula mirrors.",
+      "tags": [
+        "Kathakali",
+        "Mohiniyattam",
+        "Theyyam"
+      ],
+      "details": {
+        "classical": "Kathakali & Mohiniyattam",
+        "folk": "Theyyam"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33": {
+      "primaryCategoryId": "classical-performing",
+      "summary": "Classical Bharatanatyam, Carnatic music, Tanjore gold-leaf painting, and Kanchipuram silk.",
+      "tags": [
+        "Bharatanatyam",
+        "Tanjore",
+        "Kanchipuram"
+      ],
+      "details": {
+        "classical": "Bharatanatyam & Carnatic",
+        "textile": "Kanchipuram Silk"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34": {
+      "primaryCategoryId": "folk-performing",
+      "summary": "Garadi folk dance, Bharatanatyam traditions, and handmade paper-ceramic crafts.",
+      "tags": [
+        "Garadi",
+        "Ceramics"
+      ],
+      "details": {
+        "dance": "Garadi"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-35": {
+      "primaryCategoryId": "craft-and-textile",
+      "summary": "Nicobari canoe-craft, shell jewellery, and indigenous bamboo-cane basketry.",
+      "tags": [
+        "Shell Craft",
+        "Bamboo"
+      ],
+      "details": {
+        "craft": "Shell & Woodwork"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        }
       ]
     }
   }

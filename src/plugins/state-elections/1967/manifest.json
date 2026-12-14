@@ -1,0 +1,35 @@
+{
+  "id": "state-elections-1967",
+  "domain": "state-elections",
+  "temporalMode": "time-series",
+  "name": "State Elections: 1967 Vidhan Sabhas — Non-Congress Wave",
+  "description": "1967 State Elections: DMK sweeps Madras State and SVD coalitions win UP, Bihar, Punjab, West Bengal, and Odisha.",
+  "year": 1967,
+  "snapshotDate": "1967-03-16",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "state elections",
+    "vidhan sabha",
+    "chief minister",
+    "legislative assembly",
+    "1967"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "State Vidhan Sabhas (1967)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "State Legislative Assemblies",
+      "confidence": "high"
+    }
+  ]
+}

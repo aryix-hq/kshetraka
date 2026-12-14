@@ -1,0 +1,35 @@
+{
+  "id": "state-elections-1989",
+  "domain": "state-elections",
+  "temporalMode": "time-series",
+  "name": "State Elections: 1989–1991 Vidhan Sabhas — Regional Pluralism",
+  "description": "1989-91 State Elections: Regional parties—TDP, AGP, DMK, Shiv Sena, SP, BSP, and Janata Dal—reshape State Vidhan Sabhas.",
+  "year": 1989,
+  "snapshotDate": "1989-12-02",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "state elections",
+    "vidhan sabha",
+    "chief minister",
+    "legislative assembly",
+    "1989"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "State Vidhan Sabhas (1989)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "State Legislative Assemblies",
+      "confidence": "high"
+    }
+  ]
+}

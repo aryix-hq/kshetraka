@@ -1,0 +1,36 @@
+{
+  "id": "centre-elections-1999",
+  "domain": "centre-elections",
+  "temporalMode": "time-series",
+  "name": "Centre Elections: 13th Lok Sabha (1999)",
+  "description": "13th Lok Sabha (1999): The 24-party NDA wins 303/543 seats under Prime Minister Atal Bihari Vajpayee.",
+  "year": 1999,
+  "snapshotDate": "1999-10-13",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "centre elections",
+    "lok sabha",
+    "rajya sabha",
+    "parliament",
+    "1999",
+    "atal bihari vajpayee"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "13th Lok Sabha (1999)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "General Election 1999",
+      "confidence": "high"
+    }
+  ]
+}

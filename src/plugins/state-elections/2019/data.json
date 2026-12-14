@@ -1,0 +1,1195 @@
+{
+  "coverageMode": "complete",
+  "year": 2019,
+  "snapshotDate": "2019-05-30",
+  "categories": {
+    "congress-states": {
+      "categoryId": "congress-states",
+      "label": "Congress-Led State Era",
+      "paletteToken": "indus-cerulean"
+    },
+    "left-regional": {
+      "categoryId": "left-regional",
+      "label": "Left / Communist State Milestone",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "janata-regional": {
+      "categoryId": "janata-regional",
+      "label": "Janata & Left Front Era",
+      "paletteToken": "cardamom-sage"
+    },
+    "regional-coalition": {
+      "categoryId": "regional-coalition",
+      "label": "Regional & SVD Coalitions",
+      "paletteToken": "peacock-teal"
+    },
+    "bjp-nda-states": {
+      "categoryId": "bjp-nda-states",
+      "label": "NDA & Regional Bipolar Era",
+      "paletteToken": "ochre-saffron"
+    },
+    "federal-mix": {
+      "categoryId": "federal-mix",
+      "label": "Current Federal Multi-Party Landscape",
+      "paletteToken": "turmeric-gold"
+    }
+  },
+  "stateDefaults": {
+    "IN-01": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Jammu & Kashmir Vidhan Sabha (2019 era): 90-seat Legislative Assembly electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Jammu & Kashmir"
+      ],
+      "details": {
+        "legislature": "90-seat Legislative Assembly",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-99": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Ladakh Vidhan Sabha (2019 era): Hill Development Councils electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Ladakh"
+      ],
+      "details": {
+        "legislature": "Hill Development Councils",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-02": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Himachal Pradesh Vidhan Sabha (2019 era): 68-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Himachal Pradesh"
+      ],
+      "details": {
+        "legislature": "68-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Punjab Vidhan Sabha (2019 era): 117-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Punjab"
+      ],
+      "details": {
+        "legislature": "117-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Chandigarh Vidhan Sabha (2019 era): Union Territory electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Chandigarh"
+      ],
+      "details": {
+        "legislature": "Union Territory",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Uttarakhand Vidhan Sabha (2019 era): 70-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Uttarakhand"
+      ],
+      "details": {
+        "legislature": "70-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Haryana Vidhan Sabha (2019 era): 90-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Haryana"
+      ],
+      "details": {
+        "legislature": "90-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Delhi Vidhan Sabha (2019 era): 70-seat Delhi Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Delhi"
+      ],
+      "details": {
+        "legislature": "70-seat Delhi Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Rajasthan Vidhan Sabha (2019 era): 200-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Rajasthan"
+      ],
+      "details": {
+        "legislature": "200-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Uttar Pradesh Vidhan Sabha (2019 era): 403-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Uttar Pradesh"
+      ],
+      "details": {
+        "legislature": "403-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Bihar Vidhan Sabha (2019 era): 243-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Bihar"
+      ],
+      "details": {
+        "legislature": "243-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-11": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Sikkim Vidhan Sabha (2019 era): 32-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Sikkim"
+      ],
+      "details": {
+        "legislature": "32-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-12": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Arunachal Pradesh Vidhan Sabha (2019 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Arunachal Pradesh"
+      ],
+      "details": {
+        "legislature": "60-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Nagaland Vidhan Sabha (2019 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Nagaland"
+      ],
+      "details": {
+        "legislature": "60-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Manipur Vidhan Sabha (2019 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Manipur"
+      ],
+      "details": {
+        "legislature": "60-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-15": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Mizoram Vidhan Sabha (2019 era): 40-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Mizoram"
+      ],
+      "details": {
+        "legislature": "40-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-16": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Tripura Vidhan Sabha (2019 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Tripura"
+      ],
+      "details": {
+        "legislature": "60-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Meghalaya Vidhan Sabha (2019 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Meghalaya"
+      ],
+      "details": {
+        "legislature": "60-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Assam Vidhan Sabha (2019 era): 126-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Assam"
+      ],
+      "details": {
+        "legislature": "126-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "West Bengal Vidhan Sabha (2019 era): 294-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "West Bengal"
+      ],
+      "details": {
+        "legislature": "294-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Jharkhand Vidhan Sabha (2019 era): 81-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Jharkhand"
+      ],
+      "details": {
+        "legislature": "81-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Odisha Vidhan Sabha (2019 era): 147-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Odisha"
+      ],
+      "details": {
+        "legislature": "147-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Chhattisgarh Vidhan Sabha (2019 era): 90-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Chhattisgarh"
+      ],
+      "details": {
+        "legislature": "90-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Madhya Pradesh Vidhan Sabha (2019 era): 230-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Madhya Pradesh"
+      ],
+      "details": {
+        "legislature": "230-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Gujarat Vidhan Sabha (2019 era): 182-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Gujarat"
+      ],
+      "details": {
+        "legislature": "182-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Daman & Diu Vidhan Sabha (2019 era): Union Territory electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Daman & Diu"
+      ],
+      "details": {
+        "legislature": "Union Territory",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-26": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Dadra & Nagar Haveli Vidhan Sabha (2019 era): Union Territory electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Dadra & Nagar Haveli"
+      ],
+      "details": {
+        "legislature": "Union Territory",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Maharashtra Vidhan Sabha (2019 era): 288-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Maharashtra"
+      ],
+      "details": {
+        "legislature": "288-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Andhra Pradesh & Telangana Vidhan Sabha (2019 era): 175-seat AP & 119-seat Telangana Vidhan Sabhas electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Andhra Pradesh & Telangana"
+      ],
+      "details": {
+        "legislature": "175-seat AP & 119-seat Telangana Vidhan Sabhas",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Karnataka Vidhan Sabha (2019 era): 224-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Karnataka"
+      ],
+      "details": {
+        "legislature": "224-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Goa Vidhan Sabha (2019 era): 40-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Goa"
+      ],
+      "details": {
+        "legislature": "40-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-31": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Lakshadweep Vidhan Sabha (2019 era): Union Territory electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Lakshadweep"
+      ],
+      "details": {
+        "legislature": "Union Territory",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Kerala Vidhan Sabha (2019 era): 140-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Kerala"
+      ],
+      "details": {
+        "legislature": "140-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Tamil Nadu Vidhan Sabha (2019 era): 234-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Tamil Nadu"
+      ],
+      "details": {
+        "legislature": "234-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Puducherry Vidhan Sabha (2019 era): 30-seat Puducherry Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Puducherry"
+      ],
+      "details": {
+        "legislature": "30-seat Puducherry Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-35": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Andaman & Nicobar Vidhan Sabha (2019 era): Union Territory electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 2019",
+        "Andaman & Nicobar"
+      ],
+      "details": {
+        "legislature": "Union Territory",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    }
+  },
+  "records": {
+    "IN-01-010": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Srinagar / Jammu (Jammu & Kashmir, 2019): Seat of the 90-seat Legislative Assembly during 2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL.",
+      "tags": [
+        "Jammu & Kashmir",
+        "2019"
+      ],
+      "details": {
+        "assembly": "90-seat Legislative Assembly",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-02-024": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Shimla / Kangra (Himachal Pradesh, 2019): Seat of the 68-seat Vidhan Sabha during 2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL.",
+      "tags": [
+        "Himachal Pradesh",
+        "2019"
+      ],
+      "details": {
+        "assembly": "68-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03-041": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Punjab (Chandigarh) (Punjab, 2019): Seat of the 117-seat Vidhan Sabha during 2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL.",
+      "tags": [
+        "Punjab",
+        "2019"
+      ],
+      "details": {
+        "assembly": "117-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05-060": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Dehradun (Uttarakhand, 2019): Seat of the 70-seat Vidhan Sabha during 2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL.",
+      "tags": [
+        "Uttarakhand",
+        "2019"
+      ],
+      "details": {
+        "assembly": "70-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07-094": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "New Delhi (Delhi, 2019): Seat of the 70-seat Delhi Vidhan Sabha during 2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL.",
+      "tags": [
+        "Delhi",
+        "2019"
+      ],
+      "details": {
+        "assembly": "70-seat Delhi Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-110": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Jaipur (Rajasthan, 2019): Seat of the 200-seat Vidhan Sabha during 2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL.",
+      "tags": [
+        "Rajasthan",
+        "2019"
+      ],
+      "details": {
+        "assembly": "200-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-157": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Lucknow (Uttar Pradesh, 2019): Seat of the 403-seat Vidhan Sabha during 2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL.",
+      "tags": [
+        "Uttar Pradesh",
+        "2019"
+      ],
+      "details": {
+        "assembly": "403-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-230": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Patna (Bihar, 2019): Seat of the 243-seat Vidhan Sabha during 2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL.",
+      "tags": [
+        "Bihar",
+        "2019"
+      ],
+      "details": {
+        "assembly": "243-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14-278": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Imphal (Manipur, 2019): Seat of the 60-seat Vidhan Sabha during 2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL.",
+      "tags": [
+        "Manipur",
+        "2019"
+      ],
+      "details": {
+        "assembly": "60-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17-298": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Shillong (Meghalaya, 2019): Seat of the 60-seat Vidhan Sabha during 2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL.",
+      "tags": [
+        "Meghalaya",
+        "2019"
+      ],
+      "details": {
+        "assembly": "60-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18-321": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Dispur / Kamrup (Assam, 2019): Seat of the 126-seat Vidhan Sabha during 2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL.",
+      "tags": [
+        "Assam",
+        "2019"
+      ],
+      "details": {
+        "assembly": "126-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-342": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Kolkata (West Bengal, 2019): Seat of the 294-seat Vidhan Sabha during 2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL.",
+      "tags": [
+        "West Bengal",
+        "2019"
+      ],
+      "details": {
+        "assembly": "294-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20-364": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Ranchi (Jharkhand, 2019): Seat of the 81-seat Vidhan Sabha during 2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL.",
+      "tags": [
+        "Jharkhand",
+        "2019"
+      ],
+      "details": {
+        "assembly": "81-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-386": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Bhubaneswar (Odisha, 2019): Seat of the 147-seat Vidhan Sabha during 2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL.",
+      "tags": [
+        "Odisha",
+        "2019"
+      ],
+      "details": {
+        "assembly": "147-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22-410": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Raipur (Chhattisgarh, 2019): Seat of the 90-seat Vidhan Sabha during 2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL.",
+      "tags": [
+        "Chhattisgarh",
+        "2019"
+      ],
+      "details": {
+        "assembly": "90-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-444": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Bhopal (Madhya Pradesh, 2019): Seat of the 230-seat Vidhan Sabha during 2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL.",
+      "tags": [
+        "Madhya Pradesh",
+        "2019"
+      ],
+      "details": {
+        "assembly": "230-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-474": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Gandhinagar / Ahmedabad (Gujarat, 2019): Seat of the 182-seat Vidhan Sabha during 2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL.",
+      "tags": [
+        "Gujarat",
+        "2019"
+      ],
+      "details": {
+        "assembly": "182-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-519": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Mumbai (Maharashtra, 2019): Seat of the 288-seat Vidhan Sabha during 2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL.",
+      "tags": [
+        "Maharashtra",
+        "2019"
+      ],
+      "details": {
+        "assembly": "288-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-536": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Hyderabad / Amaravati (Andhra Pradesh & Telangana, 2019): Seat of the 175-seat AP & 119-seat Telangana Vidhan Sabhas during 2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL.",
+      "tags": [
+        "Andhra Pradesh & Telangana",
+        "2019"
+      ],
+      "details": {
+        "assembly": "175-seat AP & 119-seat Telangana Vidhan Sabhas",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-572": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Bengaluru (Karnataka, 2019): Seat of the 224-seat Vidhan Sabha during 2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL.",
+      "tags": [
+        "Karnataka",
+        "2019"
+      ],
+      "details": {
+        "assembly": "224-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30-585": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Panaji (Goa, 2019): Seat of the 40-seat Vidhan Sabha during 2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL.",
+      "tags": [
+        "Goa",
+        "2019"
+      ],
+      "details": {
+        "assembly": "40-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-601": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Thiruvananthapuram (Kerala, 2019): Seat of the 140-seat Vidhan Sabha during 2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL.",
+      "tags": [
+        "Kerala",
+        "2019"
+      ],
+      "details": {
+        "assembly": "140-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-603": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Chennai (Tamil Nadu, 2019): Seat of the 234-seat Vidhan Sabha during 2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL.",
+      "tags": [
+        "Tamil Nadu",
+        "2019"
+      ],
+      "details": {
+        "assembly": "234-seat Vidhan Sabha",
+        "era": "2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    }
+  }
+}

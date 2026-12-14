@@ -453,7 +453,96 @@ export const DOMAIN_STORIES: Record<string, DomainStory> = {
         narrationText: "Coringa in East Godavari forms India's second-largest tidal mangrove ecosystem."
       }
     ]
+  },
+  "centre-elections": {
+    domain: "centre-elections",
+    thesis:
+      "Scrub all 18 Lok Sabha General Elections (1952–2024), Union Governments formed, Prime Ministers, and Rajya Sabha state representation.",
+    calloutStat: "18",
+    calloutLabel: "Lok Sabha Elections (1952–2024)",
+    tourStops: [
+      {
+        regionId: "IN-07-094",
+        title: "Parliament of India, New Delhi",
+        story: "Seat of the 543-member Lok Sabha and 245-member Rajya Sabha, anchoring India's Union Parliament since 1952.",
+        narrationText: "New Delhi houses the Lok Sabha and Rajya Sabha, anchoring India's Union Parliament since 1952."
+      }
+    ]
+  },
+  "state-elections": {
+    domain: "state-elections",
+    thesis:
+      "Track India's State Vidhan Sabha (Legislative Assembly) eras from 1952 inaugural Congress assemblies and 1957 Kerala CPI to 1967 SVD coalitions and today's multi-party federal landscape.",
+    calloutStat: "31",
+    calloutLabel: "State & UT Legislatures",
+    tourStops: [
+      {
+        regionId: "IN-32-601",
+        title: "Kerala Vidhan Sabha, Thiruvananthapuram",
+        story: "In 1957, Kerala's Vidhan Sabha elected the world's first democratically elected Communist state government.",
+        narrationText: "In 1957, Kerala's Vidhan Sabha elected the world's first democratically elected Communist state government."
+      },
+      {
+        regionId: "IN-33-603",
+        title: "Tamil Nadu Vidhan Sabha, Chennai",
+        story: "Since 1967, Tamil Nadu's 234-seat Vidhan Sabha has been shaped by Dravidian parties DMK and AIADMK.",
+        narrationText: "Since 1967, Tamil Nadu's Vidhan Sabha has been shaped by Dravidian parties."
+      },
+      {
+        regionId: "IN-19-342",
+        title: "West Bengal Vidhan Sabha, Kolkata",
+        story: "West Bengal's 294-seat assembly saw 34 years of Left Front governance (1977–2011) followed by Trinamool Congress mandates.",
+        narrationText: "West Bengal's assembly saw thirty-four years of Left Front governance followed by Trinamool Congress mandates."
+      },
+      {
+        regionId: "IN-09-157",
+        title: "Uttar Pradesh Vidhan Sabha, Lucknow",
+        story: "India's largest bicameral state legislature comprises a 403-seat Vidhan Sabha and 100-seat Vidhan Parishad.",
+        narrationText: "Uttar Pradesh has India's largest state legislature with four hundred three Vidhan Sabha seats."
+      }
+    ]
   }
+};
+
+export const CENTRE_ELECTIONS_CHRONICLES: Record<number, YearChronicle> = {
+  1952: { year: 1952, headline: "1st Lok Sabha — Jawaharlal Nehru", summary: "Indian National Congress wins 364/489 seats in India's inaugural general election alongside State Vidhan Sabhas.", keyChanges: ["First universal adult franchise election", "PM Jawaharlal Nehru", "Inaugural Rajya Sabha constituted"], focusRegionId: "IN-07-094", narrationText: "1952. Indian National Congress wins the first Lok Sabha election under Prime Minister Jawaharlal Nehru." },
+  1957: { year: 1957, headline: "2nd Lok Sabha — Jawaharlal Nehru", summary: "Congress wins 371/494 seats at the Centre while Kerala Vidhan Sabha elects the world's first Communist state government.", keyChanges: ["PM Jawaharlal Nehru re-elected", "CPI forms Kerala Vidhan Sabha government"], focusRegionId: "IN-07-094", narrationText: "1957. Congress retains the second Lok Sabha, while Kerala elects a Communist state government." },
+  1962: { year: 1962, headline: "3rd Lok Sabha — Jawaharlal Nehru", summary: "Congress wins 361/494 seats; Nehru leads the third Lok Sabha, succeeded later in the term by Lal Bahadur Shastri and Indira Gandhi.", keyChanges: ["3rd Lok Sabha formed", "PM Jawaharlal Nehru (later Shastri & Indira Gandhi)"], focusRegionId: "IN-07-094", narrationText: "1962. Congress wins the third Lok Sabha election under Prime Minister Jawaharlal Nehru." },
+  1967: { year: 1967, headline: "4th Lok Sabha — Indira Gandhi", summary: "Congress holds the Centre (283/520) under Indira Gandhi while non-Congress coalitions sweep multiple State Vidhan Sabhas.", keyChanges: ["PM Indira Gandhi", "SVD & DMK win key Vidhan Sabhas"], focusRegionId: "IN-07-094", narrationText: "1967. Indira Gandhi leads Congress at the Centre while opposition coalitions win several state assemblies." },
+  1971: { year: 1971, headline: "5th Lok Sabha — Indira Gandhi", summary: "INC(R) wins a 352/518 two-thirds majority, decoupling Lok Sabha polls from most Vidhan Sabha schedules.", keyChanges: ["INC(R) wins 352 seats", "Lok Sabha & Vidhan Sabha cycles delinked"], focusRegionId: "IN-07-094", narrationText: "1971. Indira Gandhi wins a two-thirds majority in the fifth Lok Sabha." },
+  1977: { year: 1977, headline: "6th Lok Sabha — Morarji Desai", summary: "Janata Party wins 295/542 seats, forming India's first non-Congress Union Government under Morarji Desai.", keyChanges: ["First non-Congress Centre government", "PM Morarji Desai"], focusRegionId: "IN-07-094", narrationText: "1977. The Janata Party forms India's first non-Congress Union Government under Morarji Desai." },
+  1980: { year: 1980, headline: "7th Lok Sabha — Indira Gandhi", summary: "Indira Gandhi's INC(I) returns to power with 353/529 seats in the 7th Lok Sabha.", keyChanges: ["PM Indira Gandhi returns", "353/529 Lok Sabha seats"], focusRegionId: "IN-07-094", narrationText: "1980. Indira Gandhi returns to power with 353 seats in the seventh Lok Sabha." },
+  1984: { year: 1984, headline: "8th Lok Sabha — Rajiv Gandhi", summary: "Congress wins an all-time record 414/541 Lok Sabha seats under Prime Minister Rajiv Gandhi.", keyChanges: ["Record 414 Lok Sabha seats", "PM Rajiv Gandhi"], focusRegionId: "IN-07-094", narrationText: "1984. Rajiv Gandhi leads Congress to an all-time record of 414 Lok Sabha seats." },
+  1989: { year: 1989, headline: "9th Lok Sabha — V. P. Singh", summary: "V. P. Singh's National Front forms a coalition government, ushering in India's multi-party coalition era.", keyChanges: ["National Front coalition", "PM V. P. Singh"], focusRegionId: "IN-07-094", narrationText: "1989. V. P. Singh's National Front ushers in India's coalition era." },
+  1991: { year: 1991, headline: "10th Lok Sabha — P. V. Narasimha Rao", summary: "Congress forms a minority government under P. V. Narasimha Rao, launching India's 1991 economic liberalisation.", keyChanges: ["PM P. V. Narasimha Rao", "1991 economic reforms"], focusRegionId: "IN-07-094", narrationText: "1991. P. V. Narasimha Rao forms a Congress minority government and launches economic liberalisation." },
+  1996: { year: 1996, headline: "11th Lok Sabha — United Front", summary: "Following Atal Bihari Vajpayee's 13-day government, the 13-party United Front forms the Union Government.", keyChanges: ["13-day Vajpayee govt", "United Front (Deve Gowda & Gujral)"], focusRegionId: "IN-07-094", narrationText: "1996. A hung eleventh Lok Sabha leads to the 13-party United Front coalition government." },
+  1998: { year: 1998, headline: "12th Lok Sabha — Atal Bihari Vajpayee", summary: "BJP-led NDA forms the Union Government under Prime Minister Atal Bihari Vajpayee.", keyChanges: ["NDA coalition formed", "PM Atal Bihari Vajpayee"], focusRegionId: "IN-07-094", narrationText: "1998. Atal Bihari Vajpayee forms the BJP-led NDA coalition government." },
+  1999: { year: 1999, headline: "13th Lok Sabha — Atal Bihari Vajpayee", summary: "The 24-party NDA wins 303/543 seats, completing India's first full-term non-Congress coalition government.", keyChanges: ["NDA wins 303 seats", "Full 5-year coalition term"], focusRegionId: "IN-07-094", narrationText: "1999. The NDA wins 303 seats under Prime Minister Atal Bihari Vajpayee." },
+  2004: { year: 2004, headline: "14th Lok Sabha — Manmohan Singh", summary: "Congress-led UPA forms the government under Prime Minister Manmohan Singh; EVMs used nationwide.", keyChanges: ["UPA coalition", "PM Manmohan Singh", "Nationwide EVMs"], focusRegionId: "IN-07-094", narrationText: "2004. The UPA coalition forms the government under Prime Minister Manmohan Singh." },
+  2009: { year: 2009, headline: "15th Lok Sabha — Manmohan Singh", summary: "UPA wins 262/543 seats, returning Prime Minister Manmohan Singh for a second full term.", keyChanges: ["UPA-II formed", "PM Manmohan Singh"], focusRegionId: "IN-07-094", narrationText: "2009. Manmohan Singh returns as Prime Minister in the fifteenth Lok Sabha." },
+  2014: { year: 2014, headline: "16th Lok Sabha — Narendra Modi", summary: "BJP wins 282/543 seats (NDA 336), India's first single-party majority since 1984; Narendra Modi becomes PM.", keyChanges: ["BJP single-party majority (282)", "PM Narendra Modi"], focusRegionId: "IN-07-094", narrationText: "2014. Narendra Modi becomes Prime Minister as the BJP wins a single-party majority." },
+  2019: { year: 2019, headline: "17th Lok Sabha — Narendra Modi", summary: "BJP expands to 303/543 seats (NDA 353), returning Narendra Modi as Prime Minister.", keyChanges: ["BJP wins 303 seats", "PM Narendra Modi"], focusRegionId: "IN-07-094", narrationText: "2019. Narendra Modi returns as Prime Minister with 303 BJP seats in the seventeenth Lok Sabha." },
+  2024: { year: 2024, headline: "18th Lok Sabha — Narendra Modi (NDA)", summary: "NDA wins 293/543 seats (BJP 240, INDIA bloc 234); Narendra Modi forms a coalition Union Government.", keyChanges: ["NDA 293 vs INDIA bloc 234", "PM Narendra Modi coalition term"], focusRegionId: "IN-07-094", narrationText: "2024. The NDA wins 293 seats in the eighteenth Lok Sabha under Prime Minister Narendra Modi." }
+};
+
+export const STATE_ELECTIONS_CHRONICLES: Record<number, YearChronicle> = {
+  1952: { year: 1952, headline: "Inaugural State Vidhan Sabhas (1952)", summary: "Indian National Congress sweeps inaugural Part A and Part B State Legislative Assemblies across India.", keyChanges: ["First State Vidhan Sabhas", "Congress majorities in states"], focusRegionId: "IN-09-157", narrationText: "1952. Inaugural State Vidhan Sabhas are elected across India under universal adult franchise." },
+  1957: { year: 1957, headline: "Kerala CPI Milestone (1957)", summary: "While Congress holds most states, Kerala elects the world's first Communist state government under E. M. S. Namboodiripad.", keyChanges: ["Kerala CPI government", "First non-Congress state ministry"], focusRegionId: "IN-32-601", narrationText: "1957. Kerala's Vidhan Sabha elects the world's first democratically elected Communist state government." },
+  1967: { year: 1967, headline: "Non-Congress SVD & DMK Wave (1967)", summary: "DMK sweeps Madras State and Samyukta Vidhayak Dal coalitions win UP, Bihar, Punjab, West Bengal, and Odisha.", keyChanges: ["DMK wins Tamil Nadu", "SVD coalitions across northern states"], focusRegionId: "IN-33-603", narrationText: "1967. Non-Congress coalitions and the DMK in Tamil Nadu transform India's state assembly politics." },
+  1977: { year: 1977, headline: "Janata & Left Front State Era (1977)", summary: "Janata Party sweeps northern Vidhan Sabhas while CPI(M)-led Left Front begins a 34-year tenure in West Bengal.", keyChanges: ["Left Front begins 34-year WB rule", "AIADMK wins Tamil Nadu"], focusRegionId: "IN-19-342", narrationText: "1977. Janata Party wins northern state assemblies while the Left Front takes office in West Bengal." },
+  1989: { year: 1989, headline: "Regional Pluralism in States (1989–91)", summary: "Regional forces—TDP, AGP, DMK, Shiv Sena, SP, BSP, and Janata Dal—anchor State Vidhan Sabhas.", keyChanges: ["Rise of regional state parties", "Competitive multi-party assemblies"], focusRegionId: "IN-28-536", narrationText: "1989 to 1991. Regional parties become decisive forces across State Vidhan Sabhas." },
+  1999: { year: 1999, headline: "New State Assemblies (1999–2000)", summary: "Chhattisgarh, Uttarakhand, and Jharkhand constitute new State Vidhan Sabhas in November 2000.", keyChanges: ["3 new state assemblies", "Coalition-era state governance"], focusRegionId: "IN-22-410", narrationText: "1999 to 2000. New State Vidhan Sabhas are formed for Chhattisgarh, Uttarakhand, and Jharkhand." },
+  2009: { year: 2009, headline: "2009–2010 State Assembly Shifts", summary: "UPA, NDA, and regional parties (BJD, AIADMK, JD(U), BSP) govern major Indian states.", keyChanges: ["BJD & JD(U) state mandates", "Regional consolidation"], focusRegionId: "IN-21-386", narrationText: "2009 to 2010. UPA, NDA, and strong regional parties govern major State Vidhan Sabhas." },
+  2011: { year: 2011, headline: "2011 Vidhan Sabhas — WB, TN, KL, AS, PY", summary: "Trinamool Congress ends 34 years of Left Front rule in West Bengal; AIADMK wins TN; UDF wins Kerala.", keyChanges: ["TMC wins West Bengal", "AIADMK wins Tamil Nadu", "UDF wins Kerala"], focusRegionId: "IN-19-342", narrationText: "2011. Trinamool Congress ends thirty-four years of Left Front rule in West Bengal." },
+  2014: { year: 2014, headline: "Telangana & NDA State Expansion (2014–15)", summary: "Telangana forms its inaugural Vidhan Sabha under TRS, AAP wins Delhi, and BJP-NDA expands across MH, HR, JH.", keyChanges: ["Telangana 1st Vidhan Sabha", "NDA wins MH, HR, JH"], focusRegionId: "IN-28-536", narrationText: "2014 to 2015. Telangana forms its first Vidhan Sabha while BJP-NDA expands across several states." },
+  2016: { year: 2016, headline: "2016 Vidhan Sabhas — AS, WB, TN, KL, PY", summary: "BJP forms its first Assam government, TMC retains West Bengal, AIADMK retains TN, and LDF wins Kerala.", keyChanges: ["BJP wins Assam", "TMC & AIADMK retain states", "LDF wins Kerala"], focusRegionId: "IN-18-321", narrationText: "2016. BJP forms its first government in Assam while TMC and AIADMK retain West Bengal and Tamil Nadu." },
+  2018: { year: 2018, headline: "2018 Vidhan Sabhas — KA, MP, RJ, CG, TS", summary: "Congress wins MP, Rajasthan, and Chhattisgarh; JD(S)-Congress governs Karnataka; TRS retains Telangana.", keyChanges: ["Congress wins MP, RJ, CG", "TRS retains Telangana"], focusRegionId: "IN-29-572", narrationText: "2018. Congress wins Madhya Pradesh, Rajasthan, and Chhattisgarh while TRS retains Telangana." },
+  2019: { year: 2019, headline: "2019–2020 Diverse Federal Mandates", summary: "YSRCP sweeps Andhra Pradesh, BJD holds Odisha, MVA forms Maharashtra govt, and JMM wins Jharkhand.", keyChanges: ["YSRCP wins AP", "MVA in Maharashtra", "JMM wins Jharkhand"], focusRegionId: "IN-27-519", narrationText: "2019 to 2020. Voters deliver distinct state mandates in Andhra Pradesh, Odisha, Maharashtra, and Jharkhand." },
+  2021: { year: 2021, headline: "2021 Vidhan Sabhas — WB, TN, KL, AS, PY", summary: "TMC wins third term in West Bengal, DMK returns in Tamil Nadu, LDF retains Kerala, and NDA holds Assam.", keyChanges: ["TMC 3rd term in WB", "DMK wins Tamil Nadu", "LDF retains Kerala"], focusRegionId: "IN-33-603", narrationText: "2021. TMC wins a third term in West Bengal, DMK returns in Tamil Nadu, and LDF retains Kerala." },
+  2022: { year: 2022, headline: "2022 Vidhan Sabhas — UP, PB, GJ, HP, UK, GA", summary: "BJP retains UP, Gujarat, Uttarakhand, Goa, and Manipur; AAP sweeps Punjab; Congress wins Himachal Pradesh.", keyChanges: ["BJP retains UP & Gujarat", "AAP sweeps Punjab", "Congress wins HP"], focusRegionId: "IN-09-157", narrationText: "2022. BJP retains Uttar Pradesh and Gujarat while AAP sweeps Punjab." },
+  2023: { year: 2023, headline: "2023 Vidhan Sabhas — KA, MP, RJ, CG, TS", summary: "Congress wins Karnataka and Telangana; BJP wins Madhya Pradesh, Rajasthan, and Chhattisgarh; ZPM wins Mizoram.", keyChanges: ["Congress wins KA & TS", "BJP wins MP, RJ, CG"], focusRegionId: "IN-29-572", narrationText: "2023. Congress wins Karnataka and Telangana while BJP wins Madhya Pradesh, Rajasthan, and Chhattisgarh." },
+  2024: { year: 2024, headline: "2024 State Vidhan Sabhas", summary: "NDA wins Andhra Pradesh, Odisha, Haryana, and Maharashtra; JMM wins Jharkhand; JKNC-INC wins Jammu & Kashmir.", keyChanges: ["NDA wins AP, OD, HR, MH", "JMM & JKNC mandates"], focusRegionId: "IN-21-386", narrationText: "2024. NDA wins Andhra Pradesh, Odisha, Haryana, and Maharashtra while JMM and JKNC win Jharkhand and Jammu and Kashmir." },
+  2026: { year: 2026, headline: "2026 Current State Vidhan Sabhas (All 31 Legislatures)", summary: "Current ruling parties and Chief Ministers across all 28 States and 3 Union Territory Vidhan Sabhas.", keyChanges: ["All 31 legislatures mapped", "Verified Chief Ministers & parties"], focusRegionId: "IN-09-157", narrationText: "2026. Explore the current Chief Ministers and ruling parties across all thirty-one Indian state and territory legislatures." }
 };
 
 export const POLITIES_CHRONICLES: Record<number, YearChronicle> = {
@@ -467,11 +556,15 @@ export const POLITIES_CHRONICLES: Record<number, YearChronicle> = {
   },
   1950: {
     year: 1950,
-    headline: "Republic of India Constitution (First Schedule)",
-    summary: "The Constitution of India classifies the union into Part A (9), Part B (8), Part C (10) states, and Part D (Andaman & Nicobar).",
-    keyChanges: ["9 Part A former Governor's provinces", "8 Part B princely unions", "10 Part C centrally administered states"],
+    headline: "Republic of India Constitution (First Schedule, 1950)",
+    summary: "On January 26, 1950, the First Schedule organized the Republic into 9 Part A states (former provinces), 8 Part B states (princely unions), 10 Part C states (Chief Commissioners' provinces), and 1 Part D territory (Andaman & Nicobar).",
+    keyChanges: [
+      "Part A (9): Assam, Bihar, Bombay, Madhya Pradesh, Madras, Orissa, Punjab, Uttar Pradesh, West Bengal",
+      "Part B (8): Hyderabad, Jammu & Kashmir, Madhya Bharat, Mysore, PEPSU, Rajasthan, Saurashtra, Travancore-Cochin",
+      "Part C (10) & Part D (1): Ajmer, Bhopal, Bilaspur, Coorg, Delhi, Himachal Pradesh, Kutch, Manipur, Tripura, Vindhya Pradesh; Part D: Andaman & Nicobar"
+    ],
     focusRegionId: "IN-07-094",
-    narrationText: "January 1950. The Constitution of India establishes the Republic, organizing territories into Part A, Part B, Part C, and Part D states."
+    narrationText: "January 26, 1950. The Constitution of India establishes the Republic, organizing the union under the First Schedule into nine Part A states, eight Part B princely unions, ten Part C centrally administered states, and Andaman and Nicobar Islands as a Part D territory."
   },
   1953: {
     year: 1953,

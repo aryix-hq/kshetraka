@@ -1,0 +1,36 @@
+{
+  "id": "centre-elections-1996",
+  "domain": "centre-elections",
+  "temporalMode": "time-series",
+  "name": "Centre Elections: 11th Lok Sabha (1996)",
+  "description": "11th Lok Sabha (1996): After Atal Bihari Vajpayee 13-day government, the 13-party United Front forms the Union Government.",
+  "year": 1996,
+  "snapshotDate": "1996-05-16",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "centre elections",
+    "lok sabha",
+    "rajya sabha",
+    "parliament",
+    "1996",
+    "h. d. deve gowda / i. k. gujral"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "11th Lok Sabha (1996)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "General Election 1996",
+      "confidence": "high"
+    }
+  ]
+}

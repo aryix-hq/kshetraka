@@ -1,0 +1,35 @@
+{
+  "id": "state-elections-2019",
+  "domain": "state-elections",
+  "temporalMode": "time-series",
+  "name": "State Elections: 2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL",
+  "description": "2019-20 State Elections: YSRCP sweeps AP, BJD holds Odisha, MVA forms govt in Maharashtra, JMM-Congress wins Jharkhand, and AAP retains Delhi.",
+  "year": 2019,
+  "snapshotDate": "2019-05-30",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "state elections",
+    "vidhan sabha",
+    "chief minister",
+    "legislative assembly",
+    "2019"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "State Vidhan Sabhas (2019)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "State Legislative Assemblies",
+      "confidence": "high"
+    }
+  ]
+}

@@ -242,6 +242,125 @@
       "category": "Part B State",
       "sovereignPower": "Republic of India",
       "paletteToken": "sandstone-rose"
+    },
+    "entity-pepsu-part-b-state": {
+      "polityId": "entity-pepsu-part-b-state",
+      "name": "PEPSU (Part B State)",
+      "category": "Part B State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "turmeric-gold"
+    },
+    "entity-ajmer-part-c-state": {
+      "polityId": "entity-ajmer-part-c-state",
+      "name": "Ajmer (Part C State)",
+      "category": "Part C State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "entity-bilaspur-part-c-state": {
+      "polityId": "entity-bilaspur-part-c-state",
+      "name": "Bilaspur (Part C State)",
+      "category": "Part C State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "ochre-saffron"
+    },
+    "entity-himachal-pradesh-part-c-state": {
+      "polityId": "entity-himachal-pradesh-part-c-state",
+      "name": "Himachal Pradesh (Part C State)",
+      "category": "Part C State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "ochre-saffron"
+    },
+    "entity-rajasthan-part-b-state": {
+      "polityId": "entity-rajasthan-part-b-state",
+      "name": "Rajasthan (Part B State)",
+      "category": "Part B State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "sandstone-rose"
+    },
+    "entity-madhya-pradesh-part-a-state": {
+      "polityId": "entity-madhya-pradesh-part-a-state",
+      "name": "Madhya Pradesh (Part A State)",
+      "category": "Part A State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "cardamom-sage"
+    },
+    "entity-madhya-bharat-part-b-state": {
+      "polityId": "entity-madhya-bharat-part-b-state",
+      "name": "Madhya Bharat (Part B State)",
+      "category": "Part B State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "sandstone-rose"
+    },
+    "entity-bhopal-part-c-state": {
+      "polityId": "entity-bhopal-part-c-state",
+      "name": "Bhopal (Part C State)",
+      "category": "Part C State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "entity-vindhya-pradesh-part-c-state": {
+      "polityId": "entity-vindhya-pradesh-part-c-state",
+      "name": "Vindhya Pradesh (Part C State)",
+      "category": "Part C State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "ochre-saffron"
+    },
+    "entity-bombay-state-part-a-state": {
+      "polityId": "entity-bombay-state-part-a-state",
+      "name": "Bombay State (Part A State)",
+      "category": "Part A State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "ganga-cobalt"
+    },
+    "entity-saurashtra-part-b-state": {
+      "polityId": "entity-saurashtra-part-b-state",
+      "name": "Saurashtra (Part B State)",
+      "category": "Part B State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "turmeric-gold"
+    },
+    "entity-kutch-part-c-state": {
+      "polityId": "entity-kutch-part-c-state",
+      "name": "Kutch (Part C State)",
+      "category": "Part C State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "entity-hyderabad-state-part-b-state": {
+      "polityId": "entity-hyderabad-state-part-b-state",
+      "name": "Hyderabad State (Part B State)",
+      "category": "Part B State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "peacock-teal"
+    },
+    "entity-mysore-state-part-b-state": {
+      "polityId": "entity-mysore-state-part-b-state",
+      "name": "Mysore State (Part B State)",
+      "category": "Part B State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "indus-cerulean"
+    },
+    "entity-coorg-part-c-state": {
+      "polityId": "entity-coorg-part-c-state",
+      "name": "Coorg (Part C State)",
+      "category": "Part C State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "entity-travancore-cochin-part-b-state": {
+      "polityId": "entity-travancore-cochin-part-b-state",
+      "name": "Travancore-Cochin (Part B State)",
+      "category": "Part B State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "peacock-teal"
+    },
+    "entity-madras-state-part-a-state": {
+      "polityId": "entity-madras-state-part-a",
+      "name": "Madras State (Part A)",
+      "category": "Part A State",
+      "sovereignPower": "Republic of India",
+      "paletteToken": "peacock-teal"
     }
   },
   "stateDefaults": {
@@ -277,9 +396,9 @@
     ],
     "IN-02": [
       {
-        "polityId": "entity-himachal-pradesh-bilaspur-part-c-states",
+        "polityId": "entity-himachal-pradesh-part-c-state",
         "sovereigntyStatus": "direct",
-        "rulingEntity": "Himachal Pradesh & Bilaspur (Part C States)",
+        "rulingEntity": "Himachal Pradesh (Part C State)",
         "areaShareBps": 10000,
         "sources": [
           {
@@ -292,9 +411,9 @@
     ],
     "IN-03": [
       {
-        "polityId": "entity-punjab-part-a-pepsu-part-b",
+        "polityId": "entity-punjab-part-a-state",
         "sovereigntyStatus": "direct",
-        "rulingEntity": "Punjab (Part A) & PEPSU (Part B)",
+        "rulingEntity": "Punjab (Part A State)",
         "areaShareBps": 10000,
         "sources": [
           {
@@ -367,9 +486,9 @@
     ],
     "IN-08": [
       {
-        "polityId": "entity-rajasthan-part-b-ajmer-part-c",
+        "polityId": "entity-rajasthan-part-b-state",
         "sovereigntyStatus": "direct",
-        "rulingEntity": "Rajasthan (Part B) & Ajmer (Part C)",
+        "rulingEntity": "Rajasthan (Part B State)",
         "areaShareBps": 10000,
         "sources": [
           {
@@ -577,9 +696,9 @@
     ],
     "IN-22": [
       {
-        "polityId": "entity-madhya-pradesh-eastern-chhattisgarh-plains-part-",
+        "polityId": "entity-madhya-pradesh-part-a-state",
         "sovereigntyStatus": "direct",
-        "rulingEntity": "Madhya Pradesh (Eastern Chhattisgarh Plains, Part A)",
+        "rulingEntity": "Madhya Pradesh (Part A State)",
         "areaShareBps": 10000,
         "sources": [
           {
@@ -592,9 +711,9 @@
     ],
     "IN-23": [
       {
-        "polityId": "entity-madhya-pradesh-part-a-madhya-bharat-part-b-bhopa",
+        "polityId": "entity-madhya-pradesh-part-a-state",
         "sovereigntyStatus": "direct",
-        "rulingEntity": "Madhya Pradesh (Part A), Madhya Bharat (Part B), Bhopal & Vindhya Pradesh (Part C)",
+        "rulingEntity": "Madhya Pradesh (Part A State)",
         "areaShareBps": 10000,
         "sources": [
           {
@@ -607,9 +726,9 @@
     ],
     "IN-24": [
       {
-        "polityId": "entity-bombay-part-a-saurashtra-part-b-kutch-part-c",
+        "polityId": "entity-bombay-state-part-a-state",
         "sovereigntyStatus": "direct",
-        "rulingEntity": "Bombay (Part A), Saurashtra (Part B) & Kutch (Part C)",
+        "rulingEntity": "Bombay State (Part A State)",
         "areaShareBps": 10000,
         "sources": [
           {
@@ -652,9 +771,9 @@
     ],
     "IN-27": [
       {
-        "polityId": "entity-bombay-state-part-a-hyderabad-marathwada-part-b",
+        "polityId": "entity-bombay-state-part-a-state",
         "sovereigntyStatus": "direct",
-        "rulingEntity": "Bombay State (Part A) & Hyderabad Marathwada (Part B)",
+        "rulingEntity": "Bombay State (Part A State)",
         "areaShareBps": 10000,
         "sources": [
           {
@@ -682,9 +801,9 @@
     ],
     "IN-29": [
       {
-        "polityId": "entity-mysore-state-part-b-coorg-part-c",
+        "polityId": "entity-mysore-state-part-b-state",
         "sovereigntyStatus": "direct",
-        "rulingEntity": "Mysore State (Part B) & Coorg (Part C)",
+        "rulingEntity": "Mysore State (Part B State)",
         "areaShareBps": 10000,
         "sources": [
           {
@@ -727,9 +846,9 @@
     ],
     "IN-32": [
       {
-        "polityId": "entity-travancore-cochin-part-b-malabar-madras-part-a",
+        "polityId": "entity-travancore-cochin-part-b-state",
         "sovereigntyStatus": "direct",
-        "rulingEntity": "Travancore-Cochin (Part B) & Malabar (Madras Part A)",
+        "rulingEntity": "Travancore-Cochin (Part B State)",
         "areaShareBps": 10000,
         "sources": [
           {
@@ -789,9 +908,9 @@
   "records": {
     "IN-28-532": [
       {
-        "polityId": "entity-hyderabad-state-telangana-region-part-b",
+        "polityId": "entity-hyderabad-state-part-b-state",
         "sovereigntyStatus": "direct",
-        "rulingEntity": "Hyderabad State (Telangana Region, Part B)",
+        "rulingEntity": "Hyderabad State (Part B State)",
         "areaShareBps": 10000,
         "sources": [
           {
@@ -804,9 +923,9 @@
     ],
     "IN-28-533": [
       {
-        "polityId": "entity-hyderabad-state-telangana-region-part-b",
+        "polityId": "entity-hyderabad-state-part-b-state",
         "sovereigntyStatus": "direct",
-        "rulingEntity": "Hyderabad State (Telangana Region, Part B)",
+        "rulingEntity": "Hyderabad State (Part B State)",
         "areaShareBps": 10000,
         "sources": [
           {
@@ -819,9 +938,9 @@
     ],
     "IN-28-534": [
       {
-        "polityId": "entity-hyderabad-state-telangana-region-part-b",
+        "polityId": "entity-hyderabad-state-part-b-state",
         "sovereigntyStatus": "direct",
-        "rulingEntity": "Hyderabad State (Telangana Region, Part B)",
+        "rulingEntity": "Hyderabad State (Part B State)",
         "areaShareBps": 10000,
         "sources": [
           {
@@ -834,9 +953,9 @@
     ],
     "IN-28-535": [
       {
-        "polityId": "entity-hyderabad-state-telangana-region-part-b",
+        "polityId": "entity-hyderabad-state-part-b-state",
         "sovereigntyStatus": "direct",
-        "rulingEntity": "Hyderabad State (Telangana Region, Part B)",
+        "rulingEntity": "Hyderabad State (Part B State)",
         "areaShareBps": 10000,
         "sources": [
           {
@@ -849,9 +968,9 @@
     ],
     "IN-28-536": [
       {
-        "polityId": "entity-hyderabad-state-telangana-region-part-b",
+        "polityId": "entity-hyderabad-state-part-b-state",
         "sovereigntyStatus": "direct",
-        "rulingEntity": "Hyderabad State (Telangana Region, Part B)",
+        "rulingEntity": "Hyderabad State (Part B State)",
         "areaShareBps": 10000,
         "sources": [
           {
@@ -864,9 +983,9 @@
     ],
     "IN-28-537": [
       {
-        "polityId": "entity-hyderabad-state-telangana-region-part-b",
+        "polityId": "entity-hyderabad-state-part-b-state",
         "sovereigntyStatus": "direct",
-        "rulingEntity": "Hyderabad State (Telangana Region, Part B)",
+        "rulingEntity": "Hyderabad State (Part B State)",
         "areaShareBps": 10000,
         "sources": [
           {
@@ -879,9 +998,9 @@
     ],
     "IN-28-538": [
       {
-        "polityId": "entity-hyderabad-state-telangana-region-part-b",
+        "polityId": "entity-hyderabad-state-part-b-state",
         "sovereigntyStatus": "direct",
-        "rulingEntity": "Hyderabad State (Telangana Region, Part B)",
+        "rulingEntity": "Hyderabad State (Part B State)",
         "areaShareBps": 10000,
         "sources": [
           {
@@ -894,9 +1013,9 @@
     ],
     "IN-28-539": [
       {
-        "polityId": "entity-hyderabad-state-telangana-region-part-b",
+        "polityId": "entity-hyderabad-state-part-b-state",
         "sovereigntyStatus": "direct",
-        "rulingEntity": "Hyderabad State (Telangana Region, Part B)",
+        "rulingEntity": "Hyderabad State (Part B State)",
         "areaShareBps": 10000,
         "sources": [
           {
@@ -909,9 +1028,9 @@
     ],
     "IN-28-540": [
       {
-        "polityId": "entity-hyderabad-state-telangana-region-part-b",
+        "polityId": "entity-hyderabad-state-part-b-state",
         "sovereigntyStatus": "direct",
-        "rulingEntity": "Hyderabad State (Telangana Region, Part B)",
+        "rulingEntity": "Hyderabad State (Part B State)",
         "areaShareBps": 10000,
         "sources": [
           {
@@ -924,9 +1043,1419 @@
     ],
     "IN-28-541": [
       {
-        "polityId": "entity-hyderabad-state-telangana-region-part-b",
+        "polityId": "entity-hyderabad-state-part-b-state",
         "sovereigntyStatus": "direct",
-        "rulingEntity": "Hyderabad State (Telangana Region, Part B)",
+        "rulingEntity": "Hyderabad State (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-02-030": [
+      {
+        "polityId": "entity-bilaspur-part-c-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bilaspur (Part C State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-03-048": [
+      {
+        "polityId": "entity-pepsu-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "PEPSU (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-03-053": [
+      {
+        "polityId": "entity-pepsu-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "PEPSU (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-03-054": [
+      {
+        "polityId": "entity-pepsu-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "PEPSU (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-03-046": [
+      {
+        "polityId": "entity-pepsu-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "PEPSU (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-03-047": [
+      {
+        "polityId": "entity-pepsu-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "PEPSU (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-03-045": [
+      {
+        "polityId": "entity-pepsu-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "PEPSU (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-03-040": [
+      {
+        "polityId": "entity-pepsu-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "PEPSU (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-03-036": [
+      {
+        "polityId": "entity-pepsu-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "PEPSU (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-08-119": [
+      {
+        "polityId": "entity-ajmer-part-c-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ajmer (Part C State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-444": [
+      {
+        "polityId": "entity-bhopal-part-c-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bhopal (Part C State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-445": [
+      {
+        "polityId": "entity-bhopal-part-c-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bhopal (Part C State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-446": [
+      {
+        "polityId": "entity-bhopal-part-c-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bhopal (Part C State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-430": [
+      {
+        "polityId": "entity-vindhya-pradesh-part-c-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Vindhya Pradesh (Part C State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-429": [
+      {
+        "polityId": "entity-vindhya-pradesh-part-c-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Vindhya Pradesh (Part C State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-462": [
+      {
+        "polityId": "entity-vindhya-pradesh-part-c-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Vindhya Pradesh (Part C State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-463": [
+      {
+        "polityId": "entity-vindhya-pradesh-part-c-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Vindhya Pradesh (Part C State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-460": [
+      {
+        "polityId": "entity-vindhya-pradesh-part-c-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Vindhya Pradesh (Part C State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-461": [
+      {
+        "polityId": "entity-vindhya-pradesh-part-c-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Vindhya Pradesh (Part C State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-431": [
+      {
+        "polityId": "entity-vindhya-pradesh-part-c-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Vindhya Pradesh (Part C State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-426": [
+      {
+        "polityId": "entity-vindhya-pradesh-part-c-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Vindhya Pradesh (Part C State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-425": [
+      {
+        "polityId": "entity-vindhya-pradesh-part-c-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Vindhya Pradesh (Part C State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-424": [
+      {
+        "polityId": "entity-vindhya-pradesh-part-c-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Vindhya Pradesh (Part C State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-422": [
+      {
+        "polityId": "entity-vindhya-pradesh-part-c-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Vindhya Pradesh (Part C State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-421": [
+      {
+        "polityId": "entity-madhya-bharat-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Bharat (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-419": [
+      {
+        "polityId": "entity-madhya-bharat-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Bharat (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-420": [
+      {
+        "polityId": "entity-madhya-bharat-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Bharat (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-418": [
+      {
+        "polityId": "entity-madhya-bharat-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Bharat (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-423": [
+      {
+        "polityId": "entity-madhya-bharat-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Bharat (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-458": [
+      {
+        "polityId": "entity-madhya-bharat-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Bharat (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-459": [
+      {
+        "polityId": "entity-madhya-bharat-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Bharat (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-443": [
+      {
+        "polityId": "entity-madhya-bharat-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Bharat (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-442": [
+      {
+        "polityId": "entity-madhya-bharat-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Bharat (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-436": [
+      {
+        "polityId": "entity-madhya-bharat-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Bharat (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-435": [
+      {
+        "polityId": "entity-madhya-bharat-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Bharat (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-437": [
+      {
+        "polityId": "entity-madhya-bharat-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Bharat (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-439": [
+      {
+        "polityId": "entity-madhya-bharat-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Bharat (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-438": [
+      {
+        "polityId": "entity-madhya-bharat-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Bharat (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-464": [
+      {
+        "polityId": "entity-madhya-bharat-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Bharat (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-465": [
+      {
+        "polityId": "entity-madhya-bharat-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Bharat (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-440": [
+      {
+        "polityId": "entity-madhya-bharat-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Bharat (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-441": [
+      {
+        "polityId": "entity-madhya-bharat-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Bharat (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-434": [
+      {
+        "polityId": "entity-madhya-bharat-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Bharat (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-433": [
+      {
+        "polityId": "entity-madhya-bharat-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Bharat (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-23-432": [
+      {
+        "polityId": "entity-madhya-bharat-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Bharat (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-24-468": [
+      {
+        "polityId": "entity-kutch-part-c-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Kutch (Part C State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-24-476": [
+      {
+        "polityId": "entity-saurashtra-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Saurashtra (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-24-477": [
+      {
+        "polityId": "entity-saurashtra-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Saurashtra (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-24-478": [
+      {
+        "polityId": "entity-saurashtra-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Saurashtra (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-24-479": [
+      {
+        "polityId": "entity-saurashtra-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Saurashtra (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-24-480": [
+      {
+        "polityId": "entity-saurashtra-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Saurashtra (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-24-481": [
+      {
+        "polityId": "entity-saurashtra-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Saurashtra (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-24-475": [
+      {
+        "polityId": "entity-saurashtra-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Saurashtra (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-27-515": [
+      {
+        "polityId": "entity-hyderabad-state-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Hyderabad State (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-27-514": [
+      {
+        "polityId": "entity-hyderabad-state-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Hyderabad State (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-27-513": [
+      {
+        "polityId": "entity-hyderabad-state-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Hyderabad State (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-27-512": [
+      {
+        "polityId": "entity-hyderabad-state-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Hyderabad State (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-27-523": [
+      {
+        "polityId": "entity-hyderabad-state-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Hyderabad State (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-27-511": [
+      {
+        "polityId": "entity-hyderabad-state-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Hyderabad State (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-27-525": [
+      {
+        "polityId": "entity-hyderabad-state-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Hyderabad State (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-27-524": [
+      {
+        "polityId": "entity-hyderabad-state-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Hyderabad State (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-29-558": [
+      {
+        "polityId": "entity-hyderabad-state-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Hyderabad State (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-29-579": [
+      {
+        "polityId": "entity-hyderabad-state-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Hyderabad State (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-29-580": [
+      {
+        "polityId": "entity-hyderabad-state-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Hyderabad State (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-29-559": [
+      {
+        "polityId": "entity-hyderabad-state-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Hyderabad State (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-29-560": [
+      {
+        "polityId": "entity-hyderabad-state-part-b-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Hyderabad State (Part B State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-27-505": [
+      {
+        "polityId": "entity-madhya-pradesh-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Pradesh (Part A State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-27-503": [
+      {
+        "polityId": "entity-madhya-pradesh-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Pradesh (Part A State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-27-501": [
+      {
+        "polityId": "entity-madhya-pradesh-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Pradesh (Part A State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-27-500": [
+      {
+        "polityId": "entity-madhya-pradesh-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Pradesh (Part A State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-27-502": [
+      {
+        "polityId": "entity-madhya-pradesh-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Pradesh (Part A State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-27-504": [
+      {
+        "polityId": "entity-madhya-pradesh-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Pradesh (Part A State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-27-510": [
+      {
+        "polityId": "entity-madhya-pradesh-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Pradesh (Part A State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-27-506": [
+      {
+        "polityId": "entity-madhya-pradesh-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Pradesh (Part A State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-27-507": [
+      {
+        "polityId": "entity-madhya-pradesh-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Pradesh (Part A State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-27-509": [
+      {
+        "polityId": "entity-madhya-pradesh-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Pradesh (Part A State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-27-508": [
+      {
+        "polityId": "entity-madhya-pradesh-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madhya Pradesh (Part A State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-29-576": [
+      {
+        "polityId": "entity-coorg-part-c-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Coorg (Part C State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-29-555": [
+      {
+        "polityId": "entity-bombay-state-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bombay State (Part A State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-29-556": [
+      {
+        "polityId": "entity-bombay-state-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bombay State (Part A State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-29-557": [
+      {
+        "polityId": "entity-bombay-state-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bombay State (Part A State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-29-562": [
+      {
+        "polityId": "entity-bombay-state-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bombay State (Part A State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-29-561": [
+      {
+        "polityId": "entity-bombay-state-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bombay State (Part A State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-29-564": [
+      {
+        "polityId": "entity-bombay-state-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bombay State (Part A State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-29-563": [
+      {
+        "polityId": "entity-bombay-state-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bombay State (Part A State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-29-575": [
+      {
+        "polityId": "entity-madras-state-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madras State (Part A)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-29-569": [
+      {
+        "polityId": "entity-madras-state-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madras State (Part A)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-29-565": [
+      {
+        "polityId": "entity-madras-state-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madras State (Part A)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-32-588": [
+      {
+        "polityId": "entity-madras-state-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madras State (Part A)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-32-589": [
+      {
+        "polityId": "entity-madras-state-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madras State (Part A)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-32-590": [
+      {
+        "polityId": "entity-madras-state-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madras State (Part A)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-32-591": [
+      {
+        "polityId": "entity-madras-state-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madras State (Part A)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-32-592": [
+      {
+        "polityId": "entity-madras-state-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madras State (Part A)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Constitution of India First Schedule (1950)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-32-593": [
+      {
+        "polityId": "entity-madras-state-part-a-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madras State (Part A)",
         "areaShareBps": 10000,
         "sources": [
           {

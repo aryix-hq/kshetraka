@@ -10,9 +10,9 @@
       "contentType": "audio/mp4"
     },
     "polities-1950.m4a": {
-      "key": "audio/stories/polities-1950.b189083ac948.m4a",
-      "sha256": "b189083ac948",
-      "bytes": 71387,
+      "key": "audio/stories/polities-1950.cd1e86fdc425.m4a",
+      "sha256": "cd1e86fdc425",
+      "bytes": 125391,
       "contentType": "audio/mp4"
     },
     "polities-1953.m4a": {
@@ -4226,19 +4226,1465 @@
       "sha256": "fc80842d3809",
       "bytes": 35334,
       "contentType": "audio/mp4"
+    },
+    "elections-1952.m4a": {
+      "key": "audio/stories/elections-1952.69adff1dc5e3.m4a",
+      "sha256": "69adff1dc5e3",
+      "bytes": 52742,
+      "contentType": "audio/mp4"
+    },
+    "elections-1957.m4a": {
+      "key": "audio/stories/elections-1957.b4656efb6569.m4a",
+      "sha256": "b4656efb6569",
+      "bytes": 47046,
+      "contentType": "audio/mp4"
+    },
+    "elections-1962.m4a": {
+      "key": "audio/stories/elections-1962.9ef65c33dc99.m4a",
+      "sha256": "9ef65c33dc99",
+      "bytes": 44416,
+      "contentType": "audio/mp4"
+    },
+    "elections-1967.m4a": {
+      "key": "audio/stories/elections-1967.e1e5abb6717d.m4a",
+      "sha256": "e1e5abb6717d",
+      "bytes": 54269,
+      "contentType": "audio/mp4"
+    },
+    "elections-1971.m4a": {
+      "key": "audio/stories/elections-1971.93c5a12564a9.m4a",
+      "sha256": "93c5a12564a9",
+      "bytes": 37838,
+      "contentType": "audio/mp4"
+    },
+    "elections-1977.m4a": {
+      "key": "audio/stories/elections-1977.20c8b0e74b61.m4a",
+      "sha256": "20c8b0e74b61",
+      "bytes": 50013,
+      "contentType": "audio/mp4"
+    },
+    "elections-1980.m4a": {
+      "key": "audio/stories/elections-1980.5600b61a500b.m4a",
+      "sha256": "5600b61a500b",
+      "bytes": 45127,
+      "contentType": "audio/mp4"
+    },
+    "elections-1984.m4a": {
+      "key": "audio/stories/elections-1984.39ce1ddca61d.m4a",
+      "sha256": "39ce1ddca61d",
+      "bytes": 47780,
+      "contentType": "audio/mp4"
+    },
+    "elections-1989.m4a": {
+      "key": "audio/stories/elections-1989.83e22a3590fd.m4a",
+      "sha256": "83e22a3590fd",
+      "bytes": 39226,
+      "contentType": "audio/mp4"
+    },
+    "elections-1991.m4a": {
+      "key": "audio/stories/elections-1991.87ddc245249a.m4a",
+      "sha256": "87ddc245249a",
+      "bytes": 51562,
+      "contentType": "audio/mp4"
+    },
+    "elections-1996.m4a": {
+      "key": "audio/stories/elections-1996.7fdf375f4cf9.m4a",
+      "sha256": "7fdf375f4cf9",
+      "bytes": 47591,
+      "contentType": "audio/mp4"
+    },
+    "elections-1998.m4a": {
+      "key": "audio/stories/elections-1998.15035eca0b75.m4a",
+      "sha256": "15035eca0b75",
+      "bytes": 44002,
+      "contentType": "audio/mp4"
+    },
+    "elections-1999.m4a": {
+      "key": "audio/stories/elections-1999.69a214aca978.m4a",
+      "sha256": "69a214aca978",
+      "bytes": 45498,
+      "contentType": "audio/mp4"
+    },
+    "elections-2004.m4a": {
+      "key": "audio/stories/elections-2004.1a33ce7e4207.m4a",
+      "sha256": "1a33ce7e4207",
+      "bytes": 43909,
+      "contentType": "audio/mp4"
+    },
+    "elections-2009.m4a": {
+      "key": "audio/stories/elections-2009.dbcaadef2add.m4a",
+      "sha256": "dbcaadef2add",
+      "bytes": 39702,
+      "contentType": "audio/mp4"
+    },
+    "elections-2014.m4a": {
+      "key": "audio/stories/elections-2014.d42f6ea4bfdf.m4a",
+      "sha256": "d42f6ea4bfdf",
+      "bytes": 46802,
+      "contentType": "audio/mp4"
+    },
+    "elections-2019.m4a": {
+      "key": "audio/stories/elections-2019.b321c4dbaef6.m4a",
+      "sha256": "b321c4dbaef6",
+      "bytes": 53942,
+      "contentType": "audio/mp4"
+    },
+    "elections-2024.m4a": {
+      "key": "audio/stories/elections-2024.9caa9493aa21.m4a",
+      "sha256": "9caa9493aa21",
+      "bytes": 54141,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-01.m4a": {
+      "key": "audio/stories/state-art-forms-IN-01.9caade68a224.m4a",
+      "sha256": "9caade68a224",
+      "bytes": 42320,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-02.m4a": {
+      "key": "audio/stories/state-art-forms-IN-02.f75e46411278.m4a",
+      "sha256": "f75e46411278",
+      "bytes": 40056,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-03.m4a": {
+      "key": "audio/stories/state-art-forms-IN-03.0cbb969e11e4.m4a",
+      "sha256": "0cbb969e11e4",
+      "bytes": 36990,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-04.m4a": {
+      "key": "audio/stories/state-art-forms-IN-04.c96c38265b1c.m4a",
+      "sha256": "c96c38265b1c",
+      "bytes": 33058,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-05.m4a": {
+      "key": "audio/stories/state-art-forms-IN-05.5888d79092f2.m4a",
+      "sha256": "5888d79092f2",
+      "bytes": 40644,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-06.m4a": {
+      "key": "audio/stories/state-art-forms-IN-06.2669f8d1308e.m4a",
+      "sha256": "2669f8d1308e",
+      "bytes": 32736,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-07.m4a": {
+      "key": "audio/stories/state-art-forms-IN-07.52e5e75f24e6.m4a",
+      "sha256": "52e5e75f24e6",
+      "bytes": 42416,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-08.m4a": {
+      "key": "audio/stories/state-art-forms-IN-08.4a464451c370.m4a",
+      "sha256": "4a464451c370",
+      "bytes": 42732,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-09.m4a": {
+      "key": "audio/stories/state-art-forms-IN-09.b4f3bc1c5125.m4a",
+      "sha256": "b4f3bc1c5125",
+      "bytes": 35163,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-10.m4a": {
+      "key": "audio/stories/state-art-forms-IN-10.37999434dcb2.m4a",
+      "sha256": "37999434dcb2",
+      "bytes": 42187,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-11.m4a": {
+      "key": "audio/stories/state-art-forms-IN-11.cceb5f46ae9a.m4a",
+      "sha256": "cceb5f46ae9a",
+      "bytes": 35096,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-12.m4a": {
+      "key": "audio/stories/state-art-forms-IN-12.01812f18aa4e.m4a",
+      "sha256": "01812f18aa4e",
+      "bytes": 43536,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-13.m4a": {
+      "key": "audio/stories/state-art-forms-IN-13.e926b273f727.m4a",
+      "sha256": "e926b273f727",
+      "bytes": 39164,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-14.m4a": {
+      "key": "audio/stories/state-art-forms-IN-14.b69fa192f1d4.m4a",
+      "sha256": "b69fa192f1d4",
+      "bytes": 38901,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-15.m4a": {
+      "key": "audio/stories/state-art-forms-IN-15.a781ab1b0432.m4a",
+      "sha256": "a781ab1b0432",
+      "bytes": 27708,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-16.m4a": {
+      "key": "audio/stories/state-art-forms-IN-16.21066e95a94b.m4a",
+      "sha256": "21066e95a94b",
+      "bytes": 29762,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-17.m4a": {
+      "key": "audio/stories/state-art-forms-IN-17.67287963916c.m4a",
+      "sha256": "67287963916c",
+      "bytes": 34228,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-18.m4a": {
+      "key": "audio/stories/state-art-forms-IN-18.93ce12c797c5.m4a",
+      "sha256": "93ce12c797c5",
+      "bytes": 38682,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-19.m4a": {
+      "key": "audio/stories/state-art-forms-IN-19.6ecad3476372.m4a",
+      "sha256": "6ecad3476372",
+      "bytes": 46264,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-20.m4a": {
+      "key": "audio/stories/state-art-forms-IN-20.338a9b461570.m4a",
+      "sha256": "338a9b461570",
+      "bytes": 39495,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-21.m4a": {
+      "key": "audio/stories/state-art-forms-IN-21.fd5c0fda72dd.m4a",
+      "sha256": "fd5c0fda72dd",
+      "bytes": 42957,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-22.m4a": {
+      "key": "audio/stories/state-art-forms-IN-22.50c3b3bf2256.m4a",
+      "sha256": "50c3b3bf2256",
+      "bytes": 38872,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-23.m4a": {
+      "key": "audio/stories/state-art-forms-IN-23.809b0bded27b.m4a",
+      "sha256": "809b0bded27b",
+      "bytes": 37815,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-24.m4a": {
+      "key": "audio/stories/state-art-forms-IN-24.64030c98ac1e.m4a",
+      "sha256": "64030c98ac1e",
+      "bytes": 38497,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-25.m4a": {
+      "key": "audio/stories/state-art-forms-IN-25.b1800d635536.m4a",
+      "sha256": "b1800d635536",
+      "bytes": 39632,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-26.m4a": {
+      "key": "audio/stories/state-art-forms-IN-26.35f672701653.m4a",
+      "sha256": "35f672701653",
+      "bytes": 30538,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-27.m4a": {
+      "key": "audio/stories/state-art-forms-IN-27.c1e5d45c3723.m4a",
+      "sha256": "c1e5d45c3723",
+      "bytes": 44048,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-28.m4a": {
+      "key": "audio/stories/state-art-forms-IN-28.f95b7845142d.m4a",
+      "sha256": "f95b7845142d",
+      "bytes": 43137,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-29.m4a": {
+      "key": "audio/stories/state-art-forms-IN-29.15ed021ee113.m4a",
+      "sha256": "15ed021ee113",
+      "bytes": 39617,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-30.m4a": {
+      "key": "audio/stories/state-art-forms-IN-30.f361e6fb7677.m4a",
+      "sha256": "f361e6fb7677",
+      "bytes": 37347,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-31.m4a": {
+      "key": "audio/stories/state-art-forms-IN-31.65d4667d27ca.m4a",
+      "sha256": "65d4667d27ca",
+      "bytes": 40543,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-32.m4a": {
+      "key": "audio/stories/state-art-forms-IN-32.5650dde300d7.m4a",
+      "sha256": "5650dde300d7",
+      "bytes": 38410,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-33.m4a": {
+      "key": "audio/stories/state-art-forms-IN-33.ca06bfe4876d.m4a",
+      "sha256": "ca06bfe4876d",
+      "bytes": 40957,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-34.m4a": {
+      "key": "audio/stories/state-art-forms-IN-34.fdbbeb59aba7.m4a",
+      "sha256": "fdbbeb59aba7",
+      "bytes": 38022,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-35.m4a": {
+      "key": "audio/stories/state-art-forms-IN-35.be65931b05b9.m4a",
+      "sha256": "be65931b05b9",
+      "bytes": 34105,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-99.m4a": {
+      "key": "audio/stories/state-art-forms-IN-99.f44d5a1fddd7.m4a",
+      "sha256": "f44d5a1fddd7",
+      "bytes": 37756,
+      "contentType": "audio/mp4"
+    },
+    "stop-elections-IN-07-094.m4a": {
+      "key": "audio/stories/stop-elections-IN-07-094.6439a2db0118.m4a",
+      "sha256": "6439a2db0118",
+      "bytes": 70351,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-01-003.m4a": {
+      "key": "audio/stories/stop-languages-IN-01-003.f7aeb9a566c9.m4a",
+      "sha256": "f7aeb9a566c9",
+      "bytes": 38169,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-01-010.m4a": {
+      "key": "audio/stories/stop-languages-IN-01-010.7b371e9e5912.m4a",
+      "sha256": "7b371e9e5912",
+      "bytes": 46039,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-03-035.m4a": {
+      "key": "audio/stories/stop-languages-IN-03-035.2856afa3249c.m4a",
+      "sha256": "2856afa3249c",
+      "bytes": 28535,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-09-197.m4a": {
+      "key": "audio/stories/stop-languages-IN-09-197.c7f084f289fb.m4a",
+      "sha256": "c7f084f289fb",
+      "bytes": 51079,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-13-270.m4a": {
+      "key": "audio/stories/stop-languages-IN-13-270.738739c4239a.m4a",
+      "sha256": "738739c4239a",
+      "bytes": 42250,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-17-298.m4a": {
+      "key": "audio/stories/stop-languages-IN-17-298.7600f12d1ad9.m4a",
+      "sha256": "7600f12d1ad9",
+      "bytes": 38714,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-18-321.m4a": {
+      "key": "audio/stories/stop-languages-IN-18-321.7a9be69bce95.m4a",
+      "sha256": "7a9be69bce95",
+      "bytes": 50662,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-19-327.m4a": {
+      "key": "audio/stories/stop-languages-IN-19-327.425639a12836.m4a",
+      "sha256": "425639a12836",
+      "bytes": 45847,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-19-342.m4a": {
+      "key": "audio/stories/stop-languages-IN-19-342.70382042102a.m4a",
+      "sha256": "70382042102a",
+      "bytes": 48536,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-21-386.m4a": {
+      "key": "audio/stories/stop-languages-IN-21-386.1cd3ba2d3577.m4a",
+      "sha256": "1cd3ba2d3577",
+      "bytes": 43052,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-24-474.m4a": {
+      "key": "audio/stories/stop-languages-IN-24-474.16ac2ce8a1b7.m4a",
+      "sha256": "16ac2ce8a1b7",
+      "bytes": 47796,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-27-519.m4a": {
+      "key": "audio/stories/stop-languages-IN-27-519.615a08f6aa1c.m4a",
+      "sha256": "615a08f6aa1c",
+      "bytes": 45471,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-28-536.m4a": {
+      "key": "audio/stories/stop-languages-IN-28-536.47253af09c48.m4a",
+      "sha256": "47253af09c48",
+      "bytes": 46439,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-30-585.m4a": {
+      "key": "audio/stories/stop-languages-IN-30-585.d0fd0ca8db7d.m4a",
+      "sha256": "d0fd0ca8db7d",
+      "bytes": 39361,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-32-595.m4a": {
+      "key": "audio/stories/stop-languages-IN-32-595.e1b8ef9a9bbd.m4a",
+      "sha256": "e1b8ef9a9bbd",
+      "bytes": 51924,
+      "contentType": "audio/mp4"
+    },
+    "centre-elections-1952.m4a": {
+      "key": "audio/stories/centre-elections-1952.fcd4da25b773.m4a",
+      "sha256": "fcd4da25b773",
+      "bytes": 53367,
+      "contentType": "audio/mp4"
+    },
+    "centre-elections-1957.m4a": {
+      "key": "audio/stories/centre-elections-1957.f5e02bd5ac24.m4a",
+      "sha256": "f5e02bd5ac24",
+      "bytes": 46613,
+      "contentType": "audio/mp4"
+    },
+    "centre-elections-1962.m4a": {
+      "key": "audio/stories/centre-elections-1962.7d8a5df7f353.m4a",
+      "sha256": "7d8a5df7f353",
+      "bytes": 46249,
+      "contentType": "audio/mp4"
+    },
+    "centre-elections-1967.m4a": {
+      "key": "audio/stories/centre-elections-1967.5b50a0d3ea68.m4a",
+      "sha256": "5b50a0d3ea68",
+      "bytes": 53141,
+      "contentType": "audio/mp4"
+    },
+    "centre-elections-1971.m4a": {
+      "key": "audio/stories/centre-elections-1971.4243a387d21d.m4a",
+      "sha256": "4243a387d21d",
+      "bytes": 37901,
+      "contentType": "audio/mp4"
+    },
+    "centre-elections-1977.m4a": {
+      "key": "audio/stories/centre-elections-1977.e159e680777f.m4a",
+      "sha256": "e159e680777f",
+      "bytes": 50781,
+      "contentType": "audio/mp4"
+    },
+    "centre-elections-1980.m4a": {
+      "key": "audio/stories/centre-elections-1980.8395109b08fe.m4a",
+      "sha256": "8395109b08fe",
+      "bytes": 44474,
+      "contentType": "audio/mp4"
+    },
+    "centre-elections-1984.m4a": {
+      "key": "audio/stories/centre-elections-1984.060f1b77878e.m4a",
+      "sha256": "060f1b77878e",
+      "bytes": 47405,
+      "contentType": "audio/mp4"
+    },
+    "centre-elections-1989.m4a": {
+      "key": "audio/stories/centre-elections-1989.0fa2c2eba42e.m4a",
+      "sha256": "0fa2c2eba42e",
+      "bytes": 39272,
+      "contentType": "audio/mp4"
+    },
+    "centre-elections-1991.m4a": {
+      "key": "audio/stories/centre-elections-1991.2dc9911f5f2d.m4a",
+      "sha256": "2dc9911f5f2d",
+      "bytes": 50833,
+      "contentType": "audio/mp4"
+    },
+    "centre-elections-1996.m4a": {
+      "key": "audio/stories/centre-elections-1996.ff609c973248.m4a",
+      "sha256": "ff609c973248",
+      "bytes": 49057,
+      "contentType": "audio/mp4"
+    },
+    "centre-elections-1998.m4a": {
+      "key": "audio/stories/centre-elections-1998.94000d27fb86.m4a",
+      "sha256": "94000d27fb86",
+      "bytes": 42524,
+      "contentType": "audio/mp4"
+    },
+    "centre-elections-1999.m4a": {
+      "key": "audio/stories/centre-elections-1999.ed349859b738.m4a",
+      "sha256": "ed349859b738",
+      "bytes": 45658,
+      "contentType": "audio/mp4"
+    },
+    "centre-elections-2004.m4a": {
+      "key": "audio/stories/centre-elections-2004.de9b0cac3257.m4a",
+      "sha256": "de9b0cac3257",
+      "bytes": 44062,
+      "contentType": "audio/mp4"
+    },
+    "centre-elections-2009.m4a": {
+      "key": "audio/stories/centre-elections-2009.2e4d6334720d.m4a",
+      "sha256": "2e4d6334720d",
+      "bytes": 40007,
+      "contentType": "audio/mp4"
+    },
+    "centre-elections-2014.m4a": {
+      "key": "audio/stories/centre-elections-2014.03cfa511b790.m4a",
+      "sha256": "03cfa511b790",
+      "bytes": 46995,
+      "contentType": "audio/mp4"
+    },
+    "centre-elections-2019.m4a": {
+      "key": "audio/stories/centre-elections-2019.02c268bfd337.m4a",
+      "sha256": "02c268bfd337",
+      "bytes": 55703,
+      "contentType": "audio/mp4"
+    },
+    "centre-elections-2024.m4a": {
+      "key": "audio/stories/centre-elections-2024.437ce3c0703f.m4a",
+      "sha256": "437ce3c0703f",
+      "bytes": 54491,
+      "contentType": "audio/mp4"
+    },
+    "state-elections-1952.m4a": {
+      "key": "audio/stories/state-elections-1952.5749bdecc20d.m4a",
+      "sha256": "5749bdecc20d",
+      "bytes": 51393,
+      "contentType": "audio/mp4"
+    },
+    "state-elections-1957.m4a": {
+      "key": "audio/stories/state-elections-1957.b07893397d66.m4a",
+      "sha256": "b07893397d66",
+      "bytes": 50818,
+      "contentType": "audio/mp4"
+    },
+    "state-elections-1967.m4a": {
+      "key": "audio/stories/state-elections-1967.fddddfdf216e.m4a",
+      "sha256": "fddddfdf216e",
+      "bytes": 55763,
+      "contentType": "audio/mp4"
+    },
+    "state-elections-1977.m4a": {
+      "key": "audio/stories/state-elections-1977.5460c59ff400.m4a",
+      "sha256": "5460c59ff400",
+      "bytes": 51975,
+      "contentType": "audio/mp4"
+    },
+    "state-elections-1989.m4a": {
+      "key": "audio/stories/state-elections-1989.2ed9233e4db5.m4a",
+      "sha256": "2ed9233e4db5",
+      "bytes": 49288,
+      "contentType": "audio/mp4"
+    },
+    "state-elections-1999.m4a": {
+      "key": "audio/stories/state-elections-1999.ed264ef06b38.m4a",
+      "sha256": "ed264ef06b38",
+      "bytes": 51460,
+      "contentType": "audio/mp4"
+    },
+    "state-elections-2009.m4a": {
+      "key": "audio/stories/state-elections-2009.6f8103663e2d.m4a",
+      "sha256": "6f8103663e2d",
+      "bytes": 48890,
+      "contentType": "audio/mp4"
+    },
+    "state-elections-2014.m4a": {
+      "key": "audio/stories/state-elections-2014.56d148bc5bd9.m4a",
+      "sha256": "56d148bc5bd9",
+      "bytes": 57764,
+      "contentType": "audio/mp4"
+    },
+    "state-elections-2019.m4a": {
+      "key": "audio/stories/state-elections-2019.31b173e4c51d.m4a",
+      "sha256": "31b173e4c51d",
+      "bytes": 50505,
+      "contentType": "audio/mp4"
+    },
+    "state-elections-2024.m4a": {
+      "key": "audio/stories/state-elections-2024.b0458b751c89.m4a",
+      "sha256": "b0458b751c89",
+      "bytes": 42071,
+      "contentType": "audio/mp4"
+    },
+    "stop-birds-of-india-IN-01-003.m4a": {
+      "key": "audio/stories/stop-birds-of-india-IN-01-003.846059841900.m4a",
+      "sha256": "846059841900",
+      "bytes": 38496,
+      "contentType": "audio/mp4"
+    },
+    "stop-birds-of-india-IN-02-024.m4a": {
+      "key": "audio/stories/stop-birds-of-india-IN-02-024.338d0905c8e7.m4a",
+      "sha256": "338d0905c8e7",
+      "bytes": 46428,
+      "contentType": "audio/mp4"
+    },
+    "stop-birds-of-india-IN-05-066.m4a": {
+      "key": "audio/stories/stop-birds-of-india-IN-05-066.ceef321f239b.m4a",
+      "sha256": "ceef321f239b",
+      "bytes": 50279,
+      "contentType": "audio/mp4"
+    },
+    "stop-birds-of-india-IN-06-086.m4a": {
+      "key": "audio/stories/stop-birds-of-india-IN-06-086.67a35082df51.m4a",
+      "sha256": "67a35082df51",
+      "bytes": 48463,
+      "contentType": "audio/mp4"
+    },
+    "stop-birds-of-india-IN-07-094.m4a": {
+      "key": "audio/stories/stop-birds-of-india-IN-07-094.e499af9629fc.m4a",
+      "sha256": "e499af9629fc",
+      "bytes": 47436,
+      "contentType": "audio/mp4"
+    },
+    "stop-birds-of-india-IN-09-146.m4a": {
+      "key": "audio/stories/stop-birds-of-india-IN-09-146.c058efb4666e.m4a",
+      "sha256": "c058efb4666e",
+      "bytes": 40178,
+      "contentType": "audio/mp4"
+    },
+    "stop-birds-of-india-IN-13-270.m4a": {
+      "key": "audio/stories/stop-birds-of-india-IN-13-270.1ed651f3e7e8.m4a",
+      "sha256": "1ed651f3e7e8",
+      "bytes": 38729,
+      "contentType": "audio/mp4"
+    },
+    "stop-birds-of-india-IN-18-313.m4a": {
+      "key": "audio/stories/stop-birds-of-india-IN-18-313.f95c12d7dc01.m4a",
+      "sha256": "f95c12d7dc01",
+      "bytes": 44919,
+      "contentType": "audio/mp4"
+    },
+    "stop-birds-of-india-IN-19-327.m4a": {
+      "key": "audio/stories/stop-birds-of-india-IN-19-327.fe429b63bf50.m4a",
+      "sha256": "fe429b63bf50",
+      "bytes": 42266,
+      "contentType": "audio/mp4"
+    },
+    "stop-birds-of-india-IN-23-444.m4a": {
+      "key": "audio/stories/stop-birds-of-india-IN-23-444.08b37e263c10.m4a",
+      "sha256": "08b37e263c10",
+      "bytes": 40437,
+      "contentType": "audio/mp4"
+    },
+    "stop-birds-of-india-IN-27-519.m4a": {
+      "key": "audio/stories/stop-birds-of-india-IN-27-519.4726456d660e.m4a",
+      "sha256": "4726456d660e",
+      "bytes": 40786,
+      "contentType": "audio/mp4"
+    },
+    "stop-birds-of-india-IN-28-545.m4a": {
+      "key": "audio/stories/stop-birds-of-india-IN-28-545.7a9907b399ba.m4a",
+      "sha256": "7a9907b399ba",
+      "bytes": 43281,
+      "contentType": "audio/mp4"
+    },
+    "stop-birds-of-india-IN-29-577.m4a": {
+      "key": "audio/stories/stop-birds-of-india-IN-29-577.69e4854b6b9f.m4a",
+      "sha256": "69e4854b6b9f",
+      "bytes": 46948,
+      "contentType": "audio/mp4"
+    },
+    "stop-birds-of-india-IN-30-585.m4a": {
+      "key": "audio/stories/stop-birds-of-india-IN-30-585.ce4b3bcd5d74.m4a",
+      "sha256": "ce4b3bcd5d74",
+      "bytes": 42945,
+      "contentType": "audio/mp4"
+    },
+    "stop-birds-of-india-IN-32-595.m4a": {
+      "key": "audio/stories/stop-birds-of-india-IN-32-595.de2d7935bef1.m4a",
+      "sha256": "de2d7935bef1",
+      "bytes": 48201,
+      "contentType": "audio/mp4"
+    },
+    "stop-birds-of-india-IN-33-603.m4a": {
+      "key": "audio/stories/stop-birds-of-india-IN-33-603.4d0874a4bf60.m4a",
+      "sha256": "4d0874a4bf60",
+      "bytes": 43385,
+      "contentType": "audio/mp4"
+    },
+    "stop-centre-elections-IN-07-094.m4a": {
+      "key": "audio/stories/stop-centre-elections-IN-07-094.53d60383c308.m4a",
+      "sha256": "53d60383c308",
+      "bytes": 48091,
+      "contentType": "audio/mp4"
+    },
+    "stop-crops-IN-01-014.m4a": {
+      "key": "audio/stories/stop-crops-IN-01-014.b849ac2923b4.m4a",
+      "sha256": "b849ac2923b4",
+      "bytes": 49502,
+      "contentType": "audio/mp4"
+    },
+    "stop-crops-IN-02-024.m4a": {
+      "key": "audio/stories/stop-crops-IN-02-024.d83c55d83f2b.m4a",
+      "sha256": "d83c55d83f2b",
+      "bytes": 42822,
+      "contentType": "audio/mp4"
+    },
+    "stop-crops-IN-03-041.m4a": {
+      "key": "audio/stories/stop-crops-IN-03-041.3426c7ec18e9.m4a",
+      "sha256": "3426c7ec18e9",
+      "bytes": 35777,
+      "contentType": "audio/mp4"
+    },
+    "stop-crops-IN-05-060.m4a": {
+      "key": "audio/stories/stop-crops-IN-05-060.3dde3cfab85d.m4a",
+      "sha256": "3dde3cfab85d",
+      "bytes": 37818,
+      "contentType": "audio/mp4"
+    },
+    "stop-crops-IN-08-110.m4a": {
+      "key": "audio/stories/stop-crops-IN-08-110.f1fd1a759156.m4a",
+      "sha256": "f1fd1a759156",
+      "bytes": 38896,
+      "contentType": "audio/mp4"
+    },
+    "stop-crops-IN-09-146.m4a": {
+      "key": "audio/stories/stop-crops-IN-09-146.798b0bc4b335.m4a",
+      "sha256": "798b0bc4b335",
+      "bytes": 35390,
+      "contentType": "audio/mp4"
+    },
+    "stop-crops-IN-10-216.m4a": {
+      "key": "audio/stories/stop-crops-IN-10-216.10929956b025.m4a",
+      "sha256": "10929956b025",
+      "bytes": 39746,
+      "contentType": "audio/mp4"
+    },
+    "stop-crops-IN-19-327.m4a": {
+      "key": "audio/stories/stop-crops-IN-19-327.fddc2c031d41.m4a",
+      "sha256": "fddc2c031d41",
+      "bytes": 41566,
+      "contentType": "audio/mp4"
+    },
+    "stop-crops-IN-22-410.m4a": {
+      "key": "audio/stories/stop-crops-IN-22-410.56531f8df653.m4a",
+      "sha256": "56531f8df653",
+      "bytes": 42029,
+      "contentType": "audio/mp4"
+    },
+    "stop-crops-IN-23-439.m4a": {
+      "key": "audio/stories/stop-crops-IN-23-439.8266b591e6fa.m4a",
+      "sha256": "8266b591e6fa",
+      "bytes": 39745,
+      "contentType": "audio/mp4"
+    },
+    "stop-crops-IN-24-492.m4a": {
+      "key": "audio/stories/stop-crops-IN-24-492.77a66c68af11.m4a",
+      "sha256": "77a66c68af11",
+      "bytes": 31791,
+      "contentType": "audio/mp4"
+    },
+    "stop-crops-IN-27-530.m4a": {
+      "key": "audio/stories/stop-crops-IN-27-530.819be11b986b.m4a",
+      "sha256": "819be11b986b",
+      "bytes": 38569,
+      "contentType": "audio/mp4"
+    },
+    "stop-crops-IN-32-596.m4a": {
+      "key": "audio/stories/stop-crops-IN-32-596.8ae5ebb9984a.m4a",
+      "sha256": "8ae5ebb9984a",
+      "bytes": 43340,
+      "contentType": "audio/mp4"
+    },
+    "stop-crops-IN-33-620.m4a": {
+      "key": "audio/stories/stop-crops-IN-33-620.dca5a0c93cca.m4a",
+      "sha256": "dca5a0c93cca",
+      "bytes": 37326,
+      "contentType": "audio/mp4"
+    },
+    "stop-industries-of-india-IN-03-041.m4a": {
+      "key": "audio/stories/stop-industries-of-india-IN-03-041.faf05047aa0f.m4a",
+      "sha256": "faf05047aa0f",
+      "bytes": 45460,
+      "contentType": "audio/mp4"
+    },
+    "stop-industries-of-india-IN-06-086.m4a": {
+      "key": "audio/stories/stop-industries-of-india-IN-06-086.b816d26cedb5.m4a",
+      "sha256": "b816d26cedb5",
+      "bytes": 43719,
+      "contentType": "audio/mp4"
+    },
+    "stop-industries-of-india-IN-07-094.m4a": {
+      "key": "audio/stories/stop-industries-of-india-IN-07-094.9bc1909eaa26.m4a",
+      "sha256": "9bc1909eaa26",
+      "bytes": 46408,
+      "contentType": "audio/mp4"
+    },
+    "stop-industries-of-india-IN-08-110.m4a": {
+      "key": "audio/stories/stop-industries-of-india-IN-08-110.7a793be30502.m4a",
+      "sha256": "7a793be30502",
+      "bytes": 43089,
+      "contentType": "audio/mp4"
+    },
+    "stop-industries-of-india-IN-19-342.m4a": {
+      "key": "audio/stories/stop-industries-of-india-IN-19-342.df6d0ae2f3c9.m4a",
+      "sha256": "df6d0ae2f3c9",
+      "bytes": 44894,
+      "contentType": "audio/mp4"
+    },
+    "stop-industries-of-india-IN-21-374.m4a": {
+      "key": "audio/stories/stop-industries-of-india-IN-21-374.c850fec49869.m4a",
+      "sha256": "c850fec49869",
+      "bytes": 43616,
+      "contentType": "audio/mp4"
+    },
+    "stop-industries-of-india-IN-23-439.m4a": {
+      "key": "audio/stories/stop-industries-of-india-IN-23-439.91d532768787.m4a",
+      "sha256": "91d532768787",
+      "bytes": 43558,
+      "contentType": "audio/mp4"
+    },
+    "stop-industries-of-india-IN-24-474.m4a": {
+      "key": "audio/stories/stop-industries-of-india-IN-24-474.354042ed1da7.m4a",
+      "sha256": "354042ed1da7",
+      "bytes": 44704,
+      "contentType": "audio/mp4"
+    },
+    "stop-industries-of-india-IN-24-477.m4a": {
+      "key": "audio/stories/stop-industries-of-india-IN-24-477.d7fe2779ef7d.m4a",
+      "sha256": "d7fe2779ef7d",
+      "bytes": 41039,
+      "contentType": "audio/mp4"
+    },
+    "stop-industries-of-india-IN-27-519.m4a": {
+      "key": "audio/stories/stop-industries-of-india-IN-27-519.f3e3aa5cae21.m4a",
+      "sha256": "f3e3aa5cae21",
+      "bytes": 43316,
+      "contentType": "audio/mp4"
+    },
+    "stop-industries-of-india-IN-27-521.m4a": {
+      "key": "audio/stories/stop-industries-of-india-IN-27-521.651128980294.m4a",
+      "sha256": "651128980294",
+      "bytes": 50384,
+      "contentType": "audio/mp4"
+    },
+    "stop-industries-of-india-IN-28-536.m4a": {
+      "key": "audio/stories/stop-industries-of-india-IN-28-536.960d7a49c377.m4a",
+      "sha256": "960d7a49c377",
+      "bytes": 43428,
+      "contentType": "audio/mp4"
+    },
+    "stop-industries-of-india-IN-28-544.m4a": {
+      "key": "audio/stories/stop-industries-of-india-IN-28-544.f912dc349464.m4a",
+      "sha256": "f912dc349464",
+      "bytes": 41845,
+      "contentType": "audio/mp4"
+    },
+    "stop-industries-of-india-IN-32-595.m4a": {
+      "key": "audio/stories/stop-industries-of-india-IN-32-595.9e6e3ff2f798.m4a",
+      "sha256": "9e6e3ff2f798",
+      "bytes": 44125,
+      "contentType": "audio/mp4"
+    },
+    "stop-industries-of-india-IN-33-608.m4a": {
+      "key": "audio/stories/stop-industries-of-india-IN-33-608.b26140c22259.m4a",
+      "sha256": "b26140c22259",
+      "bytes": 41678,
+      "contentType": "audio/mp4"
+    },
+    "stop-mines-and-minerals-IN-08-112.m4a": {
+      "key": "audio/stories/stop-mines-and-minerals-IN-08-112.734c45ecfd51.m4a",
+      "sha256": "734c45ecfd51",
+      "bytes": 35450,
+      "contentType": "audio/mp4"
+    },
+    "stop-mines-and-minerals-IN-08-130.m4a": {
+      "key": "audio/stories/stop-mines-and-minerals-IN-08-130.60e75c2b5dd5.m4a",
+      "sha256": "60e75c2b5dd5",
+      "bytes": 39162,
+      "contentType": "audio/mp4"
+    },
+    "stop-mines-and-minerals-IN-09-200.m4a": {
+      "key": "audio/stories/stop-mines-and-minerals-IN-09-200.dc40edffdc96.m4a",
+      "sha256": "dc40edffdc96",
+      "bytes": 45440,
+      "contentType": "audio/mp4"
+    },
+    "stop-mines-and-minerals-IN-18-310.m4a": {
+      "key": "audio/stories/stop-mines-and-minerals-IN-18-310.a75520840753.m4a",
+      "sha256": "a75520840753",
+      "bytes": 46278,
+      "contentType": "audio/mp4"
+    },
+    "stop-mines-and-minerals-IN-19-335.m4a": {
+      "key": "audio/stories/stop-mines-and-minerals-IN-19-335.0d1e02becf89.m4a",
+      "sha256": "0d1e02becf89",
+      "bytes": 56578,
+      "contentType": "audio/mp4"
+    },
+    "stop-mines-and-minerals-IN-20-357.m4a": {
+      "key": "audio/stories/stop-mines-and-minerals-IN-20-357.ef2c9759112d.m4a",
+      "sha256": "ef2c9759112d",
+      "bytes": 44639,
+      "contentType": "audio/mp4"
+    },
+    "stop-mines-and-minerals-IN-21-374.m4a": {
+      "key": "audio/stories/stop-mines-and-minerals-IN-21-374.de358a831ab0.m4a",
+      "sha256": "de358a831ab0",
+      "bytes": 41229,
+      "contentType": "audio/mp4"
+    },
+    "stop-mines-and-minerals-IN-21-398.m4a": {
+      "key": "audio/stories/stop-mines-and-minerals-IN-21-398.326c52315784.m4a",
+      "sha256": "326c52315784",
+      "bytes": 38132,
+      "contentType": "audio/mp4"
+    },
+    "stop-mines-and-minerals-IN-22-416.m4a": {
+      "key": "audio/stories/stop-mines-and-minerals-IN-22-416.6c92bf7ca825.m4a",
+      "sha256": "6c92bf7ca825",
+      "bytes": 47754,
+      "contentType": "audio/mp4"
+    },
+    "stop-mines-and-minerals-IN-24-477.m4a": {
+      "key": "audio/stories/stop-mines-and-minerals-IN-24-477.b2ec1d96df30.m4a",
+      "sha256": "b2ec1d96df30",
+      "bytes": 42902,
+      "contentType": "audio/mp4"
+    },
+    "stop-mines-and-minerals-IN-27-505.m4a": {
+      "key": "audio/stories/stop-mines-and-minerals-IN-27-505.709250e0ba39.m4a",
+      "sha256": "709250e0ba39",
+      "bytes": 40997,
+      "contentType": "audio/mp4"
+    },
+    "stop-mines-and-minerals-IN-27-530.m4a": {
+      "key": "audio/stories/stop-mines-and-minerals-IN-27-530.0b28c044778c.m4a",
+      "sha256": "0b28c044778c",
+      "bytes": 40191,
+      "contentType": "audio/mp4"
+    },
+    "stop-mines-and-minerals-IN-28-551.m4a": {
+      "key": "audio/stories/stop-mines-and-minerals-IN-28-551.8931897418cd.m4a",
+      "sha256": "8931897418cd",
+      "bytes": 49867,
+      "contentType": "audio/mp4"
+    },
+    "stop-mines-and-minerals-IN-32-600.m4a": {
+      "key": "audio/stories/stop-mines-and-minerals-IN-32-600.a13bf93190e4.m4a",
+      "sha256": "a13bf93190e4",
+      "bytes": 46832,
+      "contentType": "audio/mp4"
+    },
+    "stop-mines-and-minerals-IN-33-608.m4a": {
+      "key": "audio/stories/stop-mines-and-minerals-IN-33-608.4becf5763c3f.m4a",
+      "sha256": "4becf5763c3f",
+      "bytes": 46103,
+      "contentType": "audio/mp4"
+    },
+    "stop-soils-of-india-IN-01-003.m4a": {
+      "key": "audio/stories/stop-soils-of-india-IN-01-003.7b132f905253.m4a",
+      "sha256": "7b132f905253",
+      "bytes": 38810,
+      "contentType": "audio/mp4"
+    },
+    "stop-soils-of-india-IN-01-014.m4a": {
+      "key": "audio/stories/stop-soils-of-india-IN-01-014.0c62b8cde91b.m4a",
+      "sha256": "0c62b8cde91b",
+      "bytes": 45095,
+      "contentType": "audio/mp4"
+    },
+    "stop-soils-of-india-IN-02-024.m4a": {
+      "key": "audio/stories/stop-soils-of-india-IN-02-024.e14bf2bf161e.m4a",
+      "sha256": "e14bf2bf161e",
+      "bytes": 39501,
+      "contentType": "audio/mp4"
+    },
+    "stop-soils-of-india-IN-03-041.m4a": {
+      "key": "audio/stories/stop-soils-of-india-IN-03-041.aed5d888af45.m4a",
+      "sha256": "aed5d888af45",
+      "bytes": 46623,
+      "contentType": "audio/mp4"
+    },
+    "stop-soils-of-india-IN-05-060.m4a": {
+      "key": "audio/stories/stop-soils-of-india-IN-05-060.a1b4f0b7de29.m4a",
+      "sha256": "a1b4f0b7de29",
+      "bytes": 44396,
+      "contentType": "audio/mp4"
+    },
+    "stop-soils-of-india-IN-08-110.m4a": {
+      "key": "audio/stories/stop-soils-of-india-IN-08-110.5a5a1a4f0b3e.m4a",
+      "sha256": "5a5a1a4f0b3e",
+      "bytes": 35307,
+      "contentType": "audio/mp4"
+    },
+    "stop-soils-of-india-IN-09-197.m4a": {
+      "key": "audio/stories/stop-soils-of-india-IN-09-197.a3accb51d78f.m4a",
+      "sha256": "a3accb51d78f",
+      "bytes": 39609,
+      "contentType": "audio/mp4"
+    },
+    "stop-soils-of-india-IN-10-230.m4a": {
+      "key": "audio/stories/stop-soils-of-india-IN-10-230.2eac18c87fec.m4a",
+      "sha256": "2eac18c87fec",
+      "bytes": 45921,
+      "contentType": "audio/mp4"
+    },
+    "stop-soils-of-india-IN-18-310.m4a": {
+      "key": "audio/stories/stop-soils-of-india-IN-18-310.6aac3239bbdf.m4a",
+      "sha256": "6aac3239bbdf",
+      "bytes": 47343,
+      "contentType": "audio/mp4"
+    },
+    "stop-soils-of-india-IN-19-335.m4a": {
+      "key": "audio/stories/stop-soils-of-india-IN-19-335.a1fcc9e054e5.m4a",
+      "sha256": "a1fcc9e054e5",
+      "bytes": 39743,
+      "contentType": "audio/mp4"
+    },
+    "stop-soils-of-india-IN-20-364.m4a": {
+      "key": "audio/stories/stop-soils-of-india-IN-20-364.6d30b7929067.m4a",
+      "sha256": "6d30b7929067",
+      "bytes": 33763,
+      "contentType": "audio/mp4"
+    },
+    "stop-soils-of-india-IN-21-398.m4a": {
+      "key": "audio/stories/stop-soils-of-india-IN-21-398.3b9d95c6efaa.m4a",
+      "sha256": "3b9d95c6efaa",
+      "bytes": 43951,
+      "contentType": "audio/mp4"
+    },
+    "stop-soils-of-india-IN-22-410.m4a": {
+      "key": "audio/stories/stop-soils-of-india-IN-22-410.ebdbc56c2610.m4a",
+      "sha256": "ebdbc56c2610",
+      "bytes": 42762,
+      "contentType": "audio/mp4"
+    },
+    "stop-soils-of-india-IN-23-439.m4a": {
+      "key": "audio/stories/stop-soils-of-india-IN-23-439.9c62967019a7.m4a",
+      "sha256": "9c62967019a7",
+      "bytes": 42611,
+      "contentType": "audio/mp4"
+    },
+    "stop-soils-of-india-IN-24-468.m4a": {
+      "key": "audio/stories/stop-soils-of-india-IN-24-468.4b4302a4c09d.m4a",
+      "sha256": "4b4302a4c09d",
+      "bytes": 33585,
+      "contentType": "audio/mp4"
+    },
+    "stop-soils-of-india-IN-27-528.m4a": {
+      "key": "audio/stories/stop-soils-of-india-IN-27-528.57db228f9369.m4a",
+      "sha256": "57db228f9369",
+      "bytes": 40024,
+      "contentType": "audio/mp4"
+    },
+    "stop-soils-of-india-IN-28-548.m4a": {
+      "key": "audio/stories/stop-soils-of-india-IN-28-548.1e3d6faa2276.m4a",
+      "sha256": "1e3d6faa2276",
+      "bytes": 43433,
+      "contentType": "audio/mp4"
+    },
+    "stop-soils-of-india-IN-29-576.m4a": {
+      "key": "audio/stories/stop-soils-of-india-IN-29-576.d386b56a113b.m4a",
+      "sha256": "d386b56a113b",
+      "bytes": 41642,
+      "contentType": "audio/mp4"
+    },
+    "stop-soils-of-india-IN-33-620.m4a": {
+      "key": "audio/stories/stop-soils-of-india-IN-33-620.34fc9e7c63fe.m4a",
+      "sha256": "34fc9e7c63fe",
+      "bytes": 41441,
+      "contentType": "audio/mp4"
+    },
+    "stop-soils-of-india-IN-35-640.m4a": {
+      "key": "audio/stories/stop-soils-of-india-IN-35-640.9efb81e3407f.m4a",
+      "sha256": "9efb81e3407f",
+      "bytes": 37393,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-09-157.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-09-157.a6655362e15f.m4a",
+      "sha256": "a6655362e15f",
+      "bytes": 70202,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-19-342.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-19-342.f7af534dadbe.m4a",
+      "sha256": "f7af534dadbe",
+      "bytes": 97601,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-32-601.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-32-601.e54604e5a904.m4a",
+      "sha256": "e54604e5a904",
+      "bytes": 88377,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-33-603.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-33-603.23ee7546f912.m4a",
+      "sha256": "23ee7546f912",
+      "bytes": 74750,
+      "contentType": "audio/mp4"
+    },
+    "stop-vegetation-and-forests-IN-01-014.m4a": {
+      "key": "audio/stories/stop-vegetation-and-forests-IN-01-014.7dd4976a23a0.m4a",
+      "sha256": "7dd4976a23a0",
+      "bytes": 42489,
+      "contentType": "audio/mp4"
+    },
+    "stop-vegetation-and-forests-IN-02-024.m4a": {
+      "key": "audio/stories/stop-vegetation-and-forests-IN-02-024.413f4edee8fc.m4a",
+      "sha256": "413f4edee8fc",
+      "bytes": 44966,
+      "contentType": "audio/mp4"
+    },
+    "stop-vegetation-and-forests-IN-05-066.m4a": {
+      "key": "audio/stories/stop-vegetation-and-forests-IN-05-066.9d86a7224bbf.m4a",
+      "sha256": "9d86a7224bbf",
+      "bytes": 36845,
+      "contentType": "audio/mp4"
+    },
+    "stop-vegetation-and-forests-IN-07-094.m4a": {
+      "key": "audio/stories/stop-vegetation-and-forests-IN-07-094.3fa4bfd61087.m4a",
+      "sha256": "3fa4bfd61087",
+      "bytes": 45512,
+      "contentType": "audio/mp4"
+    },
+    "stop-vegetation-and-forests-IN-08-114.m4a": {
+      "key": "audio/stories/stop-vegetation-and-forests-IN-08-114.6f6c26f98a72.m4a",
+      "sha256": "6f6c26f98a72",
+      "bytes": 44008,
+      "contentType": "audio/mp4"
+    },
+    "stop-vegetation-and-forests-IN-17-298.m4a": {
+      "key": "audio/stories/stop-vegetation-and-forests-IN-17-298.d28f91d286b0.m4a",
+      "sha256": "d28f91d286b0",
+      "bytes": 42434,
+      "contentType": "audio/mp4"
+    },
+    "stop-vegetation-and-forests-IN-18-310.m4a": {
+      "key": "audio/stories/stop-vegetation-and-forests-IN-18-310.1488e740ea84.m4a",
+      "sha256": "1488e740ea84",
+      "bytes": 40726,
+      "contentType": "audio/mp4"
+    },
+    "stop-vegetation-and-forests-IN-19-327.m4a": {
+      "key": "audio/stories/stop-vegetation-and-forests-IN-19-327.dd27b5c37dcb.m4a",
+      "sha256": "dd27b5c37dcb",
+      "bytes": 45893,
+      "contentType": "audio/mp4"
+    },
+    "stop-vegetation-and-forests-IN-20-364.m4a": {
+      "key": "audio/stories/stop-vegetation-and-forests-IN-20-364.f3ddd2d8d4c7.m4a",
+      "sha256": "f3ddd2d8d4c7",
+      "bytes": 43500,
+      "contentType": "audio/mp4"
+    },
+    "stop-vegetation-and-forests-IN-22-416.m4a": {
+      "key": "audio/stories/stop-vegetation-and-forests-IN-22-416.a05c697a2674.m4a",
+      "sha256": "a05c697a2674",
+      "bytes": 41257,
+      "contentType": "audio/mp4"
+    },
+    "stop-vegetation-and-forests-IN-23-451.m4a": {
+      "key": "audio/stories/stop-vegetation-and-forests-IN-23-451.ad94d907bfb8.m4a",
+      "sha256": "ad94d907bfb8",
+      "bytes": 45694,
+      "contentType": "audio/mp4"
+    },
+    "stop-vegetation-and-forests-IN-24-479.m4a": {
+      "key": "audio/stories/stop-vegetation-and-forests-IN-24-479.52dbd423b55d.m4a",
+      "sha256": "52dbd423b55d",
+      "bytes": 38714,
+      "contentType": "audio/mp4"
+    },
+    "stop-vegetation-and-forests-IN-29-575.m4a": {
+      "key": "audio/stories/stop-vegetation-and-forests-IN-29-575.b68682ac6c20.m4a",
+      "sha256": "b68682ac6c20",
+      "bytes": 40104,
+      "contentType": "audio/mp4"
+    },
+    "stop-vegetation-and-forests-IN-32-596.m4a": {
+      "key": "audio/stories/stop-vegetation-and-forests-IN-32-596.23e8766c80f9.m4a",
+      "sha256": "23e8766c80f9",
+      "bytes": 46903,
+      "contentType": "audio/mp4"
+    },
+    "stop-vegetation-and-forests-IN-33-617.m4a": {
+      "key": "audio/stories/stop-vegetation-and-forests-IN-33-617.1ece16e8f346.m4a",
+      "sha256": "1ece16e8f346",
+      "bytes": 42912,
+      "contentType": "audio/mp4"
+    },
+    "stop-vegetation-and-forests-IN-35-640.m4a": {
+      "key": "audio/stories/stop-vegetation-and-forests-IN-35-640.1e2aafdb758f.m4a",
+      "sha256": "1e2aafdb758f",
+      "bytes": 41011,
+      "contentType": "audio/mp4"
+    },
+    "stop-wildlife-and-fauna-IN-01-003.m4a": {
+      "key": "audio/stories/stop-wildlife-and-fauna-IN-01-003.0eca8478e92d.m4a",
+      "sha256": "0eca8478e92d",
+      "bytes": 40682,
+      "contentType": "audio/mp4"
+    },
+    "stop-wildlife-and-fauna-IN-05-057.m4a": {
+      "key": "audio/stories/stop-wildlife-and-fauna-IN-05-057.5400546c6ff1.m4a",
+      "sha256": "5400546c6ff1",
+      "bytes": 41142,
+      "contentType": "audio/mp4"
+    },
+    "stop-wildlife-and-fauna-IN-08-114.m4a": {
+      "key": "audio/stories/stop-wildlife-and-fauna-IN-08-114.298d29f95c93.m4a",
+      "sha256": "298d29f95c93",
+      "bytes": 42978,
+      "contentType": "audio/mp4"
+    },
+    "stop-wildlife-and-fauna-IN-14-278.m4a": {
+      "key": "audio/stories/stop-wildlife-and-fauna-IN-14-278.10f9874fe684.m4a",
+      "sha256": "10f9874fe684",
+      "bytes": 49628,
+      "contentType": "audio/mp4"
+    },
+    "stop-wildlife-and-fauna-IN-18-321.m4a": {
+      "key": "audio/stories/stop-wildlife-and-fauna-IN-18-321.aa0cc1227221.m4a",
+      "sha256": "aa0cc1227221",
+      "bytes": 39737,
+      "contentType": "audio/mp4"
+    },
+    "stop-wildlife-and-fauna-IN-21-386.m4a": {
+      "key": "audio/stories/stop-wildlife-and-fauna-IN-21-386.61ff6d326e03.m4a",
+      "sha256": "61ff6d326e03",
+      "bytes": 45519,
+      "contentType": "audio/mp4"
+    },
+    "stop-wildlife-and-fauna-IN-22-416.m4a": {
+      "key": "audio/stories/stop-wildlife-and-fauna-IN-22-416.488a8489a917.m4a",
+      "sha256": "488a8489a917",
+      "bytes": 48330,
+      "contentType": "audio/mp4"
+    },
+    "stop-wildlife-and-fauna-IN-23-426.m4a": {
+      "key": "audio/stories/stop-wildlife-and-fauna-IN-23-426.56300ae32e62.m4a",
+      "sha256": "56300ae32e62",
+      "bytes": 43407,
+      "contentType": "audio/mp4"
+    },
+    "stop-wildlife-and-fauna-IN-24-468.m4a": {
+      "key": "audio/stories/stop-wildlife-and-fauna-IN-24-468.f89faf0756b3.m4a",
+      "sha256": "f89faf0756b3",
+      "bytes": 37632,
+      "contentType": "audio/mp4"
+    },
+    "stop-wildlife-and-fauna-IN-27-505.m4a": {
+      "key": "audio/stories/stop-wildlife-and-fauna-IN-27-505.745d0b9b52e5.m4a",
+      "sha256": "745d0b9b52e5",
+      "bytes": 47472,
+      "contentType": "audio/mp4"
+    },
+    "stop-wildlife-and-fauna-IN-29-576.m4a": {
+      "key": "audio/stories/stop-wildlife-and-fauna-IN-29-576.b4c50e6147d0.m4a",
+      "sha256": "b4c50e6147d0",
+      "bytes": 47128,
+      "contentType": "audio/mp4"
+    },
+    "stop-wildlife-and-fauna-IN-29-577.m4a": {
+      "key": "audio/stories/stop-wildlife-and-fauna-IN-29-577.ccb5aa3d3da1.m4a",
+      "sha256": "ccb5aa3d3da1",
+      "bytes": 43208,
+      "contentType": "audio/mp4"
+    },
+    "stop-wildlife-and-fauna-IN-32-590.m4a": {
+      "key": "audio/stories/stop-wildlife-and-fauna-IN-32-590.ff33a8754648.m4a",
+      "sha256": "ff33a8754648",
+      "bytes": 48950,
+      "contentType": "audio/mp4"
+    },
+    "stop-wildlife-and-fauna-IN-32-596.m4a": {
+      "key": "audio/stories/stop-wildlife-and-fauna-IN-32-596.eb9ff157bd7a.m4a",
+      "sha256": "eb9ff157bd7a",
+      "bytes": 45847,
+      "contentType": "audio/mp4"
+    },
+    "stop-wildlife-and-fauna-IN-33-611.m4a": {
+      "key": "audio/stories/stop-wildlife-and-fauna-IN-33-611.5b3fa195e293.m4a",
+      "sha256": "5b3fa195e293",
+      "bytes": 45605,
+      "contentType": "audio/mp4"
+    },
+    "stop-wildlife-and-fauna-IN-33-626.m4a": {
+      "key": "audio/stories/stop-wildlife-and-fauna-IN-33-626.8048480a99a2.m4a",
+      "sha256": "8048480a99a2",
+      "bytes": 42088,
+      "contentType": "audio/mp4"
+    },
+    "state-elections-2011.m4a": {
+      "key": "audio/stories/state-elections-2011.d5d0cacb865a.m4a",
+      "sha256": "d5d0cacb865a",
+      "bytes": 39482,
+      "contentType": "audio/mp4"
+    },
+    "state-elections-2016.m4a": {
+      "key": "audio/stories/state-elections-2016.77fda620eebf.m4a",
+      "sha256": "77fda620eebf",
+      "bytes": 61017,
+      "contentType": "audio/mp4"
+    },
+    "state-elections-2018.m4a": {
+      "key": "audio/stories/state-elections-2018.807949f98943.m4a",
+      "sha256": "807949f98943",
+      "bytes": 47840,
+      "contentType": "audio/mp4"
+    },
+    "state-elections-2021.m4a": {
+      "key": "audio/stories/state-elections-2021.d87c9183ffa8.m4a",
+      "sha256": "d87c9183ffa8",
+      "bytes": 61362,
+      "contentType": "audio/mp4"
+    },
+    "state-elections-2022.m4a": {
+      "key": "audio/stories/state-elections-2022.0fa453c6609b.m4a",
+      "sha256": "0fa453c6609b",
+      "bytes": 42526,
+      "contentType": "audio/mp4"
+    },
+    "state-elections-2023.m4a": {
+      "key": "audio/stories/state-elections-2023.8a52bc23eb21.m4a",
+      "sha256": "8a52bc23eb21",
+      "bytes": 57013,
+      "contentType": "audio/mp4"
+    },
+    "state-elections-2026.m4a": {
+      "key": "audio/stories/state-elections-2026.33413a61b060.m4a",
+      "sha256": "33413a61b060",
+      "bytes": 59165,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-01-010.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-01-010.894bf81aa291.m4a",
+      "sha256": "894bf81aa291",
+      "bytes": 91654,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-02-024.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-02-024.4fc872fbe84b.m4a",
+      "sha256": "4fc872fbe84b",
+      "bytes": 88255,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-03-041.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-03-041.a7d9a0bb0a9f.m4a",
+      "sha256": "a7d9a0bb0a9f",
+      "bytes": 89474,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-05-060.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-05-060.6ca301ec5473.m4a",
+      "sha256": "6ca301ec5473",
+      "bytes": 77883,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-07-094.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-07-094.d6a75e52d53b.m4a",
+      "sha256": "d6a75e52d53b",
+      "bytes": 77903,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-08-110.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-08-110.ac6e256f59ea.m4a",
+      "sha256": "ac6e256f59ea",
+      "bytes": 77817,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-10-230.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-10-230.3c1b1e8513ae.m4a",
+      "sha256": "3c1b1e8513ae",
+      "bytes": 79914,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-14-278.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-14-278.f7326389d193.m4a",
+      "sha256": "f7326389d193",
+      "bytes": 75808,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-17-298.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-17-298.93d95c31c632.m4a",
+      "sha256": "93d95c31c632",
+      "bytes": 74430,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-18-321.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-18-321.9b41565baeaa.m4a",
+      "sha256": "9b41565baeaa",
+      "bytes": 90028,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-20-364.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-20-364.3f53eb4e8a8c.m4a",
+      "sha256": "3f53eb4e8a8c",
+      "bytes": 77228,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-21-386.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-21-386.1f4d7489a540.m4a",
+      "sha256": "1f4d7489a540",
+      "bytes": 84534,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-22-410.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-22-410.0060f7ffebb0.m4a",
+      "sha256": "0060f7ffebb0",
+      "bytes": 74288,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-23-444.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-23-444.bf6ffc67ecc9.m4a",
+      "sha256": "bf6ffc67ecc9",
+      "bytes": 82671,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-24-474.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-24-474.1897f57caf35.m4a",
+      "sha256": "1897f57caf35",
+      "bytes": 92456,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-27-519.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-27-519.df52dd043036.m4a",
+      "sha256": "df52dd043036",
+      "bytes": 82562,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-28-536.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-28-536.8e61ca50ddd6.m4a",
+      "sha256": "8e61ca50ddd6",
+      "bytes": 120441,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-29-572.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-29-572.6710d45641dd.m4a",
+      "sha256": "6710d45641dd",
+      "bytes": 85425,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-30-585.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-30-585.ad71ed56ff86.m4a",
+      "sha256": "ad71ed56ff86",
+      "bytes": 72938,
+      "contentType": "audio/mp4"
     }
   },
   "bundles": {
     "plugins-catalog.json": {
-      "key": "datasets/catalog/plugins-catalog.c5e2a5b630c9.json",
-      "sha256": "c5e2a5b630c9",
-      "bytes": 23010,
+      "key": "datasets/catalog/plugins-catalog.2b40c6c31136.json",
+      "sha256": "2b40c6c31136",
+      "bytes": 54402,
       "contentType": "application/json"
     },
     "atlas-index.json": {
-      "key": "datasets/search/atlas-index.009e0d809ebe.json",
-      "sha256": "009e0d809ebe",
-      "bytes": 12534,
+      "key": "datasets/search/atlas-index.e6be05ecc231.json",
+      "sha256": "e6be05ecc231",
+      "bytes": 29661,
       "contentType": "application/json"
     }
   }

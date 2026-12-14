@@ -1,0 +1,35 @@
+{
+  "id": "state-elections-1977",
+  "domain": "state-elections",
+  "temporalMode": "time-series",
+  "name": "State Elections: 1977 Vidhan Sabhas — Janata & Left Front",
+  "description": "1977 State Elections: Janata Party sweeps northern Vidhan Sabhas while CPI(M) Left Front begins 34-year rule in West Bengal.",
+  "year": 1977,
+  "snapshotDate": "1977-06-20",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "state elections",
+    "vidhan sabha",
+    "chief minister",
+    "legislative assembly",
+    "1977"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "State Vidhan Sabhas (1977)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "State Legislative Assemblies",
+      "confidence": "high"
+    }
+  ]
+}

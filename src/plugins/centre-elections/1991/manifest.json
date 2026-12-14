@@ -1,0 +1,36 @@
+{
+  "id": "centre-elections-1991",
+  "domain": "centre-elections",
+  "temporalMode": "time-series",
+  "name": "Centre Elections: 10th Lok Sabha (1991)",
+  "description": "10th Lok Sabha (1991): Congress emerges as the largest party (244 seats); P. V. Narasimha Rao heads a minority government launching economic liberalisation.",
+  "year": 1991,
+  "snapshotDate": "1991-06-21",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "centre elections",
+    "lok sabha",
+    "rajya sabha",
+    "parliament",
+    "1991",
+    "p. v. narasimha rao"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "10th Lok Sabha (1991)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "General Election 1991",
+      "confidence": "high"
+    }
+  ]
+}

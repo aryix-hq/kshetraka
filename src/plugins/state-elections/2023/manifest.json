@@ -1,0 +1,35 @@
+{
+  "id": "state-elections-2023",
+  "domain": "state-elections",
+  "temporalMode": "time-series",
+  "name": "State Elections: 2023 Vidhan Sabhas — KA, MP, RJ, CG, TS, NE",
+  "description": "2023 State Elections: Congress wins Karnataka and Telangana; BJP wins Madhya Pradesh, Rajasthan, and Chhattisgarh; ZPM wins Mizoram.",
+  "year": 2023,
+  "snapshotDate": "2023-12-03",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "state elections",
+    "vidhan sabha",
+    "chief minister",
+    "legislative assembly",
+    "2023"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "State Vidhan Sabhas (2023)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "State Legislative Assemblies",
+      "confidence": "high"
+    }
+  ]
+}

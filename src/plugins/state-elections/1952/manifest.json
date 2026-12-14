@@ -1,0 +1,35 @@
+{
+  "id": "state-elections-1952",
+  "domain": "state-elections",
+  "temporalMode": "time-series",
+  "name": "State Elections: Inaugural Vidhan Sabhas (1952)",
+  "description": "1952 State Assembly Elections: Indian National Congress sweeps inaugural Part A and Part B State Vidhan Sabhas.",
+  "year": 1952,
+  "snapshotDate": "1952-05-01",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "state elections",
+    "vidhan sabha",
+    "chief minister",
+    "legislative assembly",
+    "1952"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "State Vidhan Sabhas (1952)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "State Legislative Assemblies",
+      "confidence": "high"
+    }
+  ]
+}

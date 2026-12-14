@@ -1,0 +1,36 @@
+{
+  "id": "centre-elections-2004",
+  "domain": "centre-elections",
+  "temporalMode": "time-series",
+  "name": "Centre Elections: 14th Lok Sabha (2004)",
+  "description": "14th Lok Sabha (2004): Congress-led UPA forms the Union Government under Prime Minister Manmohan Singh.",
+  "year": 2004,
+  "snapshotDate": "2004-05-22",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "centre elections",
+    "lok sabha",
+    "rajya sabha",
+    "parliament",
+    "2004",
+    "manmohan singh"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "14th Lok Sabha (2004)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "General Election 2004",
+      "confidence": "high"
+    }
+  ]
+}

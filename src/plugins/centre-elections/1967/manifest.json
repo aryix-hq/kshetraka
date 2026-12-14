@@ -1,0 +1,36 @@
+{
+  "id": "centre-elections-1967",
+  "domain": "centre-elections",
+  "temporalMode": "time-series",
+  "name": "Centre Elections: 4th Lok Sabha (1967)",
+  "description": "4th Lok Sabha (1967): Congress retains a reduced Centre majority (283/520) under Prime Minister Indira Gandhi.",
+  "year": 1967,
+  "snapshotDate": "1967-03-16",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "centre elections",
+    "lok sabha",
+    "rajya sabha",
+    "parliament",
+    "1967",
+    "indira gandhi"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "4th Lok Sabha (1967)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "General Election 1967",
+      "confidence": "high"
+    }
+  ]
+}

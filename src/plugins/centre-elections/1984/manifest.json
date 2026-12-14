@@ -1,0 +1,36 @@
+{
+  "id": "centre-elections-1984",
+  "domain": "centre-elections",
+  "temporalMode": "time-series",
+  "name": "Centre Elections: 8th Lok Sabha (1984)",
+  "description": "8th Lok Sabha (1984): Led by Rajiv Gandhi, Congress achieves an all-time record of 414/541 Lok Sabha seats.",
+  "year": 1984,
+  "snapshotDate": "1984-12-31",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "centre elections",
+    "lok sabha",
+    "rajya sabha",
+    "parliament",
+    "1984",
+    "rajiv gandhi"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "8th Lok Sabha (1984)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "General Election 1984",
+      "confidence": "high"
+    }
+  ]
+}

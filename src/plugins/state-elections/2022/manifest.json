@@ -1,0 +1,35 @@
+{
+  "id": "state-elections-2022",
+  "domain": "state-elections",
+  "temporalMode": "time-series",
+  "name": "State Elections: 2022 Vidhan Sabhas — UP, PB, GJ, HP, UK, GA, MN",
+  "description": "2022 State Elections: BJP retains UP, Gujarat, Uttarakhand, Goa, and Manipur; AAP sweeps Punjab; Congress wins Himachal Pradesh.",
+  "year": 2022,
+  "snapshotDate": "2022-03-10",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "state elections",
+    "vidhan sabha",
+    "chief minister",
+    "legislative assembly",
+    "2022"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "State Vidhan Sabhas (2022)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "State Legislative Assemblies",
+      "confidence": "high"
+    }
+  ]
+}
