@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import audioManifestJson from "../data/audioManifest.json";
+import { resolveAudioUrl } from "./audioUrl";
 import {
   getCulturalRecord,
   getTemporalSlices,
@@ -7,7 +7,6 @@ import {
   type LoadedDataset
 } from "../plugins/loader";
 
-const AUDIO_MANIFEST = audioManifestJson as Record<string, string>;
 import type {
   PluginManifest,
   RegionIndexEntry,
@@ -176,8 +175,8 @@ export function RegionDrawer({
                 languageLabel: "English (India)",
                 audioUrl: activeManifest
                   ? activeManifest.domain === "polities"
-                    ? AUDIO_MANIFEST[activeManifest.id]
-                    : AUDIO_MANIFEST[`stop-${activeManifest.domain}-${region.regionId}`]
+                    ? resolveAudioUrl(activeManifest.id)
+                    : resolveAudioUrl(`stop-${activeManifest.domain}-${region.regionId}`)
                   : undefined,
                 inlineText: inlineNarration
               }
