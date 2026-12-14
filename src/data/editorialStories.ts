@@ -453,7 +453,43 @@ export const DOMAIN_STORIES: Record<string, DomainStory> = {
         narrationText: "Coringa in East Godavari forms India's second-largest tidal mangrove ecosystem."
       }
     ]
+  },
+  elections: {
+    domain: "elections",
+    thesis:
+      "From the 1951–52 inaugural universal-adult-franchise ballot to 2024's 18th Lok Sabha, scrub India's Lok Sabha general elections, Rajya Sabha state representation, and Vidhan Sabha federal milestones.",
+    calloutStat: "18",
+    calloutLabel: "General Elections (1952–2024)",
+    tourStops: [
+      {
+        regionId: "IN-07-094",
+        title: "Parliament of India, New Delhi",
+        story: "Seat of the 543-member Lok Sabha and 245-member Rajya Sabha, anchoring India's parliamentary democracy since 1952.",
+        narrationText: "New Delhi houses the Lok Sabha and Rajya Sabha, anchoring India's parliamentary democracy since 1952."
+      }
+    ]
   }
+};
+
+export const ELECTIONS_CHRONICLES: Record<number, YearChronicle> = {
+  1952: { year: 1952, headline: "1st Lok Sabha — Jawaharlal Nehru", summary: "Indian National Congress wins 364/489 seats in India's inaugural general election alongside State Vidhan Sabhas.", keyChanges: ["First universal adult franchise election", "PM Jawaharlal Nehru", "Inaugural Rajya Sabha constituted"], focusRegionId: "IN-07-094", narrationText: "1952. Indian National Congress wins the first Lok Sabha election under Prime Minister Jawaharlal Nehru." },
+  1957: { year: 1957, headline: "2nd Lok Sabha — Jawaharlal Nehru", summary: "Congress wins 371/494 seats at the Centre while Kerala Vidhan Sabha elects the world's first Communist state government.", keyChanges: ["PM Jawaharlal Nehru re-elected", "CPI forms Kerala Vidhan Sabha government"], focusRegionId: "IN-07-094", narrationText: "1957. Congress retains the second Lok Sabha, while Kerala elects a Communist state government." },
+  1962: { year: 1962, headline: "3rd Lok Sabha — Jawaharlal Nehru", summary: "Congress wins 361/494 seats; Nehru leads the third Lok Sabha, succeeded later in the term by Lal Bahadur Shastri and Indira Gandhi.", keyChanges: ["3rd Lok Sabha formed", "PM Jawaharlal Nehru (later Shastri & Indira Gandhi)"], focusRegionId: "IN-07-094", narrationText: "1962. Congress wins the third Lok Sabha election under Prime Minister Jawaharlal Nehru." },
+  1967: { year: 1967, headline: "4th Lok Sabha — Indira Gandhi", summary: "Congress holds the Centre (283/520) under Indira Gandhi while non-Congress coalitions sweep multiple State Vidhan Sabhas.", keyChanges: ["PM Indira Gandhi", "SVD & DMK win key Vidhan Sabhas"], focusRegionId: "IN-07-094", narrationText: "1967. Indira Gandhi leads Congress at the Centre while opposition coalitions win several state assemblies." },
+  1971: { year: 1971, headline: "5th Lok Sabha — Indira Gandhi", summary: "INC(R) wins a 352/518 two-thirds majority, decoupling Lok Sabha polls from most Vidhan Sabha schedules.", keyChanges: ["INC(R) wins 352 seats", "Lok Sabha & Vidhan Sabha cycles delinked"], focusRegionId: "IN-07-094", narrationText: "1971. Indira Gandhi wins a two-thirds majority in the fifth Lok Sabha." },
+  1977: { year: 1977, headline: "6th Lok Sabha — Morarji Desai", summary: "Janata Party wins 295/542 seats, forming India's first non-Congress Union Government under Morarji Desai.", keyChanges: ["First non-Congress Centre government", "PM Morarji Desai"], focusRegionId: "IN-07-094", narrationText: "1977. The Janata Party forms India's first non-Congress Union Government under Morarji Desai." },
+  1980: { year: 1980, headline: "7th Lok Sabha — Indira Gandhi", summary: "Indira Gandhi's INC(I) returns to power with 353/529 seats in the 7th Lok Sabha.", keyChanges: ["PM Indira Gandhi returns", "353/529 Lok Sabha seats"], focusRegionId: "IN-07-094", narrationText: "1980. Indira Gandhi returns to power with 353 seats in the seventh Lok Sabha." },
+  1984: { year: 1984, headline: "8th Lok Sabha — Rajiv Gandhi", summary: "Congress wins an all-time record 414/541 Lok Sabha seats under Prime Minister Rajiv Gandhi.", keyChanges: ["Record 414 Lok Sabha seats", "PM Rajiv Gandhi"], focusRegionId: "IN-07-094", narrationText: "1984. Rajiv Gandhi leads Congress to an all-time record of 414 Lok Sabha seats." },
+  1989: { year: 1989, headline: "9th Lok Sabha — V. P. Singh", summary: "V. P. Singh's National Front forms a coalition government, ushering in India's multi-party coalition era.", keyChanges: ["National Front coalition", "PM V. P. Singh"], focusRegionId: "IN-07-094", narrationText: "1989. V. P. Singh's National Front ushers in India's coalition era." },
+  1991: { year: 1991, headline: "10th Lok Sabha — P. V. Narasimha Rao", summary: "Congress forms a minority government under P. V. Narasimha Rao, launching India's 1991 economic liberalisation.", keyChanges: ["PM P. V. Narasimha Rao", "1991 economic reforms"], focusRegionId: "IN-07-094", narrationText: "1991. P. V. Narasimha Rao forms a Congress minority government and launches economic liberalisation." },
+  1996: { year: 1996, headline: "11th Lok Sabha — United Front", summary: "Following Atal Bihari Vajpayee's 13-day government, the 13-party United Front forms the Union Government.", keyChanges: ["13-day Vajpayee govt", "United Front (Deve Gowda & Gujral)"], focusRegionId: "IN-07-094", narrationText: "1996. A hung eleventh Lok Sabha leads to the 13-party United Front coalition government." },
+  1998: { year: 1998, headline: "12th Lok Sabha — Atal Bihari Vajpayee", summary: "BJP-led NDA forms the Union Government under Prime Minister Atal Bihari Vajpayee.", keyChanges: ["NDA coalition formed", "PM Atal Bihari Vajpayee"], focusRegionId: "IN-07-094", narrationText: "1998. Atal Bihari Vajpayee forms the BJP-led NDA coalition government." },
+  1999: { year: 1999, headline: "13th Lok Sabha — Atal Bihari Vajpayee", summary: "The 24-party NDA wins 303/543 seats, completing India's first full-term non-Congress coalition government.", keyChanges: ["NDA wins 303 seats", "Full 5-year coalition term"], focusRegionId: "IN-07-094", narrationText: "1999. The NDA wins 303 seats under Prime Minister Atal Bihari Vajpayee." },
+  2004: { year: 2004, headline: "14th Lok Sabha — Manmohan Singh", summary: "Congress-led UPA forms the government under Prime Minister Manmohan Singh; EVMs used nationwide.", keyChanges: ["UPA coalition", "PM Manmohan Singh", "Nationwide EVMs"], focusRegionId: "IN-07-094", narrationText: "2004. The UPA coalition forms the government under Prime Minister Manmohan Singh." },
+  2009: { year: 2009, headline: "15th Lok Sabha — Manmohan Singh", summary: "UPA wins 262/543 seats, returning Prime Minister Manmohan Singh for a second full term.", keyChanges: ["UPA-II formed", "PM Manmohan Singh"], focusRegionId: "IN-07-094", narrationText: "2009. Manmohan Singh returns as Prime Minister in the fifteenth Lok Sabha." },
+  2014: { year: 2014, headline: "16th Lok Sabha — Narendra Modi", summary: "BJP wins 282/543 seats (NDA 336), India's first single-party majority since 1984; Narendra Modi becomes PM.", keyChanges: ["BJP single-party majority (282)", "PM Narendra Modi"], focusRegionId: "IN-07-094", narrationText: "2014. Narendra Modi becomes Prime Minister as the BJP wins a single-party majority." },
+  2019: { year: 2019, headline: "17th Lok Sabha — Narendra Modi", summary: "BJP expands to 303/543 seats (NDA 353), returning Narendra Modi as Prime Minister.", keyChanges: ["BJP wins 303 seats", "PM Narendra Modi"], focusRegionId: "IN-07-094", narrationText: "2019. Narendra Modi returns as Prime Minister with 303 BJP seats in the seventeenth Lok Sabha." },
+  2024: { year: 2024, headline: "18th Lok Sabha — Narendra Modi (NDA)", summary: "NDA wins 293/543 seats (BJP 240, INDIA bloc 234); Narendra Modi forms a coalition Union Government.", keyChanges: ["NDA 293 vs INDIA bloc 234", "PM Narendra Modi coalition term"], focusRegionId: "IN-07-094", narrationText: "2024. The NDA wins 293 seats in the eighteenth Lok Sabha under Prime Minister Narendra Modi." }
 };
 
 export const POLITIES_CHRONICLES: Record<number, YearChronicle> = {

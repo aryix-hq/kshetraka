@@ -1,0 +1,785 @@
+{
+  "coverageMode": "complete",
+  "year": 2024,
+  "snapshotDate": "2024-06-09",
+  "categories": {
+    "inc-majority": {
+      "categoryId": "inc-majority",
+      "label": "Indian National Congress Majority",
+      "paletteToken": "indus-cerulean"
+    },
+    "inc-coalition": {
+      "categoryId": "inc-coalition",
+      "label": "Congress Minority / Coalition",
+      "paletteToken": "peacock-teal"
+    },
+    "janata-coalition": {
+      "categoryId": "janata-coalition",
+      "label": "Janata Party / National Front",
+      "paletteToken": "cardamom-sage"
+    },
+    "united-front": {
+      "categoryId": "united-front",
+      "label": "United Front Coalition",
+      "paletteToken": "deccan-slate"
+    },
+    "upa-coalition": {
+      "categoryId": "upa-coalition",
+      "label": "United Progressive Alliance (UPA)",
+      "paletteToken": "turmeric-gold"
+    },
+    "nda-coalition": {
+      "categoryId": "nda-coalition",
+      "label": "National Democratic Alliance (NDA)",
+      "paletteToken": "ochre-saffron"
+    }
+  },
+  "stateDefaults": {
+    "IN-01": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Jammu & Kashmir in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 4 Rajya Sabha seats & Legislative Assembly (J&K).",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:4"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "4 elected seats from Jammu & Kashmir",
+        "vidhanSabha": "Legislative Assembly (J&K)"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-99": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Ladakh in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 0 Rajya Sabha seats & Hill Development Councils (Leh/Kargil).",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:0"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "0 elected seats from Ladakh",
+        "vidhanSabha": "Hill Development Councils (Leh/Kargil)"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-02": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Himachal Pradesh in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 3 Rajya Sabha seats & 68-seat Vidhan Sabha.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:3"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "3 elected seats from Himachal Pradesh",
+        "vidhanSabha": "68-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Punjab in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 7 Rajya Sabha seats & 117-seat Vidhan Sabha.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:7"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "7 elected seats from Punjab",
+        "vidhanSabha": "117-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Chandigarh in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 0 Rajya Sabha seats & Union Territory (Parliamentary Constituency).",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:0"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "0 elected seats from Chandigarh",
+        "vidhanSabha": "Union Territory (Parliamentary Constituency)"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Uttarakhand in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 3 Rajya Sabha seats & 70-seat Vidhan Sabha.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:3"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "3 elected seats from Uttarakhand",
+        "vidhanSabha": "70-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Haryana in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 5 Rajya Sabha seats & 90-seat Vidhan Sabha.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:5"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "5 elected seats from Haryana",
+        "vidhanSabha": "90-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Delhi in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 3 Rajya Sabha seats & 70-seat Delhi Vidhan Sabha.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:3"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "3 elected seats from Delhi",
+        "vidhanSabha": "70-seat Delhi Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Rajasthan in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 10 Rajya Sabha seats & 200-seat Vidhan Sabha.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:10"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "10 elected seats from Rajasthan",
+        "vidhanSabha": "200-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Uttar Pradesh in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 31 Rajya Sabha seats & 403-seat Vidhan Sabha & 100-seat Vidhan Parishad.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:31"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "31 elected seats from Uttar Pradesh",
+        "vidhanSabha": "403-seat Vidhan Sabha & 100-seat Vidhan Parishad"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Bihar in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 16 Rajya Sabha seats & 243-seat Vidhan Sabha & 75-seat Vidhan Parishad.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:16"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "16 elected seats from Bihar",
+        "vidhanSabha": "243-seat Vidhan Sabha & 75-seat Vidhan Parishad"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-11": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Sikkim in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 1 Rajya Sabha seats & 32-seat Vidhan Sabha.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "1 elected seats from Sikkim",
+        "vidhanSabha": "32-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-12": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Arunachal Pradesh in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 1 Rajya Sabha seats & 60-seat Vidhan Sabha.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "1 elected seats from Arunachal Pradesh",
+        "vidhanSabha": "60-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Nagaland in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 1 Rajya Sabha seats & 60-seat Vidhan Sabha.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "1 elected seats from Nagaland",
+        "vidhanSabha": "60-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Manipur in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 1 Rajya Sabha seats & 60-seat Vidhan Sabha.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "1 elected seats from Manipur",
+        "vidhanSabha": "60-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-15": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Mizoram in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 1 Rajya Sabha seats & 40-seat Vidhan Sabha.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "1 elected seats from Mizoram",
+        "vidhanSabha": "40-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-16": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Tripura in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 1 Rajya Sabha seats & 60-seat Vidhan Sabha.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "1 elected seats from Tripura",
+        "vidhanSabha": "60-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Meghalaya in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 1 Rajya Sabha seats & 60-seat Vidhan Sabha.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "1 elected seats from Meghalaya",
+        "vidhanSabha": "60-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Assam in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 7 Rajya Sabha seats & 126-seat Vidhan Sabha.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:7"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "7 elected seats from Assam",
+        "vidhanSabha": "126-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "West Bengal in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 16 Rajya Sabha seats & 294-seat Vidhan Sabha.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:16"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "16 elected seats from West Bengal",
+        "vidhanSabha": "294-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Jharkhand in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 6 Rajya Sabha seats & 81-seat Vidhan Sabha.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:6"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "6 elected seats from Jharkhand",
+        "vidhanSabha": "81-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Odisha in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 10 Rajya Sabha seats & 147-seat Vidhan Sabha.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:10"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "10 elected seats from Odisha",
+        "vidhanSabha": "147-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Chhattisgarh in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 5 Rajya Sabha seats & 90-seat Vidhan Sabha.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:5"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "5 elected seats from Chhattisgarh",
+        "vidhanSabha": "90-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Madhya Pradesh in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 11 Rajya Sabha seats & 230-seat Vidhan Sabha.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:11"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "11 elected seats from Madhya Pradesh",
+        "vidhanSabha": "230-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Gujarat in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 11 Rajya Sabha seats & 182-seat Vidhan Sabha.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:11"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "11 elected seats from Gujarat",
+        "vidhanSabha": "182-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Daman & Diu in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 0 Rajya Sabha seats & Union Territory.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:0"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "0 elected seats from Daman & Diu",
+        "vidhanSabha": "Union Territory"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-26": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Dadra & Nagar Haveli in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 0 Rajya Sabha seats & Union Territory.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:0"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "0 elected seats from Dadra & Nagar Haveli",
+        "vidhanSabha": "Union Territory"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Maharashtra in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 19 Rajya Sabha seats & 288-seat Vidhan Sabha & 78-seat Vidhan Parishad.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:19"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "19 elected seats from Maharashtra",
+        "vidhanSabha": "288-seat Vidhan Sabha & 78-seat Vidhan Parishad"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Andhra Pradesh & Telangana in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 18 Rajya Sabha seats & 175-seat AP & 119-seat Telangana Vidhan Sabhas.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:18"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "18 elected seats from Andhra Pradesh & Telangana",
+        "vidhanSabha": "175-seat AP & 119-seat Telangana Vidhan Sabhas"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Karnataka in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 12 Rajya Sabha seats & 224-seat Vidhan Sabha & 75-seat Vidhan Parishad.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:12"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "12 elected seats from Karnataka",
+        "vidhanSabha": "224-seat Vidhan Sabha & 75-seat Vidhan Parishad"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Goa in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 1 Rajya Sabha seats & 40-seat Vidhan Sabha.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "1 elected seats from Goa",
+        "vidhanSabha": "40-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-31": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Lakshadweep in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 0 Rajya Sabha seats & Union Territory (1 LS seat).",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:0"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "0 elected seats from Lakshadweep",
+        "vidhanSabha": "Union Territory (1 LS seat)"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Kerala in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 9 Rajya Sabha seats & 140-seat Vidhan Sabha.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:9"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "9 elected seats from Kerala",
+        "vidhanSabha": "140-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Tamil Nadu in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 18 Rajya Sabha seats & 234-seat Vidhan Sabha.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:18"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "18 elected seats from Tamil Nadu",
+        "vidhanSabha": "234-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Puducherry in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 1 Rajya Sabha seats & 30-seat Puducherry Vidhan Sabha.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "1 elected seats from Puducherry",
+        "vidhanSabha": "30-seat Puducherry Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-35": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "Andaman & Nicobar in 2024 (18th Lok Sabha): Centre led by Narendra Modi (National Democratic Alliance (NDA)); 0 Rajya Sabha seats & Union Territory (1 LS seat).",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "RS:0"
+      ],
+      "details": {
+        "centreGovt": "National Democratic Alliance (NDA) — PM Narendra Modi",
+        "rajyaSabha": "0 elected seats from Andaman & Nicobar",
+        "vidhanSabha": "Union Territory (1 LS seat)"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    }
+  },
+  "records": {
+    "IN-07-094": {
+      "primaryCategoryId": "nda-coalition",
+      "summary": "New Delhi (2024): 18th Lok Sabha — National Democratic Alliance (NDA) forms the Union Government with Narendra Modi as Prime Minister.",
+      "tags": [
+        "18th Lok Sabha",
+        "Narendra Modi",
+        "National Democratic Alliance (NDA)"
+      ],
+      "details": {
+        "lokSabha": "18th Lok Sabha",
+        "primeMinister": "Narendra Modi",
+        "coalition": "National Democratic Alliance (NDA)"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    }
+  }
+}

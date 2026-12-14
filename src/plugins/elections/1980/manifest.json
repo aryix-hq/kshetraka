@@ -1,0 +1,38 @@
+{
+  "id": "elections-1980",
+  "domain": "elections",
+  "temporalMode": "time-series",
+  "name": "7th Lok Sabha (1980)",
+  "description": "1980 General Election: Indira Gandhi INC(I) returns to power with 353/529 Lok Sabha seats and wins subsequent State Vidhan Sabha polls.",
+  "year": 1980,
+  "snapshotDate": "1980-01-14",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "election",
+    "elections",
+    "lok sabha",
+    "rajya sabha",
+    "vidhan sabha",
+    "1980",
+    "indira gandhi",
+    "indian national congress (i)"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Election Commission of India / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "7th Lok Sabha (1980)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "General Election 1980",
+      "confidence": "high"
+    }
+  ]
+}

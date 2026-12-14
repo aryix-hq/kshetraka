@@ -1,0 +1,38 @@
+{
+  "id": "elections-1996",
+  "domain": "elections",
+  "temporalMode": "time-series",
+  "name": "11th Lok Sabha (1996)",
+  "description": "1996 General Election: Hung Lok Sabha sees Atal Bihari Vajpayee 13-day government followed by the 13-party United Front coalition backed by Congress and Left.",
+  "year": 1996,
+  "snapshotDate": "1996-05-16",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "election",
+    "elections",
+    "lok sabha",
+    "rajya sabha",
+    "vidhan sabha",
+    "1996",
+    "h. d. deve gowda / i. k. gujral",
+    "united front (after 13-day bjp govt)"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Election Commission of India / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "11th Lok Sabha (1996)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "General Election 1996",
+      "confidence": "high"
+    }
+  ]
+}

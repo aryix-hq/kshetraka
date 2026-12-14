@@ -1,0 +1,38 @@
+{
+  "id": "elections-1971",
+  "domain": "elections",
+  "temporalMode": "time-series",
+  "name": "5th Lok Sabha (1971)",
+  "description": "1971 General Election: Indira Gandhi INC(R) wins a two-thirds majority (352/518) on Garibi Hatao, decoupling Lok Sabha polls from most State Vidhan Sabha cycles.",
+  "year": 1971,
+  "snapshotDate": "1971-03-15",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "election",
+    "elections",
+    "lok sabha",
+    "rajya sabha",
+    "vidhan sabha",
+    "1971",
+    "indira gandhi",
+    "indian national congress (r)"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Election Commission of India / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "5th Lok Sabha (1971)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "General Election 1971",
+      "confidence": "high"
+    }
+  ]
+}

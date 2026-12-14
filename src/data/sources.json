@@ -119,6 +119,22 @@
       "author": "Department for Promotion of Industry and Internal Trade (DPIIT)",
       "publication": "Ministry of Commerce & Industry, Government of India",
       "url": "https://dpiit.gov.in/"
+    },
+    "eci-india": {
+      "sourceId": "eci-india",
+      "tier": "tier-1-primary",
+      "title": "General & State Legislative Assembly Election Archives of India",
+      "author": "Election Commission of India (ECI)",
+      "publication": "Government of India",
+      "url": "https://www.eci.gov.in/"
+    },
+    "wikipedia-elections": {
+      "sourceId": "wikipedia-elections",
+      "tier": "tier-2-open-data",
+      "title": "Elections in India (Lok Sabha, Rajya Sabha & Vidhan Sabha)",
+      "author": "Wikipedia Contributors (CC BY-SA 4.0)",
+      "publication": "Wikimedia Foundation",
+      "url": "https://en.wikipedia.org/wiki/Elections_in_India"
     }
   }
 }

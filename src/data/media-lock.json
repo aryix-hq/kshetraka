@@ -4226,19 +4226,439 @@
       "sha256": "fc80842d3809",
       "bytes": 35334,
       "contentType": "audio/mp4"
+    },
+    "elections-1952.m4a": {
+      "key": "audio/stories/elections-1952.69adff1dc5e3.m4a",
+      "sha256": "69adff1dc5e3",
+      "bytes": 52742,
+      "contentType": "audio/mp4"
+    },
+    "elections-1957.m4a": {
+      "key": "audio/stories/elections-1957.b4656efb6569.m4a",
+      "sha256": "b4656efb6569",
+      "bytes": 47046,
+      "contentType": "audio/mp4"
+    },
+    "elections-1962.m4a": {
+      "key": "audio/stories/elections-1962.9ef65c33dc99.m4a",
+      "sha256": "9ef65c33dc99",
+      "bytes": 44416,
+      "contentType": "audio/mp4"
+    },
+    "elections-1967.m4a": {
+      "key": "audio/stories/elections-1967.e1e5abb6717d.m4a",
+      "sha256": "e1e5abb6717d",
+      "bytes": 54269,
+      "contentType": "audio/mp4"
+    },
+    "elections-1971.m4a": {
+      "key": "audio/stories/elections-1971.93c5a12564a9.m4a",
+      "sha256": "93c5a12564a9",
+      "bytes": 37838,
+      "contentType": "audio/mp4"
+    },
+    "elections-1977.m4a": {
+      "key": "audio/stories/elections-1977.20c8b0e74b61.m4a",
+      "sha256": "20c8b0e74b61",
+      "bytes": 50013,
+      "contentType": "audio/mp4"
+    },
+    "elections-1980.m4a": {
+      "key": "audio/stories/elections-1980.5600b61a500b.m4a",
+      "sha256": "5600b61a500b",
+      "bytes": 45127,
+      "contentType": "audio/mp4"
+    },
+    "elections-1984.m4a": {
+      "key": "audio/stories/elections-1984.39ce1ddca61d.m4a",
+      "sha256": "39ce1ddca61d",
+      "bytes": 47780,
+      "contentType": "audio/mp4"
+    },
+    "elections-1989.m4a": {
+      "key": "audio/stories/elections-1989.83e22a3590fd.m4a",
+      "sha256": "83e22a3590fd",
+      "bytes": 39226,
+      "contentType": "audio/mp4"
+    },
+    "elections-1991.m4a": {
+      "key": "audio/stories/elections-1991.87ddc245249a.m4a",
+      "sha256": "87ddc245249a",
+      "bytes": 51562,
+      "contentType": "audio/mp4"
+    },
+    "elections-1996.m4a": {
+      "key": "audio/stories/elections-1996.7fdf375f4cf9.m4a",
+      "sha256": "7fdf375f4cf9",
+      "bytes": 47591,
+      "contentType": "audio/mp4"
+    },
+    "elections-1998.m4a": {
+      "key": "audio/stories/elections-1998.15035eca0b75.m4a",
+      "sha256": "15035eca0b75",
+      "bytes": 44002,
+      "contentType": "audio/mp4"
+    },
+    "elections-1999.m4a": {
+      "key": "audio/stories/elections-1999.69a214aca978.m4a",
+      "sha256": "69a214aca978",
+      "bytes": 45498,
+      "contentType": "audio/mp4"
+    },
+    "elections-2004.m4a": {
+      "key": "audio/stories/elections-2004.1a33ce7e4207.m4a",
+      "sha256": "1a33ce7e4207",
+      "bytes": 43909,
+      "contentType": "audio/mp4"
+    },
+    "elections-2009.m4a": {
+      "key": "audio/stories/elections-2009.dbcaadef2add.m4a",
+      "sha256": "dbcaadef2add",
+      "bytes": 39702,
+      "contentType": "audio/mp4"
+    },
+    "elections-2014.m4a": {
+      "key": "audio/stories/elections-2014.d42f6ea4bfdf.m4a",
+      "sha256": "d42f6ea4bfdf",
+      "bytes": 46802,
+      "contentType": "audio/mp4"
+    },
+    "elections-2019.m4a": {
+      "key": "audio/stories/elections-2019.b321c4dbaef6.m4a",
+      "sha256": "b321c4dbaef6",
+      "bytes": 53942,
+      "contentType": "audio/mp4"
+    },
+    "elections-2024.m4a": {
+      "key": "audio/stories/elections-2024.9caa9493aa21.m4a",
+      "sha256": "9caa9493aa21",
+      "bytes": 54141,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-01.m4a": {
+      "key": "audio/stories/state-art-forms-IN-01.9caade68a224.m4a",
+      "sha256": "9caade68a224",
+      "bytes": 42320,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-02.m4a": {
+      "key": "audio/stories/state-art-forms-IN-02.f75e46411278.m4a",
+      "sha256": "f75e46411278",
+      "bytes": 40056,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-03.m4a": {
+      "key": "audio/stories/state-art-forms-IN-03.0cbb969e11e4.m4a",
+      "sha256": "0cbb969e11e4",
+      "bytes": 36990,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-04.m4a": {
+      "key": "audio/stories/state-art-forms-IN-04.c96c38265b1c.m4a",
+      "sha256": "c96c38265b1c",
+      "bytes": 33058,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-05.m4a": {
+      "key": "audio/stories/state-art-forms-IN-05.5888d79092f2.m4a",
+      "sha256": "5888d79092f2",
+      "bytes": 40644,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-06.m4a": {
+      "key": "audio/stories/state-art-forms-IN-06.2669f8d1308e.m4a",
+      "sha256": "2669f8d1308e",
+      "bytes": 32736,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-07.m4a": {
+      "key": "audio/stories/state-art-forms-IN-07.52e5e75f24e6.m4a",
+      "sha256": "52e5e75f24e6",
+      "bytes": 42416,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-08.m4a": {
+      "key": "audio/stories/state-art-forms-IN-08.4a464451c370.m4a",
+      "sha256": "4a464451c370",
+      "bytes": 42732,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-09.m4a": {
+      "key": "audio/stories/state-art-forms-IN-09.b4f3bc1c5125.m4a",
+      "sha256": "b4f3bc1c5125",
+      "bytes": 35163,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-10.m4a": {
+      "key": "audio/stories/state-art-forms-IN-10.37999434dcb2.m4a",
+      "sha256": "37999434dcb2",
+      "bytes": 42187,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-11.m4a": {
+      "key": "audio/stories/state-art-forms-IN-11.cceb5f46ae9a.m4a",
+      "sha256": "cceb5f46ae9a",
+      "bytes": 35096,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-12.m4a": {
+      "key": "audio/stories/state-art-forms-IN-12.01812f18aa4e.m4a",
+      "sha256": "01812f18aa4e",
+      "bytes": 43536,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-13.m4a": {
+      "key": "audio/stories/state-art-forms-IN-13.e926b273f727.m4a",
+      "sha256": "e926b273f727",
+      "bytes": 39164,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-14.m4a": {
+      "key": "audio/stories/state-art-forms-IN-14.b69fa192f1d4.m4a",
+      "sha256": "b69fa192f1d4",
+      "bytes": 38901,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-15.m4a": {
+      "key": "audio/stories/state-art-forms-IN-15.a781ab1b0432.m4a",
+      "sha256": "a781ab1b0432",
+      "bytes": 27708,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-16.m4a": {
+      "key": "audio/stories/state-art-forms-IN-16.21066e95a94b.m4a",
+      "sha256": "21066e95a94b",
+      "bytes": 29762,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-17.m4a": {
+      "key": "audio/stories/state-art-forms-IN-17.67287963916c.m4a",
+      "sha256": "67287963916c",
+      "bytes": 34228,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-18.m4a": {
+      "key": "audio/stories/state-art-forms-IN-18.93ce12c797c5.m4a",
+      "sha256": "93ce12c797c5",
+      "bytes": 38682,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-19.m4a": {
+      "key": "audio/stories/state-art-forms-IN-19.6ecad3476372.m4a",
+      "sha256": "6ecad3476372",
+      "bytes": 46264,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-20.m4a": {
+      "key": "audio/stories/state-art-forms-IN-20.338a9b461570.m4a",
+      "sha256": "338a9b461570",
+      "bytes": 39495,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-21.m4a": {
+      "key": "audio/stories/state-art-forms-IN-21.fd5c0fda72dd.m4a",
+      "sha256": "fd5c0fda72dd",
+      "bytes": 42957,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-22.m4a": {
+      "key": "audio/stories/state-art-forms-IN-22.50c3b3bf2256.m4a",
+      "sha256": "50c3b3bf2256",
+      "bytes": 38872,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-23.m4a": {
+      "key": "audio/stories/state-art-forms-IN-23.809b0bded27b.m4a",
+      "sha256": "809b0bded27b",
+      "bytes": 37815,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-24.m4a": {
+      "key": "audio/stories/state-art-forms-IN-24.64030c98ac1e.m4a",
+      "sha256": "64030c98ac1e",
+      "bytes": 38497,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-25.m4a": {
+      "key": "audio/stories/state-art-forms-IN-25.b1800d635536.m4a",
+      "sha256": "b1800d635536",
+      "bytes": 39632,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-26.m4a": {
+      "key": "audio/stories/state-art-forms-IN-26.35f672701653.m4a",
+      "sha256": "35f672701653",
+      "bytes": 30538,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-27.m4a": {
+      "key": "audio/stories/state-art-forms-IN-27.c1e5d45c3723.m4a",
+      "sha256": "c1e5d45c3723",
+      "bytes": 44048,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-28.m4a": {
+      "key": "audio/stories/state-art-forms-IN-28.f95b7845142d.m4a",
+      "sha256": "f95b7845142d",
+      "bytes": 43137,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-29.m4a": {
+      "key": "audio/stories/state-art-forms-IN-29.15ed021ee113.m4a",
+      "sha256": "15ed021ee113",
+      "bytes": 39617,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-30.m4a": {
+      "key": "audio/stories/state-art-forms-IN-30.f361e6fb7677.m4a",
+      "sha256": "f361e6fb7677",
+      "bytes": 37347,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-31.m4a": {
+      "key": "audio/stories/state-art-forms-IN-31.65d4667d27ca.m4a",
+      "sha256": "65d4667d27ca",
+      "bytes": 40543,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-32.m4a": {
+      "key": "audio/stories/state-art-forms-IN-32.5650dde300d7.m4a",
+      "sha256": "5650dde300d7",
+      "bytes": 38410,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-33.m4a": {
+      "key": "audio/stories/state-art-forms-IN-33.ca06bfe4876d.m4a",
+      "sha256": "ca06bfe4876d",
+      "bytes": 40957,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-34.m4a": {
+      "key": "audio/stories/state-art-forms-IN-34.fdbbeb59aba7.m4a",
+      "sha256": "fdbbeb59aba7",
+      "bytes": 38022,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-35.m4a": {
+      "key": "audio/stories/state-art-forms-IN-35.be65931b05b9.m4a",
+      "sha256": "be65931b05b9",
+      "bytes": 34105,
+      "contentType": "audio/mp4"
+    },
+    "state-art-forms-IN-99.m4a": {
+      "key": "audio/stories/state-art-forms-IN-99.f44d5a1fddd7.m4a",
+      "sha256": "f44d5a1fddd7",
+      "bytes": 37756,
+      "contentType": "audio/mp4"
+    },
+    "stop-elections-IN-07-094.m4a": {
+      "key": "audio/stories/stop-elections-IN-07-094.6439a2db0118.m4a",
+      "sha256": "6439a2db0118",
+      "bytes": 70351,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-01-003.m4a": {
+      "key": "audio/stories/stop-languages-IN-01-003.f7aeb9a566c9.m4a",
+      "sha256": "f7aeb9a566c9",
+      "bytes": 38169,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-01-010.m4a": {
+      "key": "audio/stories/stop-languages-IN-01-010.7b371e9e5912.m4a",
+      "sha256": "7b371e9e5912",
+      "bytes": 46039,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-03-035.m4a": {
+      "key": "audio/stories/stop-languages-IN-03-035.2856afa3249c.m4a",
+      "sha256": "2856afa3249c",
+      "bytes": 28535,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-09-197.m4a": {
+      "key": "audio/stories/stop-languages-IN-09-197.c7f084f289fb.m4a",
+      "sha256": "c7f084f289fb",
+      "bytes": 51079,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-13-270.m4a": {
+      "key": "audio/stories/stop-languages-IN-13-270.738739c4239a.m4a",
+      "sha256": "738739c4239a",
+      "bytes": 42250,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-17-298.m4a": {
+      "key": "audio/stories/stop-languages-IN-17-298.7600f12d1ad9.m4a",
+      "sha256": "7600f12d1ad9",
+      "bytes": 38714,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-18-321.m4a": {
+      "key": "audio/stories/stop-languages-IN-18-321.7a9be69bce95.m4a",
+      "sha256": "7a9be69bce95",
+      "bytes": 50662,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-19-327.m4a": {
+      "key": "audio/stories/stop-languages-IN-19-327.425639a12836.m4a",
+      "sha256": "425639a12836",
+      "bytes": 45847,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-19-342.m4a": {
+      "key": "audio/stories/stop-languages-IN-19-342.70382042102a.m4a",
+      "sha256": "70382042102a",
+      "bytes": 48536,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-21-386.m4a": {
+      "key": "audio/stories/stop-languages-IN-21-386.1cd3ba2d3577.m4a",
+      "sha256": "1cd3ba2d3577",
+      "bytes": 43052,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-24-474.m4a": {
+      "key": "audio/stories/stop-languages-IN-24-474.16ac2ce8a1b7.m4a",
+      "sha256": "16ac2ce8a1b7",
+      "bytes": 47796,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-27-519.m4a": {
+      "key": "audio/stories/stop-languages-IN-27-519.615a08f6aa1c.m4a",
+      "sha256": "615a08f6aa1c",
+      "bytes": 45471,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-28-536.m4a": {
+      "key": "audio/stories/stop-languages-IN-28-536.47253af09c48.m4a",
+      "sha256": "47253af09c48",
+      "bytes": 46439,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-30-585.m4a": {
+      "key": "audio/stories/stop-languages-IN-30-585.d0fd0ca8db7d.m4a",
+      "sha256": "d0fd0ca8db7d",
+      "bytes": 39361,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-32-595.m4a": {
+      "key": "audio/stories/stop-languages-IN-32-595.e1b8ef9a9bbd.m4a",
+      "sha256": "e1b8ef9a9bbd",
+      "bytes": 51924,
+      "contentType": "audio/mp4"
     }
   },
   "bundles": {
     "plugins-catalog.json": {
-      "key": "datasets/catalog/plugins-catalog.c5e2a5b630c9.json",
-      "sha256": "c5e2a5b630c9",
-      "bytes": 23010,
+      "key": "datasets/catalog/plugins-catalog.d0cc41e43d22.json",
+      "sha256": "d0cc41e43d22",
+      "bytes": 40002,
       "contentType": "application/json"
     },
     "atlas-index.json": {
-      "key": "datasets/search/atlas-index.009e0d809ebe.json",
-      "sha256": "009e0d809ebe",
-      "bytes": 12534,
+      "key": "datasets/search/atlas-index.c7b0a52339f8.json",
+      "sha256": "c7b0a52339f8",
+      "bytes": 21849,
       "contentType": "application/json"
     }
   }

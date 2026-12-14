@@ -1,0 +1,38 @@
+{
+  "id": "elections-2024",
+  "domain": "elections",
+  "temporalMode": "time-series",
+  "name": "18th Lok Sabha (2024)",
+  "description": "2024 General Election: NDA wins 293/543 seats (BJP 240, INDIA bloc 234); Narendra Modi forms a coalition Union Government alongside active State Vidhan Sabhas and Rajya Sabha.",
+  "year": 2024,
+  "snapshotDate": "2024-06-09",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "election",
+    "elections",
+    "lok sabha",
+    "rajya sabha",
+    "vidhan sabha",
+    "2024",
+    "narendra modi",
+    "national democratic alliance (nda)"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Election Commission of India / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "18th Lok Sabha (2024)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "General Election 2024",
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,785 @@
+{
+  "coverageMode": "complete",
+  "year": 2009,
+  "snapshotDate": "2009-05-22",
+  "categories": {
+    "inc-majority": {
+      "categoryId": "inc-majority",
+      "label": "Indian National Congress Majority",
+      "paletteToken": "indus-cerulean"
+    },
+    "inc-coalition": {
+      "categoryId": "inc-coalition",
+      "label": "Congress Minority / Coalition",
+      "paletteToken": "peacock-teal"
+    },
+    "janata-coalition": {
+      "categoryId": "janata-coalition",
+      "label": "Janata Party / National Front",
+      "paletteToken": "cardamom-sage"
+    },
+    "united-front": {
+      "categoryId": "united-front",
+      "label": "United Front Coalition",
+      "paletteToken": "deccan-slate"
+    },
+    "upa-coalition": {
+      "categoryId": "upa-coalition",
+      "label": "United Progressive Alliance (UPA)",
+      "paletteToken": "turmeric-gold"
+    },
+    "nda-coalition": {
+      "categoryId": "nda-coalition",
+      "label": "National Democratic Alliance (NDA)",
+      "paletteToken": "ochre-saffron"
+    }
+  },
+  "stateDefaults": {
+    "IN-01": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Jammu & Kashmir in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 4 Rajya Sabha seats & Legislative Assembly (J&K).",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:4"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "4 elected seats from Jammu & Kashmir",
+        "vidhanSabha": "Legislative Assembly (J&K)"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-99": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Ladakh in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 0 Rajya Sabha seats & Hill Development Councils (Leh/Kargil).",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:0"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "0 elected seats from Ladakh",
+        "vidhanSabha": "Hill Development Councils (Leh/Kargil)"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-02": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Himachal Pradesh in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 3 Rajya Sabha seats & 68-seat Vidhan Sabha.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:3"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "3 elected seats from Himachal Pradesh",
+        "vidhanSabha": "68-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Punjab in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 7 Rajya Sabha seats & 117-seat Vidhan Sabha.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:7"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "7 elected seats from Punjab",
+        "vidhanSabha": "117-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Chandigarh in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 0 Rajya Sabha seats & Union Territory (Parliamentary Constituency).",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:0"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "0 elected seats from Chandigarh",
+        "vidhanSabha": "Union Territory (Parliamentary Constituency)"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Uttarakhand in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 3 Rajya Sabha seats & 70-seat Vidhan Sabha.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:3"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "3 elected seats from Uttarakhand",
+        "vidhanSabha": "70-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Haryana in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 5 Rajya Sabha seats & 90-seat Vidhan Sabha.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:5"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "5 elected seats from Haryana",
+        "vidhanSabha": "90-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Delhi in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 3 Rajya Sabha seats & 70-seat Delhi Vidhan Sabha.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:3"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "3 elected seats from Delhi",
+        "vidhanSabha": "70-seat Delhi Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Rajasthan in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 10 Rajya Sabha seats & 200-seat Vidhan Sabha.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:10"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "10 elected seats from Rajasthan",
+        "vidhanSabha": "200-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Uttar Pradesh in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 31 Rajya Sabha seats & 403-seat Vidhan Sabha & 100-seat Vidhan Parishad.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:31"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "31 elected seats from Uttar Pradesh",
+        "vidhanSabha": "403-seat Vidhan Sabha & 100-seat Vidhan Parishad"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Bihar in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 16 Rajya Sabha seats & 243-seat Vidhan Sabha & 75-seat Vidhan Parishad.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:16"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "16 elected seats from Bihar",
+        "vidhanSabha": "243-seat Vidhan Sabha & 75-seat Vidhan Parishad"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-11": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Sikkim in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 1 Rajya Sabha seats & 32-seat Vidhan Sabha.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "1 elected seats from Sikkim",
+        "vidhanSabha": "32-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-12": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Arunachal Pradesh in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 1 Rajya Sabha seats & 60-seat Vidhan Sabha.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "1 elected seats from Arunachal Pradesh",
+        "vidhanSabha": "60-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Nagaland in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 1 Rajya Sabha seats & 60-seat Vidhan Sabha.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "1 elected seats from Nagaland",
+        "vidhanSabha": "60-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Manipur in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 1 Rajya Sabha seats & 60-seat Vidhan Sabha.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "1 elected seats from Manipur",
+        "vidhanSabha": "60-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-15": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Mizoram in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 1 Rajya Sabha seats & 40-seat Vidhan Sabha.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "1 elected seats from Mizoram",
+        "vidhanSabha": "40-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-16": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Tripura in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 1 Rajya Sabha seats & 60-seat Vidhan Sabha.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "1 elected seats from Tripura",
+        "vidhanSabha": "60-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Meghalaya in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 1 Rajya Sabha seats & 60-seat Vidhan Sabha.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "1 elected seats from Meghalaya",
+        "vidhanSabha": "60-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Assam in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 7 Rajya Sabha seats & 126-seat Vidhan Sabha.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:7"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "7 elected seats from Assam",
+        "vidhanSabha": "126-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "West Bengal in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 16 Rajya Sabha seats & 294-seat Vidhan Sabha.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:16"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "16 elected seats from West Bengal",
+        "vidhanSabha": "294-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Jharkhand in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 6 Rajya Sabha seats & 81-seat Vidhan Sabha.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:6"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "6 elected seats from Jharkhand",
+        "vidhanSabha": "81-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Odisha in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 10 Rajya Sabha seats & 147-seat Vidhan Sabha.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:10"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "10 elected seats from Odisha",
+        "vidhanSabha": "147-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Chhattisgarh in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 5 Rajya Sabha seats & 90-seat Vidhan Sabha.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:5"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "5 elected seats from Chhattisgarh",
+        "vidhanSabha": "90-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Madhya Pradesh in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 11 Rajya Sabha seats & 230-seat Vidhan Sabha.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:11"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "11 elected seats from Madhya Pradesh",
+        "vidhanSabha": "230-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Gujarat in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 11 Rajya Sabha seats & 182-seat Vidhan Sabha.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:11"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "11 elected seats from Gujarat",
+        "vidhanSabha": "182-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Daman & Diu in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 0 Rajya Sabha seats & Union Territory.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:0"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "0 elected seats from Daman & Diu",
+        "vidhanSabha": "Union Territory"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-26": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Dadra & Nagar Haveli in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 0 Rajya Sabha seats & Union Territory.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:0"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "0 elected seats from Dadra & Nagar Haveli",
+        "vidhanSabha": "Union Territory"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Maharashtra in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 19 Rajya Sabha seats & 288-seat Vidhan Sabha & 78-seat Vidhan Parishad.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:19"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "19 elected seats from Maharashtra",
+        "vidhanSabha": "288-seat Vidhan Sabha & 78-seat Vidhan Parishad"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Andhra Pradesh & Telangana in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 18 Rajya Sabha seats & 175-seat AP & 119-seat Telangana Vidhan Sabhas.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:18"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "18 elected seats from Andhra Pradesh & Telangana",
+        "vidhanSabha": "175-seat AP & 119-seat Telangana Vidhan Sabhas"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Karnataka in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 12 Rajya Sabha seats & 224-seat Vidhan Sabha & 75-seat Vidhan Parishad.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:12"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "12 elected seats from Karnataka",
+        "vidhanSabha": "224-seat Vidhan Sabha & 75-seat Vidhan Parishad"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Goa in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 1 Rajya Sabha seats & 40-seat Vidhan Sabha.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "1 elected seats from Goa",
+        "vidhanSabha": "40-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-31": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Lakshadweep in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 0 Rajya Sabha seats & Union Territory (1 LS seat).",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:0"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "0 elected seats from Lakshadweep",
+        "vidhanSabha": "Union Territory (1 LS seat)"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Kerala in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 9 Rajya Sabha seats & 140-seat Vidhan Sabha.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:9"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "9 elected seats from Kerala",
+        "vidhanSabha": "140-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Tamil Nadu in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 18 Rajya Sabha seats & 234-seat Vidhan Sabha.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:18"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "18 elected seats from Tamil Nadu",
+        "vidhanSabha": "234-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Puducherry in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 1 Rajya Sabha seats & 30-seat Puducherry Vidhan Sabha.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "1 elected seats from Puducherry",
+        "vidhanSabha": "30-seat Puducherry Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-35": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "Andaman & Nicobar in 2009 (15th Lok Sabha): Centre led by Manmohan Singh (United Progressive Alliance (UPA-II)); 0 Rajya Sabha seats & Union Territory (1 LS seat).",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "RS:0"
+      ],
+      "details": {
+        "centreGovt": "United Progressive Alliance (UPA-II) — PM Manmohan Singh",
+        "rajyaSabha": "0 elected seats from Andaman & Nicobar",
+        "vidhanSabha": "Union Territory (1 LS seat)"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    }
+  },
+  "records": {
+    "IN-07-094": {
+      "primaryCategoryId": "upa-coalition",
+      "summary": "New Delhi (2009): 15th Lok Sabha — United Progressive Alliance (UPA-II) forms the Union Government with Manmohan Singh as Prime Minister.",
+      "tags": [
+        "15th Lok Sabha",
+        "Manmohan Singh",
+        "United Progressive Alliance (UPA-II)"
+      ],
+      "details": {
+        "lokSabha": "15th Lok Sabha",
+        "primeMinister": "Manmohan Singh",
+        "coalition": "United Progressive Alliance (UPA-II)"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    }
+  }
+}

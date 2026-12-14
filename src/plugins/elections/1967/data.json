@@ -1,0 +1,785 @@
+{
+  "coverageMode": "complete",
+  "year": 1967,
+  "snapshotDate": "1967-03-16",
+  "categories": {
+    "inc-majority": {
+      "categoryId": "inc-majority",
+      "label": "Indian National Congress Majority",
+      "paletteToken": "indus-cerulean"
+    },
+    "inc-coalition": {
+      "categoryId": "inc-coalition",
+      "label": "Congress Minority / Coalition",
+      "paletteToken": "peacock-teal"
+    },
+    "janata-coalition": {
+      "categoryId": "janata-coalition",
+      "label": "Janata Party / National Front",
+      "paletteToken": "cardamom-sage"
+    },
+    "united-front": {
+      "categoryId": "united-front",
+      "label": "United Front Coalition",
+      "paletteToken": "deccan-slate"
+    },
+    "upa-coalition": {
+      "categoryId": "upa-coalition",
+      "label": "United Progressive Alliance (UPA)",
+      "paletteToken": "turmeric-gold"
+    },
+    "nda-coalition": {
+      "categoryId": "nda-coalition",
+      "label": "National Democratic Alliance (NDA)",
+      "paletteToken": "ochre-saffron"
+    }
+  },
+  "stateDefaults": {
+    "IN-01": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Jammu & Kashmir in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 4 Rajya Sabha seats & Legislative Assembly (J&K).",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:4"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "4 elected seats from Jammu & Kashmir",
+        "vidhanSabha": "Legislative Assembly (J&K)"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-99": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Ladakh in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 0 Rajya Sabha seats & Hill Development Councils (Leh/Kargil).",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:0"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "0 elected seats from Ladakh",
+        "vidhanSabha": "Hill Development Councils (Leh/Kargil)"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-02": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Himachal Pradesh in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 3 Rajya Sabha seats & 68-seat Vidhan Sabha.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:3"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "3 elected seats from Himachal Pradesh",
+        "vidhanSabha": "68-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Punjab in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 7 Rajya Sabha seats & 117-seat Vidhan Sabha.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:7"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "7 elected seats from Punjab",
+        "vidhanSabha": "117-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Chandigarh in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 0 Rajya Sabha seats & Union Territory (Parliamentary Constituency).",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:0"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "0 elected seats from Chandigarh",
+        "vidhanSabha": "Union Territory (Parliamentary Constituency)"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Uttarakhand in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 3 Rajya Sabha seats & 70-seat Vidhan Sabha.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:3"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "3 elected seats from Uttarakhand",
+        "vidhanSabha": "70-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Haryana in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 5 Rajya Sabha seats & 90-seat Vidhan Sabha.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:5"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "5 elected seats from Haryana",
+        "vidhanSabha": "90-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Delhi in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 3 Rajya Sabha seats & 70-seat Delhi Vidhan Sabha.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:3"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "3 elected seats from Delhi",
+        "vidhanSabha": "70-seat Delhi Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Rajasthan in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 10 Rajya Sabha seats & 200-seat Vidhan Sabha.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:10"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "10 elected seats from Rajasthan",
+        "vidhanSabha": "200-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Uttar Pradesh in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 31 Rajya Sabha seats & 403-seat Vidhan Sabha & 100-seat Vidhan Parishad.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:31"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "31 elected seats from Uttar Pradesh",
+        "vidhanSabha": "403-seat Vidhan Sabha & 100-seat Vidhan Parishad"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Bihar in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 16 Rajya Sabha seats & 243-seat Vidhan Sabha & 75-seat Vidhan Parishad.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:16"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "16 elected seats from Bihar",
+        "vidhanSabha": "243-seat Vidhan Sabha & 75-seat Vidhan Parishad"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-11": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Sikkim in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 1 Rajya Sabha seats & 32-seat Vidhan Sabha.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "1 elected seats from Sikkim",
+        "vidhanSabha": "32-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-12": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Arunachal Pradesh in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 1 Rajya Sabha seats & 60-seat Vidhan Sabha.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "1 elected seats from Arunachal Pradesh",
+        "vidhanSabha": "60-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Nagaland in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 1 Rajya Sabha seats & 60-seat Vidhan Sabha.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "1 elected seats from Nagaland",
+        "vidhanSabha": "60-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Manipur in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 1 Rajya Sabha seats & 60-seat Vidhan Sabha.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "1 elected seats from Manipur",
+        "vidhanSabha": "60-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-15": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Mizoram in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 1 Rajya Sabha seats & 40-seat Vidhan Sabha.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "1 elected seats from Mizoram",
+        "vidhanSabha": "40-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-16": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Tripura in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 1 Rajya Sabha seats & 60-seat Vidhan Sabha.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "1 elected seats from Tripura",
+        "vidhanSabha": "60-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Meghalaya in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 1 Rajya Sabha seats & 60-seat Vidhan Sabha.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "1 elected seats from Meghalaya",
+        "vidhanSabha": "60-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Assam in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 7 Rajya Sabha seats & 126-seat Vidhan Sabha.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:7"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "7 elected seats from Assam",
+        "vidhanSabha": "126-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "West Bengal in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 16 Rajya Sabha seats & 294-seat Vidhan Sabha.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:16"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "16 elected seats from West Bengal",
+        "vidhanSabha": "294-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Jharkhand in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 6 Rajya Sabha seats & 81-seat Vidhan Sabha.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:6"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "6 elected seats from Jharkhand",
+        "vidhanSabha": "81-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Odisha in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 10 Rajya Sabha seats & 147-seat Vidhan Sabha.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:10"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "10 elected seats from Odisha",
+        "vidhanSabha": "147-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Chhattisgarh in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 5 Rajya Sabha seats & 90-seat Vidhan Sabha.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:5"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "5 elected seats from Chhattisgarh",
+        "vidhanSabha": "90-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Madhya Pradesh in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 11 Rajya Sabha seats & 230-seat Vidhan Sabha.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:11"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "11 elected seats from Madhya Pradesh",
+        "vidhanSabha": "230-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Gujarat in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 11 Rajya Sabha seats & 182-seat Vidhan Sabha.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:11"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "11 elected seats from Gujarat",
+        "vidhanSabha": "182-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Daman & Diu in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 0 Rajya Sabha seats & Union Territory.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:0"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "0 elected seats from Daman & Diu",
+        "vidhanSabha": "Union Territory"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-26": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Dadra & Nagar Haveli in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 0 Rajya Sabha seats & Union Territory.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:0"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "0 elected seats from Dadra & Nagar Haveli",
+        "vidhanSabha": "Union Territory"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Maharashtra in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 19 Rajya Sabha seats & 288-seat Vidhan Sabha & 78-seat Vidhan Parishad.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:19"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "19 elected seats from Maharashtra",
+        "vidhanSabha": "288-seat Vidhan Sabha & 78-seat Vidhan Parishad"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Andhra Pradesh & Telangana in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 18 Rajya Sabha seats & 175-seat AP & 119-seat Telangana Vidhan Sabhas.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:18"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "18 elected seats from Andhra Pradesh & Telangana",
+        "vidhanSabha": "175-seat AP & 119-seat Telangana Vidhan Sabhas"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Karnataka in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 12 Rajya Sabha seats & 224-seat Vidhan Sabha & 75-seat Vidhan Parishad.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:12"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "12 elected seats from Karnataka",
+        "vidhanSabha": "224-seat Vidhan Sabha & 75-seat Vidhan Parishad"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Goa in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 1 Rajya Sabha seats & 40-seat Vidhan Sabha.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "1 elected seats from Goa",
+        "vidhanSabha": "40-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-31": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Lakshadweep in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 0 Rajya Sabha seats & Union Territory (1 LS seat).",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:0"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "0 elected seats from Lakshadweep",
+        "vidhanSabha": "Union Territory (1 LS seat)"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Kerala in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 9 Rajya Sabha seats & 140-seat Vidhan Sabha.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:9"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "9 elected seats from Kerala",
+        "vidhanSabha": "140-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Tamil Nadu in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 18 Rajya Sabha seats & 234-seat Vidhan Sabha.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:18"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "18 elected seats from Tamil Nadu",
+        "vidhanSabha": "234-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Puducherry in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 1 Rajya Sabha seats & 30-seat Puducherry Vidhan Sabha.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "1 elected seats from Puducherry",
+        "vidhanSabha": "30-seat Puducherry Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-35": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "Andaman & Nicobar in 1967 (4th Lok Sabha): Centre led by Indira Gandhi (Indian National Congress); 0 Rajya Sabha seats & Union Territory (1 LS seat).",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "RS:0"
+      ],
+      "details": {
+        "centreGovt": "Indian National Congress — PM Indira Gandhi",
+        "rajyaSabha": "0 elected seats from Andaman & Nicobar",
+        "vidhanSabha": "Union Territory (1 LS seat)"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    }
+  },
+  "records": {
+    "IN-07-094": {
+      "primaryCategoryId": "inc-majority",
+      "summary": "New Delhi (1967): 4th Lok Sabha — Indian National Congress forms the Union Government with Indira Gandhi as Prime Minister.",
+      "tags": [
+        "4th Lok Sabha",
+        "Indira Gandhi",
+        "Indian National Congress"
+      ],
+      "details": {
+        "lokSabha": "4th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "coalition": "Indian National Congress"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    }
+  }
+}

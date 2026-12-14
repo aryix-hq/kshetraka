@@ -1,0 +1,38 @@
+{
+  "id": "elections-1989",
+  "domain": "elections",
+  "temporalMode": "time-series",
+  "name": "9th Lok Sabha (1989)",
+  "description": "1989 General Election: Ushers in India coalition era as V. P. Singh National Front forms the Union Government with outside BJP and Left support.",
+  "year": 1989,
+  "snapshotDate": "1989-12-02",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "election",
+    "elections",
+    "lok sabha",
+    "rajya sabha",
+    "vidhan sabha",
+    "1989",
+    "v. p. singh",
+    "national front (janata dal)"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Election Commission of India / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "9th Lok Sabha (1989)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "General Election 1989",
+      "confidence": "high"
+    }
+  ]
+}

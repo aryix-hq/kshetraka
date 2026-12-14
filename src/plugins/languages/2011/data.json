@@ -3,65 +3,1196 @@
   "year": 2011,
   "snapshotDate": "2011-03-01",
   "categories": {
-    "assamese": { "categoryId": "assamese", "label": "Assamese", "paletteToken": "cardamom-sage" },
-    "bengali": { "categoryId": "bengali", "label": "Bengali", "paletteToken": "ganga-cobalt" },
-    "gujarati": { "categoryId": "gujarati", "label": "Gujarati", "paletteToken": "marigold-amber" },
-    "hindi": { "categoryId": "hindi", "label": "Hindi", "paletteToken": "ochre-saffron" },
-    "kannada": { "categoryId": "kannada", "label": "Kannada", "paletteToken": "cardamom-sage" },
-    "kashmiri-dogri": { "categoryId": "kashmiri-dogri", "label": "Kashmiri / Dogri", "paletteToken": "indus-cerulean" },
-    "khasi-garo": { "categoryId": "khasi-garo", "label": "Khasi / Garo", "paletteToken": "malabar-olive" },
-    "kokborok": { "categoryId": "kokborok", "label": "Kokborok / Bengali", "paletteToken": "ganga-cobalt" },
-    "konkani": { "categoryId": "konkani", "label": "Konkani", "paletteToken": "coral-rust" },
-    "malayalam": { "categoryId": "malayalam", "label": "Malayalam", "paletteToken": "malabar-olive" },
-    "marathi": { "categoryId": "marathi", "label": "Marathi", "paletteToken": "vermilion-terracotta" },
-    "meitei": { "categoryId": "meitei", "label": "Meitei (Manipuri)", "paletteToken": "sandstone-rose" },
-    "mizo": { "categoryId": "mizo", "label": "Mizo", "paletteToken": "peacock-teal" },
-    "naga": { "categoryId": "naga", "label": "Naga Languages / Nagamese", "paletteToken": "vermilion-terracotta" },
-    "nepali": { "categoryId": "nepali", "label": "Nepali / Sikkimese", "paletteToken": "turmeric-gold" },
-    "nyishi-adi": { "categoryId": "nyishi-adi", "label": "Nyishi / Adi", "paletteToken": "sandstone-rose" },
-    "odia": { "categoryId": "odia", "label": "Odia", "paletteToken": "coral-rust" },
-    "punjabi": { "categoryId": "punjabi", "label": "Punjabi", "paletteToken": "turmeric-gold" },
-    "santali": { "categoryId": "santali", "label": "Santali / Hindi", "paletteToken": "deccan-slate" },
-    "tamil": { "categoryId": "tamil", "label": "Tamil", "paletteToken": "indus-cerulean" },
-    "telugu": { "categoryId": "telugu", "label": "Telugu", "paletteToken": "peacock-teal" }
+    "assamese": {
+      "categoryId": "assamese",
+      "label": "Assamese",
+      "paletteToken": "cardamom-sage"
+    },
+    "bengali": {
+      "categoryId": "bengali",
+      "label": "Bengali",
+      "paletteToken": "ganga-cobalt"
+    },
+    "gujarati": {
+      "categoryId": "gujarati",
+      "label": "Gujarati",
+      "paletteToken": "marigold-amber"
+    },
+    "hindi": {
+      "categoryId": "hindi",
+      "label": "Hindi",
+      "paletteToken": "ochre-saffron"
+    },
+    "kannada": {
+      "categoryId": "kannada",
+      "label": "Kannada",
+      "paletteToken": "cardamom-sage"
+    },
+    "kashmiri-dogri": {
+      "categoryId": "kashmiri-dogri",
+      "label": "Kashmiri / Dogri",
+      "paletteToken": "indus-cerulean"
+    },
+    "khasi-garo": {
+      "categoryId": "khasi-garo",
+      "label": "Khasi / Garo",
+      "paletteToken": "malabar-olive"
+    },
+    "kokborok": {
+      "categoryId": "kokborok",
+      "label": "Kokborok / Bengali",
+      "paletteToken": "ganga-cobalt"
+    },
+    "konkani": {
+      "categoryId": "konkani",
+      "label": "Konkani",
+      "paletteToken": "coral-rust"
+    },
+    "malayalam": {
+      "categoryId": "malayalam",
+      "label": "Malayalam",
+      "paletteToken": "malabar-olive"
+    },
+    "marathi": {
+      "categoryId": "marathi",
+      "label": "Marathi",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "meitei": {
+      "categoryId": "meitei",
+      "label": "Meitei (Manipuri)",
+      "paletteToken": "sandstone-rose"
+    },
+    "mizo": {
+      "categoryId": "mizo",
+      "label": "Mizo",
+      "paletteToken": "peacock-teal"
+    },
+    "naga": {
+      "categoryId": "naga",
+      "label": "Naga Languages / Nagamese",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "nepali": {
+      "categoryId": "nepali",
+      "label": "Nepali / Sikkimese",
+      "paletteToken": "turmeric-gold"
+    },
+    "nyishi-adi": {
+      "categoryId": "nyishi-adi",
+      "label": "Nyishi / Adi",
+      "paletteToken": "sandstone-rose"
+    },
+    "odia": {
+      "categoryId": "odia",
+      "label": "Odia",
+      "paletteToken": "coral-rust"
+    },
+    "punjabi": {
+      "categoryId": "punjabi",
+      "label": "Punjabi",
+      "paletteToken": "turmeric-gold"
+    },
+    "santali": {
+      "categoryId": "santali",
+      "label": "Santali / Hindi",
+      "paletteToken": "deccan-slate"
+    },
+    "tamil": {
+      "categoryId": "tamil",
+      "label": "Tamil",
+      "paletteToken": "indus-cerulean"
+    },
+    "telugu": {
+      "categoryId": "telugu",
+      "label": "Telugu",
+      "paletteToken": "peacock-teal"
+    }
   },
   "stateDefaults": {
-    "IN-01": { "primaryCategoryId": "kashmiri-dogri", "summary": "Kashmiri, Dogri, and Urdu/Hindi alongside Ladakhi in eastern highlands.", "tags": ["Kashmiri", "Dogri", "Ladakhi"], "details": { "primaryLanguage": "Kashmiri / Dogri", "scripts": ["Perso-Arabic", "Devanagari", "Bodhi"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-99": { "primaryCategoryId": "kashmiri-dogri", "summary": "Kashmiri, Dogri, and regional Himalayan languages.", "tags": ["Kashmiri", "Dogri"], "details": { "primaryLanguage": "Kashmiri / Dogri", "scripts": ["Perso-Arabic", "Devanagari"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-02": { "primaryCategoryId": "hindi", "summary": "Hindi and Western Pahari languages (Kangri, Mandiyali, Kulvi) across Himachal Pradesh.", "tags": ["Hindi", "Pahari", "Devanagari"], "details": { "primaryLanguage": "Hindi / Pahari", "scripts": ["Devanagari"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-03": { "primaryCategoryId": "punjabi", "summary": "Punjabi is the official and primary language, written in the Gurmukhi script.", "tags": ["Punjabi", "Gurmukhi"], "details": { "primaryLanguage": "Punjabi", "scripts": ["Gurmukhi"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-04": { "primaryCategoryId": "punjabi", "summary": "Hindi, Punjabi, and English serve as primary administrative and spoken languages.", "tags": ["Hindi", "Punjabi"], "details": { "primaryLanguage": "Hindi / Punjabi", "scripts": ["Devanagari", "Gurmukhi"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-05": { "primaryCategoryId": "hindi", "summary": "Hindi, Garhwali, and Kumaoni across Uttarakhand.", "tags": ["Hindi", "Garhwali", "Kumaoni"], "details": { "primaryLanguage": "Hindi / Garhwali / Kumaoni", "scripts": ["Devanagari"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-06": { "primaryCategoryId": "hindi", "summary": "Hindi and Haryanvi alongside Punjabi in northern districts.", "tags": ["Hindi", "Haryanvi"], "details": { "primaryLanguage": "Hindi / Haryanvi", "scripts": ["Devanagari"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-07": { "primaryCategoryId": "hindi", "summary": "Hindi is the primary language alongside Punjabi, Urdu, and English.", "tags": ["Hindi", "Punjabi", "Urdu"], "details": { "primaryLanguage": "Hindi", "scripts": ["Devanagari"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-08": { "primaryCategoryId": "hindi", "summary": "Hindi and Rajasthani varieties (Marwari, Mewari, Dhundhari, Hadoti).", "tags": ["Rajasthani", "Marwari", "Hindi"], "details": { "primaryLanguage": "Rajasthani / Hindi", "scripts": ["Devanagari"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-09": { "primaryCategoryId": "hindi", "summary": "Hindi and regional tongues (Awadhi, Bhojpuri, Braj, Bundeli) plus Urdu.", "tags": ["Hindi", "Awadhi", "Bhojpuri", "Urdu"], "details": { "primaryLanguage": "Hindi", "scripts": ["Devanagari", "Perso-Arabic"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-10": { "primaryCategoryId": "hindi", "summary": "Hindi alongside Maithili, Bhojpuri, and Magahi across Bihar.", "tags": ["Hindi", "Maithili", "Bhojpuri", "Magahi"], "details": { "primaryLanguage": "Hindi / Maithili / Bhojpuri", "scripts": ["Devanagari"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-11": { "primaryCategoryId": "nepali", "summary": "Nepali alongside Bhutia, Lepcha, and Limbu across Sikkim.", "tags": ["Sikkimese", "Lepcha", "Nepali"], "details": { "primaryLanguage": "Nepali / Sikkimese / Lepcha", "scripts": ["Devanagari", "Tibetan"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-12": { "primaryCategoryId": "nyishi-adi", "summary": "Nyishi, Adi, Apatani, Monpa, and Mishmi across Arunachal Pradesh.", "tags": ["Nyishi", "Adi", "Apatani"], "details": { "primaryLanguage": "Nyishi / Adi / Regional", "scripts": ["Latin", "Devanagari"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-13": { "primaryCategoryId": "naga", "summary": "Ao, Lotha, Angami, Sema, and Nagamese Creole across Nagaland.", "tags": ["Ao", "Angami", "Nagamese"], "details": { "primaryLanguage": "Naga Languages / Nagamese", "scripts": ["Latin"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-14": { "primaryCategoryId": "meitei", "summary": "Meitei (Manipuri) is the official classical language, written in the Meitei Mayek script.", "tags": ["Meitei", "Meitei Mayek"], "details": { "primaryLanguage": "Meitei (Manipuri)", "scripts": ["Meitei Mayek", "Bengali"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-15": { "primaryCategoryId": "mizo", "summary": "Mizo (Duhlian) is the primary language across Mizoram.", "tags": ["Mizo"], "details": { "primaryLanguage": "Mizo", "scripts": ["Latin"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-16": { "primaryCategoryId": "kokborok", "summary": "Kokborok and Bengali across Tripura.", "tags": ["Kokborok", "Bengali"], "details": { "primaryLanguage": "Kokborok / Bengali", "scripts": ["Bengali", "Latin"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-17": { "primaryCategoryId": "khasi-garo", "summary": "Khasi & Pnar in eastern hills and Garo in western hills.", "tags": ["Khasi", "Garo"], "details": { "primaryLanguage": "Khasi / Garo", "scripts": ["Latin"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-18": { "primaryCategoryId": "assamese", "summary": "Assamese (Asamiya) and Bodo across the Brahmaputra valley.", "tags": ["Assamese", "Bodo", "Eastern Nagari"], "details": { "primaryLanguage": "Assamese / Bodo", "scripts": ["Assamese", "Devanagari"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-19": { "primaryCategoryId": "bengali", "summary": "Bengali (Bangla) is the primary language across West Bengal.", "tags": ["Bengali", "Eastern Nagari"], "details": { "primaryLanguage": "Bengali", "scripts": ["Bengali"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-20": { "primaryCategoryId": "santali", "summary": "Hindi alongside Santali, Mundari, Ho, and Kurukh across Jharkhand.", "tags": ["Santali", "Mundari", "Hindi", "Ol Chiki"], "details": { "primaryLanguage": "Hindi / Santali / Mundari", "scripts": ["Ol Chiki", "Devanagari"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-21": { "primaryCategoryId": "odia", "summary": "Odia is the classical official language, alongside Santali and Kui/Kuvi in highland districts.", "tags": ["Odia", "Santali", "Classical Language"], "details": { "primaryLanguage": "Odia", "scripts": ["Odia"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-22": { "primaryCategoryId": "hindi", "summary": "Chhattisgarhi and Hindi alongside Gondi and Halbi in southern plateaus.", "tags": ["Chhattisgarhi", "Hindi", "Gondi"], "details": { "primaryLanguage": "Chhattisgarhi / Hindi", "scripts": ["Devanagari"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-23": { "primaryCategoryId": "hindi", "summary": "Hindi alongside Malwi, Bundeli, Bagheli, and Bhili.", "tags": ["Hindi", "Malwi", "Bhili"], "details": { "primaryLanguage": "Hindi", "scripts": ["Devanagari"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-24": { "primaryCategoryId": "gujarati", "summary": "Gujarati (including Kachchhi in western districts) written in the Gujarati script.", "tags": ["Gujarati", "Kachchhi"], "details": { "primaryLanguage": "Gujarati", "scripts": ["Gujarati"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-25": { "primaryCategoryId": "gujarati", "summary": "Gujarati and English across Daman and Diu.", "tags": ["Gujarati"], "details": { "primaryLanguage": "Gujarati", "scripts": ["Gujarati"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-26": { "primaryCategoryId": "gujarati", "summary": "Gujarati, Bhili, and Marathi across Dadra & Nagar Haveli.", "tags": ["Gujarati", "Bhili", "Marathi"], "details": { "primaryLanguage": "Gujarati / Bhili", "scripts": ["Gujarati", "Devanagari"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-27": { "primaryCategoryId": "marathi", "summary": "Marathi is the primary language across Maharashtra, written in Balbodh Devanagari.", "tags": ["Marathi", "Devanagari"], "details": { "primaryLanguage": "Marathi", "scripts": ["Devanagari"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-28": { "primaryCategoryId": "telugu", "summary": "Telugu is the primary classical language across Andhra and Telangana regions.", "tags": ["Telugu", "Classical Language"], "details": { "primaryLanguage": "Telugu", "scripts": ["Telugu"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-29": { "primaryCategoryId": "kannada", "summary": "Kannada is the primary classical language, alongside Tulu, Kodava, and Konkani on the coast.", "tags": ["Kannada", "Tulu", "Kodava"], "details": { "primaryLanguage": "Kannada", "scripts": ["Kannada"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-30": { "primaryCategoryId": "konkani", "summary": "Konkani is the official language alongside Marathi across Goa.", "tags": ["Konkani", "Marathi"], "details": { "primaryLanguage": "Konkani", "scripts": ["Devanagari", "Latin"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-31": { "primaryCategoryId": "malayalam", "summary": "Malayalam (Jeseri dialect) and Mahl (Divehi) on Minicoy.", "tags": ["Malayalam", "Mahl"], "details": { "primaryLanguage": "Malayalam / Mahl", "scripts": ["Malayalam", "Thaana"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-32": { "primaryCategoryId": "malayalam", "summary": "Malayalam is the primary classical language across Kerala.", "tags": ["Malayalam", "Classical Language"], "details": { "primaryLanguage": "Malayalam", "scripts": ["Malayalam"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-33": { "primaryCategoryId": "tamil", "summary": "Tamil is the primary classical language across Tamil Nadu.", "tags": ["Tamil", "Classical Language"], "details": { "primaryLanguage": "Tamil", "scripts": ["Tamil"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-34": { "primaryCategoryId": "tamil", "summary": "Tamil (Puducherry/Karaikal), Malayalam (Mahe), Telugu (Yanam), and French.", "tags": ["Tamil", "Malayalam", "Telugu"], "details": { "primaryLanguage": "Tamil / Malayalam / Telugu", "scripts": ["Tamil", "Malayalam", "Telugu"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] },
-    "IN-35": { "primaryCategoryId": "hindi", "summary": "Hindi, Bengali, Tamil, Telugu, and Nicobarese across the islands.", "tags": ["Hindi", "Bengali", "Nicobarese"], "details": { "primaryLanguage": "Hindi / Bengali / Nicobarese", "scripts": ["Devanagari", "Bengali"] }, "sources": [{ "sourceId": "schwartzberg-1992", "confidence": "high" }] }
+    "IN-01": {
+      "primaryCategoryId": "kashmiri-dogri",
+      "summary": "Kashmiri, Dogri, and Urdu/Hindi alongside Ladakhi in eastern highlands.",
+      "tags": [
+        "Kashmiri",
+        "Dogri",
+        "Ladakhi"
+      ],
+      "details": {
+        "primaryLanguage": "Kashmiri / Dogri",
+        "scripts": [
+          "Perso-Arabic",
+          "Devanagari",
+          "Bodhi"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-99": {
+      "primaryCategoryId": "kashmiri-dogri",
+      "summary": "Kashmiri, Dogri, and regional Himalayan languages.",
+      "tags": [
+        "Kashmiri",
+        "Dogri"
+      ],
+      "details": {
+        "primaryLanguage": "Kashmiri / Dogri",
+        "scripts": [
+          "Perso-Arabic",
+          "Devanagari"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-02": {
+      "primaryCategoryId": "hindi",
+      "summary": "Hindi and Western Pahari languages (Kangri, Mandiyali, Kulvi) across Himachal Pradesh.",
+      "tags": [
+        "Hindi",
+        "Pahari",
+        "Devanagari"
+      ],
+      "details": {
+        "primaryLanguage": "Hindi / Pahari",
+        "scripts": [
+          "Devanagari"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03": {
+      "primaryCategoryId": "punjabi",
+      "summary": "Punjabi is the official and primary language, written in the Gurmukhi script.",
+      "tags": [
+        "Punjabi",
+        "Gurmukhi"
+      ],
+      "details": {
+        "primaryLanguage": "Punjabi",
+        "scripts": [
+          "Gurmukhi"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04": {
+      "primaryCategoryId": "punjabi",
+      "summary": "Hindi, Punjabi, and English serve as primary administrative and spoken languages.",
+      "tags": [
+        "Hindi",
+        "Punjabi"
+      ],
+      "details": {
+        "primaryLanguage": "Hindi / Punjabi",
+        "scripts": [
+          "Devanagari",
+          "Gurmukhi"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05": {
+      "primaryCategoryId": "hindi",
+      "summary": "Hindi, Garhwali, and Kumaoni across Uttarakhand.",
+      "tags": [
+        "Hindi",
+        "Garhwali",
+        "Kumaoni"
+      ],
+      "details": {
+        "primaryLanguage": "Hindi / Garhwali / Kumaoni",
+        "scripts": [
+          "Devanagari"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06": {
+      "primaryCategoryId": "hindi",
+      "summary": "Hindi and Haryanvi alongside Punjabi in northern districts.",
+      "tags": [
+        "Hindi",
+        "Haryanvi"
+      ],
+      "details": {
+        "primaryLanguage": "Hindi / Haryanvi",
+        "scripts": [
+          "Devanagari"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07": {
+      "primaryCategoryId": "hindi",
+      "summary": "Hindi is the primary language alongside Punjabi, Urdu, and English.",
+      "tags": [
+        "Hindi",
+        "Punjabi",
+        "Urdu"
+      ],
+      "details": {
+        "primaryLanguage": "Hindi",
+        "scripts": [
+          "Devanagari"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08": {
+      "primaryCategoryId": "hindi",
+      "summary": "Hindi and Rajasthani varieties (Marwari, Mewari, Dhundhari, Hadoti).",
+      "tags": [
+        "Rajasthani",
+        "Marwari",
+        "Hindi"
+      ],
+      "details": {
+        "primaryLanguage": "Rajasthani / Hindi",
+        "scripts": [
+          "Devanagari"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09": {
+      "primaryCategoryId": "hindi",
+      "summary": "Hindi and regional tongues (Awadhi, Bhojpuri, Braj, Bundeli) plus Urdu.",
+      "tags": [
+        "Hindi",
+        "Awadhi",
+        "Bhojpuri",
+        "Urdu"
+      ],
+      "details": {
+        "primaryLanguage": "Hindi",
+        "scripts": [
+          "Devanagari",
+          "Perso-Arabic"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10": {
+      "primaryCategoryId": "hindi",
+      "summary": "Hindi alongside Maithili, Bhojpuri, and Magahi across Bihar.",
+      "tags": [
+        "Hindi",
+        "Maithili",
+        "Bhojpuri",
+        "Magahi"
+      ],
+      "details": {
+        "primaryLanguage": "Hindi / Maithili / Bhojpuri",
+        "scripts": [
+          "Devanagari"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-11": {
+      "primaryCategoryId": "nepali",
+      "summary": "Nepali alongside Bhutia, Lepcha, and Limbu across Sikkim.",
+      "tags": [
+        "Sikkimese",
+        "Lepcha",
+        "Nepali"
+      ],
+      "details": {
+        "primaryLanguage": "Nepali / Sikkimese / Lepcha",
+        "scripts": [
+          "Devanagari",
+          "Tibetan"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-12": {
+      "primaryCategoryId": "nyishi-adi",
+      "summary": "Nyishi, Adi, Apatani, Monpa, and Mishmi across Arunachal Pradesh.",
+      "tags": [
+        "Nyishi",
+        "Adi",
+        "Apatani"
+      ],
+      "details": {
+        "primaryLanguage": "Nyishi / Adi / Regional",
+        "scripts": [
+          "Latin",
+          "Devanagari"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13": {
+      "primaryCategoryId": "naga",
+      "summary": "Ao, Lotha, Angami, Sema, and Nagamese Creole across Nagaland.",
+      "tags": [
+        "Ao",
+        "Angami",
+        "Nagamese"
+      ],
+      "details": {
+        "primaryLanguage": "Naga Languages / Nagamese",
+        "scripts": [
+          "Latin"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14": {
+      "primaryCategoryId": "meitei",
+      "summary": "Meitei (Manipuri) is the official classical language, written in the Meitei Mayek script.",
+      "tags": [
+        "Meitei",
+        "Meitei Mayek"
+      ],
+      "details": {
+        "primaryLanguage": "Meitei (Manipuri)",
+        "scripts": [
+          "Meitei Mayek",
+          "Bengali"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-15": {
+      "primaryCategoryId": "mizo",
+      "summary": "Mizo (Duhlian) is the primary language across Mizoram.",
+      "tags": [
+        "Mizo"
+      ],
+      "details": {
+        "primaryLanguage": "Mizo",
+        "scripts": [
+          "Latin"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-16": {
+      "primaryCategoryId": "kokborok",
+      "summary": "Kokborok and Bengali across Tripura.",
+      "tags": [
+        "Kokborok",
+        "Bengali"
+      ],
+      "details": {
+        "primaryLanguage": "Kokborok / Bengali",
+        "scripts": [
+          "Bengali",
+          "Latin"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17": {
+      "primaryCategoryId": "khasi-garo",
+      "summary": "Khasi & Pnar in eastern hills and Garo in western hills.",
+      "tags": [
+        "Khasi",
+        "Garo"
+      ],
+      "details": {
+        "primaryLanguage": "Khasi / Garo",
+        "scripts": [
+          "Latin"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18": {
+      "primaryCategoryId": "assamese",
+      "summary": "Assamese (Asamiya) and Bodo across the Brahmaputra valley.",
+      "tags": [
+        "Assamese",
+        "Bodo",
+        "Eastern Nagari"
+      ],
+      "details": {
+        "primaryLanguage": "Assamese / Bodo",
+        "scripts": [
+          "Assamese",
+          "Devanagari"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19": {
+      "primaryCategoryId": "bengali",
+      "summary": "Bengali (Bangla) is the primary language across West Bengal.",
+      "tags": [
+        "Bengali",
+        "Eastern Nagari"
+      ],
+      "details": {
+        "primaryLanguage": "Bengali",
+        "scripts": [
+          "Bengali"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20": {
+      "primaryCategoryId": "santali",
+      "summary": "Hindi alongside Santali, Mundari, Ho, and Kurukh across Jharkhand.",
+      "tags": [
+        "Santali",
+        "Mundari",
+        "Hindi",
+        "Ol Chiki"
+      ],
+      "details": {
+        "primaryLanguage": "Hindi / Santali / Mundari",
+        "scripts": [
+          "Ol Chiki",
+          "Devanagari"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21": {
+      "primaryCategoryId": "odia",
+      "summary": "Odia is the classical official language, alongside Santali and Kui/Kuvi in highland districts.",
+      "tags": [
+        "Odia",
+        "Santali",
+        "Classical Language"
+      ],
+      "details": {
+        "primaryLanguage": "Odia",
+        "scripts": [
+          "Odia"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22": {
+      "primaryCategoryId": "hindi",
+      "summary": "Chhattisgarhi and Hindi alongside Gondi and Halbi in southern plateaus.",
+      "tags": [
+        "Chhattisgarhi",
+        "Hindi",
+        "Gondi"
+      ],
+      "details": {
+        "primaryLanguage": "Chhattisgarhi / Hindi",
+        "scripts": [
+          "Devanagari"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23": {
+      "primaryCategoryId": "hindi",
+      "summary": "Hindi alongside Malwi, Bundeli, Bagheli, and Bhili.",
+      "tags": [
+        "Hindi",
+        "Malwi",
+        "Bhili"
+      ],
+      "details": {
+        "primaryLanguage": "Hindi",
+        "scripts": [
+          "Devanagari"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24": {
+      "primaryCategoryId": "gujarati",
+      "summary": "Gujarati (including Kachchhi in western districts) written in the Gujarati script.",
+      "tags": [
+        "Gujarati",
+        "Kachchhi"
+      ],
+      "details": {
+        "primaryLanguage": "Gujarati",
+        "scripts": [
+          "Gujarati"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25": {
+      "primaryCategoryId": "gujarati",
+      "summary": "Gujarati and English across Daman and Diu.",
+      "tags": [
+        "Gujarati"
+      ],
+      "details": {
+        "primaryLanguage": "Gujarati",
+        "scripts": [
+          "Gujarati"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-26": {
+      "primaryCategoryId": "gujarati",
+      "summary": "Gujarati, Bhili, and Marathi across Dadra & Nagar Haveli.",
+      "tags": [
+        "Gujarati",
+        "Bhili",
+        "Marathi"
+      ],
+      "details": {
+        "primaryLanguage": "Gujarati / Bhili",
+        "scripts": [
+          "Gujarati",
+          "Devanagari"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27": {
+      "primaryCategoryId": "marathi",
+      "summary": "Marathi is the primary language across Maharashtra, written in Balbodh Devanagari.",
+      "tags": [
+        "Marathi",
+        "Devanagari"
+      ],
+      "details": {
+        "primaryLanguage": "Marathi",
+        "scripts": [
+          "Devanagari"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28": {
+      "primaryCategoryId": "telugu",
+      "summary": "Telugu is the primary classical language across Andhra and Telangana regions.",
+      "tags": [
+        "Telugu",
+        "Classical Language"
+      ],
+      "details": {
+        "primaryLanguage": "Telugu",
+        "scripts": [
+          "Telugu"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29": {
+      "primaryCategoryId": "kannada",
+      "summary": "Kannada is the primary classical language, alongside Tulu, Kodava, and Konkani on the coast.",
+      "tags": [
+        "Kannada",
+        "Tulu",
+        "Kodava"
+      ],
+      "details": {
+        "primaryLanguage": "Kannada",
+        "scripts": [
+          "Kannada"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30": {
+      "primaryCategoryId": "konkani",
+      "summary": "Konkani is the official language alongside Marathi across Goa.",
+      "tags": [
+        "Konkani",
+        "Marathi"
+      ],
+      "details": {
+        "primaryLanguage": "Konkani",
+        "scripts": [
+          "Devanagari",
+          "Latin"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-31": {
+      "primaryCategoryId": "malayalam",
+      "summary": "Malayalam (Jeseri dialect) and Mahl (Divehi) on Minicoy.",
+      "tags": [
+        "Malayalam",
+        "Mahl"
+      ],
+      "details": {
+        "primaryLanguage": "Malayalam / Mahl",
+        "scripts": [
+          "Malayalam",
+          "Thaana"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32": {
+      "primaryCategoryId": "malayalam",
+      "summary": "Malayalam is the primary classical language across Kerala.",
+      "tags": [
+        "Malayalam",
+        "Classical Language"
+      ],
+      "details": {
+        "primaryLanguage": "Malayalam",
+        "scripts": [
+          "Malayalam"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33": {
+      "primaryCategoryId": "tamil",
+      "summary": "Tamil is the primary classical language across Tamil Nadu.",
+      "tags": [
+        "Tamil",
+        "Classical Language"
+      ],
+      "details": {
+        "primaryLanguage": "Tamil",
+        "scripts": [
+          "Tamil"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34": {
+      "primaryCategoryId": "tamil",
+      "summary": "Tamil (Puducherry/Karaikal), Malayalam (Mahe), Telugu (Yanam), and French.",
+      "tags": [
+        "Tamil",
+        "Malayalam",
+        "Telugu"
+      ],
+      "details": {
+        "primaryLanguage": "Tamil / Malayalam / Telugu",
+        "scripts": [
+          "Tamil",
+          "Malayalam",
+          "Telugu"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-35": {
+      "primaryCategoryId": "hindi",
+      "summary": "Hindi, Bengali, Tamil, Telugu, and Nicobarese across the islands.",
+      "tags": [
+        "Hindi",
+        "Bengali",
+        "Nicobarese"
+      ],
+      "details": {
+        "primaryLanguage": "Hindi / Bengali / Nicobarese",
+        "scripts": [
+          "Devanagari",
+          "Bengali"
+        ]
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    }
   },
-  "records": {}
+  "records": {
+    "IN-09-197": {
+      "primaryCategoryId": "hindi",
+      "summary": "Varanasi speaks Bhojpuri and Hindi (Devanagari), serving as a historic centre of Sanskrit and Hindi literature.",
+      "tags": [
+        "Hindi",
+        "Bhojpuri",
+        "Sanskrit"
+      ],
+      "details": {
+        "script": "Devanagari",
+        "family": "Indo-Aryan"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-342": {
+      "primaryCategoryId": "bengali",
+      "summary": "Kolkata is the cultural capital of Bengali (Eastern Nagari script), India second-most spoken language.",
+      "tags": [
+        "Bengali",
+        "Bangla"
+      ],
+      "details": {
+        "script": "Bengali-Assamese",
+        "family": "Indo-Aryan"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-603": {
+      "primaryCategoryId": "tamil",
+      "summary": "Chennai anchors Tamil (Classical Language), preserving over two millennia of Sangam literary heritage.",
+      "tags": [
+        "Tamil",
+        "Classical Tamil"
+      ],
+      "details": {
+        "script": "Tamil",
+        "family": "Dravidian"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-572": {
+      "primaryCategoryId": "kannada",
+      "summary": "Bengaluru is a multilingual hub led by Kannada (Classical Language) alongside Tamil, Telugu, Urdu, and Konkani.",
+      "tags": [
+        "Kannada",
+        "Multilingual"
+      ],
+      "details": {
+        "script": "Kannada",
+        "family": "Dravidian"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-536": {
+      "primaryCategoryId": "telugu",
+      "summary": "Hyderabad blends Telugu (Classical Language) with Deccani Urdu across historic literary traditions.",
+      "tags": [
+        "Telugu",
+        "Deccani Urdu"
+      ],
+      "details": {
+        "script": "Telugu & Perso-Arabic",
+        "family": "Dravidian / Indo-Aryan"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-595": {
+      "primaryCategoryId": "malayalam",
+      "summary": "Ernakulam (Kochi) speaks Malayalam (Classical Language) alongside historic Konkani and coastal dialects.",
+      "tags": [
+        "Malayalam",
+        "Konkani"
+      ],
+      "details": {
+        "script": "Malayalam",
+        "family": "Dravidian"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-519": {
+      "primaryCategoryId": "marathi",
+      "summary": "Mumbai speaks Marathi (Devanagari) alongside Gujarati, Hindi, Konkani, and diverse migrant tongues.",
+      "tags": [
+        "Marathi",
+        "Gujarati"
+      ],
+      "details": {
+        "script": "Devanagari",
+        "family": "Indo-Aryan"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-474": {
+      "primaryCategoryId": "gujarati",
+      "summary": "Ahmedabad anchors Gujarati (Gujarati script), famous for medieval Jain and Bhakti literary manuscripts.",
+      "tags": [
+        "Gujarati",
+        "Bhakti Literature"
+      ],
+      "details": {
+        "script": "Gujarati",
+        "family": "Indo-Aryan"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03-035": {
+      "primaryCategoryId": "punjabi",
+      "summary": "Amritsar is the heartland of Punjabi written in the Gurmukhi script.",
+      "tags": [
+        "Punjabi",
+        "Gurmukhi"
+      ],
+      "details": {
+        "script": "Gurmukhi",
+        "family": "Indo-Aryan"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-386": {
+      "primaryCategoryId": "odia",
+      "summary": "Khordha (Bhubaneswar) is the centre of Classical Odia literature written in the rounded Odia script.",
+      "tags": [
+        "Odia",
+        "Classical Odia"
+      ],
+      "details": {
+        "script": "Odia",
+        "family": "Indo-Aryan"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18-321": {
+      "primaryCategoryId": "assamese",
+      "summary": "Kamrup Metro (Guwahati) speaks Assamese (Axomiya) alongside Bodo and Karbi across the Brahmaputra valley.",
+      "tags": [
+        "Assamese",
+        "Bodo"
+      ],
+      "details": {
+        "script": "Bengali-Assamese",
+        "family": "Indo-Aryan / Sino-Tibetan"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14-277": {
+      "primaryCategoryId": "meitei",
+      "summary": "Imphal speaks Meitei (Manipuri), written in the indigenous Meitei Mayek and Bengali scripts.",
+      "tags": [
+        "Meitei",
+        "Meitei Mayek"
+      ],
+      "details": {
+        "script": "Meitei Mayek",
+        "family": "Sino-Tibetan"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17-298": {
+      "primaryCategoryId": "khasi-garo",
+      "summary": "East Khasi Hills (Shillong) speaks Austroasiatic Khasi alongside English and Pnar.",
+      "tags": [
+        "Khasi",
+        "Austroasiatic"
+      ],
+      "details": {
+        "script": "Latin",
+        "family": "Austroasiatic"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-01-010": {
+      "primaryCategoryId": "kashmiri-dogri",
+      "summary": "Srinagar speaks Kashmiri (Koshur), an Indo-Aryan Dardic language with a centuries-old poetic canon.",
+      "tags": [
+        "Kashmiri",
+        "Koshur"
+      ],
+      "details": {
+        "script": "Perso-Arabic / Sharada",
+        "family": "Indo-Aryan (Dardic)"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-01-003": {
+      "primaryCategoryId": "kashmiri-dogri",
+      "summary": "Leh speaks Ladakhi (Bhoti), a Tibetic language written in the classical Bodhi script.",
+      "tags": [
+        "Ladakhi",
+        "Bhoti"
+      ],
+      "details": {
+        "script": "Tibetan (Bodhi)",
+        "family": "Sino-Tibetan"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-327": {
+      "primaryCategoryId": "nepali",
+      "summary": "Darjeeling speaks Nepali (Gorkhali) alongside Lepcha and Tibetan across the eastern Himalayan hills.",
+      "tags": [
+        "Nepali",
+        "Lepcha"
+      ],
+      "details": {
+        "script": "Devanagari / Lepcha",
+        "family": "Indo-Aryan / Sino-Tibetan"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13-270": {
+      "primaryCategoryId": "naga",
+      "summary": "Kohima speaks Angami Naga alongside Nagamese creole as a shared state lingua franca.",
+      "tags": [
+        "Angami",
+        "Nagamese"
+      ],
+      "details": {
+        "script": "Latin",
+        "family": "Sino-Tibetan"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30-585": {
+      "primaryCategoryId": "konkani",
+      "summary": "North Goa (Panaji) speaks Konkani in Devanagari and Roman scripts alongside Marathi.",
+      "tags": [
+        "Konkani",
+        "Marathi"
+      ],
+      "details": {
+        "script": "Devanagari / Latin",
+        "family": "Indo-Aryan"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    }
+  }
 }

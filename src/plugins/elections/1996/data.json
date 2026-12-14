@@ -1,0 +1,785 @@
+{
+  "coverageMode": "complete",
+  "year": 1996,
+  "snapshotDate": "1996-05-16",
+  "categories": {
+    "inc-majority": {
+      "categoryId": "inc-majority",
+      "label": "Indian National Congress Majority",
+      "paletteToken": "indus-cerulean"
+    },
+    "inc-coalition": {
+      "categoryId": "inc-coalition",
+      "label": "Congress Minority / Coalition",
+      "paletteToken": "peacock-teal"
+    },
+    "janata-coalition": {
+      "categoryId": "janata-coalition",
+      "label": "Janata Party / National Front",
+      "paletteToken": "cardamom-sage"
+    },
+    "united-front": {
+      "categoryId": "united-front",
+      "label": "United Front Coalition",
+      "paletteToken": "deccan-slate"
+    },
+    "upa-coalition": {
+      "categoryId": "upa-coalition",
+      "label": "United Progressive Alliance (UPA)",
+      "paletteToken": "turmeric-gold"
+    },
+    "nda-coalition": {
+      "categoryId": "nda-coalition",
+      "label": "National Democratic Alliance (NDA)",
+      "paletteToken": "ochre-saffron"
+    }
+  },
+  "stateDefaults": {
+    "IN-01": {
+      "primaryCategoryId": "united-front",
+      "summary": "Jammu & Kashmir in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 4 Rajya Sabha seats & Legislative Assembly (J&K).",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:4"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "4 elected seats from Jammu & Kashmir",
+        "vidhanSabha": "Legislative Assembly (J&K)"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-99": {
+      "primaryCategoryId": "united-front",
+      "summary": "Ladakh in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 0 Rajya Sabha seats & Hill Development Councils (Leh/Kargil).",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:0"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "0 elected seats from Ladakh",
+        "vidhanSabha": "Hill Development Councils (Leh/Kargil)"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-02": {
+      "primaryCategoryId": "united-front",
+      "summary": "Himachal Pradesh in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 3 Rajya Sabha seats & 68-seat Vidhan Sabha.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:3"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "3 elected seats from Himachal Pradesh",
+        "vidhanSabha": "68-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03": {
+      "primaryCategoryId": "united-front",
+      "summary": "Punjab in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 7 Rajya Sabha seats & 117-seat Vidhan Sabha.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:7"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "7 elected seats from Punjab",
+        "vidhanSabha": "117-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04": {
+      "primaryCategoryId": "united-front",
+      "summary": "Chandigarh in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 0 Rajya Sabha seats & Union Territory (Parliamentary Constituency).",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:0"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "0 elected seats from Chandigarh",
+        "vidhanSabha": "Union Territory (Parliamentary Constituency)"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05": {
+      "primaryCategoryId": "united-front",
+      "summary": "Uttarakhand in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 3 Rajya Sabha seats & 70-seat Vidhan Sabha.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:3"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "3 elected seats from Uttarakhand",
+        "vidhanSabha": "70-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06": {
+      "primaryCategoryId": "united-front",
+      "summary": "Haryana in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 5 Rajya Sabha seats & 90-seat Vidhan Sabha.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:5"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "5 elected seats from Haryana",
+        "vidhanSabha": "90-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07": {
+      "primaryCategoryId": "united-front",
+      "summary": "Delhi in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 3 Rajya Sabha seats & 70-seat Delhi Vidhan Sabha.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:3"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "3 elected seats from Delhi",
+        "vidhanSabha": "70-seat Delhi Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08": {
+      "primaryCategoryId": "united-front",
+      "summary": "Rajasthan in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 10 Rajya Sabha seats & 200-seat Vidhan Sabha.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:10"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "10 elected seats from Rajasthan",
+        "vidhanSabha": "200-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09": {
+      "primaryCategoryId": "united-front",
+      "summary": "Uttar Pradesh in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 31 Rajya Sabha seats & 403-seat Vidhan Sabha & 100-seat Vidhan Parishad.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:31"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "31 elected seats from Uttar Pradesh",
+        "vidhanSabha": "403-seat Vidhan Sabha & 100-seat Vidhan Parishad"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10": {
+      "primaryCategoryId": "united-front",
+      "summary": "Bihar in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 16 Rajya Sabha seats & 243-seat Vidhan Sabha & 75-seat Vidhan Parishad.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:16"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "16 elected seats from Bihar",
+        "vidhanSabha": "243-seat Vidhan Sabha & 75-seat Vidhan Parishad"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-11": {
+      "primaryCategoryId": "united-front",
+      "summary": "Sikkim in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 1 Rajya Sabha seats & 32-seat Vidhan Sabha.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "1 elected seats from Sikkim",
+        "vidhanSabha": "32-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-12": {
+      "primaryCategoryId": "united-front",
+      "summary": "Arunachal Pradesh in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 1 Rajya Sabha seats & 60-seat Vidhan Sabha.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "1 elected seats from Arunachal Pradesh",
+        "vidhanSabha": "60-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13": {
+      "primaryCategoryId": "united-front",
+      "summary": "Nagaland in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 1 Rajya Sabha seats & 60-seat Vidhan Sabha.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "1 elected seats from Nagaland",
+        "vidhanSabha": "60-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14": {
+      "primaryCategoryId": "united-front",
+      "summary": "Manipur in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 1 Rajya Sabha seats & 60-seat Vidhan Sabha.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "1 elected seats from Manipur",
+        "vidhanSabha": "60-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-15": {
+      "primaryCategoryId": "united-front",
+      "summary": "Mizoram in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 1 Rajya Sabha seats & 40-seat Vidhan Sabha.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "1 elected seats from Mizoram",
+        "vidhanSabha": "40-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-16": {
+      "primaryCategoryId": "united-front",
+      "summary": "Tripura in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 1 Rajya Sabha seats & 60-seat Vidhan Sabha.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "1 elected seats from Tripura",
+        "vidhanSabha": "60-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17": {
+      "primaryCategoryId": "united-front",
+      "summary": "Meghalaya in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 1 Rajya Sabha seats & 60-seat Vidhan Sabha.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "1 elected seats from Meghalaya",
+        "vidhanSabha": "60-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18": {
+      "primaryCategoryId": "united-front",
+      "summary": "Assam in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 7 Rajya Sabha seats & 126-seat Vidhan Sabha.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:7"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "7 elected seats from Assam",
+        "vidhanSabha": "126-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19": {
+      "primaryCategoryId": "united-front",
+      "summary": "West Bengal in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 16 Rajya Sabha seats & 294-seat Vidhan Sabha.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:16"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "16 elected seats from West Bengal",
+        "vidhanSabha": "294-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20": {
+      "primaryCategoryId": "united-front",
+      "summary": "Jharkhand in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 6 Rajya Sabha seats & 81-seat Vidhan Sabha.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:6"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "6 elected seats from Jharkhand",
+        "vidhanSabha": "81-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21": {
+      "primaryCategoryId": "united-front",
+      "summary": "Odisha in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 10 Rajya Sabha seats & 147-seat Vidhan Sabha.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:10"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "10 elected seats from Odisha",
+        "vidhanSabha": "147-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22": {
+      "primaryCategoryId": "united-front",
+      "summary": "Chhattisgarh in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 5 Rajya Sabha seats & 90-seat Vidhan Sabha.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:5"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "5 elected seats from Chhattisgarh",
+        "vidhanSabha": "90-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23": {
+      "primaryCategoryId": "united-front",
+      "summary": "Madhya Pradesh in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 11 Rajya Sabha seats & 230-seat Vidhan Sabha.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:11"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "11 elected seats from Madhya Pradesh",
+        "vidhanSabha": "230-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24": {
+      "primaryCategoryId": "united-front",
+      "summary": "Gujarat in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 11 Rajya Sabha seats & 182-seat Vidhan Sabha.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:11"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "11 elected seats from Gujarat",
+        "vidhanSabha": "182-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25": {
+      "primaryCategoryId": "united-front",
+      "summary": "Daman & Diu in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 0 Rajya Sabha seats & Union Territory.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:0"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "0 elected seats from Daman & Diu",
+        "vidhanSabha": "Union Territory"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-26": {
+      "primaryCategoryId": "united-front",
+      "summary": "Dadra & Nagar Haveli in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 0 Rajya Sabha seats & Union Territory.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:0"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "0 elected seats from Dadra & Nagar Haveli",
+        "vidhanSabha": "Union Territory"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27": {
+      "primaryCategoryId": "united-front",
+      "summary": "Maharashtra in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 19 Rajya Sabha seats & 288-seat Vidhan Sabha & 78-seat Vidhan Parishad.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:19"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "19 elected seats from Maharashtra",
+        "vidhanSabha": "288-seat Vidhan Sabha & 78-seat Vidhan Parishad"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28": {
+      "primaryCategoryId": "united-front",
+      "summary": "Andhra Pradesh & Telangana in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 18 Rajya Sabha seats & 175-seat AP & 119-seat Telangana Vidhan Sabhas.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:18"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "18 elected seats from Andhra Pradesh & Telangana",
+        "vidhanSabha": "175-seat AP & 119-seat Telangana Vidhan Sabhas"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29": {
+      "primaryCategoryId": "united-front",
+      "summary": "Karnataka in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 12 Rajya Sabha seats & 224-seat Vidhan Sabha & 75-seat Vidhan Parishad.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:12"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "12 elected seats from Karnataka",
+        "vidhanSabha": "224-seat Vidhan Sabha & 75-seat Vidhan Parishad"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30": {
+      "primaryCategoryId": "united-front",
+      "summary": "Goa in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 1 Rajya Sabha seats & 40-seat Vidhan Sabha.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "1 elected seats from Goa",
+        "vidhanSabha": "40-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-31": {
+      "primaryCategoryId": "united-front",
+      "summary": "Lakshadweep in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 0 Rajya Sabha seats & Union Territory (1 LS seat).",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:0"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "0 elected seats from Lakshadweep",
+        "vidhanSabha": "Union Territory (1 LS seat)"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32": {
+      "primaryCategoryId": "united-front",
+      "summary": "Kerala in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 9 Rajya Sabha seats & 140-seat Vidhan Sabha.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:9"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "9 elected seats from Kerala",
+        "vidhanSabha": "140-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33": {
+      "primaryCategoryId": "united-front",
+      "summary": "Tamil Nadu in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 18 Rajya Sabha seats & 234-seat Vidhan Sabha.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:18"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "18 elected seats from Tamil Nadu",
+        "vidhanSabha": "234-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34": {
+      "primaryCategoryId": "united-front",
+      "summary": "Puducherry in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 1 Rajya Sabha seats & 30-seat Puducherry Vidhan Sabha.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:1"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "1 elected seats from Puducherry",
+        "vidhanSabha": "30-seat Puducherry Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-35": {
+      "primaryCategoryId": "united-front",
+      "summary": "Andaman & Nicobar in 1996 (11th Lok Sabha): Centre led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 0 Rajya Sabha seats & Union Territory (1 LS seat).",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "RS:0"
+      ],
+      "details": {
+        "centreGovt": "United Front (after 13-day BJP govt) — PM H. D. Deve Gowda / I. K. Gujral",
+        "rajyaSabha": "0 elected seats from Andaman & Nicobar",
+        "vidhanSabha": "Union Territory (1 LS seat)"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    }
+  },
+  "records": {
+    "IN-07-094": {
+      "primaryCategoryId": "united-front",
+      "summary": "New Delhi (1996): 11th Lok Sabha — United Front (after 13-day BJP govt) forms the Union Government with H. D. Deve Gowda / I. K. Gujral as Prime Minister.",
+      "tags": [
+        "11th Lok Sabha",
+        "H. D. Deve Gowda / I. K. Gujral",
+        "United Front (after 13-day BJP govt)"
+      ],
+      "details": {
+        "lokSabha": "11th Lok Sabha",
+        "primeMinister": "H. D. Deve Gowda / I. K. Gujral",
+        "coalition": "United Front (after 13-day BJP govt)"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    }
+  }
+}
