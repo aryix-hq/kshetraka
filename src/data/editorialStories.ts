@@ -222,6 +222,72 @@ export const DOMAIN_STORIES: Record<string, DomainStory> = {
         narrationText: "Lateritic coastal hills of Ratnagiri yield prized GI-tagged Alphonso mangoes."
       }
     ]
+  },
+  "stones-and-rocks": {
+    domain: "stones-and-rocks",
+    thesis:
+      "India's bedrock spans 3-billion-year-old Archaean cratons, 66-million-year-old Deccan flood basalts, Proterozoic marble-sandstone basins, and rising Himalayan fold belts.",
+    calloutStat: "3.0B+",
+    calloutLabel: "Years of Bedrock",
+    tourStops: [
+      {
+        regionId: "IN-29-572",
+        title: "Lalbagh Peninsular Gneiss",
+        story: "Bengaluru's Lalbagh Hill exposes 3-billion-year-old Archaean Peninsular Gneiss, designated a National Geological Monument by the Geological Survey of India.",
+        narrationText: "Bengaluru's Lalbagh Hill exposes three-billion-year-old Peninsular Gneiss, a National Geological Monument."
+      },
+      {
+        regionId: "IN-08-115",
+        title: "Makrana Marble of Nagaur",
+        story: "Pure calcitic white Makrana Marble from Rajasthan's Delhi Supergroup is recognised as a Global Heritage Stone Resource.",
+        narrationText: "Makrana Marble from Nagaur in Rajasthan is recognised as a Global Heritage Stone Resource."
+      },
+      {
+        regionId: "IN-27-515",
+        title: "Deccan Flood Basalt Traps",
+        story: "Stratified Cretaceous-Paleogene Deccan Basalt flows in Maharashtra's Aurangabad region were carved into the monolithic cave temples of Ellora and Ajanta.",
+        narrationText: "Stratified Deccan Basalt flows in Maharashtra were carved into the monolithic cave temples of Ellora and Ajanta."
+      },
+      {
+        regionId: "IN-23-451",
+        title: "Bhedaghat Marble Cliffs",
+        story: "Along the Narmada River near Jabalpur, towering magnesian dolomitic marble cliffs record ancient Proterozoic marine sedimentation.",
+        narrationText: "Along the Narmada River near Jabalpur, towering dolomitic marble cliffs record ancient marine sedimentation."
+      }
+    ]
+  },
+  "mines-and-minerals": {
+    domain: "mines-and-minerals",
+    thesis:
+      "India's mineral wealth concentrates in ancient Precambrian shield provinces: Chota Nagpur coking coal, Odisha-Chhattisgarh iron-bauxite belts, and Dharwar gold.",
+    calloutStat: "5",
+    calloutLabel: "Major Mineral Belts",
+    tourStops: [
+      {
+        regionId: "IN-20-355",
+        title: "Jharia Coalfield, Dhanbad",
+        story: "Located in the Damodar Valley Gondwana basin, Jharia is India's premier source of prime coking coal.",
+        narrationText: "Located in the Damodar Valley, Jharia in Dhanbad is India's premier source of prime coking coal."
+      },
+      {
+        regionId: "IN-29-565",
+        title: "Ballari–Hosapete Iron Belt",
+        story: "The Sandur schist belt of Ballari hosts high-grade haematite iron ore and manganese deposits in the Dharwar Craton.",
+        narrationText: "The Sandur schist belt of Ballari hosts high-grade haematite iron ore and manganese deposits."
+      },
+      {
+        regionId: "IN-29-581",
+        title: "Kolar Gold Fields",
+        story: "Historic Archaean lode gold deposits in the Eastern Dharwar Craton made Kolar one of the world's deepest gold mining districts.",
+        narrationText: "Historic Archaean lode gold deposits made Kolar one of the world's deepest gold mining districts."
+      },
+      {
+        regionId: "IN-23-426",
+        title: "Panna Diamond Belt",
+        story: "The Majhgawan kimberlite-lamproite pipe in Panna is India's only active primary diamond-bearing pipe.",
+        narrationText: "The Majhgawan pipe in Panna is India's only active primary diamond-bearing pipe."
+      }
+    ]
   }
 };
 

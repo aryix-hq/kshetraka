@@ -9,6 +9,7 @@ interface LandingPageProps {
   onToggleTheme: () => void;
   onExplore: (pluginId?: string, openStory?: boolean) => void;
   onOpenInfo: (route: InfoRoute) => void;
+  onOpenQuiz: () => void;
 }
 
 const WHATS_NEW = [
@@ -34,7 +35,8 @@ export function LandingPage({
   theme,
   onToggleTheme,
   onExplore,
-  onOpenInfo
+  onOpenInfo,
+  onOpenQuiz
 }: LandingPageProps) {
   return (
     <div className="h-dvh w-full overflow-y-auto bg-canvas text-primary">
@@ -102,6 +104,13 @@ export function LandingPage({
               className="min-h-11 rounded-xl border border-[var(--accent-primary)] bg-elevated px-5 py-2.5 text-sm font-semibold text-accent hover:bg-subtle"
             >
               ▶ Guided Story: India 1947–2026
+            </button>
+            <button
+              type="button"
+              onClick={onOpenQuiz}
+              className="min-h-11 rounded-xl border border-[var(--border-strong)] bg-elevated px-5 py-2.5 text-sm font-semibold text-primary hover:bg-subtle"
+            >
+              Daily Quiz
             </button>
             <a
               href="https://github.com/aryix-hq/kshetraka"

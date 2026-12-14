@@ -1,4 +1,867 @@
 {
   "version": "1.0.0",
-  "assets": {}
+  "assets": {},
+  "bucket": "kshetraka",
+  "audio": {
+    "polities-1947.m4a": {
+      "key": "audio/stories/polities-1947.e89c13afe65b.m4a",
+      "sha256": "e89c13afe65b",
+      "bytes": 92836,
+      "contentType": "audio/mp4"
+    },
+    "polities-1950.m4a": {
+      "key": "audio/stories/polities-1950.fed54379273d.m4a",
+      "sha256": "fed54379273d",
+      "bytes": 96236,
+      "contentType": "audio/mp4"
+    },
+    "polities-1953.m4a": {
+      "key": "audio/stories/polities-1953.4a2a059d90a1.m4a",
+      "sha256": "4a2a059d90a1",
+      "bytes": 68730,
+      "contentType": "audio/mp4"
+    },
+    "polities-1954.m4a": {
+      "key": "audio/stories/polities-1954.dd24b6d687d0.m4a",
+      "sha256": "dd24b6d687d0",
+      "bytes": 84705,
+      "contentType": "audio/mp4"
+    },
+    "polities-1956.m4a": {
+      "key": "audio/stories/polities-1956.f4e4dc088794.m4a",
+      "sha256": "f4e4dc088794",
+      "bytes": 111511,
+      "contentType": "audio/mp4"
+    },
+    "polities-1960.m4a": {
+      "key": "audio/stories/polities-1960.cf732eb67e5f.m4a",
+      "sha256": "cf732eb67e5f",
+      "bytes": 58907,
+      "contentType": "audio/mp4"
+    },
+    "polities-1962.m4a": {
+      "key": "audio/stories/polities-1962.59a6e31b7026.m4a",
+      "sha256": "59a6e31b7026",
+      "bytes": 95599,
+      "contentType": "audio/mp4"
+    },
+    "polities-1963.m4a": {
+      "key": "audio/stories/polities-1963.5c3be0beb270.m4a",
+      "sha256": "5c3be0beb270",
+      "bytes": 66703,
+      "contentType": "audio/mp4"
+    },
+    "polities-1966.m4a": {
+      "key": "audio/stories/polities-1966.76fdd83588b3.m4a",
+      "sha256": "76fdd83588b3",
+      "bytes": 74139,
+      "contentType": "audio/mp4"
+    },
+    "polities-1971.m4a": {
+      "key": "audio/stories/polities-1971.707035b93171.m4a",
+      "sha256": "707035b93171",
+      "bytes": 65552,
+      "contentType": "audio/mp4"
+    },
+    "polities-1972.m4a": {
+      "key": "audio/stories/polities-1972.6dbc60d81ba9.m4a",
+      "sha256": "6dbc60d81ba9",
+      "bytes": 87842,
+      "contentType": "audio/mp4"
+    },
+    "polities-1975.m4a": {
+      "key": "audio/stories/polities-1975.ba870e7a2f4a.m4a",
+      "sha256": "ba870e7a2f4a",
+      "bytes": 52089,
+      "contentType": "audio/mp4"
+    },
+    "polities-1987.m4a": {
+      "key": "audio/stories/polities-1987.e9fabba8a8dc.m4a",
+      "sha256": "e9fabba8a8dc",
+      "bytes": 83741,
+      "contentType": "audio/mp4"
+    },
+    "polities-2000.m4a": {
+      "key": "audio/stories/polities-2000.6112ec1d6fc4.m4a",
+      "sha256": "6112ec1d6fc4",
+      "bytes": 87106,
+      "contentType": "audio/mp4"
+    },
+    "polities-2014.m4a": {
+      "key": "audio/stories/polities-2014.190a177329b0.m4a",
+      "sha256": "190a177329b0",
+      "bytes": 68347,
+      "contentType": "audio/mp4"
+    },
+    "polities-2020.m4a": {
+      "key": "audio/stories/polities-2020.20534da3fed5.m4a",
+      "sha256": "20534da3fed5",
+      "bytes": 114393,
+      "contentType": "audio/mp4"
+    },
+    "polities-2026.m4a": {
+      "key": "audio/stories/polities-2026.a2519281f7c1.m4a",
+      "sha256": "a2519281f7c1",
+      "bytes": 66737,
+      "contentType": "audio/mp4"
+    },
+    "stop-art-forms-IN-01-010.m4a": {
+      "key": "audio/stories/stop-art-forms-IN-01-010.58d11e7a5e35.m4a",
+      "sha256": "58d11e7a5e35",
+      "bytes": 68753,
+      "contentType": "audio/mp4"
+    },
+    "stop-art-forms-IN-08-110.m4a": {
+      "key": "audio/stories/stop-art-forms-IN-08-110.b949cfe98bf5.m4a",
+      "sha256": "b949cfe98bf5",
+      "bytes": 63262,
+      "contentType": "audio/mp4"
+    },
+    "stop-art-forms-IN-09-157.m4a": {
+      "key": "audio/stories/stop-art-forms-IN-09-157.93e40eeb13bc.m4a",
+      "sha256": "93e40eeb13bc",
+      "bytes": 71237,
+      "contentType": "audio/mp4"
+    },
+    "stop-art-forms-IN-09-197.m4a": {
+      "key": "audio/stories/stop-art-forms-IN-09-197.05023ed642ad.m4a",
+      "sha256": "05023ed642ad",
+      "bytes": 76722,
+      "contentType": "audio/mp4"
+    },
+    "stop-art-forms-IN-10-207.m4a": {
+      "key": "audio/stories/stop-art-forms-IN-10-207.ec6fbef0e91c.m4a",
+      "sha256": "ec6fbef0e91c",
+      "bytes": 76723,
+      "contentType": "audio/mp4"
+    },
+    "stop-art-forms-IN-14-277.m4a": {
+      "key": "audio/stories/stop-art-forms-IN-14-277.9011c8011a2d.m4a",
+      "sha256": "9011c8011a2d",
+      "bytes": 75257,
+      "contentType": "audio/mp4"
+    },
+    "stop-art-forms-IN-18-321.m4a": {
+      "key": "audio/stories/stop-art-forms-IN-18-321.aa3d7924e3b8.m4a",
+      "sha256": "aa3d7924e3b8",
+      "bytes": 82638,
+      "contentType": "audio/mp4"
+    },
+    "stop-art-forms-IN-19-342.m4a": {
+      "key": "audio/stories/stop-art-forms-IN-19-342.a1e253498f61.m4a",
+      "sha256": "a1e253498f61",
+      "bytes": 67309,
+      "contentType": "audio/mp4"
+    },
+    "stop-art-forms-IN-21-387.m4a": {
+      "key": "audio/stories/stop-art-forms-IN-21-387.75983a4072c7.m4a",
+      "sha256": "75983a4072c7",
+      "bytes": 68432,
+      "contentType": "audio/mp4"
+    },
+    "stop-art-forms-IN-24-468.m4a": {
+      "key": "audio/stories/stop-art-forms-IN-24-468.d3f56d7445da.m4a",
+      "sha256": "d3f56d7445da",
+      "bytes": 68252,
+      "contentType": "audio/mp4"
+    },
+    "stop-art-forms-IN-27-519.m4a": {
+      "key": "audio/stories/stop-art-forms-IN-27-519.73a64ff98923.m4a",
+      "sha256": "73a64ff98923",
+      "bytes": 67800,
+      "contentType": "audio/mp4"
+    },
+    "stop-art-forms-IN-28-548.m4a": {
+      "key": "audio/stories/stop-art-forms-IN-28-548.8c8ca5458037.m4a",
+      "sha256": "8c8ca5458037",
+      "bytes": 70245,
+      "contentType": "audio/mp4"
+    },
+    "stop-art-forms-IN-29-577.m4a": {
+      "key": "audio/stories/stop-art-forms-IN-29-577.c1b74d11cc57.m4a",
+      "sha256": "c1b74d11cc57",
+      "bytes": 68461,
+      "contentType": "audio/mp4"
+    },
+    "stop-art-forms-IN-32-594.m4a": {
+      "key": "audio/stories/stop-art-forms-IN-32-594.dbdbdbd7a555.m4a",
+      "sha256": "dbdbdbd7a555",
+      "bytes": 69339,
+      "contentType": "audio/mp4"
+    },
+    "stop-art-forms-IN-32-595.m4a": {
+      "key": "audio/stories/stop-art-forms-IN-32-595.06ff8d41e5b5.m4a",
+      "sha256": "06ff8d41e5b5",
+      "bytes": 72479,
+      "contentType": "audio/mp4"
+    },
+    "stop-art-forms-IN-33-603.m4a": {
+      "key": "audio/stories/stop-art-forms-IN-33-603.2f978c25d34c.m4a",
+      "sha256": "2f978c25d34c",
+      "bytes": 68583,
+      "contentType": "audio/mp4"
+    },
+    "stop-art-forms-IN-33-620.m4a": {
+      "key": "audio/stories/stop-art-forms-IN-33-620.754ea7c7b740.m4a",
+      "sha256": "754ea7c7b740",
+      "bytes": 79763,
+      "contentType": "audio/mp4"
+    },
+    "stop-crops-IN-18-310.m4a": {
+      "key": "audio/stories/stop-crops-IN-18-310.17fd94b36cf8.m4a",
+      "sha256": "17fd94b36cf8",
+      "bytes": 43729,
+      "contentType": "audio/mp4"
+    },
+    "stop-crops-IN-27-505.m4a": {
+      "key": "audio/stories/stop-crops-IN-27-505.7e3743224ea5.m4a",
+      "sha256": "7e3743224ea5",
+      "bytes": 41711,
+      "contentType": "audio/mp4"
+    },
+    "stop-crops-IN-27-516.m4a": {
+      "key": "audio/stories/stop-crops-IN-27-516.16cf34a931c7.m4a",
+      "sha256": "16cf34a931c7",
+      "bytes": 46078,
+      "contentType": "audio/mp4"
+    },
+    "stop-crops-IN-27-528.m4a": {
+      "key": "audio/stories/stop-crops-IN-27-528.480ef4a14772.m4a",
+      "sha256": "480ef4a14772",
+      "bytes": 51764,
+      "contentType": "audio/mp4"
+    },
+    "stop-crops-IN-28-548.m4a": {
+      "key": "audio/stories/stop-crops-IN-28-548.aa153869cda8.m4a",
+      "sha256": "aa153869cda8",
+      "bytes": 53209,
+      "contentType": "audio/mp4"
+    },
+    "stop-crops-IN-29-576.m4a": {
+      "key": "audio/stories/stop-crops-IN-29-576.0901b682f394.m4a",
+      "sha256": "0901b682f394",
+      "bytes": 51145,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-01-003.m4a": {
+      "key": "audio/stories/stop-food-IN-01-003.878d10cd80ab.m4a",
+      "sha256": "878d10cd80ab",
+      "bytes": 70535,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-01-010.m4a": {
+      "key": "audio/stories/stop-food-IN-01-010.040222c37c9a.m4a",
+      "sha256": "040222c37c9a",
+      "bytes": 78480,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-01-021.m4a": {
+      "key": "audio/stories/stop-food-IN-01-021.bde966a81e9e.m4a",
+      "sha256": "bde966a81e9e",
+      "bytes": 68568,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-02-024.m4a": {
+      "key": "audio/stories/stop-food-IN-02-024.131889a516b7.m4a",
+      "sha256": "131889a516b7",
+      "bytes": 58642,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-03-049.m4a": {
+      "key": "audio/stories/stop-food-IN-03-049.22e28b483e94.m4a",
+      "sha256": "22e28b483e94",
+      "bytes": 66462,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-05-066.m4a": {
+      "key": "audio/stories/stop-food-IN-05-066.1bf91e864098.m4a",
+      "sha256": "1bf91e864098",
+      "bytes": 70274,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-07-094.m4a": {
+      "key": "audio/stories/stop-food-IN-07-094.3d34b168f5ec.m4a",
+      "sha256": "3d34b168f5ec",
+      "bytes": 73489,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-08-101.m4a": {
+      "key": "audio/stories/stop-food-IN-08-101.7be33fadb8d2.m4a",
+      "sha256": "7be33fadb8d2",
+      "bytes": 99929,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-08-110.m4a": {
+      "key": "audio/stories/stop-food-IN-08-110.128f969300ea.m4a",
+      "sha256": "128f969300ea",
+      "bytes": 65602,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-08-113.m4a": {
+      "key": "audio/stories/stop-food-IN-08-113.2dfb6ac764e5.m4a",
+      "sha256": "2dfb6ac764e5",
+      "bytes": 70025,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-08-130.m4a": {
+      "key": "audio/stories/stop-food-IN-08-130.61b08f86f80f.m4a",
+      "sha256": "61b08f86f80f",
+      "bytes": 112337,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-09-133.m4a": {
+      "key": "audio/stories/stop-food-IN-09-133.7dbd31e19400.m4a",
+      "sha256": "7dbd31e19400",
+      "bytes": 64373,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-09-136.m4a": {
+      "key": "audio/stories/stop-food-IN-09-136.83ea8b92a0cd.m4a",
+      "sha256": "83ea8b92a0cd",
+      "bytes": 59778,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-09-145.m4a": {
+      "key": "audio/stories/stop-food-IN-09-145.fd954f5414e5.m4a",
+      "sha256": "fd954f5414e5",
+      "bytes": 67732,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-09-146.m4a": {
+      "key": "audio/stories/stop-food-IN-09-146.49b359b5ce73.m4a",
+      "sha256": "49b359b5ce73",
+      "bytes": 46549,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-09-157.m4a": {
+      "key": "audio/stories/stop-food-IN-09-157.76a46a80ee30.m4a",
+      "sha256": "76a46a80ee30",
+      "bytes": 55223,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-09-188.m4a": {
+      "key": "audio/stories/stop-food-IN-09-188.ce8b523e00cb.m4a",
+      "sha256": "ce8b523e00cb",
+      "bytes": 61990,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-09-197.m4a": {
+      "key": "audio/stories/stop-food-IN-09-197.dd17bfd90f45.m4a",
+      "sha256": "dd17bfd90f45",
+      "bytes": 73170,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-10-215.m4a": {
+      "key": "audio/stories/stop-food-IN-10-215.577cda7b740c.m4a",
+      "sha256": "577cda7b740c",
+      "bytes": 105061,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-10-224.m4a": {
+      "key": "audio/stories/stop-food-IN-10-224.96ae4f43d65b.m4a",
+      "sha256": "96ae4f43d65b",
+      "bytes": 55301,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-10-230.m4a": {
+      "key": "audio/stories/stop-food-IN-10-230.8464f20a19b1.m4a",
+      "sha256": "8464f20a19b1",
+      "bytes": 54403,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-11-244.m4a": {
+      "key": "audio/stories/stop-food-IN-11-244.d4c901aaeb38.m4a",
+      "sha256": "d4c901aaeb38",
+      "bytes": 73328,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-12-248.m4a": {
+      "key": "audio/stories/stop-food-IN-12-248.83be08868292.m4a",
+      "sha256": "83be08868292",
+      "bytes": 81561,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-13-270.m4a": {
+      "key": "audio/stories/stop-food-IN-13-270.762c2bfcb846.m4a",
+      "sha256": "762c2bfcb846",
+      "bytes": 66381,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-14-277.m4a": {
+      "key": "audio/stories/stop-food-IN-14-277.930abd6b4c74.m4a",
+      "sha256": "930abd6b4c74",
+      "bytes": 127196,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-15-283.m4a": {
+      "key": "audio/stories/stop-food-IN-15-283.731502c38e31.m4a",
+      "sha256": "731502c38e31",
+      "bytes": 91192,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-16-289.m4a": {
+      "key": "audio/stories/stop-food-IN-16-289.ddecd40fadf5.m4a",
+      "sha256": "ddecd40fadf5",
+      "bytes": 68243,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-17-298.m4a": {
+      "key": "audio/stories/stop-food-IN-17-298.d862737ba4b6.m4a",
+      "sha256": "d862737ba4b6",
+      "bytes": 61892,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-18-322.m4a": {
+      "key": "audio/stories/stop-food-IN-18-322.fdd42648808d.m4a",
+      "sha256": "fdd42648808d",
+      "bytes": 69040,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-19-333.m4a": {
+      "key": "audio/stories/stop-food-IN-19-333.d4ba50087651.m4a",
+      "sha256": "d4ba50087651",
+      "bytes": 61635,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-19-335.m4a": {
+      "key": "audio/stories/stop-food-IN-19-335.d39a81a7aef7.m4a",
+      "sha256": "d39a81a7aef7",
+      "bytes": 71166,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-19-336.m4a": {
+      "key": "audio/stories/stop-food-IN-19-336.d68afebdf896.m4a",
+      "sha256": "d68afebdf896",
+      "bytes": 57273,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-19-342.m4a": {
+      "key": "audio/stories/stop-food-IN-19-342.b36dc72943f1.m4a",
+      "sha256": "b36dc72943f1",
+      "bytes": 61719,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-21-381.m4a": {
+      "key": "audio/stories/stop-food-IN-21-381.4cf554b95845.m4a",
+      "sha256": "4cf554b95845",
+      "bytes": 107099,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-21-387.m4a": {
+      "key": "audio/stories/stop-food-IN-21-387.1d31793dd68e.m4a",
+      "sha256": "1d31793dd68e",
+      "bytes": 67126,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-22-410.m4a": {
+      "key": "audio/stories/stop-food-IN-22-410.ac3bf1f54476.m4a",
+      "sha256": "ac3bf1f54476",
+      "bytes": 61478,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-23-434.m4a": {
+      "key": "audio/stories/stop-food-IN-23-434.ab8c047d4395.m4a",
+      "sha256": "ab8c047d4395",
+      "bytes": 61107,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-23-439.m4a": {
+      "key": "audio/stories/stop-food-IN-23-439.26eaf521e85c.m4a",
+      "sha256": "26eaf521e85c",
+      "bytes": 59195,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-23-444.m4a": {
+      "key": "audio/stories/stop-food-IN-23-444.a3cfc65c60c5.m4a",
+      "sha256": "a3cfc65c60c5",
+      "bytes": 69988,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-24-474.m4a": {
+      "key": "audio/stories/stop-food-IN-24-474.fa838a1d1cc8.m4a",
+      "sha256": "fa838a1d1cc8",
+      "bytes": 77601,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-24-479.m4a": {
+      "key": "audio/stories/stop-food-IN-24-479.9b4e5756abab.m4a",
+      "sha256": "9b4e5756abab",
+      "bytes": 64221,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-24-492.m4a": {
+      "key": "audio/stories/stop-food-IN-24-492.03d0cc1263ca.m4a",
+      "sha256": "03d0cc1263ca",
+      "bytes": 67973,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-27-499.m4a": {
+      "key": "audio/stories/stop-food-IN-27-499.968cc610be07.m4a",
+      "sha256": "968cc610be07",
+      "bytes": 64452,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-27-505.m4a": {
+      "key": "audio/stories/stop-food-IN-27-505.82c270c68d09.m4a",
+      "sha256": "82c270c68d09",
+      "bytes": 65434,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-27-519.m4a": {
+      "key": "audio/stories/stop-food-IN-27-519.1ffc8ba1b36e.m4a",
+      "sha256": "1ffc8ba1b36e",
+      "bytes": 78766,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-27-521.m4a": {
+      "key": "audio/stories/stop-food-IN-27-521.e19cd7f0e062.m4a",
+      "sha256": "e19cd7f0e062",
+      "bytes": 65779,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-27-530.m4a": {
+      "key": "audio/stories/stop-food-IN-27-530.fcf2b082c474.m4a",
+      "sha256": "fcf2b082c474",
+      "bytes": 72143,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-28-536.m4a": {
+      "key": "audio/stories/stop-food-IN-28-536.f110d90c8697.m4a",
+      "sha256": "f110d90c8697",
+      "bytes": 68341,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-28-548.m4a": {
+      "key": "audio/stories/stop-food-IN-28-548.2ec93c1ef858.m4a",
+      "sha256": "2ec93c1ef858",
+      "bytes": 67021,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-28-554.m4a": {
+      "key": "audio/stories/stop-food-IN-28-554.06e488f2f306.m4a",
+      "sha256": "06e488f2f306",
+      "bytes": 129729,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-29-555.m4a": {
+      "key": "audio/stories/stop-food-IN-29-555.dbba4d015b1f.m4a",
+      "sha256": "dbba4d015b1f",
+      "bytes": 48048,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-29-562.m4a": {
+      "key": "audio/stories/stop-food-IN-29-562.1e68fa8fd72c.m4a",
+      "sha256": "1e68fa8fd72c",
+      "bytes": 80391,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-29-569.m4a": {
+      "key": "audio/stories/stop-food-IN-29-569.1bb9c17e4e74.m4a",
+      "sha256": "1bb9c17e4e74",
+      "bytes": 88699,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-29-575.m4a": {
+      "key": "audio/stories/stop-food-IN-29-575.3a26a32d402e.m4a",
+      "sha256": "3a26a32d402e",
+      "bytes": 68224,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-29-576.m4a": {
+      "key": "audio/stories/stop-food-IN-29-576.d5ad8da15140.m4a",
+      "sha256": "d5ad8da15140",
+      "bytes": 64159,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-29-577.m4a": {
+      "key": "audio/stories/stop-food-IN-29-577.93c0cd8cbc0f.m4a",
+      "sha256": "93c0cd8cbc0f",
+      "bytes": 70536,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-30-585.m4a": {
+      "key": "audio/stories/stop-food-IN-30-585.1718ee4b0003.m4a",
+      "sha256": "1718ee4b0003",
+      "bytes": 65432,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-32-593.m4a": {
+      "key": "audio/stories/stop-food-IN-32-593.c0918b5d62b6.m4a",
+      "sha256": "c0918b5d62b6",
+      "bytes": 65051,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-32-595.m4a": {
+      "key": "audio/stories/stop-food-IN-32-595.0c033770f7f6.m4a",
+      "sha256": "0c033770f7f6",
+      "bytes": 70448,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-33-604.m4a": {
+      "key": "audio/stories/stop-food-IN-33-604.30e3a94a468f.m4a",
+      "sha256": "30e3a94a468f",
+      "bytes": 63840,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-33-620.m4a": {
+      "key": "audio/stories/stop-food-IN-33-620.32b4f3df8d88.m4a",
+      "sha256": "32b4f3df8d88",
+      "bytes": 76908,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-33-623.m4a": {
+      "key": "audio/stories/stop-food-IN-33-623.b89389edfc7b.m4a",
+      "sha256": "b89389edfc7b",
+      "bytes": 55293,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-33-628.m4a": {
+      "key": "audio/stories/stop-food-IN-33-628.abe43b08c790.m4a",
+      "sha256": "abe43b08c790",
+      "bytes": 73253,
+      "contentType": "audio/mp4"
+    },
+    "stop-food-IN-34-635.m4a": {
+      "key": "audio/stories/stop-food-IN-34-635.6abd62eb786c.m4a",
+      "sha256": "6abd62eb786c",
+      "bytes": 60078,
+      "contentType": "audio/mp4"
+    },
+    "stop-landmarks-IN-01-003.m4a": {
+      "key": "audio/stories/stop-landmarks-IN-01-003.a3856f0042fb.m4a",
+      "sha256": "a3856f0042fb",
+      "bytes": 58432,
+      "contentType": "audio/mp4"
+    },
+    "stop-landmarks-IN-01-010.m4a": {
+      "key": "audio/stories/stop-landmarks-IN-01-010.6a500a62d6bf.m4a",
+      "sha256": "6a500a62d6bf",
+      "bytes": 67004,
+      "contentType": "audio/mp4"
+    },
+    "stop-landmarks-IN-02-033.m4a": {
+      "key": "audio/stories/stop-landmarks-IN-02-033.8a97183649e5.m4a",
+      "sha256": "8a97183649e5",
+      "bytes": 68802,
+      "contentType": "audio/mp4"
+    },
+    "stop-landmarks-IN-03-049.m4a": {
+      "key": "audio/stories/stop-landmarks-IN-03-049.545ca5aca20a.m4a",
+      "sha256": "545ca5aca20a",
+      "bytes": 68715,
+      "contentType": "audio/mp4"
+    },
+    "stop-landmarks-IN-07-094.m4a": {
+      "key": "audio/stories/stop-landmarks-IN-07-094.4c895a9d77ee.m4a",
+      "sha256": "4c895a9d77ee",
+      "bytes": 66314,
+      "contentType": "audio/mp4"
+    },
+    "stop-landmarks-IN-08-110.m4a": {
+      "key": "audio/stories/stop-landmarks-IN-08-110.0bb469a16823.m4a",
+      "sha256": "0bb469a16823",
+      "bytes": 80536,
+      "contentType": "audio/mp4"
+    },
+    "stop-landmarks-IN-08-114.m4a": {
+      "key": "audio/stories/stop-landmarks-IN-08-114.628e19025c40.m4a",
+      "sha256": "628e19025c40",
+      "bytes": 96517,
+      "contentType": "audio/mp4"
+    },
+    "stop-landmarks-IN-09-146.m4a": {
+      "key": "audio/stories/stop-landmarks-IN-09-146.b8275522c962.m4a",
+      "sha256": "b8275522c962",
+      "bytes": 63931,
+      "contentType": "audio/mp4"
+    },
+    "stop-landmarks-IN-09-197.m4a": {
+      "key": "audio/stories/stop-landmarks-IN-09-197.7116694e452c.m4a",
+      "sha256": "7116694e452c",
+      "bytes": 69492,
+      "contentType": "audio/mp4"
+    },
+    "stop-landmarks-IN-10-229.m4a": {
+      "key": "audio/stories/stop-landmarks-IN-10-229.015cd6774f2f.m4a",
+      "sha256": "015cd6774f2f",
+      "bytes": 120017,
+      "contentType": "audio/mp4"
+    },
+    "stop-landmarks-IN-10-236.m4a": {
+      "key": "audio/stories/stop-landmarks-IN-10-236.e969d3a73afc.m4a",
+      "sha256": "e969d3a73afc",
+      "bytes": 66514,
+      "contentType": "audio/mp4"
+    },
+    "stop-landmarks-IN-18-313.m4a": {
+      "key": "audio/stories/stop-landmarks-IN-18-313.50413c3dda72.m4a",
+      "sha256": "50413c3dda72",
+      "bytes": 75824,
+      "contentType": "audio/mp4"
+    },
+    "stop-landmarks-IN-18-321.m4a": {
+      "key": "audio/stories/stop-landmarks-IN-18-321.d2cb72e3081d.m4a",
+      "sha256": "d2cb72e3081d",
+      "bytes": 74316,
+      "contentType": "audio/mp4"
+    },
+    "stop-landmarks-IN-21-387.m4a": {
+      "key": "audio/stories/stop-landmarks-IN-21-387.e85403103886.m4a",
+      "sha256": "e85403103886",
+      "bytes": 59870,
+      "contentType": "audio/mp4"
+    },
+    "stop-landmarks-IN-23-425.m4a": {
+      "key": "audio/stories/stop-landmarks-IN-23-425.9e908fd8e9ca.m4a",
+      "sha256": "9e908fd8e9ca",
+      "bytes": 86228,
+      "contentType": "audio/mp4"
+    },
+    "stop-landmarks-IN-23-446.m4a": {
+      "key": "audio/stories/stop-landmarks-IN-23-446.d1345463cb03.m4a",
+      "sha256": "d1345463cb03",
+      "bytes": 48254,
+      "contentType": "audio/mp4"
+    },
+    "stop-landmarks-IN-24-470.m4a": {
+      "key": "audio/stories/stop-landmarks-IN-24-470.aba8ad47bda5.m4a",
+      "sha256": "aba8ad47bda5",
+      "bytes": 77909,
+      "contentType": "audio/mp4"
+    },
+    "stop-landmarks-IN-27-515.m4a": {
+      "key": "audio/stories/stop-landmarks-IN-27-515.132f87c7c543.m4a",
+      "sha256": "132f87c7c543",
+      "bytes": 69326,
+      "contentType": "audio/mp4"
+    },
+    "stop-landmarks-IN-28-548.m4a": {
+      "key": "audio/stories/stop-landmarks-IN-28-548.4896aaade64c.m4a",
+      "sha256": "4896aaade64c",
+      "bytes": 63234,
+      "contentType": "audio/mp4"
+    },
+    "stop-landmarks-IN-29-565.m4a": {
+      "key": "audio/stories/stop-landmarks-IN-29-565.33b096e442aa.m4a",
+      "sha256": "33b096e442aa",
+      "bytes": 59761,
+      "contentType": "audio/mp4"
+    },
+    "stop-landmarks-IN-29-572.m4a": {
+      "key": "audio/stories/stop-landmarks-IN-29-572.8a6d0ed7f1ed.m4a",
+      "sha256": "8a6d0ed7f1ed",
+      "bytes": 71473,
+      "contentType": "audio/mp4"
+    },
+    "stop-landmarks-IN-29-577.m4a": {
+      "key": "audio/stories/stop-landmarks-IN-29-577.e063aa7f54d2.m4a",
+      "sha256": "e063aa7f54d2",
+      "bytes": 68872,
+      "contentType": "audio/mp4"
+    },
+    "stop-landmarks-IN-30-585.m4a": {
+      "key": "audio/stories/stop-landmarks-IN-30-585.d9ffba391afc.m4a",
+      "sha256": "d9ffba391afc",
+      "bytes": 69237,
+      "contentType": "audio/mp4"
+    },
+    "stop-landmarks-IN-32-595.m4a": {
+      "key": "audio/stories/stop-landmarks-IN-32-595.936a23574116.m4a",
+      "sha256": "936a23574116",
+      "bytes": 91951,
+      "contentType": "audio/mp4"
+    },
+    "stop-landmarks-IN-33-604.m4a": {
+      "key": "audio/stories/stop-landmarks-IN-33-604.c571466aba77.m4a",
+      "sha256": "c571466aba77",
+      "bytes": 66130,
+      "contentType": "audio/mp4"
+    },
+    "stop-landmarks-IN-33-620.m4a": {
+      "key": "audio/stories/stop-landmarks-IN-33-620.46003081ce80.m4a",
+      "sha256": "46003081ce80",
+      "bytes": 77385,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-14-277.m4a": {
+      "key": "audio/stories/stop-languages-IN-14-277.e062c8b22050.m4a",
+      "sha256": "e062c8b22050",
+      "bytes": 58055,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-29-572.m4a": {
+      "key": "audio/stories/stop-languages-IN-29-572.3f22c9f3ab15.m4a",
+      "sha256": "3f22c9f3ab15",
+      "bytes": 71395,
+      "contentType": "audio/mp4"
+    },
+    "stop-languages-IN-33-603.m4a": {
+      "key": "audio/stories/stop-languages-IN-33-603.df90a0dda81d.m4a",
+      "sha256": "df90a0dda81d",
+      "bytes": 44402,
+      "contentType": "audio/mp4"
+    },
+    "stop-rivers-IN-05-056.m4a": {
+      "key": "audio/stories/stop-rivers-IN-05-056.7e71adb7556f.m4a",
+      "sha256": "7e71adb7556f",
+      "bytes": 67260,
+      "contentType": "audio/mp4"
+    },
+    "stop-rivers-IN-09-175.m4a": {
+      "key": "audio/stories/stop-rivers-IN-09-175.9de8f87e0a5b.m4a",
+      "sha256": "9de8f87e0a5b",
+      "bytes": 37790,
+      "contentType": "audio/mp4"
+    },
+    "stop-rivers-IN-18-321.m4a": {
+      "key": "audio/stories/stop-rivers-IN-18-321.0adb1d16f66d.m4a",
+      "sha256": "0adb1d16f66d",
+      "bytes": 63449,
+      "contentType": "audio/mp4"
+    },
+    "stop-rivers-IN-21-372.m4a": {
+      "key": "audio/stories/stop-rivers-IN-21-372.450d3da4f84f.m4a",
+      "sha256": "450d3da4f84f",
+      "bytes": 31381,
+      "contentType": "audio/mp4"
+    },
+    "stop-rivers-IN-23-451.m4a": {
+      "key": "audio/stories/stop-rivers-IN-23-451.a0ceac33bec1.m4a",
+      "sha256": "a0ceac33bec1",
+      "bytes": 40536,
+      "contentType": "audio/mp4"
+    },
+    "stop-rivers-IN-27-516.m4a": {
+      "key": "audio/stories/stop-rivers-IN-27-516.232a4b45c78a.m4a",
+      "sha256": "232a4b45c78a",
+      "bytes": 58063,
+      "contentType": "audio/mp4"
+    },
+    "stop-rivers-IN-27-527.m4a": {
+      "key": "audio/stories/stop-rivers-IN-27-527.e932b0cd7b03.m4a",
+      "sha256": "e932b0cd7b03",
+      "bytes": 35356,
+      "contentType": "audio/mp4"
+    },
+    "stop-rivers-IN-29-576.m4a": {
+      "key": "audio/stories/stop-rivers-IN-29-576.3213d4250e58.m4a",
+      "sha256": "3213d4250e58",
+      "bytes": 67421,
+      "contentType": "audio/mp4"
+    }
+  },
+  "bundles": {
+    "plugins-catalog.json": {
+      "key": "datasets/catalog/plugins-catalog.f090bedd090e.json",
+      "sha256": "f090bedd090e",
+      "bytes": 19050,
+      "contentType": "application/json"
+    },
+    "atlas-index.json": {
+      "key": "datasets/search/atlas-index.4cc26a6b5c4b.json",
+      "sha256": "4cc26a6b5c4b",
+      "bytes": 10245,
+      "contentType": "application/json"
+    }
+  }
 }
