@@ -179,12 +179,17 @@
         "coordinates": [
           86.0945,
           19.8876
-        ]
+        ],
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
           "pageOrSection": "Kalinga Temple Architecture",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ],
@@ -224,7 +229,8 @@
         "coordinates": [
           76.6552,
           12.3052
-        ]
+        ],
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "storyIds": [
         "mysore-painting"
@@ -233,6 +239,10 @@
         {
           "sourceId": "majumdar-hcip",
           "pageOrSection": "Deccan & Mysore Architecture",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ]
@@ -258,12 +268,17 @@
         "coordinates": [
           75.8513,
           26.9855
-        ]
+        ],
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
           "pageOrSection": "Rajputana Monuments",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ],
@@ -304,12 +319,17 @@
         "coordinates": [
           77.209,
           28.6139
-        ]
+        ],
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
           "pageOrSection": "Delhi Sultanate & Mughal Monuments",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ],
@@ -350,12 +370,17 @@
         "coordinates": [
           74.8765,
           31.62
-        ]
+        ],
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
           "pageOrSection": "Sikh Heritage & Punjab",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ],
@@ -396,12 +421,17 @@
         "coordinates": [
           83.0104,
           25.3176
-        ]
+        ],
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
           "pageOrSection": "Sacred Centres of the Ganga",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ]
@@ -427,12 +457,17 @@
         "coordinates": [
           73.9116,
           15.5009
-        ]
+        ],
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
           "pageOrSection": "Coastal & Colonial Architecture",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ]
@@ -481,11 +516,16 @@
       "details": {
         "built_by": "Herbert Septimus Harington",
         "years_built": "1898-1903",
-        "gauge": "2 ft 6 in"
+        "gauge": "2 ft 6 in",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "investindia-odop",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ],
@@ -562,12 +602,17 @@
         "coordinates": [
           76.2429,
           9.9658
-        ]
+        ],
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
           "pageOrSection": "Malabar Maritime Heritage",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ]
@@ -994,6 +1039,964 @@
       "details": {
         "elevation": "1,890 m",
         "significance": "Himalayan Ridge & Anasakti Ashram",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-601": {
+      "primaryCategoryId": "temple",
+      "summary": "Thiruvananthapuram, also known as Trivandrum, is the capital city of Kerala and is famous for its historical temples and scenic beauty.",
+      "tags": [
+        "food",
+        "surfing",
+        "Kerala",
+        "Thiruvananthapuram"
+      ],
+      "details": {
+        "location": "Thiruvananthapuram",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-545": {
+      "primaryCategoryId": "fort",
+      "summary": "Amlapuram is known for its rich culinary heritage and traditional Andhra dishes.",
+      "tags": [
+        "Andhra cuisine",
+        "biryani",
+        "foodie",
+        "cultural heritage"
+      ],
+      "details": {
+        "location": "East Godavari",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-575": {
+      "primaryCategoryId": "temple",
+      "summary": "Mangalore is known for its historic forts and temples.",
+      "tags": [
+        "Mangalore",
+        "Karnataka",
+        "Mangalorian cuisine",
+        "Goli Baji"
+      ],
+      "details": {
+        "location": "Dakshina Kannada",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-386": {
+      "primaryCategoryId": "temple",
+      "summary": "Bhubaneswar, the capital of Odisha, is known for its rich cultural heritage and temples.",
+      "tags": [
+        "Oriya cuisine",
+        "Bhubaneswar",
+        "Odisha culture",
+        "temples"
+      ],
+      "details": {
+        "location": "Khordha",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-589": {
+      "primaryCategoryId": "fort",
+      "summary": "Coastal town known for star fishing on the beach.",
+      "tags": [
+        "coastal town",
+        "fishing",
+        "Biryani",
+        "Kerala"
+      ],
+      "details": {
+        "location": "Kannur",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-528": {
+      "primaryCategoryId": "fort",
+      "summary": "Chiplun is a small town located on the Konkan coast, known for its scenic beauty and seafood.",
+      "tags": [
+        "coastal cuisine",
+        "Malvani",
+        "Konkan",
+        "seafood"
+      ],
+      "details": {
+        "location": "Ratnagiri",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-563": {
+      "primaryCategoryId": "fort",
+      "summary": "Karwar is known for its beautiful beaches and is a popular tourist destination.",
+      "tags": [
+        "seafood",
+        "beaches",
+        "cultural heritage",
+        "Karnataka"
+      ],
+      "details": {
+        "location": "Uttara Kannada",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-569": {
+      "primaryCategoryId": "temple",
+      "summary": "Udupi is known for its temples and ancient history, including the famous Udupi Krishna Temple.",
+      "tags": [
+        "vegetarian cuisine",
+        "alternative food",
+        "Udupi Krishna Temple",
+        "Karnataka culture"
+      ],
+      "details": {
+        "location": "Udupi",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-519": {
+      "primaryCategoryId": "fort",
+      "summary": "Mumbai, often referred to as the 'City of Dreams,' is known for its bustling streets, vibrant culture, and iconic landmarks like the Gateway of India.",
+      "tags": [
+        "Mumbai",
+        "culinary",
+        "diverse",
+        "Gateway of India"
+      ],
+      "details": {
+        "location": "Mumbai",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05-064": {
+      "primaryCategoryId": "fort",
+      "summary": "Nanda Devi range visible during the meal in Kausani.",
+      "tags": [
+        "mutton chops",
+        "Nanda Devi range",
+        "Switzerland of India"
+      ],
+      "details": {
+        "location": "Almora",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-486": {
+      "primaryCategoryId": "fort",
+      "summary": "Vadodara, also known as Baroda, is the capital city of Gujarat.",
+      "tags": [
+        "Gujarati cuisine",
+        "Bhakarwadi",
+        "Vadodara",
+        "Gujarat culture"
+      ],
+      "details": {
+        "location": "Vadodara",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34-635": {
+      "primaryCategoryId": "fort",
+      "summary": "Puducherry is known for its French colonial architecture and beaches.",
+      "tags": [
+        "coastal food",
+        "Vietnamese cuisine",
+        "French colonial architecture",
+        "cultural blend"
+      ],
+      "details": {
+        "location": "Puducherry",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-482": {
+      "primaryCategoryId": "fort",
+      "summary": "Anand is known for its rich cultural heritage and historical significance.",
+      "tags": [
+        "Gujarati cuisine",
+        "clay pot cooking",
+        "cultural heritage",
+        "textiles"
+      ],
+      "details": {
+        "location": "Anand",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-478": {
+      "primaryCategoryId": "fort",
+      "summary": "Porbandar is the birthplace of Mahatma Gandhi.",
+      "tags": [
+        "coastal",
+        "vegetarian",
+        "spices",
+        "textiles"
+      ],
+      "details": {
+        "location": "Porbandar",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25-494": {
+      "primaryCategoryId": "fort",
+      "summary": "Diu is a small union territory with a mix of Indian and Portuguese influences.",
+      "tags": [
+        "coastal",
+        "shark",
+        "Diu",
+        "Gujarat"
+      ],
+      "details": {
+        "location": "Diu",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-175": {
+      "primaryCategoryId": "fort",
+      "summary": "Allahabad is also known as Prayagraj and is famous for the Kumbh Mela, one of the largest religious gatherings in the world.",
+      "tags": [
+        "Indian food",
+        "Kumbh Mela",
+        "Uttar Pradesh",
+        "Cultural hub"
+      ],
+      "details": {
+        "location": "Allahabad",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-157": {
+      "primaryCategoryId": "fort",
+      "summary": "The city is known for its historic monuments like the Bara Imambara and Chota Imambara.",
+      "tags": [
+        "cuisine",
+        "history",
+        "culture",
+        "music"
+      ],
+      "details": {
+        "location": "Lucknow",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-138": {
+      "primaryCategoryId": "fort",
+      "summary": "Meerut Fort, a historic site dating back to the 12th century, is a significant landmark in the city.",
+      "tags": [
+        "food",
+        "history",
+        "culture",
+        "cuisine"
+      ],
+      "details": {
+        "location": "Meerut",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05-060": {
+      "primaryCategoryId": "fort",
+      "summary": "Dehradun is known for its scenic locations like the Doon Valley and the Kempty Falls.",
+      "tags": [
+        "food tour",
+        "Dehradun",
+        "Uttarakhand",
+        "cultural journey"
+      ],
+      "details": {
+        "location": "Dehradun",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-572": {
+      "primaryCategoryId": "fort",
+      "summary": "Bengaluru, also known as the Silicon City, is the capital of Karnataka and a major IT hub.",
+      "tags": [
+        "spicy food",
+        "IT hub",
+        "art culture",
+        "Bengaluru"
+      ],
+      "details": {
+        "location": "Bangalore",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20-364": {
+      "primaryCategoryId": "fort",
+      "summary": "Ranchi is the capital city of Jharkhand and is known for its rich cultural heritage.",
+      "tags": [
+        "Ranchi",
+        "Jharkhand",
+        "local brew",
+        "capital city"
+      ],
+      "details": {
+        "location": "Ranchi",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03-048": {
+      "primaryCategoryId": "fort",
+      "summary": "Patiala is known for its rich cultural heritage and historical landmarks.",
+      "tags": [
+        "Punjabi cuisine",
+        "Lohri festival",
+        "Patiala culture",
+        "Highway On My Plate"
+      ],
+      "details": {
+        "location": "Patiala",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04-055": {
+      "primaryCategoryId": "fort",
+      "summary": "Chandigarh is famous for its well-planned architecture and is often referred to as the 'City Beautiful'.",
+      "tags": [
+        "Punjabi cuisine",
+        "architectural marvel",
+        "cultural hub",
+        "foodie destination"
+      ],
+      "details": {
+        "location": "Chandigarh",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-530": {
+      "primaryCategoryId": "temple",
+      "summary": "Kolhapur is home to the famous Shri Someshwar Temple, a significant Hindu pilgrimage site.",
+      "tags": [
+        "Kolhapuri cuisine",
+        "Shri Someshwar Temple",
+        "Maratha culture",
+        "Chariot Festival"
+      ],
+      "details": {
+        "location": "Kolhapur",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-521": {
+      "primaryCategoryId": "fort",
+      "summary": "Dorabjee and Sons is a well-known restaurant in Pune.",
+      "tags": [
+        "Maharashtra",
+        "Rice",
+        "Home-cooked",
+        "Nostalgia"
+      ],
+      "details": {
+        "location": "Pune",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05-066": {
+      "primaryCategoryId": "fort",
+      "summary": "Sherwood College is a prestigious old school located in Nainital.",
+      "tags": [
+        "education",
+        "cuisine",
+        "heritage",
+        "nature"
+      ],
+      "details": {
+        "location": "Nainital",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-342": {
+      "primaryCategoryId": "fort",
+      "summary": "Kolkata, also known as the City of Joy, is a major cultural and economic hub in India.",
+      "tags": [
+        "Bengali cuisine",
+        "City of Joy",
+        "Cultural hub",
+        "Food exploration"
+      ],
+      "details": {
+        "location": "Kolkata",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-381": {
+      "primaryCategoryId": "temple",
+      "summary": "Cuttack is known for its historic Jagannath Temple and the famous Cuttack University.",
+      "tags": [
+        "seafood",
+        "Oriya cuisine",
+        "Jagannath Temple",
+        "Durga Puja"
+      ],
+      "details": {
+        "location": "Cuttack",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-492": {
+      "primaryCategoryId": "fort",
+      "summary": "Surat is known for its textile industry and is one of the largest cities in Gujarat.",
+      "tags": [
+        "foodie",
+        "cultural",
+        "textile",
+        "diverse cuisine"
+      ],
+      "details": {
+        "location": "Surat",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13-270": {
+      "primaryCategoryId": "fort",
+      "summary": "Kohima is the capital city of Nagaland, known for its rich cultural heritage and historical significance.",
+      "tags": [
+        "Nagaland",
+        "Kohima",
+        "tribal culture",
+        "unconventional food"
+      ],
+      "details": {
+        "location": "Kohima",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13-265": {
+      "primaryCategoryId": "fort",
+      "summary": "Dimapur is known for its proximity to the Indo-Burma border and its role as a gateway to Nagaland.",
+      "tags": [
+        "Nagaland",
+        "Dimapur",
+        "cuisine",
+        "tribal culture"
+      ],
+      "details": {
+        "location": "Dimapur",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-130": {
+      "primaryCategoryId": "fort",
+      "summary": "Udaipur is famously known as the 'City of Lakes' with its picturesque lakes and palaces.",
+      "tags": [
+        "City of Lakes",
+        "Rajasthani Cuisine",
+        "Cultural Heritage",
+        "Lake Palaces"
+      ],
+      "details": {
+        "location": "Udaipur",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-603": {
+      "primaryCategoryId": "fort",
+      "summary": "Chennai is home to several iconic landmarks such as the Fort St. George and the Marina Beach, which add to its historical and cultural significance.",
+      "tags": [
+        "South Indian cuisine",
+        "Chennai food",
+        "Tamil Nadu culture",
+        "Historical landmarks"
+      ],
+      "details": {
+        "location": "Chennai",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-451": {
+      "primaryCategoryId": "temple",
+      "summary": "Jabalpur is known for its historic landmarks like the Mahakaleshwar Jyotirlinga Temple and the Jabalpur Rock Shelters.",
+      "tags": [
+        "foodie",
+        "cultural",
+        "historical",
+        "adventure"
+      ],
+      "details": {
+        "location": "Jabalpur",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-101": {
+      "primaryCategoryId": "fort",
+      "summary": "Bikaner is known for its historical forts and palaces.",
+      "tags": [
+        "Rajasthan",
+        "Bikaner",
+        "Bhujia",
+        "Cultural Trail"
+      ],
+      "details": {
+        "location": "Bikaner",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06-089": {
+      "primaryCategoryId": "fort",
+      "summary": "Palwal is known for its proximity to the National Capital Region (NCR) of India, offering a blend of rural and urban charm.",
+      "tags": [
+        "food",
+        "cuisine",
+        "Haryana",
+        "Palwal"
+      ],
+      "details": {
+        "location": "Palwal",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06-076": {
+      "primaryCategoryId": "fort",
+      "summary": "Visited Motilal Nehru School of Sports.",
+      "tags": [
+        "Haryana",
+        "Indian cuisine",
+        "Sports school",
+        "Cultural hub"
+      ],
+      "details": {
+        "location": "Sonipat",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-605": {
+      "primaryCategoryId": "fort",
+      "summary": "Christian Medical College is a prestigious institution known for its medical education.",
+      "tags": [
+        "education",
+        "food",
+        "healthcare",
+        "culture"
+      ],
+      "details": {
+        "location": "Vellore",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-536": {
+      "primaryCategoryId": "fort",
+      "summary": "Char Minar, Taj Falaknuma.",
+      "tags": [
+        "Biryani",
+        "Irani Chai",
+        "Mughal Culture"
+      ],
+      "details": {
+        "location": "Hyderabad",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-421": {
+      "primaryCategoryId": "fort",
+      "summary": "Bahadura Ke Laddoo is a historic bakery in Gwalior.",
+      "tags": [
+        "food",
+        "culture",
+        "history",
+        "hockey"
+      ],
+      "details": {
+        "location": "Gwalior",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25-495": {
+      "primaryCategoryId": "fort",
+      "summary": "Beautiful road leading to Daman with the ocean on both sides.",
+      "tags": [
+        "beaches",
+        "green pastures",
+        "chilled drinks",
+        "food"
+      ],
+      "details": {
+        "location": "Daman",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-01-021": {
+      "primaryCategoryId": "fort",
+      "summary": "The episode features the High Altitude Warfare School (HAWS) located in Jammu, which is a crucial training ground for the Indian Army.",
+      "tags": [
+        "High Altitude Warfare School",
+        "Indian Army",
+        "Jammu and Kashmir",
+        "Culinary Heritage"
+      ],
+      "details": {
+        "location": "Jammu",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-119": {
+      "primaryCategoryId": "temple",
+      "summary": "Visited the Ajmer Sharif Dargah, a significant Sufi shrine.",
+      "tags": [
+        "Rajasthan",
+        "Ajmer",
+        "RoadTrip",
+        "CulturalHeritage"
+      ],
+      "details": {
+        "location": "Ajmer",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-123": {
+      "primaryCategoryId": "fort",
+      "summary": "Rajsamand Lake is a man-made lake known for its scenic beauty and boating facilities.",
+      "tags": [
+        "Rajasthan",
+        "Rajsamand Lake",
+        "Rajasthani Cuisine",
+        "Cultural Tourism"
+      ],
+      "details": {
+        "location": "Rajsamand",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-126": {
+      "primaryCategoryId": "unesco",
+      "summary": "Chittaurgarh Fort is a UNESCO World Heritage site and a major landmark.",
+      "tags": [
+        "Rajasthan",
+        "Chittaurgarh Fort",
+        "Rajasthani Cuisine",
+        "UNESCO World Heritage"
+      ],
+      "details": {
+        "location": "Chittaurgarh",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-127": {
+      "primaryCategoryId": "fort",
+      "summary": "Seven Wonders Park is a popular tourist attraction in Kota, featuring statues of seven famous personalities.",
+      "tags": [
+        "Rajasthan",
+        "Sadi",
+        "Seven Wonders Park",
+        "Kota"
+      ],
+      "details": {
+        "location": "Kota",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-121": {
+      "primaryCategoryId": "fort",
+      "summary": "Raniji ki Baori is a stepwell that showcases the intricate water management systems of Rajasthan.",
+      "tags": [
+        "Rajasthan",
+        "Raniji ki Baori",
+        "Stepwell",
+        "Rajasthani Culture"
+      ],
+      "details": {
+        "location": "Bundi",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-105": {
+      "primaryCategoryId": "unesco",
+      "summary": "Bharatpur is famous for the Bharatpur Bird Sanctuary, a UNESCO World Heritage Site.",
+      "tags": [
+        "Rajasthan",
+        "Bharatpur Bird Sanctuary",
+        "Mughal Architecture",
+        "Rajasthani Cuisine"
+      ],
+      "details": {
+        "location": "Bharatpur",
         "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [

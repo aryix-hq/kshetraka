@@ -714,11 +714,16 @@
       "details": {
         "dish": "Mysuru Pak",
         "festival": "Dasara Feast",
-        "origin": "Mysore Palace Kitchens"
+        "origin": "Mysore Palace Kitchens",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ],
@@ -808,11 +813,16 @@
       "details": {
         "dish": "Hyderabadi Dum Biryani",
         "festival": "Eid al-Adha & Ramadan",
-        "origin": "Asaf Jahi Kitchens"
+        "origin": "Asaf Jahi Kitchens",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ],
@@ -915,11 +925,16 @@
       ],
       "details": {
         "dish": "Franco-Tamil Fish Bouillabaisse",
-        "origin": "Puducherry"
+        "origin": "Puducherry",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ]
@@ -935,11 +950,16 @@
       "details": {
         "dish": "Onam Sadya & Appam Stew",
         "festival": "Onam",
-        "origin": "Ernakulam / Kochi"
+        "origin": "Ernakulam / Kochi",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ],
@@ -970,11 +990,16 @@
       "details": {
         "dish": "Goan Fish Curry & Bebinca",
         "festival": "Christmas & Ganesh Chaturthi",
-        "origin": "North Goa"
+        "origin": "North Goa",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ],
@@ -1005,11 +1030,16 @@
       "details": {
         "dish": "Ukadiche Modak & Puran Poli",
         "festival": "Ganesh Chaturthi & Gudi Padwa",
-        "origin": "Pune"
+        "origin": "Pune",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ],
@@ -1039,11 +1069,16 @@
       ],
       "details": {
         "dish": "Vada Pav & Bombil Fry",
-        "origin": "Mumbai"
+        "origin": "Mumbai",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ],
@@ -1144,11 +1179,16 @@
       "details": {
         "dish": "Malai Ghevar & Lal Maas",
         "festival": "Teej & Gangaur",
-        "origin": "Jaipur"
+        "origin": "Jaipur",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ],
@@ -1218,11 +1258,16 @@
       "details": {
         "dish": "Abadha Mahaprasad",
         "festival": "Rath Yatra",
-        "origin": "Puri"
+        "origin": "Puri",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ],
@@ -1253,11 +1298,16 @@
       "details": {
         "dish": "Banglar Rosogolla & Shorshe Ilish",
         "festival": "Durga Puja",
-        "origin": "Kolkata"
+        "origin": "Kolkata",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ],
@@ -1341,11 +1391,16 @@
       ],
       "details": {
         "dish": "Galouti Kebab & Makhan Malai",
-        "origin": "Lucknow"
+        "origin": "Lucknow",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ],
@@ -1394,11 +1449,16 @@
       "details": {
         "dish": "Banarasi Paan & Malaiyo",
         "festival": "Dev Deepawali & Ganga Dussehra",
-        "origin": "Varanasi"
+        "origin": "Varanasi",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ],
@@ -1482,11 +1542,16 @@
       "details": {
         "dish": "Nihari & Daulat ki Chaat",
         "festival": "Diwali & Eid",
-        "origin": "New Delhi"
+        "origin": "New Delhi",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ]
@@ -1503,11 +1568,16 @@
       "details": {
         "dish": "Amritsari Kulcha & Kada Prasad",
         "festival": "Baisakhi & Guru Nanak Jayanti",
-        "origin": "Amritsar"
+        "origin": "Amritsar",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ],
@@ -1556,11 +1626,16 @@
       ],
       "details": {
         "dish": "Bhatt ki Churkani & Bal Mithai",
-        "origin": "Nainital"
+        "origin": "Nainital",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ]
@@ -1703,11 +1778,16 @@
       "details": {
         "dish": "Axone & Bamboo Shoot Curry",
         "festival": "Hornbill Festival",
-        "origin": "Kohima"
+        "origin": "Kohima",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ]
@@ -1768,11 +1848,16 @@
       ],
       "details": {
         "dish": "Bikaneri Bhujia",
-        "origin": "Bikaner, Rajasthan, India"
+        "origin": "Bikaner, Rajasthan, India",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ],
@@ -1803,11 +1888,16 @@
       ],
       "details": {
         "dish": "Dal Baati Churma",
-        "origin": "Udaipur, Rajasthan"
+        "origin": "Udaipur, Rajasthan",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ]
@@ -1877,11 +1967,16 @@
       ],
       "details": {
         "dish": "Dahibara Aludum",
-        "origin": "Cuttack, Odisha"
+        "origin": "Cuttack, Odisha",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ],
@@ -2024,11 +2119,16 @@
       "details": {
         "dish": "Surti Ghari & Locho",
         "festival": "Chandi Padvo",
-        "origin": "Surat"
+        "origin": "Surat",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ]
@@ -2043,11 +2143,16 @@
       ],
       "details": {
         "dish": "Tambda & Pandhra Rassa",
-        "origin": "Kolhapur"
+        "origin": "Kolhapur",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ]
@@ -2081,11 +2186,16 @@
       ],
       "details": {
         "dish": "Kaladi Kulcha & Ambal",
-        "origin": "Jammu"
+        "origin": "Jammu",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ]
@@ -2670,6 +2780,550 @@
       "details": {
         "dish": "Kumaoni Hill Thali",
         "origin": "Kausani",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-486": {
+      "primaryCategoryId": "royal-desert",
+      "summary": "Rocky and Mayur enjoy Bhakarwadi, a popular Gujarati snack made with a secret blend of ingredients.",
+      "tags": [
+        "Gujarati cuisine",
+        "Bhakarwadi",
+        "Vadodara",
+        "Gujarat culture"
+      ],
+      "details": {
+        "episode": "It's snack time for Rocky, Mayur in Vadodara",
+        "origin": "Vadodara",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-482": {
+      "primaryCategoryId": "royal-desert",
+      "summary": "Gujarati snacks and a unique dish cooked in a clay pot.",
+      "tags": [
+        "Gujarati cuisine",
+        "clay pot cooking",
+        "cultural heritage",
+        "textiles"
+      ],
+      "details": {
+        "episode": "Rocky, Mayur continue their food adventure in Gujarat",
+        "origin": "Anand",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-478": {
+      "primaryCategoryId": "royal-desert",
+      "summary": "Gujarati cuisine, known for its vegetarian dishes, spices, and dairy products.",
+      "tags": [
+        "coastal",
+        "vegetarian",
+        "spices",
+        "textiles"
+      ],
+      "details": {
+        "episode": "Rocky, Mayur gorge on Gujarati khaana",
+        "origin": "Porbandar",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25-494": {
+      "primaryCategoryId": "awadhi-north",
+      "summary": "Rocky tries shark, a unique coastal dish in Diu.",
+      "tags": [
+        "coastal",
+        "shark",
+        "Diu",
+        "Gujarat"
+      ],
+      "details": {
+        "episode": "Rocky, Mayur are at large in Diu",
+        "origin": "Diu",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-175": {
+      "primaryCategoryId": "awadhi-north",
+      "summary": "Allahabad is renowned for its rich culinary heritage, offering quintessential Indian dishes that are a must-try for food enthusiasts.",
+      "tags": [
+        "Indian food",
+        "Kumbh Mela",
+        "Uttar Pradesh",
+        "Cultural hub"
+      ],
+      "details": {
+        "episode": "Allahabad - Highway on My Plate (Highest Rated) | Full Video",
+        "origin": "Allahabad",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-138": {
+      "primaryCategoryId": "awadhi-north",
+      "summary": "Meerut is known for its rich culinary heritage, including dishes like chana masala, paratha, and kachoris.",
+      "tags": [
+        "food",
+        "history",
+        "culture",
+        "cuisine"
+      ],
+      "details": {
+        "episode": "Rocky and Mayur head to Meerut",
+        "origin": "Meerut",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05-060": {
+      "primaryCategoryId": "himalayan-ne",
+      "summary": "Rocky and Mayur explore Dehradun's diverse culinary scene, sampling local specialties and street food.",
+      "tags": [
+        "food tour",
+        "Dehradun",
+        "Uttarakhand",
+        "cultural journey"
+      ],
+      "details": {
+        "episode": "Rocky, Mayur on a food spree in Dehradun",
+        "origin": "Dehradun",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-02-033": {
+      "primaryCategoryId": "himalayan-ne",
+      "summary": "Experience Shimla's diverse culinary scene from traditional dishes like channa-infused goodness and doodh-jalebi to modern offerings such as hummus and pita bread.",
+      "tags": [
+        "food",
+        "cuisine",
+        "tourism",
+        "culture"
+      ],
+      "details": {
+        "episode": "Rocky & Mayur get a taste of Shimla",
+        "origin": "Shimla",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-572": {
+      "primaryCategoryId": "deccan-millet",
+      "summary": "Spicy rasam, chicken kalmi, chicken biryani, and more.",
+      "tags": [
+        "spicy food",
+        "IT hub",
+        "art culture",
+        "Bengaluru"
+      ],
+      "details": {
+        "episode": "Rocky, Mayur taste the spices of Bengaluru",
+        "origin": "Bangalore",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20-364": {
+      "primaryCategoryId": "eastern-delta",
+      "summary": "Started the day with a local brew at a park in Ranchi.",
+      "tags": [
+        "Ranchi",
+        "Jharkhand",
+        "local brew",
+        "capital city"
+      ],
+      "details": {
+        "episode": "Rocky and Mayur in Ranchi",
+        "origin": "Ranchi",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03-048": {
+      "primaryCategoryId": "awadhi-north",
+      "summary": "Rocky and Mayur celebrate Lohri, enjoying authentic Punjabi delicacies.",
+      "tags": [
+        "Punjabi cuisine",
+        "Lohri festival",
+        "Patiala culture",
+        "Highway On My Plate"
+      ],
+      "details": {
+        "episode": "Rocky, Mayur celebrate Lohri in Patiala",
+        "origin": "Patiala",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04-055": {
+      "primaryCategoryId": "awadhi-north",
+      "summary": "Chandigarh is known for its Punjabi cuisine, including dishes like tandoori chicken, butter chicken, and parathas.",
+      "tags": [
+        "Punjabi cuisine",
+        "architectural marvel",
+        "cultural hub",
+        "foodie destination"
+      ],
+      "details": {
+        "episode": "Rocky and Mayur off to Chandigarh",
+        "origin": "Chandigarh",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13-265": {
+      "primaryCategoryId": "himalayan-ne",
+      "summary": "Dimapur offers a blend of local and Assamese cuisine, with dishes like Jadoh (sticky rice cakes) and Tenga (fermented bamboo shoots).",
+      "tags": [
+        "Nagaland",
+        "Dimapur",
+        "cuisine",
+        "tribal culture"
+      ],
+      "details": {
+        "episode": "Rocky and Mayur visit Dimapur",
+        "origin": "Dimapur",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-603": {
+      "primaryCategoryId": "coastal-spice",
+      "summary": "Chennai, known for its rich culinary heritage, offers a blend of traditional South Indian dishes and influences from other cultures, making it a vibrant food destination.",
+      "tags": [
+        "South Indian cuisine",
+        "Chennai food",
+        "Tamil Nadu culture",
+        "Historical landmarks"
+      ],
+      "details": {
+        "episode": "Chennai's culinary delights",
+        "origin": "Chennai",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-451": {
+      "primaryCategoryId": "deccan-millet",
+      "summary": "Rocky and Mayur explore local street food and traditional dishes in Jabalpur, indulging in spicy curries and sweet treats.",
+      "tags": [
+        "foodie",
+        "cultural",
+        "historical",
+        "adventure"
+      ],
+      "details": {
+        "episode": "Rocky, Mayur on the road to Jabalpur",
+        "origin": "Jabalpur",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06-089": {
+      "primaryCategoryId": "awadhi-north",
+      "summary": "Rocky and Mayur explore the local cuisine of Palwal, Haryana, indulging in traditional dishes and street food.",
+      "tags": [
+        "food",
+        "cuisine",
+        "Haryana",
+        "Palwal"
+      ],
+      "details": {
+        "episode": "Rocky & Mayur hit the road to Palwal",
+        "origin": "Palwal",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06-076": {
+      "primaryCategoryId": "awadhi-north",
+      "summary": "Paneer curry, rice, raita, daal, and chapatis.",
+      "tags": [
+        "Haryana",
+        "Indian cuisine",
+        "Sports school",
+        "Cultural hub"
+      ],
+      "details": {
+        "episode": "Rocky, Mayur visit Motilal Nehru School of Sports, Sonipat",
+        "origin": "Sonipat",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-605": {
+      "primaryCategoryId": "coastal-spice",
+      "summary": "Future doctors at Christian Medical College are enjoying meals prepared by the Highwaymen.",
+      "tags": [
+        "education",
+        "food",
+        "healthcare",
+        "culture"
+      ],
+      "details": {
+        "episode": "Rocky, Mayur get ready to rock Christian Medical College",
+        "origin": "Vellore",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-421": {
+      "primaryCategoryId": "deccan-millet",
+      "summary": "Visited Bahadura Ke Laddoo, known for serving breakfast to India's hockey champions.",
+      "tags": [
+        "food",
+        "culture",
+        "history",
+        "hockey"
+      ],
+      "details": {
+        "episode": "Story behind ‘Ghamandi lassi’, & finding India’s best biryani in Bhopal | Highway On My Podcast Ep 4",
+        "origin": "Gwalior",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25-495": {
+      "primaryCategoryId": "awadhi-north",
+      "summary": "Visited Veere Da Dhaba for a chilled drink and food on a hot afternoon.",
+      "tags": [
+        "beaches",
+        "green pastures",
+        "chilled drinks",
+        "food"
+      ],
+      "details": {
+        "episode": "Masala Shark and cold beer in Daman, and a game of cricket on the beach | Highway On My Podcast",
+        "origin": "Daman",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-119": {
+      "primaryCategoryId": "royal-desert",
+      "summary": "Breakfast in Ajmer, traditional Rajasthani dishes like dal, roti, and lassi.",
+      "tags": [
+        "Rajasthan",
+        "Ajmer",
+        "RoadTrip",
+        "CulturalHeritage"
+      ],
+      "details": {
+        "episode": "#RoadTrippinWithRnM | Day 3 | Vlog 01 | Rocky Mayur | Jaipur to Ajmer",
+        "origin": "Ajmer",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-123": {
+      "primaryCategoryId": "royal-desert",
+      "summary": "Rajasthani cuisine, known for its rich flavors and use of spices, is a must-try. Dishes like dal, roti, and sweets are popular.",
+      "tags": [
+        "Rajasthan",
+        "Rajsamand Lake",
+        "Rajasthani Cuisine",
+        "Cultural Tourism"
+      ],
+      "details": {
+        "episode": "#RoadTrippinWithRnM | Day 4 | Vlog 05 | Rocky Mayur | Rajsamand Lake",
+        "origin": "Rajsamand",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-121": {
+      "primaryCategoryId": "royal-desert",
+      "summary": "रोड ट्रिप पर सबसे ज़रूरी सामान है, अरमान। एक नई जगह देखने का और कुछ नए अनुभव जीने का अरमान। @RockyEatsYT की अगली मंज़िल है-बूंदी। #RoadTrippinWithRnM and @OYO D.",
+      "tags": [
+        "Highway on My Plate",
+        "NDTV Good Times"
+      ],
+      "details": {
+        "episode": "#RoadTrippinWithRnM | Day 12 | Vlog 01 | Rocky Mayur | Chittorgarh to Bundi",
+        "origin": "Bundi",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-126": {
+      "primaryCategoryId": "royal-desert",
+      "summary": "Chittaurgarh is known for its rich Rajasthani cuisine, including dishes like dal, roti, and laal maas.",
+      "tags": [
+        "Rajasthan",
+        "Chittaurgarh Fort",
+        "Rajasthani Cuisine",
+        "UNESCO World Heritage"
+      ],
+      "details": {
+        "episode": "#RoadTrippinWithRnM | Day 12 | Vlog 02 | Rocky Mayur | Highway Safety Tips",
+        "origin": "Chittaurgarh",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-127": {
+      "primaryCategoryId": "royal-desert",
+      "summary": "Kota is known for its rich culinary heritage, including dishes like Malpua, Kheer, and local bread like Roti and Paratha.",
+      "tags": [
+        "Rajasthan",
+        "Sadi",
+        "Seven Wonders Park",
+        "Kota"
+      ],
+      "details": {
+        "episode": "#RoadTrippinWithRnM | Day 12 | Vlog 03 | Rocky Mayur | Seven Wonders Park | Kota",
+        "origin": "Kota",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-105": {
+      "primaryCategoryId": "royal-desert",
+      "summary": "Bharatpur is known for its rich culinary heritage, including dishes like Bharatpur ki Kachori, Malpua, and Ghevar.",
+      "tags": [
+        "Rajasthan",
+        "Bharatpur Bird Sanctuary",
+        "Mughal Architecture",
+        "Rajasthani Cuisine"
+      ],
+      "details": {
+        "episode": "#RoadTrippinWithRnM | Day 14 | Vlog 01 | Rocky Mayur | Ranthambore to Bharatpur",
+        "origin": "Bharatpur",
         "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
