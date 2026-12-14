@@ -85,6 +85,11 @@ export function App() {
     fills: Record<string, string> | null;
     meta: Record<string, { name: string; stateName: string; stateCode?: string }> | null;
   }>({ topology: null, fills: null, meta: null });
+  const [domainGeo, setDomainGeo] = useState<{
+    pluginId: string | null;
+    topology: Topology | null;
+    meta: Record<string, { name: string; stateName: string; categoryId: string; summary: string }> | null;
+  }>({ pluginId: null, topology: null, meta: null });
   const [inMapView, setInMapView] = useState<boolean>(detectInitialMapView);
   const [initialStoryOpen, setInitialStoryOpen] = useState<boolean>(() => {
     const params = new URLSearchParams(window.location.search);
@@ -266,10 +271,85 @@ export function App() {
     });
   };
 
-  const selectedRegion =
-    selectedRegionId && regionsIndex
-      ? regionsIndex.regions[selectedRegionId] ?? null
-      : null;
+  const DOMAIN_GEO_URLS: Record<string, string> = {
+    rivers: "/geo/india-basins.topo.json",
+    "soils-of-india": "/geo/india-soils.topo.json",
+    "stones-and-rocks": "/geo/india-geology.topo.json",
+    "vegetation-and-forests": "/geo/india-biomes.topo.json"
+  };
+
+  const activeDomainGeoUrl = activeManifest ? DOMAIN_GEO_URLS[activeManifest.id] : undefined;
+
+  useEffect(() => {
+    if (!activeDomainGeoUrl || !activeManifest) {
+      setDomainGeo({ pluginId: null, topology: null, meta: null });
+      return;
+    }
+    let cancelled = false;
+    Promise.all([
+      fetch(activeDomainGeoUrl).then((r) => (r.ok ? (r.json() as Promise<Topology>) : null)),
+      fetch("/geo/domain-geo-index.json").then((r) =>
+        r.ok
+          ? (r.json() as Promise<
+              Record<string, Record<string, { name: string; stateName: string; categoryId: string; summary: string }>>
+            >)
+          : null
+      )
+    ])
+      .then(([topo, idx]) => {
+        if (cancelled) return;
+        setDomainGeo({
+          pluginId: activeManifest.id,
+          topology: topo,
+          meta: idx ? idx[activeManifest.id] ?? null : null
+        });
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, [activeDomainGeoUrl, activeManifest?.id]);
+
+  const domainOverlay = useMemo(() => {
+    if (!domainGeo.topology || !domainGeo.meta || domainGeo.pluginId !== activeManifest?.id) {
+      return null;
+    }
+    const colorByCat = new Map(legendItems.map((it) => [it.id, it.color]));
+    const fills: Record<string, string> = {};
+    for (const [zid, info] of Object.entries(domainGeo.meta)) {
+      const baseColor = colorByCat.get(info.categoryId) ?? "#6B8E9B";
+      fills[zid] =
+        activeFilterIds.size > 0 && !activeFilterIds.has(info.categoryId)
+          ? "rgba(120,110,96,0.2)"
+          : baseColor;
+    }
+    return { topology: domainGeo.topology, fills, meta: domainGeo.meta };
+  }, [domainGeo, activeManifest?.id, legendItems, activeFilterIds]);
+
+  const selectedRegion = useMemo(() => {
+    if (!selectedRegionId || !regionsIndex) return null;
+    if (regionsIndex.regions[selectedRegionId]) return regionsIndex.regions[selectedRegionId];
+    if (selectedRegionId.startsWith("ZONE-") && domainGeo.meta?.[selectedRegionId]) {
+      const z = domainGeo.meta[selectedRegionId];
+      // Map clicked scientific zone to a representative district in that category
+      if (dataset && "records" in dataset && dataset.records) {
+        const matchRid = Object.entries(dataset.records).find(
+          ([, rec]) => !Array.isArray(rec) && rec.primaryCategoryId === z.categoryId
+        )?.[0];
+        if (matchRid && regionsIndex.regions[matchRid]) return regionsIndex.regions[matchRid];
+      }
+      return {
+        regionId: selectedRegionId,
+        name: z.name,
+        stateCode: "IN-07",
+        stateName: z.stateName,
+        centroid: [78.96, 20.59] as [number, number],
+        areaSqKm: 0,
+        aliases: []
+      };
+    }
+    return null;
+  }, [selectedRegionId, regionsIndex, domainGeo.meta, dataset]);
 
   const pluginsList = catalog?.plugins ?? [];
   const timeSeriesPlugins = pluginsList.filter((p) => p.temporalMode === "time-series");
@@ -350,9 +430,15 @@ export function App() {
           showStateBorders={showStateBorders}
           showDistrictBorders={showDistrictBorders}
           hasOpenDrawer={!isElectionDomain && Boolean(selectedRegion)}
-          electionTopology={isElectionDomain ? electionOverlay.topology : null}
-          electionFills={isElectionDomain ? electionOverlay.fills : null}
-          electionMeta={isElectionDomain ? electionOverlay.meta : null}
+          electionTopology={
+            isElectionDomain ? electionOverlay.topology : domainOverlay?.topology ?? null
+          }
+          electionFills={
+            isElectionDomain ? electionOverlay.fills : domainOverlay?.fills ?? null
+          }
+          electionMeta={
+            isElectionDomain ? electionOverlay.meta : domainOverlay?.meta ?? null
+          }
           onSelectRegion={handleSelectRegion}
           onCanvasReady={setMapCanvasEl}
         />

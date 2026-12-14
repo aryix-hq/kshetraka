@@ -95,6 +95,7 @@ export function MapCanvas({
   const externalPath2DRef = useRef<Path2D | null>(null);
   const statePath2DRef = useRef<Path2D | null>(null);
   const districtPath2DRef = useRef<Path2D | null>(null);
+  const riverLinesRef = useRef<Array<{ name: string; path2d: Path2D }>>([]);
   const cameraRef = useRef({ k: 1, tx: 0, ty: 0 });
   const flyAnimRef = useRef<number | null>(null);
   const dragRef = useRef<{ active: boolean; startX: number; startY: number; moved: boolean }>({
@@ -243,6 +244,23 @@ export function MapCanvas({
     const districtSvg = strGen(districtMesh) ?? "";
     districtPath2DRef.current = districtSvg ? new Path2D(districtSvg) : null;
 
+    if (activeTopo.objects.rivers) {
+      const rfc = topojson.feature(activeTopo, activeTopo.objects.rivers) as unknown as GeoJSON.FeatureCollection;
+      const lines: Array<{ name: string; path2d: Path2D }> = [];
+      for (const rf of rfc.features) {
+        const dStr = strGen(rf) ?? "";
+        if (dStr) {
+          lines.push({
+            name: String((rf.properties as Record<string, unknown>)?.name ?? ""),
+            path2d: new Path2D(dStr)
+          });
+        }
+      }
+      riverLinesRef.current = lines;
+    } else {
+      riverLinesRef.current = [];
+    }
+
     fitCamera();
     scheduleDraw();
   }, [topology, electionTopology, regionsIndex, electionMeta]);
@@ -371,6 +389,24 @@ export function MapCanvas({
       ctx.strokeStyle = extStroke;
       ctx.lineWidth = 1.6 / k;
       ctx.stroke(externalPath2DRef.current);
+    }
+
+    // Render real vector river linework when activeTopo.objects.rivers is present
+    if (riverLinesRef.current.length > 0) {
+      const riverStroke = theme === "dark" ? "#38BDF8" : "#0284C7";
+      const riverGlow = theme === "dark" ? "rgba(56, 189, 248, 0.25)" : "rgba(2, 132, 199, 0.2)";
+      ctx.save();
+      ctx.lineCap = "round";
+      ctx.lineJoin = "round";
+      for (const rl of riverLinesRef.current) {
+        ctx.strokeStyle = riverGlow;
+        ctx.lineWidth = 4.5 / k;
+        ctx.stroke(rl.path2d);
+        ctx.strokeStyle = riverStroke;
+        ctx.lineWidth = 1.6 / k;
+        ctx.stroke(rl.path2d);
+      }
+      ctx.restore();
     }
 
     // Render flowing river courses when a rivers dataset is active

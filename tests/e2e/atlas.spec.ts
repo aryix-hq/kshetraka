@@ -130,5 +130,10 @@ test.describe("Kshetraka Atlas E2E Gate (TC-001 to TC-029)", () => {
 
     await page.goto("/explore?theme=polities-1947&story=1");
     await expect(page.getByText(/Unmerged Enclaves & Key Princely Accessions/i)).toBeVisible();
+
+    await page.goto("/explore?theme=rivers&story=1");
+    await expect(page.getByText(/Ganga–Yamuna Basin/i).first()).toBeVisible();
+    await page.goto("/explore?theme=soils-of-india&story=1");
+    await expect(page.getByRole("complementary", { name: "Map Legend" }).getByText(/Alluvial/i).first()).toBeVisible();
   });
 });
