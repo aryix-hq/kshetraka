@@ -3,45 +3,50 @@
   "year": 2009,
   "snapshotDate": "2009-05-22",
   "categories": {
-    "inc-majority": {
-      "categoryId": "inc-majority",
-      "label": "Indian National Congress Majority",
+    "bjp-nda": {
+      "categoryId": "bjp-nda",
+      "label": "BJP / NDA",
+      "paletteToken": "ochre-saffron"
+    },
+    "inc-upa": {
+      "categoryId": "inc-upa",
+      "label": "INC / UPA / INDIA",
       "paletteToken": "indus-cerulean"
     },
-    "inc-coalition": {
-      "categoryId": "inc-coalition",
-      "label": "Congress Minority / Coalition",
+    "left-front": {
+      "categoryId": "left-front",
+      "label": "Left Front / CPI(M) / CPI",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "regional-south": {
+      "categoryId": "regional-south",
+      "label": "DMK / AIADMK / TDP / YSRCP / BRS",
       "paletteToken": "peacock-teal"
     },
-    "janata-coalition": {
-      "categoryId": "janata-coalition",
-      "label": "Janata Party / National Front",
+    "regional-east": {
+      "categoryId": "regional-east",
+      "label": "AITC / BJD / JMM / NE Regional",
       "paletteToken": "cardamom-sage"
     },
-    "united-front": {
-      "categoryId": "united-front",
-      "label": "United Front Coalition",
-      "paletteToken": "deccan-slate"
-    },
-    "upa-coalition": {
-      "categoryId": "upa-coalition",
-      "label": "United Progressive Alliance (UPA)",
+    "regional-north": {
+      "categoryId": "regional-north",
+      "label": "SP / BSP / JD / RJD / AAP / SAD",
       "paletteToken": "turmeric-gold"
     },
-    "nda-coalition": {
-      "categoryId": "nda-coalition",
-      "label": "National Democratic Alliance (NDA)",
-      "paletteToken": "ochre-saffron"
+    "other-regional": {
+      "categoryId": "other-regional",
+      "label": "State & Independent Parties",
+      "paletteToken": "sandstone-rose"
     }
   },
   "stateDefaults": {
     "IN-01": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Jammu & Kashmir (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 4 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:4"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -83,7 +88,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -93,12 +99,12 @@
       ]
     },
     "IN-99": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Ladakh (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:0"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -140,7 +146,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -150,12 +157,12 @@
       ]
     },
     "IN-02": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Himachal Pradesh (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 3 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:3"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -197,7 +204,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -207,12 +215,12 @@
       ]
     },
     "IN-03": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Punjab (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 7 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:7"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -254,7 +262,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -264,12 +273,12 @@
       ]
     },
     "IN-04": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Chandigarh (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:0"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -311,7 +320,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -321,12 +331,12 @@
       ]
     },
     "IN-05": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Uttarakhand (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 3 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:3"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -368,7 +378,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -378,12 +389,12 @@
       ]
     },
     "IN-06": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Haryana (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 5 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:5"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -425,7 +436,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -435,12 +447,12 @@
       ]
     },
     "IN-07": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Delhi (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 3 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:3"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -482,7 +494,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -492,12 +505,12 @@
       ]
     },
     "IN-08": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Rajasthan (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 10 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:10"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -539,7 +552,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -549,12 +563,12 @@
       ]
     },
     "IN-09": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "regional-north",
       "summary": "Uttar Pradesh (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 31 Rajya Sabha seats.",
       "tags": [
+        "SP / BSP",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:31"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -596,7 +610,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "SP / BSP"
       },
       "sources": [
         {
@@ -606,12 +621,12 @@
       ]
     },
     "IN-10": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "regional-north",
       "summary": "Bihar (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 16 Rajya Sabha seats.",
       "tags": [
+        "JD(U)-BJP",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:16"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -653,7 +668,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "JD(U)-BJP"
       },
       "sources": [
         {
@@ -663,12 +679,12 @@
       ]
     },
     "IN-11": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Sikkim (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:1"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -710,7 +726,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -720,12 +737,12 @@
       ]
     },
     "IN-12": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Arunachal Pradesh (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:1"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -767,7 +784,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -777,12 +795,12 @@
       ]
     },
     "IN-13": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Nagaland (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:1"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -824,7 +842,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -834,12 +853,12 @@
       ]
     },
     "IN-14": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Manipur (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:1"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -881,7 +900,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -891,12 +911,12 @@
       ]
     },
     "IN-15": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Mizoram (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:1"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -938,7 +958,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -948,12 +969,12 @@
       ]
     },
     "IN-16": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "left-front",
       "summary": "Tripura (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 1 Rajya Sabha seats.",
       "tags": [
+        "Left Front",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:1"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -995,7 +1016,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "Left Front"
       },
       "sources": [
         {
@@ -1005,12 +1027,12 @@
       ]
     },
     "IN-17": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Meghalaya (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:1"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -1052,7 +1074,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -1062,12 +1085,12 @@
       ]
     },
     "IN-18": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Assam (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 7 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:7"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -1109,7 +1132,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -1119,12 +1143,12 @@
       ]
     },
     "IN-19": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "regional-east",
       "summary": "West Bengal (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 16 Rajya Sabha seats.",
       "tags": [
+        "AITC-INC",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:16"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -1166,7 +1190,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "AITC-INC"
       },
       "sources": [
         {
@@ -1176,12 +1201,12 @@
       ]
     },
     "IN-20": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Jharkhand (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 6 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:6"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -1223,7 +1248,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -1233,12 +1259,12 @@
       ]
     },
     "IN-21": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "regional-east",
       "summary": "Odisha (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 10 Rajya Sabha seats.",
       "tags": [
+        "BJD",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:10"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -1280,7 +1306,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "BJD"
       },
       "sources": [
         {
@@ -1290,12 +1317,12 @@
       ]
     },
     "IN-22": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Chhattisgarh (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 5 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:5"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -1337,7 +1364,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1347,12 +1375,12 @@
       ]
     },
     "IN-23": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Madhya Pradesh (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 11 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:11"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -1394,7 +1422,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1404,12 +1433,12 @@
       ]
     },
     "IN-24": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Gujarat (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 11 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:11"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -1451,7 +1480,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1461,12 +1491,12 @@
       ]
     },
     "IN-25": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Daman & Diu (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:0"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -1508,7 +1538,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -1518,12 +1549,12 @@
       ]
     },
     "IN-26": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Dadra & Nagar Haveli (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:0"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -1565,7 +1596,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -1575,12 +1607,12 @@
       ]
     },
     "IN-27": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Maharashtra (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 19 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:19"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -1622,7 +1654,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -1632,12 +1665,12 @@
       ]
     },
     "IN-28": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Andhra Pradesh & Telangana (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 18 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:18"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -1679,7 +1712,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -1689,12 +1723,12 @@
       ]
     },
     "IN-29": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Karnataka (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 12 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:12"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -1736,7 +1770,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1746,12 +1781,12 @@
       ]
     },
     "IN-30": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Goa (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:1"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -1793,7 +1828,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -1803,12 +1839,12 @@
       ]
     },
     "IN-31": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Lakshadweep (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:0"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -1850,7 +1886,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -1860,12 +1897,12 @@
       ]
     },
     "IN-32": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Kerala (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 9 Rajya Sabha seats.",
       "tags": [
+        "Left Front",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:9"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -1907,7 +1944,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "Left Front"
       },
       "sources": [
         {
@@ -1917,12 +1955,12 @@
       ]
     },
     "IN-33": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "regional-south",
       "summary": "Tamil Nadu (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 18 Rajya Sabha seats.",
       "tags": [
+        "DMK / UPA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:18"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -1964,7 +2002,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "DMK / UPA"
       },
       "sources": [
         {
@@ -1974,12 +2013,12 @@
       ]
     },
     "IN-34": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Puducherry (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:1"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -2021,7 +2060,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -2031,12 +2071,12 @@
       ]
     },
     "IN-35": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Andaman & Nicobar (2009 15th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA-II)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "15th Lok Sabha",
-        "Manmohan Singh",
-        "RS:0"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "15th Lok Sabha — PM Manmohan Singh",
@@ -2078,7 +2118,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -2090,7 +2131,7 @@
   },
   "records": {
     "IN-07-094": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "New Delhi (2009): 15th Lok Sabha — United Progressive Alliance (UPA-II) forms the Union Government with Manmohan Singh as Prime Minister.",
       "tags": [
         "15th Lok Sabha",
@@ -2138,7 +2179,8 @@
             "Banka",
             "Purnia"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {

@@ -36,7 +36,7 @@
   },
   "stateDefaults": {
     "IN-01": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Jammu & Kashmir Vidhan Sabha (1989 era): 90-seat Legislative Assembly electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -63,7 +63,8 @@
             "Banihal",
             "Dooru"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -73,7 +74,7 @@
       ]
     },
     "IN-99": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Ladakh Vidhan Sabha (1989 era): Hill Development Councils electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -81,7 +82,8 @@
       ],
       "details": {
         "legislature": "Hill Development Councils",
-        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism",
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -91,7 +93,7 @@
       ]
     },
     "IN-02": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "bjp-nda-states",
       "summary": "Himachal Pradesh Vidhan Sabha (1989 era): 68-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -113,7 +115,8 @@
             "Hamirpur",
             "Mandi"
           ]
-        }
+        },
+        "rulingParty": "BJP"
       },
       "sources": [
         {
@@ -123,7 +126,7 @@
       ]
     },
     "IN-03": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Punjab Vidhan Sabha (1989 era): 117-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -148,7 +151,8 @@
             "Majitha",
             "Dera Baba Nanak"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -158,7 +162,7 @@
       ]
     },
     "IN-04": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Chandigarh Vidhan Sabha (1989 era): Union Territory electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -166,7 +170,8 @@
       ],
       "details": {
         "legislature": "Union Territory",
-        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism",
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -176,7 +181,7 @@
       ]
     },
     "IN-05": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Uttarakhand Vidhan Sabha (1989 era): 70-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -197,7 +202,8 @@
             "Haldwani",
             "Manglaur"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -207,7 +213,7 @@
       ]
     },
     "IN-06": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "janata-regional",
       "summary": "Haryana Vidhan Sabha (1989 era): 90-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -228,7 +234,8 @@
             "Nuh",
             "Thanesar"
           ]
-        }
+        },
+        "rulingParty": "Janata Dal"
       },
       "sources": [
         {
@@ -238,7 +245,7 @@
       ]
     },
     "IN-07": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Delhi Vidhan Sabha (1989 era): 70-seat Delhi Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -260,7 +267,8 @@
             "Seelampur",
             "Ballimaran"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -270,7 +278,7 @@
       ]
     },
     "IN-08": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "bjp-nda-states",
       "summary": "Rajasthan Vidhan Sabha (1989 era): 200-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -291,7 +299,8 @@
             "Tonk",
             "Laxmangarh"
           ]
-        }
+        },
+        "rulingParty": "BJP"
       },
       "sources": [
         {
@@ -301,7 +310,7 @@
       ]
     },
     "IN-09": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "janata-regional",
       "summary": "Uttar Pradesh Vidhan Sabha (1989 era): 403-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -323,7 +332,8 @@
             "Kannauj",
             "Rampur"
           ]
-        }
+        },
+        "rulingParty": "Janata Dal"
       },
       "sources": [
         {
@@ -333,7 +343,7 @@
       ]
     },
     "IN-10": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "janata-regional",
       "summary": "Bihar Vidhan Sabha (1989 era): 243-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -358,7 +368,8 @@
             "Danapur",
             "Mahua"
           ]
-        }
+        },
+        "rulingParty": "Janata Dal"
       },
       "sources": [
         {
@@ -368,7 +379,7 @@
       ]
     },
     "IN-11": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Sikkim Vidhan Sabha (1989 era): 32-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -384,7 +395,8 @@
             "Gangtok",
             "Namchi-Singhithang"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -394,7 +406,7 @@
       ]
     },
     "IN-12": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Arunachal Pradesh Vidhan Sabha (1989 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -414,7 +426,8 @@
             "Bordumsa-Diyun",
             "Mebo"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -424,7 +437,7 @@
       ]
     },
     "IN-13": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Nagaland Vidhan Sabha (1989 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -443,7 +456,8 @@
             "Alongtaki",
             "Dimapur III"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -453,7 +467,7 @@
       ]
     },
     "IN-14": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Manipur Vidhan Sabha (1989 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -476,7 +490,8 @@
             "Thoubal",
             "Wangkhem"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -486,7 +501,7 @@
       ]
     },
     "IN-15": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Mizoram Vidhan Sabha (1989 era): 40-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -505,7 +520,8 @@
             "Aizawl West III",
             "Hachhek"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -515,7 +531,7 @@
       ]
     },
     "IN-16": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "left-regional",
       "summary": "Tripura Vidhan Sabha (1989 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -538,7 +554,8 @@
             "Sabroom",
             "Kailashahar"
           ]
-        }
+        },
+        "rulingParty": "Left Front / LDF"
       },
       "sources": [
         {
@@ -548,7 +565,7 @@
       ]
     },
     "IN-17": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Meghalaya Vidhan Sabha (1989 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -571,7 +588,8 @@
             "Nongpoh",
             "Mawhati"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -602,7 +620,8 @@
             "Nazira",
             "Dhubri"
           ]
-        }
+        },
+        "rulingParty": "AGP"
       },
       "sources": [
         {
@@ -612,7 +631,7 @@
       ]
     },
     "IN-19": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "left-regional",
       "summary": "West Bengal Vidhan Sabha (1989 era): 294-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -633,7 +652,8 @@
             "Siliguri",
             "Alipurduar"
           ]
-        }
+        },
+        "rulingParty": "Left Front / LDF"
       },
       "sources": [
         {
@@ -643,7 +663,7 @@
       ]
     },
     "IN-20": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Jharkhand Vidhan Sabha (1989 era): 81-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -664,7 +684,8 @@
             "Ranchi",
             "Hazaribagh"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -674,7 +695,7 @@
       ]
     },
     "IN-21": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "janata-regional",
       "summary": "Odisha Vidhan Sabha (1989 era): 147-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -695,7 +716,8 @@
             "Kantabanji (prior)",
             "Bhandaripokhari"
           ]
-        }
+        },
+        "rulingParty": "Janata Dal"
       },
       "sources": [
         {
@@ -705,7 +727,7 @@
       ]
     },
     "IN-22": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Chhattisgarh Vidhan Sabha (1989 era): 90-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -726,7 +748,8 @@
             "Ambikapur (prior)",
             "Konta"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -736,7 +759,7 @@
       ]
     },
     "IN-23": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "bjp-nda-states",
       "summary": "Madhya Pradesh Vidhan Sabha (1989 era): 230-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -757,7 +780,8 @@
             "Chhindwara",
             "Laharpur"
           ]
-        }
+        },
+        "rulingParty": "BJP"
       },
       "sources": [
         {
@@ -767,7 +791,7 @@
       ]
     },
     "IN-24": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "janata-regional",
       "summary": "Gujarat Vidhan Sabha (1989 era): 182-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -788,7 +812,8 @@
             "Danta",
             "Jamjodhpur (AAP)"
           ]
-        }
+        },
+        "rulingParty": "Janata Dal"
       },
       "sources": [
         {
@@ -798,7 +823,7 @@
       ]
     },
     "IN-25": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Daman & Diu Vidhan Sabha (1989 era): Union Territory electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -806,7 +831,8 @@
       ],
       "details": {
         "legislature": "Union Territory",
-        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism",
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -816,7 +842,7 @@
       ]
     },
     "IN-26": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Dadra & Nagar Haveli Vidhan Sabha (1989 era): Union Territory electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -824,7 +850,8 @@
       ],
       "details": {
         "legislature": "Union Territory",
-        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism",
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -834,7 +861,7 @@
       ]
     },
     "IN-27": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Maharashtra Vidhan Sabha (1989 era): 288-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -858,7 +885,8 @@
             "Baramati",
             "Yeola"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -892,7 +920,8 @@
             "Pulivendula",
             "Punganur"
           ]
-        }
+        },
+        "rulingParty": "TDP / INC"
       },
       "sources": [
         {
@@ -902,7 +931,7 @@
       ]
     },
     "IN-29": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Karnataka Vidhan Sabha (1989 era): 224-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -927,7 +956,8 @@
             "Holenarasipura",
             "Channarayapatna"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -937,7 +967,7 @@
       ]
     },
     "IN-30": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Goa Vidhan Sabha (1989 era): 40-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -958,7 +988,8 @@
             "Cuncolim",
             "Aldona"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -968,7 +999,7 @@
       ]
     },
     "IN-31": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Lakshadweep Vidhan Sabha (1989 era): Union Territory electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -976,7 +1007,8 @@
       ],
       "details": {
         "legislature": "Union Territory",
-        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism",
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -986,7 +1018,7 @@
       ]
     },
     "IN-32": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "left-regional",
       "summary": "Kerala Vidhan Sabha (1989 era): 140-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -1007,7 +1039,8 @@
             "Nemom (prior)",
             "Aluva"
           ]
-        }
+        },
+        "rulingParty": "Left Front / LDF"
       },
       "sources": [
         {
@@ -1038,7 +1071,8 @@
             "Bodinayakanur",
             "Gummidipoondi (PMK)"
           ]
-        }
+        },
+        "rulingParty": "DMK"
       },
       "sources": [
         {
@@ -1048,7 +1082,7 @@
       ]
     },
     "IN-34": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Puducherry Vidhan Sabha (1989 era): 30-seat Puducherry Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -1067,7 +1101,8 @@
             "Lawspet",
             "Kamaraj Nagar"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1077,7 +1112,7 @@
       ]
     },
     "IN-35": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Andaman & Nicobar Vidhan Sabha (1989 era): Union Territory electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1989",
@@ -1085,7 +1120,8 @@
       ],
       "details": {
         "legislature": "Union Territory",
-        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism",
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1097,7 +1133,7 @@
   },
   "records": {
     "IN-01-010": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Srinagar / Jammu (Jammu & Kashmir, 1989): Seat of the 90-seat Legislative Assembly during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
       "tags": [
         "Jammu & Kashmir",
@@ -1124,7 +1160,8 @@
             "Banihal",
             "Dooru"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1138,7 +1175,7 @@
       ]
     },
     "IN-02-024": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "bjp-nda-states",
       "summary": "Shimla / Kangra (Himachal Pradesh, 1989): Seat of the 68-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
       "tags": [
         "Himachal Pradesh",
@@ -1160,7 +1197,8 @@
             "Hamirpur",
             "Mandi"
           ]
-        }
+        },
+        "rulingParty": "BJP"
       },
       "sources": [
         {
@@ -1174,7 +1212,7 @@
       ]
     },
     "IN-03-041": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Punjab (Chandigarh) (Punjab, 1989): Seat of the 117-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
       "tags": [
         "Punjab",
@@ -1199,7 +1237,8 @@
             "Majitha",
             "Dera Baba Nanak"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1213,7 +1252,7 @@
       ]
     },
     "IN-05-060": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Dehradun (Uttarakhand, 1989): Seat of the 70-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
       "tags": [
         "Uttarakhand",
@@ -1234,7 +1273,8 @@
             "Haldwani",
             "Manglaur"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1248,7 +1288,7 @@
       ]
     },
     "IN-07-094": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "New Delhi (Delhi, 1989): Seat of the 70-seat Delhi Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
       "tags": [
         "Delhi",
@@ -1270,7 +1310,8 @@
             "Seelampur",
             "Ballimaran"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1284,7 +1325,7 @@
       ]
     },
     "IN-08-110": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "bjp-nda-states",
       "summary": "Jaipur (Rajasthan, 1989): Seat of the 200-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
       "tags": [
         "Rajasthan",
@@ -1305,7 +1346,8 @@
             "Tonk",
             "Laxmangarh"
           ]
-        }
+        },
+        "rulingParty": "BJP"
       },
       "sources": [
         {
@@ -1319,7 +1361,7 @@
       ]
     },
     "IN-09-157": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "janata-regional",
       "summary": "Lucknow (Uttar Pradesh, 1989): Seat of the 403-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
       "tags": [
         "Uttar Pradesh",
@@ -1341,7 +1383,8 @@
             "Kannauj",
             "Rampur"
           ]
-        }
+        },
+        "rulingParty": "Janata Dal"
       },
       "sources": [
         {
@@ -1355,7 +1398,7 @@
       ]
     },
     "IN-10-230": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "janata-regional",
       "summary": "Patna (Bihar, 1989): Seat of the 243-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
       "tags": [
         "Bihar",
@@ -1380,7 +1423,8 @@
             "Danapur",
             "Mahua"
           ]
-        }
+        },
+        "rulingParty": "Janata Dal"
       },
       "sources": [
         {
@@ -1394,7 +1438,7 @@
       ]
     },
     "IN-14-278": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Imphal (Manipur, 1989): Seat of the 60-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
       "tags": [
         "Manipur",
@@ -1417,7 +1461,8 @@
             "Thoubal",
             "Wangkhem"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1431,7 +1476,7 @@
       ]
     },
     "IN-17-298": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Shillong (Meghalaya, 1989): Seat of the 60-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
       "tags": [
         "Meghalaya",
@@ -1454,7 +1499,8 @@
             "Nongpoh",
             "Mawhati"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1489,7 +1535,8 @@
             "Nazira",
             "Dhubri"
           ]
-        }
+        },
+        "rulingParty": "AGP"
       },
       "sources": [
         {
@@ -1503,7 +1550,7 @@
       ]
     },
     "IN-19-342": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "left-regional",
       "summary": "Kolkata (West Bengal, 1989): Seat of the 294-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
       "tags": [
         "West Bengal",
@@ -1524,7 +1571,8 @@
             "Siliguri",
             "Alipurduar"
           ]
-        }
+        },
+        "rulingParty": "Left Front / LDF"
       },
       "sources": [
         {
@@ -1538,7 +1586,7 @@
       ]
     },
     "IN-20-364": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Ranchi (Jharkhand, 1989): Seat of the 81-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
       "tags": [
         "Jharkhand",
@@ -1559,7 +1607,8 @@
             "Ranchi",
             "Hazaribagh"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1573,7 +1622,7 @@
       ]
     },
     "IN-21-386": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "janata-regional",
       "summary": "Bhubaneswar (Odisha, 1989): Seat of the 147-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
       "tags": [
         "Odisha",
@@ -1594,7 +1643,8 @@
             "Kantabanji (prior)",
             "Bhandaripokhari"
           ]
-        }
+        },
+        "rulingParty": "Janata Dal"
       },
       "sources": [
         {
@@ -1608,7 +1658,7 @@
       ]
     },
     "IN-22-410": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Raipur (Chhattisgarh, 1989): Seat of the 90-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
       "tags": [
         "Chhattisgarh",
@@ -1629,7 +1679,8 @@
             "Ambikapur (prior)",
             "Konta"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1643,7 +1694,7 @@
       ]
     },
     "IN-23-444": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "bjp-nda-states",
       "summary": "Bhopal (Madhya Pradesh, 1989): Seat of the 230-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
       "tags": [
         "Madhya Pradesh",
@@ -1664,7 +1715,8 @@
             "Chhindwara",
             "Laharpur"
           ]
-        }
+        },
+        "rulingParty": "BJP"
       },
       "sources": [
         {
@@ -1678,7 +1730,7 @@
       ]
     },
     "IN-24-474": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "janata-regional",
       "summary": "Gandhinagar / Ahmedabad (Gujarat, 1989): Seat of the 182-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
       "tags": [
         "Gujarat",
@@ -1699,7 +1751,8 @@
             "Danta",
             "Jamjodhpur (AAP)"
           ]
-        }
+        },
+        "rulingParty": "Janata Dal"
       },
       "sources": [
         {
@@ -1713,7 +1766,7 @@
       ]
     },
     "IN-27-519": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Mumbai (Maharashtra, 1989): Seat of the 288-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
       "tags": [
         "Maharashtra",
@@ -1737,7 +1790,8 @@
             "Baramati",
             "Yeola"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1775,7 +1829,8 @@
             "Pulivendula",
             "Punganur"
           ]
-        }
+        },
+        "rulingParty": "TDP / INC"
       },
       "sources": [
         {
@@ -1789,7 +1844,7 @@
       ]
     },
     "IN-29-572": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Bengaluru (Karnataka, 1989): Seat of the 224-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
       "tags": [
         "Karnataka",
@@ -1814,7 +1869,8 @@
             "Holenarasipura",
             "Channarayapatna"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1828,7 +1884,7 @@
       ]
     },
     "IN-30-585": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Panaji (Goa, 1989): Seat of the 40-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
       "tags": [
         "Goa",
@@ -1849,7 +1905,8 @@
             "Cuncolim",
             "Aldona"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1863,7 +1920,7 @@
       ]
     },
     "IN-32-601": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "left-regional",
       "summary": "Thiruvananthapuram (Kerala, 1989): Seat of the 140-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
       "tags": [
         "Kerala",
@@ -1884,7 +1941,8 @@
             "Nemom (prior)",
             "Aluva"
           ]
-        }
+        },
+        "rulingParty": "Left Front / LDF"
       },
       "sources": [
         {
@@ -1919,7 +1977,8 @@
             "Bodinayakanur",
             "Gummidipoondi (PMK)"
           ]
-        }
+        },
+        "rulingParty": "DMK"
       },
       "sources": [
         {

@@ -3,45 +3,50 @@
   "year": 1996,
   "snapshotDate": "1996-05-16",
   "categories": {
-    "inc-majority": {
-      "categoryId": "inc-majority",
-      "label": "Indian National Congress Majority",
+    "bjp-nda": {
+      "categoryId": "bjp-nda",
+      "label": "BJP / NDA",
+      "paletteToken": "ochre-saffron"
+    },
+    "inc-upa": {
+      "categoryId": "inc-upa",
+      "label": "INC / UPA / INDIA",
       "paletteToken": "indus-cerulean"
     },
-    "inc-coalition": {
-      "categoryId": "inc-coalition",
-      "label": "Congress Minority / Coalition",
+    "left-front": {
+      "categoryId": "left-front",
+      "label": "Left Front / CPI(M) / CPI",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "regional-south": {
+      "categoryId": "regional-south",
+      "label": "DMK / AIADMK / TDP / YSRCP / BRS",
       "paletteToken": "peacock-teal"
     },
-    "janata-coalition": {
-      "categoryId": "janata-coalition",
-      "label": "Janata Party / National Front",
+    "regional-east": {
+      "categoryId": "regional-east",
+      "label": "AITC / BJD / JMM / NE Regional",
       "paletteToken": "cardamom-sage"
     },
-    "united-front": {
-      "categoryId": "united-front",
-      "label": "United Front Coalition",
-      "paletteToken": "deccan-slate"
-    },
-    "upa-coalition": {
-      "categoryId": "upa-coalition",
-      "label": "United Progressive Alliance (UPA)",
+    "regional-north": {
+      "categoryId": "regional-north",
+      "label": "SP / BSP / JD / RJD / AAP / SAD",
       "paletteToken": "turmeric-gold"
     },
-    "nda-coalition": {
-      "categoryId": "nda-coalition",
-      "label": "National Democratic Alliance (NDA)",
-      "paletteToken": "ochre-saffron"
+    "other-regional": {
+      "categoryId": "other-regional",
+      "label": "State & Independent Parties",
+      "paletteToken": "sandstone-rose"
     }
   },
   "stateDefaults": {
     "IN-01": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "inc-upa",
       "summary": "Jammu & Kashmir (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 4 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:4"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -75,7 +80,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -85,12 +91,12 @@
       ]
     },
     "IN-99": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "inc-upa",
       "summary": "Ladakh (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:0"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -124,7 +130,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -134,12 +141,12 @@
       ]
     },
     "IN-02": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Himachal Pradesh (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 3 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:3"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -173,7 +180,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -183,12 +191,12 @@
       ]
     },
     "IN-03": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "regional-north",
       "summary": "Punjab (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 7 Rajya Sabha seats.",
       "tags": [
+        "SAD / INC",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:7"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -222,7 +230,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "SAD / INC"
       },
       "sources": [
         {
@@ -232,12 +241,12 @@
       ]
     },
     "IN-04": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "inc-upa",
       "summary": "Chandigarh (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:0"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -271,7 +280,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -281,12 +291,12 @@
       ]
     },
     "IN-05": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Uttarakhand (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 3 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:3"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -320,7 +330,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -330,12 +341,12 @@
       ]
     },
     "IN-06": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "inc-upa",
       "summary": "Haryana (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 5 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:5"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -369,7 +380,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -379,12 +391,12 @@
       ]
     },
     "IN-07": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Delhi (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 3 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:3"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -418,7 +430,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -428,12 +441,12 @@
       ]
     },
     "IN-08": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Rajasthan (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 10 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:10"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -467,7 +480,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -477,12 +491,12 @@
       ]
     },
     "IN-09": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Uttar Pradesh (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 31 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:31"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -516,7 +530,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -526,12 +541,12 @@
       ]
     },
     "IN-10": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "regional-north",
       "summary": "Bihar (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 16 Rajya Sabha seats.",
       "tags": [
+        "Janata Dal / RJD",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:16"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -565,7 +580,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "Janata Dal / RJD"
       },
       "sources": [
         {
@@ -575,12 +591,12 @@
       ]
     },
     "IN-11": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "inc-upa",
       "summary": "Sikkim (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:1"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -614,7 +630,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -624,12 +641,12 @@
       ]
     },
     "IN-12": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "inc-upa",
       "summary": "Arunachal Pradesh (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:1"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -663,7 +680,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -673,12 +691,12 @@
       ]
     },
     "IN-13": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "inc-upa",
       "summary": "Nagaland (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:1"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -712,7 +730,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -722,12 +741,12 @@
       ]
     },
     "IN-14": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "inc-upa",
       "summary": "Manipur (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:1"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -761,7 +780,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -771,12 +791,12 @@
       ]
     },
     "IN-15": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "inc-upa",
       "summary": "Mizoram (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:1"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -810,7 +830,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -820,12 +841,12 @@
       ]
     },
     "IN-16": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "left-front",
       "summary": "Tripura (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 1 Rajya Sabha seats.",
       "tags": [
+        "CPI(M) / Left",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:1"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -859,7 +880,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "CPI(M) / Left"
       },
       "sources": [
         {
@@ -869,12 +891,12 @@
       ]
     },
     "IN-17": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "inc-upa",
       "summary": "Meghalaya (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:1"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -908,7 +930,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -918,12 +941,12 @@
       ]
     },
     "IN-18": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "inc-upa",
       "summary": "Assam (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 7 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:7"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -957,7 +980,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -967,12 +991,12 @@
       ]
     },
     "IN-19": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "left-front",
       "summary": "West Bengal (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 16 Rajya Sabha seats.",
       "tags": [
+        "CPI(M) / Left",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:16"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -1006,7 +1030,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "CPI(M) / Left"
       },
       "sources": [
         {
@@ -1016,12 +1041,12 @@
       ]
     },
     "IN-20": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Jharkhand (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 6 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:6"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -1055,7 +1080,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1065,12 +1091,12 @@
       ]
     },
     "IN-21": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "regional-east",
       "summary": "Odisha (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 10 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:10"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -1104,7 +1130,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1114,12 +1141,12 @@
       ]
     },
     "IN-22": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Chhattisgarh (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 5 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:5"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -1153,7 +1180,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1163,12 +1191,12 @@
       ]
     },
     "IN-23": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Madhya Pradesh (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 11 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:11"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -1202,7 +1230,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1212,12 +1241,12 @@
       ]
     },
     "IN-24": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Gujarat (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 11 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:11"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -1251,7 +1280,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1261,12 +1291,12 @@
       ]
     },
     "IN-25": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "inc-upa",
       "summary": "Daman & Diu (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:0"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -1300,7 +1330,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1310,12 +1341,12 @@
       ]
     },
     "IN-26": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "inc-upa",
       "summary": "Dadra & Nagar Haveli (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:0"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -1349,7 +1380,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1359,12 +1391,12 @@
       ]
     },
     "IN-27": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Maharashtra (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 19 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:19"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -1398,7 +1430,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1408,12 +1441,12 @@
       ]
     },
     "IN-28": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "regional-south",
       "summary": "Andhra Pradesh & Telangana (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 18 Rajya Sabha seats.",
       "tags": [
+        "INC / TDP",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:18"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -1447,7 +1480,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "INC / TDP"
       },
       "sources": [
         {
@@ -1457,12 +1491,12 @@
       ]
     },
     "IN-29": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "inc-upa",
       "summary": "Karnataka (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 12 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:12"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -1496,7 +1530,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1506,12 +1541,12 @@
       ]
     },
     "IN-30": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "inc-upa",
       "summary": "Goa (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:1"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -1545,7 +1580,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1555,12 +1591,12 @@
       ]
     },
     "IN-31": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "inc-upa",
       "summary": "Lakshadweep (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:0"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -1594,7 +1630,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1604,12 +1641,12 @@
       ]
     },
     "IN-32": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "left-front",
       "summary": "Kerala (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 9 Rajya Sabha seats.",
       "tags": [
+        "CPI(M) / Left",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:9"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -1643,7 +1680,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "CPI(M) / Left"
       },
       "sources": [
         {
@@ -1653,12 +1691,12 @@
       ]
     },
     "IN-33": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "regional-south",
       "summary": "Tamil Nadu (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 18 Rajya Sabha seats.",
       "tags": [
+        "DMK-TMC",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:18"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -1692,7 +1730,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "DMK-TMC"
       },
       "sources": [
         {
@@ -1702,12 +1741,12 @@
       ]
     },
     "IN-34": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "inc-upa",
       "summary": "Puducherry (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:1"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -1741,7 +1780,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1751,12 +1791,12 @@
       ]
     },
     "IN-35": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "inc-upa",
       "summary": "Andaman & Nicobar (1996 11th Lok Sabha): Union Govt led by H. D. Deve Gowda / I. K. Gujral (United Front (after 13-day BJP govt)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "11th Lok Sabha",
-        "H. D. Deve Gowda / I. K. Gujral",
-        "RS:0"
+        "H. D. Deve Gowda / I. K. Gujral"
       ],
       "details": {
         "lokSabha": "11th Lok Sabha — PM H. D. Deve Gowda / I. K. Gujral",
@@ -1790,7 +1830,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1802,7 +1843,7 @@
   },
   "records": {
     "IN-07-094": {
-      "primaryCategoryId": "united-front",
+      "primaryCategoryId": "bjp-nda",
       "summary": "New Delhi (1996): 11th Lok Sabha — United Front (after 13-day BJP govt) forms the Union Government with H. D. Deve Gowda / I. K. Gujral as Prime Minister.",
       "tags": [
         "11th Lok Sabha",
@@ -1842,7 +1883,8 @@
             "Kasaragod",
             "Tripura West"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {

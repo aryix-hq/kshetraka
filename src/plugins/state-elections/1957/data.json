@@ -36,7 +36,7 @@
   },
   "stateDefaults": {
     "IN-01": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Jammu & Kashmir Vidhan Sabha (1957 era): 90-seat Legislative Assembly electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -46,19 +46,16 @@
         "legislature": "90-seat Legislative Assembly",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "JKNC": [
-            "Ganderbal",
-            "Budgam",
-            "Eidgah",
-            "Pampore"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "BJP": [
-            "Jammu West",
-            "Nagrota",
-            "Udhampur West",
-            "Kathua"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -68,7 +65,7 @@
       ]
     },
     "IN-99": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Ladakh Vidhan Sabha (1957 era): Hill Development Councils electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -82,12 +79,12 @@
             "Statewide Assembly Majority"
           ],
           "CPI (Kerala)": [
-            "Palluruthy",
-            "Devikulam",
             "Alleppey",
-            "Palghat"
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -97,7 +94,7 @@
       ]
     },
     "IN-02": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Himachal Pradesh Vidhan Sabha (1957 era): 68-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -108,18 +105,15 @@
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
           "INC": [
-            "Nadaun",
-            "Shimla Rural",
-            "Rohru",
-            "Haroli"
+            "Statewide Assembly Majority"
           ],
-          "BJP": [
-            "Seraj",
-            "Shimla",
-            "Hamirpur",
-            "Mandi"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -129,7 +123,7 @@
       ]
     },
     "IN-03": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Punjab Vidhan Sabha (1957 era): 117-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -139,18 +133,16 @@
         "legislature": "117-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "AAP": [
-            "Dhuri",
-            "Dirba",
-            "Sunam",
-            "Amritsar East"
-          ],
           "INC": [
-            "Gidderbaha",
-            "Bholath",
-            "Qadian"
+            "Statewide Assembly Majority"
+          ],
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -160,7 +152,7 @@
       ]
     },
     "IN-04": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Chandigarh Vidhan Sabha (1957 era): Union Territory electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -174,12 +166,12 @@
             "Statewide Assembly Majority"
           ],
           "CPI (Kerala)": [
-            "Palluruthy",
-            "Devikulam",
             "Alleppey",
-            "Palghat"
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -189,7 +181,7 @@
       ]
     },
     "IN-05": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Uttarakhand Vidhan Sabha (1957 era): 70-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -199,18 +191,16 @@
         "legislature": "70-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "BJP": [
-            "Khatima",
-            "Rishikesh",
-            "Haridwar",
-            "Doiwala"
-          ],
           "INC": [
-            "Chakrata",
-            "Haldwani",
-            "Manglaur"
+            "Statewide Assembly Majority"
+          ],
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -220,7 +210,7 @@
       ]
     },
     "IN-06": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Haryana Vidhan Sabha (1957 era): 90-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -230,18 +220,16 @@
         "legislature": "90-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "BJP": [
-            "Ladwa",
-            "Ambala Cantt",
-            "Karnal",
-            "Hisar"
-          ],
           "INC": [
-            "Garhi Sampla-Kiloi",
-            "Nuh",
-            "Thanesar"
+            "Statewide Assembly Majority"
+          ],
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -251,7 +239,7 @@
       ]
     },
     "IN-07": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Delhi Vidhan Sabha (1957 era): 70-seat Delhi Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -261,19 +249,16 @@
         "legislature": "70-seat Delhi Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "BJP": [
-            "New Delhi",
-            "Kalkaji",
-            "Patparganj",
-            "Rohini"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "AAP": [
-            "Burari",
-            "Okhla",
-            "Seelampur",
-            "Ballimaran"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -283,7 +268,7 @@
       ]
     },
     "IN-08": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Rajasthan Vidhan Sabha (1957 era): 200-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -293,18 +278,16 @@
         "legislature": "200-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "BJP": [
-            "Sanganer",
-            "Vidhyadhar Nagar",
-            "Jhalrapatan",
-            "Udaipur"
-          ],
           "INC": [
-            "Sardarpura",
-            "Tonk",
-            "Laxmangarh"
+            "Statewide Assembly Majority"
+          ],
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -314,7 +297,7 @@
       ]
     },
     "IN-09": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Uttar Pradesh Vidhan Sabha (1957 era): 403-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -324,19 +307,16 @@
         "legislature": "403-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "BJP": [
-            "Gorakhpur Urban",
-            "Lucknow Cantt",
-            "Varanasi North",
-            "Ayodhya"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "SP": [
-            "Karhal",
-            "Jaswantnagar",
-            "Kannauj",
-            "Rampur"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -346,7 +326,7 @@
       ]
     },
     "IN-10": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Bihar Vidhan Sabha (1957 era): 243-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -356,17 +336,16 @@
         "legislature": "243-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "JD(U)": [
-            "Nalanda",
-            "Harnaut",
-            "Mokama"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "BJP": [
-            "Lakhisarai",
-            "Bankipur",
-            "Darbhanga"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -376,7 +355,7 @@
       ]
     },
     "IN-11": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Sikkim Vidhan Sabha (1957 era): 32-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -386,13 +365,16 @@
         "legislature": "32-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "SKM": [
-            "Soreng-Chakung",
-            "Rhenock",
-            "Gangtok",
-            "Namchi-Singhithang"
+          "INC": [
+            "Statewide Assembly Majority"
+          ],
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -402,7 +384,7 @@
       ]
     },
     "IN-12": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Arunachal Pradesh Vidhan Sabha (1957 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -412,17 +394,16 @@
         "legislature": "60-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "BJP": [
-            "Mukto",
-            "Itanagar",
-            "Pasighat West",
-            "Namsai"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "NPP": [
-            "Bordumsa-Diyun",
-            "Mebo"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -432,7 +413,7 @@
       ]
     },
     "IN-13": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Nagaland Vidhan Sabha (1957 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -442,16 +423,16 @@
         "legislature": "60-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "NDPP": [
-            "Northern Angami II",
-            "Chizami",
-            "Ghaspani I"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "BJP": [
-            "Alongtaki",
-            "Dimapur III"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -461,7 +442,7 @@
       ]
     },
     "IN-14": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Manipur Vidhan Sabha (1957 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -471,16 +452,16 @@
         "legislature": "60-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "BJP": [
-            "Heingang",
-            "Thongju",
-            "Nambol"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "NPP": [
-            "Tadubi",
-            "Wangoi"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -490,7 +471,7 @@
       ]
     },
     "IN-15": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Mizoram Vidhan Sabha (1957 era): 40-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -500,16 +481,16 @@
         "legislature": "40-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "ZPM": [
-            "Serchhip",
-            "Aizawl East I",
-            "Lunglei East"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "MNF": [
-            "Aizawl West III",
-            "Hachhek"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -519,7 +500,7 @@
       ]
     },
     "IN-16": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Tripura Vidhan Sabha (1957 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -529,16 +510,16 @@
         "legislature": "60-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "BJP": [
-            "Town Bordowali",
-            "Banamalipur",
-            "Dhanpur"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "TIPRA": [
-            "Takarjala",
-            "Charilam"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -548,7 +529,7 @@
       ]
     },
     "IN-17": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Meghalaya Vidhan Sabha (1957 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -558,16 +539,16 @@
         "legislature": "60-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "NPP": [
-            "South Tura",
-            "Nongstoin",
-            "Jowai"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "UDP": [
-            "Mairang",
-            "Sohra"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -577,7 +558,7 @@
       ]
     },
     "IN-18": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Assam Vidhan Sabha (1957 era): 126-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -587,18 +568,16 @@
         "legislature": "126-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "BJP": [
-            "Jalukbari",
-            "Dispur",
-            "Majuli",
-            "Dibrugarh"
-          ],
           "INC": [
-            "Titabor",
-            "Nazira",
-            "Dhubri"
+            "Statewide Assembly Majority"
+          ],
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -608,7 +587,7 @@
       ]
     },
     "IN-19": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "West Bengal Vidhan Sabha (1957 era): 294-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -618,18 +597,16 @@
         "legislature": "294-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "AITC": [
-            "Bhabanipur",
-            "Singur",
-            "Tamluk",
-            "Ballygunge"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "BJP": [
-            "Nandigram",
-            "Siliguri",
-            "Alipurduar"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -639,7 +616,7 @@
       ]
     },
     "IN-20": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Jharkhand Vidhan Sabha (1957 era): 81-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -649,18 +626,16 @@
         "legislature": "81-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "JMM": [
-            "Barhait",
-            "Dumka",
-            "Ghatshila",
-            "Chaibasa"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "BJP": [
-            "Jamshedpur East",
-            "Ranchi",
-            "Hazaribagh"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -670,7 +645,7 @@
       ]
     },
     "IN-21": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Odisha Vidhan Sabha (1957 era): 147-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -680,18 +655,16 @@
         "legislature": "147-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "BJP": [
-            "Keonjhar",
-            "Sambalpur",
-            "Bhubaneswar Central",
-            "Puri"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "BJD": [
-            "Hinjili",
-            "Kantabanji (prior)",
-            "Bhandaripokhari"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -701,7 +674,7 @@
       ]
     },
     "IN-22": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Chhattisgarh Vidhan Sabha (1957 era): 90-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -711,18 +684,16 @@
         "legislature": "90-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "BJP": [
-            "Kunkuri",
-            "Raipur City South",
-            "Bilaspur",
-            "Jagdalpur"
-          ],
           "INC": [
-            "Patan",
-            "Ambikapur (prior)",
-            "Konta"
+            "Statewide Assembly Majority"
+          ],
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -732,7 +703,7 @@
       ]
     },
     "IN-23": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Madhya Pradesh Vidhan Sabha (1957 era): 230-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -742,18 +713,16 @@
         "legislature": "230-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "BJP": [
-            "Budhni",
-            "Indore-1",
-            "Ujjain South",
-            "Gwalior"
-          ],
           "INC": [
-            "Raghogarh",
-            "Chhindwara",
-            "Laharpur"
+            "Statewide Assembly Majority"
+          ],
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -763,7 +732,7 @@
       ]
     },
     "IN-24": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Gujarat Vidhan Sabha (1957 era): 182-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -773,18 +742,16 @@
         "legislature": "182-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "BJP": [
-            "Ghatlodia",
-            "Surat City West",
-            "Rajkot West",
-            "Maninagar"
-          ],
           "INC": [
-            "Vav",
-            "Danta",
-            "Jamjodhpur (AAP)"
+            "Statewide Assembly Majority"
+          ],
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -794,7 +761,7 @@
       ]
     },
     "IN-25": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Daman & Diu Vidhan Sabha (1957 era): Union Territory electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -808,12 +775,12 @@
             "Statewide Assembly Majority"
           ],
           "CPI (Kerala)": [
-            "Palluruthy",
-            "Devikulam",
             "Alleppey",
-            "Palghat"
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -823,7 +790,7 @@
       ]
     },
     "IN-26": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Dadra & Nagar Haveli Vidhan Sabha (1957 era): Union Territory electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -837,12 +804,12 @@
             "Statewide Assembly Majority"
           ],
           "CPI (Kerala)": [
-            "Palluruthy",
-            "Devikulam",
             "Alleppey",
-            "Palghat"
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -852,7 +819,7 @@
       ]
     },
     "IN-27": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Maharashtra Vidhan Sabha (1957 era): 288-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -862,17 +829,16 @@
         "legislature": "288-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "BJP": [
-            "Nagpur South West",
-            "Kamthi",
-            "Malabar Hill",
-            "Colaba"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "SS": [
-            "Kopri-Pachpakhadi",
-            "Kudal"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -882,7 +848,7 @@
       ]
     },
     "IN-28": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Andhra Pradesh & Telangana Vidhan Sabha (1957 era): 175-seat AP & 119-seat Telangana Vidhan Sabhas electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -892,17 +858,16 @@
         "legislature": "175-seat AP & 119-seat Telangana Vidhan Sabhas",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "TDP": [
-            "Kuppam",
-            "Mangalagiri",
-            "Vijayawada East",
-            "Guntur West"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "JSP": [
-            "Pithapuram",
-            "Bhimavaram"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -912,7 +877,7 @@
       ]
     },
     "IN-29": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Karnataka Vidhan Sabha (1957 era): 224-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -923,17 +888,15 @@
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
           "INC": [
-            "Varuna",
-            "Kanakapura",
-            "Shantinagar",
-            "Channapatna"
+            "Statewide Assembly Majority"
           ],
-          "BJP": [
-            "Shikaripura",
-            "Padmanabhanagar",
-            "Hubli-Dharwad Central"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -943,7 +906,7 @@
       ]
     },
     "IN-30": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Goa Vidhan Sabha (1957 era): 40-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -953,18 +916,16 @@
         "legislature": "40-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "BJP": [
-            "Sanquelim",
-            "Panaji",
-            "Dabolim",
-            "Valpoi"
-          ],
           "INC": [
-            "Margao (prior)",
-            "Cuncolim",
-            "Aldona"
+            "Statewide Assembly Majority"
+          ],
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -974,7 +935,7 @@
       ]
     },
     "IN-31": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Lakshadweep Vidhan Sabha (1957 era): Union Territory electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -988,12 +949,12 @@
             "Statewide Assembly Majority"
           ],
           "CPI (Kerala)": [
-            "Palluruthy",
-            "Devikulam",
             "Alleppey",
-            "Palghat"
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1013,18 +974,16 @@
         "legislature": "140-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "CPI(M)": [
-            "Dharmadam",
-            "Mattanur",
-            "Kazhakootam",
-            "Thrissur"
-          ],
           "INC": [
-            "Puthuppally",
-            "Nemom (prior)",
-            "Aluva"
+            "Statewide Assembly Majority"
+          ],
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "CPI (E. M. S. Namboodiripad)"
       },
       "sources": [
         {
@@ -1034,7 +993,7 @@
       ]
     },
     "IN-33": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Tamil Nadu Vidhan Sabha (1957 era): 234-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -1044,18 +1003,16 @@
         "legislature": "234-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "DMK": [
-            "Kolathur",
-            "Chepauk-Thiruvallikeni",
-            "Thiruvarur",
-            "Tiruvannamalai"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "AIADMK": [
-            "Edappadi",
-            "Bodinayakanur",
-            "Gummidipoondi (PMK)"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1065,7 +1022,7 @@
       ]
     },
     "IN-34": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Puducherry Vidhan Sabha (1957 era): 30-seat Puducherry Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -1075,16 +1032,16 @@
         "legislature": "30-seat Puducherry Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "AINRC": [
-            "Thattanchavady",
-            "Yanama (Ind)",
-            "Oulgaret (Ind)"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "BJP": [
-            "Lawspet",
-            "Kamaraj Nagar"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1094,7 +1051,7 @@
       ]
     },
     "IN-35": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Andaman & Nicobar Vidhan Sabha (1957 era): Union Territory electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1957",
@@ -1108,12 +1065,12 @@
             "Statewide Assembly Majority"
           ],
           "CPI (Kerala)": [
-            "Palluruthy",
-            "Devikulam",
             "Alleppey",
-            "Palghat"
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1125,7 +1082,7 @@
   },
   "records": {
     "IN-01-010": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Srinagar / Jammu (Jammu & Kashmir, 1957): Seat of the 90-seat Legislative Assembly during 1957 Vidhan Sabhas — Kerala CPI Milestone.",
       "tags": [
         "Jammu & Kashmir",
@@ -1135,24 +1092,16 @@
         "assembly": "90-seat Legislative Assembly",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "JKNC": [
-            "Ganderbal",
-            "Budgam",
-            "Eidgah",
-            "Pampore"
-          ],
-          "BJP": [
-            "Jammu West",
-            "Nagrota",
-            "Udhampur West",
-            "Kathua"
-          ],
           "INC": [
-            "Rajouri",
-            "Banihal",
-            "Dooru"
+            "Statewide Assembly Majority"
+          ],
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1166,7 +1115,7 @@
       ]
     },
     "IN-02-024": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Shimla / Kangra (Himachal Pradesh, 1957): Seat of the 68-seat Vidhan Sabha during 1957 Vidhan Sabhas — Kerala CPI Milestone.",
       "tags": [
         "Himachal Pradesh",
@@ -1177,18 +1126,15 @@
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
           "INC": [
-            "Nadaun",
-            "Shimla Rural",
-            "Rohru",
-            "Haroli"
+            "Statewide Assembly Majority"
           ],
-          "BJP": [
-            "Seraj",
-            "Shimla",
-            "Hamirpur",
-            "Mandi"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1202,7 +1148,7 @@
       ]
     },
     "IN-03-041": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Punjab (Chandigarh) (Punjab, 1957): Seat of the 117-seat Vidhan Sabha during 1957 Vidhan Sabhas — Kerala CPI Milestone.",
       "tags": [
         "Punjab",
@@ -1212,22 +1158,16 @@
         "assembly": "117-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "AAP": [
-            "Dhuri",
-            "Dirba",
-            "Sunam",
-            "Amritsar East"
-          ],
           "INC": [
-            "Gidderbaha",
-            "Bholath",
-            "Qadian"
+            "Statewide Assembly Majority"
           ],
-          "SAD": [
-            "Majitha",
-            "Dera Baba Nanak"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1241,7 +1181,7 @@
       ]
     },
     "IN-05-060": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Dehradun (Uttarakhand, 1957): Seat of the 70-seat Vidhan Sabha during 1957 Vidhan Sabhas — Kerala CPI Milestone.",
       "tags": [
         "Uttarakhand",
@@ -1251,18 +1191,16 @@
         "assembly": "70-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "BJP": [
-            "Khatima",
-            "Rishikesh",
-            "Haridwar",
-            "Doiwala"
-          ],
           "INC": [
-            "Chakrata",
-            "Haldwani",
-            "Manglaur"
+            "Statewide Assembly Majority"
+          ],
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1276,7 +1214,7 @@
       ]
     },
     "IN-07-094": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "New Delhi (Delhi, 1957): Seat of the 70-seat Delhi Vidhan Sabha during 1957 Vidhan Sabhas — Kerala CPI Milestone.",
       "tags": [
         "Delhi",
@@ -1286,19 +1224,16 @@
         "assembly": "70-seat Delhi Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "BJP": [
-            "New Delhi",
-            "Kalkaji",
-            "Patparganj",
-            "Rohini"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "AAP": [
-            "Burari",
-            "Okhla",
-            "Seelampur",
-            "Ballimaran"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1312,7 +1247,7 @@
       ]
     },
     "IN-08-110": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Jaipur (Rajasthan, 1957): Seat of the 200-seat Vidhan Sabha during 1957 Vidhan Sabhas — Kerala CPI Milestone.",
       "tags": [
         "Rajasthan",
@@ -1322,18 +1257,16 @@
         "assembly": "200-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "BJP": [
-            "Sanganer",
-            "Vidhyadhar Nagar",
-            "Jhalrapatan",
-            "Udaipur"
-          ],
           "INC": [
-            "Sardarpura",
-            "Tonk",
-            "Laxmangarh"
+            "Statewide Assembly Majority"
+          ],
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1347,7 +1280,7 @@
       ]
     },
     "IN-09-157": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Lucknow (Uttar Pradesh, 1957): Seat of the 403-seat Vidhan Sabha during 1957 Vidhan Sabhas — Kerala CPI Milestone.",
       "tags": [
         "Uttar Pradesh",
@@ -1357,19 +1290,16 @@
         "assembly": "403-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "BJP": [
-            "Gorakhpur Urban",
-            "Lucknow Cantt",
-            "Varanasi North",
-            "Ayodhya"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "SP": [
-            "Karhal",
-            "Jaswantnagar",
-            "Kannauj",
-            "Rampur"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1383,7 +1313,7 @@
       ]
     },
     "IN-10-230": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Patna (Bihar, 1957): Seat of the 243-seat Vidhan Sabha during 1957 Vidhan Sabhas — Kerala CPI Milestone.",
       "tags": [
         "Bihar",
@@ -1393,22 +1323,16 @@
         "assembly": "243-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "JD(U)": [
-            "Nalanda",
-            "Harnaut",
-            "Mokama"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "BJP": [
-            "Lakhisarai",
-            "Bankipur",
-            "Darbhanga"
-          ],
-          "RJD": [
-            "Raghopur",
-            "Danapur",
-            "Mahua"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1422,7 +1346,7 @@
       ]
     },
     "IN-14-278": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Imphal (Manipur, 1957): Seat of the 60-seat Vidhan Sabha during 1957 Vidhan Sabhas — Kerala CPI Milestone.",
       "tags": [
         "Manipur",
@@ -1432,20 +1356,16 @@
         "assembly": "60-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "BJP": [
-            "Heingang",
-            "Thongju",
-            "Nambol"
-          ],
-          "NPP": [
-            "Tadubi",
-            "Wangoi"
-          ],
           "INC": [
-            "Thoubal",
-            "Wangkhem"
+            "Statewide Assembly Majority"
+          ],
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1459,7 +1379,7 @@
       ]
     },
     "IN-17-298": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Shillong (Meghalaya, 1957): Seat of the 60-seat Vidhan Sabha during 1957 Vidhan Sabhas — Kerala CPI Milestone.",
       "tags": [
         "Meghalaya",
@@ -1469,20 +1389,16 @@
         "assembly": "60-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "NPP": [
-            "South Tura",
-            "Nongstoin",
-            "Jowai"
-          ],
-          "UDP": [
-            "Mairang",
-            "Sohra"
-          ],
           "INC": [
-            "Nongpoh",
-            "Mawhati"
+            "Statewide Assembly Majority"
+          ],
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1496,7 +1412,7 @@
       ]
     },
     "IN-18-321": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Dispur / Kamrup (Assam, 1957): Seat of the 126-seat Vidhan Sabha during 1957 Vidhan Sabhas — Kerala CPI Milestone.",
       "tags": [
         "Assam",
@@ -1506,18 +1422,16 @@
         "assembly": "126-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "BJP": [
-            "Jalukbari",
-            "Dispur",
-            "Majuli",
-            "Dibrugarh"
-          ],
           "INC": [
-            "Titabor",
-            "Nazira",
-            "Dhubri"
+            "Statewide Assembly Majority"
+          ],
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1531,7 +1445,7 @@
       ]
     },
     "IN-19-342": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Kolkata (West Bengal, 1957): Seat of the 294-seat Vidhan Sabha during 1957 Vidhan Sabhas — Kerala CPI Milestone.",
       "tags": [
         "West Bengal",
@@ -1541,18 +1455,16 @@
         "assembly": "294-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "AITC": [
-            "Bhabanipur",
-            "Singur",
-            "Tamluk",
-            "Ballygunge"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "BJP": [
-            "Nandigram",
-            "Siliguri",
-            "Alipurduar"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1566,7 +1478,7 @@
       ]
     },
     "IN-20-364": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Ranchi (Jharkhand, 1957): Seat of the 81-seat Vidhan Sabha during 1957 Vidhan Sabhas — Kerala CPI Milestone.",
       "tags": [
         "Jharkhand",
@@ -1576,18 +1488,16 @@
         "assembly": "81-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "JMM": [
-            "Barhait",
-            "Dumka",
-            "Ghatshila",
-            "Chaibasa"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "BJP": [
-            "Jamshedpur East",
-            "Ranchi",
-            "Hazaribagh"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1601,7 +1511,7 @@
       ]
     },
     "IN-21-386": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Bhubaneswar (Odisha, 1957): Seat of the 147-seat Vidhan Sabha during 1957 Vidhan Sabhas — Kerala CPI Milestone.",
       "tags": [
         "Odisha",
@@ -1611,18 +1521,16 @@
         "assembly": "147-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "BJP": [
-            "Keonjhar",
-            "Sambalpur",
-            "Bhubaneswar Central",
-            "Puri"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "BJD": [
-            "Hinjili",
-            "Kantabanji (prior)",
-            "Bhandaripokhari"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1636,7 +1544,7 @@
       ]
     },
     "IN-22-410": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Raipur (Chhattisgarh, 1957): Seat of the 90-seat Vidhan Sabha during 1957 Vidhan Sabhas — Kerala CPI Milestone.",
       "tags": [
         "Chhattisgarh",
@@ -1646,18 +1554,16 @@
         "assembly": "90-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "BJP": [
-            "Kunkuri",
-            "Raipur City South",
-            "Bilaspur",
-            "Jagdalpur"
-          ],
           "INC": [
-            "Patan",
-            "Ambikapur (prior)",
-            "Konta"
+            "Statewide Assembly Majority"
+          ],
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1671,7 +1577,7 @@
       ]
     },
     "IN-23-444": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Bhopal (Madhya Pradesh, 1957): Seat of the 230-seat Vidhan Sabha during 1957 Vidhan Sabhas — Kerala CPI Milestone.",
       "tags": [
         "Madhya Pradesh",
@@ -1681,18 +1587,16 @@
         "assembly": "230-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "BJP": [
-            "Budhni",
-            "Indore-1",
-            "Ujjain South",
-            "Gwalior"
-          ],
           "INC": [
-            "Raghogarh",
-            "Chhindwara",
-            "Laharpur"
+            "Statewide Assembly Majority"
+          ],
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1706,7 +1610,7 @@
       ]
     },
     "IN-24-474": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Gandhinagar / Ahmedabad (Gujarat, 1957): Seat of the 182-seat Vidhan Sabha during 1957 Vidhan Sabhas — Kerala CPI Milestone.",
       "tags": [
         "Gujarat",
@@ -1716,18 +1620,16 @@
         "assembly": "182-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "BJP": [
-            "Ghatlodia",
-            "Surat City West",
-            "Rajkot West",
-            "Maninagar"
-          ],
           "INC": [
-            "Vav",
-            "Danta",
-            "Jamjodhpur (AAP)"
+            "Statewide Assembly Majority"
+          ],
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1741,7 +1643,7 @@
       ]
     },
     "IN-27-519": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Mumbai (Maharashtra, 1957): Seat of the 288-seat Vidhan Sabha during 1957 Vidhan Sabhas — Kerala CPI Milestone.",
       "tags": [
         "Maharashtra",
@@ -1751,21 +1653,16 @@
         "assembly": "288-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "BJP": [
-            "Nagpur South West",
-            "Kamthi",
-            "Malabar Hill",
-            "Colaba"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "SS": [
-            "Kopri-Pachpakhadi",
-            "Kudal"
-          ],
-          "NCP": [
-            "Baramati",
-            "Yeola"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1779,7 +1676,7 @@
       ]
     },
     "IN-28-536": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Hyderabad / Amaravati (Andhra Pradesh & Telangana, 1957): Seat of the 175-seat AP & 119-seat Telangana Vidhan Sabhas during 1957 Vidhan Sabhas — Kerala CPI Milestone.",
       "tags": [
         "Andhra Pradesh & Telangana",
@@ -1789,21 +1686,16 @@
         "assembly": "175-seat AP & 119-seat Telangana Vidhan Sabhas",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "TDP": [
-            "Kuppam",
-            "Mangalagiri",
-            "Vijayawada East",
-            "Guntur West"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "JSP": [
-            "Pithapuram",
-            "Bhimavaram"
-          ],
-          "YSRCP": [
-            "Pulivendula",
-            "Punganur"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1817,7 +1709,7 @@
       ]
     },
     "IN-29-572": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Bengaluru (Karnataka, 1957): Seat of the 224-seat Vidhan Sabha during 1957 Vidhan Sabhas — Kerala CPI Milestone.",
       "tags": [
         "Karnataka",
@@ -1828,21 +1720,15 @@
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
           "INC": [
-            "Varuna",
-            "Kanakapura",
-            "Shantinagar",
-            "Channapatna"
+            "Statewide Assembly Majority"
           ],
-          "BJP": [
-            "Shikaripura",
-            "Padmanabhanagar",
-            "Hubli-Dharwad Central"
-          ],
-          "JD(S)": [
-            "Holenarasipura",
-            "Channarayapatna"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1856,7 +1742,7 @@
       ]
     },
     "IN-30-585": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Panaji (Goa, 1957): Seat of the 40-seat Vidhan Sabha during 1957 Vidhan Sabhas — Kerala CPI Milestone.",
       "tags": [
         "Goa",
@@ -1866,18 +1752,16 @@
         "assembly": "40-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "BJP": [
-            "Sanquelim",
-            "Panaji",
-            "Dabolim",
-            "Valpoi"
-          ],
           "INC": [
-            "Margao (prior)",
-            "Cuncolim",
-            "Aldona"
+            "Statewide Assembly Majority"
+          ],
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1901,18 +1785,16 @@
         "assembly": "140-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "CPI(M)": [
-            "Dharmadam",
-            "Mattanur",
-            "Kazhakootam",
-            "Thrissur"
-          ],
           "INC": [
-            "Puthuppally",
-            "Nemom (prior)",
-            "Aluva"
+            "Statewide Assembly Majority"
+          ],
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "CPI (E. M. S. Namboodiripad)"
       },
       "sources": [
         {
@@ -1926,7 +1808,7 @@
       ]
     },
     "IN-33-603": {
-      "primaryCategoryId": "left-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Chennai (Tamil Nadu, 1957): Seat of the 234-seat Vidhan Sabha during 1957 Vidhan Sabhas — Kerala CPI Milestone.",
       "tags": [
         "Tamil Nadu",
@@ -1936,18 +1818,16 @@
         "assembly": "234-seat Vidhan Sabha",
         "era": "1957 Vidhan Sabhas — Kerala CPI Milestone",
         "constituenciesByParty": {
-          "DMK": [
-            "Kolathur",
-            "Chepauk-Thiruvallikeni",
-            "Thiruvarur",
-            "Tiruvannamalai"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "AIADMK": [
-            "Edappadi",
-            "Bodinayakanur",
-            "Gummidipoondi (PMK)"
+          "CPI (Kerala)": [
+            "Alleppey",
+            "Palghat",
+            "Devikulam"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {

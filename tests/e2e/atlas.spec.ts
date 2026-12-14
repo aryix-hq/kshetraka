@@ -108,6 +108,8 @@ test.describe("Kshetraka Atlas E2E Gate (TC-001 to TC-029)", () => {
     await expect(page.getByText("Party-Wise Constituencies Won")).toBeVisible();
     await expect(page.getByText("BJP (240 seats)")).toBeVisible();
     await expect(page.getByText("Varanasi").first()).toBeVisible();
+    await expect(page.getByText("BJP / NDA").first()).toBeVisible();
+    await expect(page.getByText("INC / UPA / INDIA").first()).toBeVisible();
 
     await page.goto("/explore?theme=state-elections-2024");
     await expect(page.getByText("Party-Wise Constituencies Won")).toBeVisible();

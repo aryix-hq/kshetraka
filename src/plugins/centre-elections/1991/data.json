@@ -3,45 +3,50 @@
   "year": 1991,
   "snapshotDate": "1991-06-21",
   "categories": {
-    "inc-majority": {
-      "categoryId": "inc-majority",
-      "label": "Indian National Congress Majority",
+    "bjp-nda": {
+      "categoryId": "bjp-nda",
+      "label": "BJP / NDA",
+      "paletteToken": "ochre-saffron"
+    },
+    "inc-upa": {
+      "categoryId": "inc-upa",
+      "label": "INC / UPA / INDIA",
       "paletteToken": "indus-cerulean"
     },
-    "inc-coalition": {
-      "categoryId": "inc-coalition",
-      "label": "Congress Minority / Coalition",
+    "left-front": {
+      "categoryId": "left-front",
+      "label": "Left Front / CPI(M) / CPI",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "regional-south": {
+      "categoryId": "regional-south",
+      "label": "DMK / AIADMK / TDP / YSRCP / BRS",
       "paletteToken": "peacock-teal"
     },
-    "janata-coalition": {
-      "categoryId": "janata-coalition",
-      "label": "Janata Party / National Front",
+    "regional-east": {
+      "categoryId": "regional-east",
+      "label": "AITC / BJD / JMM / NE Regional",
       "paletteToken": "cardamom-sage"
     },
-    "united-front": {
-      "categoryId": "united-front",
-      "label": "United Front Coalition",
-      "paletteToken": "deccan-slate"
-    },
-    "upa-coalition": {
-      "categoryId": "upa-coalition",
-      "label": "United Progressive Alliance (UPA)",
+    "regional-north": {
+      "categoryId": "regional-north",
+      "label": "SP / BSP / JD / RJD / AAP / SAD",
       "paletteToken": "turmeric-gold"
     },
-    "nda-coalition": {
-      "categoryId": "nda-coalition",
-      "label": "National Democratic Alliance (NDA)",
-      "paletteToken": "ochre-saffron"
+    "other-regional": {
+      "categoryId": "other-regional",
+      "label": "State & Independent Parties",
+      "paletteToken": "sandstone-rose"
     }
   },
   "stateDefaults": {
     "IN-01": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Jammu & Kashmir (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 4 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:4"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -76,7 +81,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -86,12 +92,12 @@
       ]
     },
     "IN-99": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Ladakh (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:0"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -126,7 +132,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -136,12 +143,12 @@
       ]
     },
     "IN-02": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Himachal Pradesh (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 3 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:3"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -176,7 +183,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -186,12 +194,12 @@
       ]
     },
     "IN-03": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Punjab (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 7 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:7"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -226,7 +234,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -236,12 +245,12 @@
       ]
     },
     "IN-04": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Chandigarh (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:0"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -276,7 +285,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -286,12 +296,12 @@
       ]
     },
     "IN-05": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Uttarakhand (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 3 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:3"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -326,7 +336,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -336,12 +347,12 @@
       ]
     },
     "IN-06": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Haryana (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 5 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:5"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -376,7 +387,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -386,12 +398,12 @@
       ]
     },
     "IN-07": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Delhi (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 3 Rajya Sabha seats.",
       "tags": [
+        "BJP",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:3"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -426,7 +438,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "BJP"
       },
       "sources": [
         {
@@ -436,12 +449,12 @@
       ]
     },
     "IN-08": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Rajasthan (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 10 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:10"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -476,7 +489,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -486,12 +500,12 @@
       ]
     },
     "IN-09": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Uttar Pradesh (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 31 Rajya Sabha seats.",
       "tags": [
+        "BJP",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:31"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -526,7 +540,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "BJP"
       },
       "sources": [
         {
@@ -536,12 +551,12 @@
       ]
     },
     "IN-10": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "regional-north",
       "summary": "Bihar (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 16 Rajya Sabha seats.",
       "tags": [
+        "Janata Dal",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:16"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -576,7 +591,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "Janata Dal"
       },
       "sources": [
         {
@@ -586,12 +602,12 @@
       ]
     },
     "IN-11": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Sikkim (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:1"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -626,7 +642,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -636,12 +653,12 @@
       ]
     },
     "IN-12": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Arunachal Pradesh (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:1"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -676,7 +693,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -686,12 +704,12 @@
       ]
     },
     "IN-13": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Nagaland (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:1"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -726,7 +744,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -736,12 +755,12 @@
       ]
     },
     "IN-14": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Manipur (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:1"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -776,7 +795,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -786,12 +806,12 @@
       ]
     },
     "IN-15": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Mizoram (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:1"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -826,7 +846,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -836,12 +857,12 @@
       ]
     },
     "IN-16": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "left-front",
       "summary": "Tripura (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 1 Rajya Sabha seats.",
       "tags": [
+        "CPI(M) / Left",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:1"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -876,7 +897,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "CPI(M) / Left"
       },
       "sources": [
         {
@@ -886,12 +908,12 @@
       ]
     },
     "IN-17": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Meghalaya (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:1"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -926,7 +948,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -936,12 +959,12 @@
       ]
     },
     "IN-18": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Assam (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 7 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:7"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -976,7 +999,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -986,12 +1010,12 @@
       ]
     },
     "IN-19": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "left-front",
       "summary": "West Bengal (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 16 Rajya Sabha seats.",
       "tags": [
+        "CPI(M) / Left",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:16"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -1026,7 +1050,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "CPI(M) / Left"
       },
       "sources": [
         {
@@ -1036,12 +1061,12 @@
       ]
     },
     "IN-20": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "regional-north",
       "summary": "Jharkhand (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 6 Rajya Sabha seats.",
       "tags": [
+        "Janata Dal",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:6"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -1076,7 +1101,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "Janata Dal"
       },
       "sources": [
         {
@@ -1086,12 +1112,12 @@
       ]
     },
     "IN-21": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Odisha (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 10 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:10"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -1126,7 +1152,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1136,12 +1163,12 @@
       ]
     },
     "IN-22": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Chhattisgarh (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 5 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:5"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -1176,7 +1203,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1186,12 +1214,12 @@
       ]
     },
     "IN-23": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Madhya Pradesh (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 11 Rajya Sabha seats.",
       "tags": [
+        "BJP",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:11"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -1226,7 +1254,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "BJP"
       },
       "sources": [
         {
@@ -1236,12 +1265,12 @@
       ]
     },
     "IN-24": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Gujarat (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 11 Rajya Sabha seats.",
       "tags": [
+        "BJP",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:11"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -1276,7 +1305,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "BJP"
       },
       "sources": [
         {
@@ -1286,12 +1316,12 @@
       ]
     },
     "IN-25": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Daman & Diu (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:0"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -1326,7 +1356,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1336,12 +1367,12 @@
       ]
     },
     "IN-26": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Dadra & Nagar Haveli (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:0"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -1376,7 +1407,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1386,12 +1418,12 @@
       ]
     },
     "IN-27": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Maharashtra (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 19 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:19"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -1426,7 +1458,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1436,12 +1469,12 @@
       ]
     },
     "IN-28": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Andhra Pradesh & Telangana (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 18 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:18"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -1476,7 +1509,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1486,12 +1520,12 @@
       ]
     },
     "IN-29": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Karnataka (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 12 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:12"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -1526,7 +1560,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1536,12 +1571,12 @@
       ]
     },
     "IN-30": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Goa (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:1"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -1576,7 +1611,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1586,12 +1622,12 @@
       ]
     },
     "IN-31": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Lakshadweep (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:0"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -1626,7 +1662,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1636,12 +1673,12 @@
       ]
     },
     "IN-32": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Kerala (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 9 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:9"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -1676,7 +1713,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1686,12 +1724,12 @@
       ]
     },
     "IN-33": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "regional-south",
       "summary": "Tamil Nadu (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 18 Rajya Sabha seats.",
       "tags": [
+        "AIADMK-INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:18"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -1726,7 +1764,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "AIADMK-INC"
       },
       "sources": [
         {
@@ -1736,12 +1775,12 @@
       ]
     },
     "IN-34": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Puducherry (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:1"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -1776,7 +1815,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1786,12 +1826,12 @@
       ]
     },
     "IN-35": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Andaman & Nicobar (1991 10th Lok Sabha): Union Govt led by P. V. Narasimha Rao (Indian National Congress); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "RS:0"
+        "P. V. Narasimha Rao"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
@@ -1826,7 +1866,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1838,7 +1879,7 @@
   },
   "records": {
     "IN-07-094": {
-      "primaryCategoryId": "inc-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "New Delhi (1991): 10th Lok Sabha — Indian National Congress forms the Union Government with P. V. Narasimha Rao as Prime Minister.",
       "tags": [
         "10th Lok Sabha",
@@ -1879,7 +1920,8 @@
             "Palakkad",
             "Kannur"
           ]
-        }
+        },
+        "winningParty": "BJP"
       },
       "sources": [
         {

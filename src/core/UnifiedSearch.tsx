@@ -57,24 +57,7 @@ export function UnifiedSearch({ activeDomain, plugins = [], onSelectEntry }: Uni
     }
     const shardsToLoad = activeDomain
       ? [activeDomain]
-      : [
-          "polities",
-          "rivers",
-          "languages",
-          "crops",
-          "food",
-          "landmarks",
-          "art-forms",
-          "stones-and-rocks",
-          "mines-and-minerals",
-          "soils-of-india",
-          "industries-of-india",
-          "wildlife-and-fauna",
-          "birds-of-india",
-          "vegetation-and-forests",
-          "centre-elections",
-          "state-elections"
-        ];
+      : Array.from(new Set(plugins.map((p) => p.domain)));
     const pending = shardsToLoad.filter((d) => !loadedShardsRef.current.has(d));
     if (pending.length > 0) {
       pending.forEach((d) => loadedShardsRef.current.add(d));

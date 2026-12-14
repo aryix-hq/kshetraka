@@ -3,45 +3,50 @@
   "year": 2004,
   "snapshotDate": "2004-05-22",
   "categories": {
-    "inc-majority": {
-      "categoryId": "inc-majority",
-      "label": "Indian National Congress Majority",
+    "bjp-nda": {
+      "categoryId": "bjp-nda",
+      "label": "BJP / NDA",
+      "paletteToken": "ochre-saffron"
+    },
+    "inc-upa": {
+      "categoryId": "inc-upa",
+      "label": "INC / UPA / INDIA",
       "paletteToken": "indus-cerulean"
     },
-    "inc-coalition": {
-      "categoryId": "inc-coalition",
-      "label": "Congress Minority / Coalition",
+    "left-front": {
+      "categoryId": "left-front",
+      "label": "Left Front / CPI(M) / CPI",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "regional-south": {
+      "categoryId": "regional-south",
+      "label": "DMK / AIADMK / TDP / YSRCP / BRS",
       "paletteToken": "peacock-teal"
     },
-    "janata-coalition": {
-      "categoryId": "janata-coalition",
-      "label": "Janata Party / National Front",
+    "regional-east": {
+      "categoryId": "regional-east",
+      "label": "AITC / BJD / JMM / NE Regional",
       "paletteToken": "cardamom-sage"
     },
-    "united-front": {
-      "categoryId": "united-front",
-      "label": "United Front Coalition",
-      "paletteToken": "deccan-slate"
-    },
-    "upa-coalition": {
-      "categoryId": "upa-coalition",
-      "label": "United Progressive Alliance (UPA)",
+    "regional-north": {
+      "categoryId": "regional-north",
+      "label": "SP / BSP / JD / RJD / AAP / SAD",
       "paletteToken": "turmeric-gold"
     },
-    "nda-coalition": {
-      "categoryId": "nda-coalition",
-      "label": "National Democratic Alliance (NDA)",
-      "paletteToken": "ochre-saffron"
+    "other-regional": {
+      "categoryId": "other-regional",
+      "label": "State & Independent Parties",
+      "paletteToken": "sandstone-rose"
     }
   },
   "stateDefaults": {
     "IN-01": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Jammu & Kashmir (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 4 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:4"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -84,7 +89,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -94,12 +100,12 @@
       ]
     },
     "IN-99": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Ladakh (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:0"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -142,7 +148,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -152,12 +159,12 @@
       ]
     },
     "IN-02": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Himachal Pradesh (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 3 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:3"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -200,7 +207,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -210,12 +218,12 @@
       ]
     },
     "IN-03": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Punjab (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 7 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:7"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -258,7 +266,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -268,12 +277,12 @@
       ]
     },
     "IN-04": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Chandigarh (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:0"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -316,7 +325,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -326,12 +336,12 @@
       ]
     },
     "IN-05": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Uttarakhand (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 3 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:3"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -374,7 +384,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -384,12 +395,12 @@
       ]
     },
     "IN-06": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Haryana (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 5 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:5"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -432,7 +443,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -442,12 +454,12 @@
       ]
     },
     "IN-07": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Delhi (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 3 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:3"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -490,7 +502,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -500,12 +513,12 @@
       ]
     },
     "IN-08": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Rajasthan (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 10 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:10"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -548,7 +561,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -558,12 +572,12 @@
       ]
     },
     "IN-09": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "regional-north",
       "summary": "Uttar Pradesh (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 31 Rajya Sabha seats.",
       "tags": [
+        "SP / BSP",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:31"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -606,7 +620,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "SP / BSP"
       },
       "sources": [
         {
@@ -616,12 +631,12 @@
       ]
     },
     "IN-10": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "regional-north",
       "summary": "Bihar (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 16 Rajya Sabha seats.",
       "tags": [
+        "RJD-UPA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:16"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -664,7 +679,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "RJD-UPA"
       },
       "sources": [
         {
@@ -674,12 +690,12 @@
       ]
     },
     "IN-11": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Sikkim (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:1"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -722,7 +738,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -732,12 +749,12 @@
       ]
     },
     "IN-12": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Arunachal Pradesh (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:1"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -780,7 +797,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -790,12 +808,12 @@
       ]
     },
     "IN-13": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Nagaland (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:1"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -838,7 +856,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -848,12 +867,12 @@
       ]
     },
     "IN-14": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Manipur (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:1"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -896,7 +915,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -906,12 +926,12 @@
       ]
     },
     "IN-15": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Mizoram (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:1"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -954,7 +974,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -964,12 +985,12 @@
       ]
     },
     "IN-16": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "left-front",
       "summary": "Tripura (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 1 Rajya Sabha seats.",
       "tags": [
+        "Left Front",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:1"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -1012,7 +1033,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "Left Front"
       },
       "sources": [
         {
@@ -1022,12 +1044,12 @@
       ]
     },
     "IN-17": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Meghalaya (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:1"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -1070,7 +1092,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -1080,12 +1103,12 @@
       ]
     },
     "IN-18": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Assam (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 7 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:7"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -1128,7 +1151,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -1138,12 +1162,12 @@
       ]
     },
     "IN-19": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "left-front",
       "summary": "West Bengal (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 16 Rajya Sabha seats.",
       "tags": [
+        "Left Front",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:16"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -1186,7 +1210,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "Left Front"
       },
       "sources": [
         {
@@ -1196,12 +1221,12 @@
       ]
     },
     "IN-20": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Jharkhand (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 6 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:6"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -1244,7 +1269,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -1254,12 +1280,12 @@
       ]
     },
     "IN-21": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "regional-east",
       "summary": "Odisha (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 10 Rajya Sabha seats.",
       "tags": [
+        "BJD",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:10"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -1302,7 +1328,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "BJD"
       },
       "sources": [
         {
@@ -1312,12 +1339,12 @@
       ]
     },
     "IN-22": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Chhattisgarh (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 5 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:5"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -1360,7 +1387,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1370,12 +1398,12 @@
       ]
     },
     "IN-23": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Madhya Pradesh (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 11 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:11"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -1418,7 +1446,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1428,12 +1457,12 @@
       ]
     },
     "IN-24": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Gujarat (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 11 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:11"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -1476,7 +1505,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1486,12 +1516,12 @@
       ]
     },
     "IN-25": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Daman & Diu (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:0"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -1534,7 +1564,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -1544,12 +1575,12 @@
       ]
     },
     "IN-26": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Dadra & Nagar Haveli (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:0"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -1592,7 +1623,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -1602,12 +1634,12 @@
       ]
     },
     "IN-27": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Maharashtra (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 19 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:19"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -1650,7 +1682,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -1660,12 +1693,12 @@
       ]
     },
     "IN-28": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Andhra Pradesh & Telangana (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 18 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:18"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -1708,7 +1741,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -1718,12 +1752,12 @@
       ]
     },
     "IN-29": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Karnataka (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 12 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:12"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -1766,7 +1800,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1776,12 +1811,12 @@
       ]
     },
     "IN-30": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Goa (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:1"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -1824,7 +1859,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -1834,12 +1870,12 @@
       ]
     },
     "IN-31": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Lakshadweep (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:0"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -1882,7 +1918,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -1892,12 +1929,12 @@
       ]
     },
     "IN-32": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "left-front",
       "summary": "Kerala (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 9 Rajya Sabha seats.",
       "tags": [
+        "Left Front",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:9"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -1940,7 +1977,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "Left Front"
       },
       "sources": [
         {
@@ -1950,12 +1988,12 @@
       ]
     },
     "IN-33": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "regional-south",
       "summary": "Tamil Nadu (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 18 Rajya Sabha seats.",
       "tags": [
+        "DMK / UPA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:18"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -1998,7 +2036,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "DMK / UPA"
       },
       "sources": [
         {
@@ -2008,12 +2047,12 @@
       ]
     },
     "IN-34": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Puducherry (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:1"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -2056,7 +2095,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -2066,12 +2106,12 @@
       ]
     },
     "IN-35": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Andaman & Nicobar (2004 14th Lok Sabha): Union Govt led by Manmohan Singh (United Progressive Alliance (UPA)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC / UPA",
         "14th Lok Sabha",
-        "Manmohan Singh",
-        "RS:0"
+        "Manmohan Singh"
       ],
       "details": {
         "lokSabha": "14th Lok Sabha — PM Manmohan Singh",
@@ -2114,7 +2154,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {
@@ -2126,7 +2167,7 @@
   },
   "records": {
     "IN-07-094": {
-      "primaryCategoryId": "upa-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "New Delhi (2004): 14th Lok Sabha — United Progressive Alliance (UPA) forms the Union Government with Manmohan Singh as Prime Minister.",
       "tags": [
         "14th Lok Sabha",
@@ -2175,7 +2216,8 @@
             "Vaishali",
             "Patliputra"
           ]
-        }
+        },
+        "winningParty": "INC / UPA"
       },
       "sources": [
         {

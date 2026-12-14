@@ -1704,15 +1704,15 @@
     },
     "IN-05-066": {
       "primaryCategoryId": "himalayan-ne",
-      "summary": "Nainital is known for its scenic beauty and is a popular tourist destination rather than a culinary hub.",
+      "summary": "Kumaoni mountain cuisine in Nainital: crispy Aloo ke Gutke, iron-skillet Bhatt ki Churkani, and slow-cooked Bal Mithai.",
       "tags": [
         "Bal Mithai",
         "Bhatt ki Churkani",
         "Kumaon"
       ],
       "details": {
-        "dish": "Bhatt ki Churkani & Bal Mithai",
-        "origin": "Nainital"
+        "dish": "Aloo ke Gutke, Bhatt ki Churkani & Bal Mithai",
+        "origin": "Nainital, Kumaon"
       },
       "sources": [
         {
@@ -2138,21 +2138,7 @@
           "confidence": "high"
         }
       ],
-      "media": [
-        {
-          "mediaId": "food-manipuri-cuisine",
-          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Flag_of_Manipur_%28stripes_variant%29.svg/330px-Flag_of_Manipur_%28stripes_variant%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Manipur_(stripes_variant).svg",
-          "creator": "SpinnerLaserz",
-          "caption": "Manipuri cuisine",
-          "license": {
-            "licenseCode": "CC-BY-SA-4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "attribution": "SpinnerLaserz via Wikimedia Commons",
-            "shareAlikeRequired": true
-          }
-        }
-      ]
+      "media": []
     },
     "IN-15-283": {
       "primaryCategoryId": "deccan-millet",
