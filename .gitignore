@@ -13,6 +13,10 @@ coverage/
 
 # Private Wiki (internal plans, threat models, performance ceilings, defects, memory)
 wiki-private/
+automation/
+scripts/dispatch-homp-batches.mjs
+scripts/dispatch-deep-research.mjs
+.venv-tts/
 
 # Local AI-agents workspace tooling & symlinks (not part of public repo)
 .agents/

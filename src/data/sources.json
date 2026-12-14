@@ -79,6 +79,14 @@
       "author": "Department of MSME & Export Promotion, Government of Uttar Pradesh",
       "publication": "Government of Uttar Pradesh",
       "url": "https://odopup.in/en/districts"
+    },
+    "highway-on-my-plate": {
+      "sourceId": "highway-on-my-plate",
+      "tier": "tier-2-open-data",
+      "title": "Highway on My Plate (Episodes, Book II & Podcast)",
+      "author": "Rocky Singh & Mayur Sharma (Rocky and Mayur)",
+      "publication": "NDTV Good Times / Penguin Random House India",
+      "url": "https://www.youtube.com/playlist?list=PLJuI8TslmruC0MPmnU0UCsCs3l5uNoudH"
     }
   }
 }

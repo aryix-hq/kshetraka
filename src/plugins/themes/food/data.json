@@ -720,6 +720,10 @@
         {
           "sourceId": "majumdar-hcip",
           "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
         }
       ],
       "media": [
@@ -736,6 +740,13 @@
             "shareAlikeRequired": true
           }
         }
+      ],
+      "keywords": [
+        "heritage",
+        "palaces",
+        "culture",
+        "cleanliness",
+        "food"
       ]
     },
     "IN-29-576": {
@@ -774,6 +785,10 @@
         {
           "sourceId": "majumdar-hcip",
           "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
         }
       ],
       "media": [
@@ -790,6 +805,12 @@
             "shareAlikeRequired": true
           }
         }
+      ],
+      "keywords": [
+        "coastal beauty",
+        "agriculture",
+        "banking hub",
+        "Yakshagana"
       ]
     },
     "IN-28-536": {
@@ -809,6 +830,10 @@
         {
           "sourceId": "majumdar-hcip",
           "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
         }
       ],
       "media": [
@@ -825,6 +850,13 @@
             "shareAlikeRequired": false
           }
         }
+      ],
+      "keywords": [
+        "Charminar",
+        "Golconda Fort",
+        "Mughlai cuisine",
+        "Telugu culture",
+        "Hyderabad biryani"
       ]
     },
     "IN-28-548": {
@@ -902,7 +934,7 @@
     },
     "IN-34-635": {
       "primaryCategoryId": "coastal-spice",
-      "summary": "Puducherry's Franco-Tamil culinary heritage: Creole Meen Puyabaise alongside traditional Tamil tiffin.",
+      "summary": "Puducherry's cuisine blends French, Indian, and Tamil influences, offering dishes like curries, dosas, and pastries.",
       "tags": [
         "Franco-Tamil",
         "Creole",
@@ -916,7 +948,18 @@
         {
           "sourceId": "majumdar-hcip",
           "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
         }
+      ],
+      "keywords": [
+        "French colonial architecture",
+        "cultural diversity",
+        "artistic heritage",
+        "French cuisine",
+        "Tamil influence"
       ]
     },
     "IN-32-595": {
@@ -936,6 +979,10 @@
         {
           "sourceId": "majumdar-hcip",
           "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
         }
       ],
       "media": [
@@ -952,6 +999,11 @@
             "shareAlikeRequired": true
           }
         }
+      ],
+      "keywords": [
+        "urban development",
+        "major institutions",
+        "Kochi business district"
       ]
     },
     "IN-30-585": {
@@ -971,6 +1023,10 @@
         {
           "sourceId": "majumdar-hcip",
           "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
         }
       ],
       "media": [
@@ -987,6 +1043,13 @@
             "shareAlikeRequired": false
           }
         }
+      ],
+      "keywords": [
+        "seafood",
+        "Goan cuisine",
+        "coastal beauty",
+        "historical significance",
+        "cultural heritage"
       ]
     },
     "IN-27-521": {
@@ -1006,6 +1069,10 @@
         {
           "sourceId": "majumdar-hcip",
           "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
         }
       ],
       "media": [
@@ -1022,6 +1089,11 @@
             "shareAlikeRequired": true
           }
         }
+      ],
+      "keywords": [
+        "IT hub",
+        "automobile industry",
+        "education"
       ]
     },
     "IN-27-519": {
@@ -1040,6 +1112,10 @@
         {
           "sourceId": "majumdar-hcip",
           "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
         }
       ],
       "media": [
@@ -1056,6 +1132,13 @@
             "shareAlikeRequired": true
           }
         }
+      ],
+      "keywords": [
+        "financial capital",
+        "diverse cuisine",
+        "landmarks",
+        "art and culture",
+        "population"
       ]
     },
     "IN-24-474": {
@@ -1145,6 +1228,10 @@
         {
           "sourceId": "majumdar-hcip",
           "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
         }
       ],
       "media": [
@@ -1161,6 +1248,13 @@
             "shareAlikeRequired": true
           }
         }
+      ],
+      "keywords": [
+        "Amber Fort",
+        "Hawa Mahal",
+        "Rajasthani culture",
+        "Pink City",
+        "Laal Maas"
       ]
     },
     "IN-23-444": {
@@ -1213,11 +1307,16 @@
       "details": {
         "dish": "Abadha Mahaprasad",
         "festival": "Rath Yatra",
-        "origin": "Puri"
+        "origin": "Puri",
+        "famousDishes": "Puri"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ],
@@ -1235,6 +1334,13 @@
             "shareAlikeRequired": true
           }
         }
+      ],
+      "keywords": [
+        "Puri (food)",
+        "Cultural heritage",
+        "Historical significance",
+        "Odisha",
+        "Puri"
       ]
     },
     "IN-19-342": {
@@ -1254,6 +1360,10 @@
         {
           "sourceId": "majumdar-hcip",
           "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
         }
       ],
       "media": [
@@ -1270,6 +1380,13 @@
             "shareAlikeRequired": true
           }
         }
+      ],
+      "keywords": [
+        "cultural capital",
+        "artistic heritage",
+        "Bengali cuisine",
+        "landmarks",
+        "financial hub"
       ]
     },
     "IN-19-333": {
@@ -1342,6 +1459,10 @@
         {
           "sourceId": "majumdar-hcip",
           "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
         }
       ],
       "media": [
@@ -1358,6 +1479,13 @@
             "shareAlikeRequired": true
           }
         }
+      ],
+      "keywords": [
+        "Awadhi cuisine",
+        "historical landmarks",
+        "cultural heritage",
+        "Urdu literature",
+        "Mughal architecture"
       ]
     },
     "IN-09-136": {
@@ -1395,6 +1523,10 @@
         {
           "sourceId": "majumdar-hcip",
           "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
         }
       ],
       "media": [
@@ -1411,6 +1543,13 @@
             "shareAlikeRequired": false
           }
         }
+      ],
+      "keywords": [
+        "Hindu pilgrimage",
+        "Ganges river",
+        "art and culture",
+        "syncretic traditions",
+        "spiritual tourism"
       ]
     },
     "IN-09-145": {
@@ -1468,7 +1607,7 @@
     },
     "IN-07-094": {
       "primaryCategoryId": "awadhi-north",
-      "summary": "Old Delhi's Shahjahanabad kitchens: Paranthe Wali Gali, Nihari, Daulat ki Chaat, and Karwa Chauth / Diwali sweets.",
+      "summary": "New Delhi's cuisine is a blend of Mughlai, Punjabi, and Indian street food, reflecting its rich cultural heritage.",
       "tags": [
         "Old Delhi",
         "Nihari",
@@ -1483,7 +1622,18 @@
         {
           "sourceId": "majumdar-hcip",
           "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Government seat",
+        "Historical landmarks",
+        "Cultural diversity",
+        "Artistic heritage",
+        "Political significance"
       ]
     },
     "IN-03-049": {
@@ -1504,6 +1654,10 @@
         {
           "sourceId": "majumdar-hcip",
           "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
         }
       ],
       "media": [
@@ -1520,6 +1674,13 @@
             "shareAlikeRequired": true
           }
         }
+      ],
+      "keywords": [
+        "Golden Temple",
+        "Sikh culture",
+        "Baisakhi festival",
+        "Amritsari cuisine",
+        "Transportation hub"
       ]
     },
     "IN-02-024": {
@@ -1543,7 +1704,7 @@
     },
     "IN-05-066": {
       "primaryCategoryId": "himalayan-ne",
-      "summary": "Kumaon's heirloom mountain fare in Nainital: iron-wok Bhatt ki Churkani, Aloo ke Gutke, and roasted Bal Mithai.",
+      "summary": "Nainital is known for its scenic beauty and is a popular tourist destination rather than a culinary hub.",
       "tags": [
         "Bal Mithai",
         "Bhatt ki Churkani",
@@ -1557,7 +1718,18 @@
         {
           "sourceId": "majumdar-hcip",
           "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Nainital Lake",
+        "Scenic Beauty",
+        "Tourism",
+        "High Court of Uttarakhand",
+        "Governor's Residence"
       ]
     },
     "IN-01-010": {
@@ -1689,7 +1861,7 @@
     },
     "IN-13-270": {
       "primaryCategoryId": "himalayan-ne",
-      "summary": "Kohima's Naga heritage kitchen: Axone fermented soybean, bamboo-shoot curries, and fiery Raja Mircha.",
+      "summary": "Kohima's cuisine reflects the diverse ethnicities of Nagaland, featuring dishes like chakuli, a type of flatbread, and pork-based stews.",
       "tags": [
         "Axone",
         "Raja Mircha",
@@ -1704,7 +1876,18 @@
         {
           "sourceId": "majumdar-hcip",
           "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
         }
+      ],
+      "keywords": [
+        "War Memorial",
+        "Japfü Hills",
+        "Naga cuisine",
+        "Hornbill Festival",
+        "diverse ethnicities"
       ]
     },
     "IN-28-554": {
@@ -1729,7 +1912,7 @@
     },
     "IN-29-569": {
       "primaryCategoryId": "coastal-spice",
-      "summary": "Udupi cuisine, originating from coastal Karnataka, features dishes like Masala Dosa and temple cuisine, highlighting regional culinary heritage.",
+      "summary": "Udupi cuisine is renowned for its vegetarian dishes, with Kanakana kindi being a popular specialty.",
       "tags": [
         "coastal",
         "Karnataka",
@@ -1738,13 +1921,25 @@
       ],
       "details": {
         "dish": "Masala Dosa",
-        "origin": "Udupi, Karnataka"
+        "origin": "Udupi, Karnataka",
+        "famousDishes": "Kanakana kindi"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
           "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Krishna Temple",
+        "Udupi cuisine",
+        "Parashurama Kshetra",
+        "Kanakana kindi",
+        "Temple city"
       ]
     },
     "IN-08-101": {
@@ -1764,6 +1959,10 @@
         {
           "sourceId": "majumdar-hcip",
           "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
         }
       ],
       "media": [
@@ -1780,11 +1979,18 @@
             "shareAlikeRequired": false
           }
         }
+      ],
+      "keywords": [
+        "Rajasthani culture",
+        "Camel festival",
+        "Historical landmarks",
+        "Spicy cuisine",
+        "Desert city"
       ]
     },
     "IN-08-130": {
       "primaryCategoryId": "royal-desert",
-      "summary": "Mewari cuisine, featuring dishes like Dal Baati Churma and Gatte, reflects the culinary heritage of Udaipur in Rajasthan, influenced by arid region ingredients and Hindu temple traditions.",
+      "summary": "Udaipur's cuisine reflects the Rajasthani tradition, featuring dishes like Dal Baati Churma and Laal Maas.",
       "tags": [
         "Rajasthani cuisine",
         "Udaipur",
@@ -1799,7 +2005,18 @@
         {
           "sourceId": "majumdar-hcip",
           "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
         }
+      ],
+      "keywords": [
+        "City of Lakes",
+        "Rajasthani culture",
+        "Historic palaces",
+        "Festivals",
+        "Craftsmanship"
       ]
     },
     "IN-27-505": {
@@ -1873,6 +2090,10 @@
         {
           "sourceId": "majumdar-hcip",
           "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
         }
       ],
       "media": [
@@ -1889,6 +2110,13 @@
             "shareAlikeRequired": true
           }
         }
+      ],
+      "keywords": [
+        "Barabati Fort",
+        "Millennium City",
+        "Silver City",
+        "Cultural heritage",
+        "Seafood"
       ]
     },
     "IN-14-277": {
@@ -2005,7 +2233,7 @@
     },
     "IN-24-492": {
       "primaryCategoryId": "royal-desert",
-      "summary": "Surat's celebrated foodways: steamed Surti Locho, winter Undhiyu, and rich pistachio-mava Surti Ghari.",
+      "summary": "Surat is known for its rich culinary heritage, particularly in diamond cutting and polishing.",
       "tags": [
         "Surti Ghari",
         "Surti Locho",
@@ -2020,12 +2248,23 @@
         {
           "sourceId": "majumdar-hcip",
           "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
         }
+      ],
+      "keywords": [
+        "diamond cutting",
+        "textile industry",
+        "commercial center",
+        "urban agglomeration",
+        "Gujarati culture"
       ]
     },
     "IN-27-530": {
       "primaryCategoryId": "deccan-millet",
-      "summary": "Kolhapur's royal Maratha kitchens: fiery Tambda Rassa, coconut-spiced Pandhra Rassa, and Kolhapuri Misal.",
+      "summary": "Kolhapur is known for its rich culinary heritage, including dishes like Kolhapuri Biryani and Khandvi.",
       "tags": [
         "Tambda Rassa",
         "Pandhra Rassa",
@@ -2039,7 +2278,18 @@
         {
           "sourceId": "majumdar-hcip",
           "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Kolhapuri Biryani",
+        "Khandvi",
+        "Kolhapuri Leather Goods",
+        "Panchganga River",
+        "Shri Someshwar Temple"
       ]
     },
     "IN-17-298": {
@@ -2063,7 +2313,7 @@
     },
     "IN-01-021": {
       "primaryCategoryId": "awadhi-north",
-      "summary": "Dogra heritage cuisine in Jammu: pan-seared Kaladi cheese kulcha, sweet-sour Ambal pumpkin, and Rajma Chawal.",
+      "summary": "Jammu's cuisine is a blend of Kashmiri and Punjabi influences, featuring dishes like Rogan Josh and Butter Chicken.",
       "tags": [
         "Kaladi Kulcha",
         "Ambal",
@@ -2077,7 +2327,18 @@
         {
           "sourceId": "majumdar-hcip",
           "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
         }
+      ],
+      "keywords": [
+        "winter capital",
+        "Himalayan backdrop",
+        "cultural heritage",
+        "river Tawi",
+        "Maha Bodhi Temple"
       ]
     },
     "IN-23-439": {
@@ -2447,6 +2708,943 @@
           "sourceId": "vikaspedia-odop",
           "confidence": "high"
         }
+      ]
+    },
+    "IN-32-601": {
+      "primaryCategoryId": "coastal-spice",
+      "summary": "Thiruvananthapuram, the capital of Kerala, is known for its rich culinary heritage, featuring dishes like fish curry and coconut-based stews.",
+      "tags": [
+        "Appam",
+        "Kerala Seafood",
+        "Thiruvananthapuram"
+      ],
+      "details": {
+        "dish": "Appam & Coastal Fish Curry",
+        "origin": "Thiruvananthapuram"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "heritage",
+        "maritime activities",
+        "IT sector",
+        "space research",
+        "biosciences"
+      ]
+    },
+    "IN-28-545": {
+      "primaryCategoryId": "coastal-spice",
+      "summary": "East Godavari is known for its rich agricultural produce and traditional Andhra cuisine.",
+      "tags": [
+        "Konaseema Biryani",
+        "Pootharekulu",
+        "Andhra"
+      ],
+      "details": {
+        "dish": "Konaseema Biryani & Pootharekulu",
+        "origin": "Amalapuram"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "agriculture",
+        "Andhra cuisine",
+        "administrative center",
+        "Telugu culture",
+        "Andhra traditions"
+      ]
+    },
+    "IN-02-026": {
+      "primaryCategoryId": "himalayan-ne",
+      "summary": "Kullu is known for its traditional Himachali cuisine, featuring dishes like chow mein, momos, and thukpa.",
+      "tags": [
+        "Kullu Trout",
+        "Siddu",
+        "Beas Valley"
+      ],
+      "details": {
+        "dish": "River Trout & Siddu",
+        "origin": "Kullu"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "Kullu Valley",
+        "Dasain festival",
+        "Himachali cuisine",
+        "Beas River",
+        "Himalayan Ranges"
+      ]
+    },
+    "IN-21-386": {
+      "primaryCategoryId": "eastern-delta",
+      "summary": "Khordha, a municipality in Odisha, India, is known for its proximity to Bhubaneswar and its role in connecting major highways.",
+      "tags": [
+        "Odia Dalma",
+        "Chhena Poda",
+        "Bhubaneswar"
+      ],
+      "details": {
+        "dish": "Dalma & Odia Fish Curry",
+        "origin": "Bhubaneswar"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "proximity to Bhubaneswar",
+        "Odisha State Highway 1",
+        "National Highway 16",
+        "cultural heritage",
+        "traditional Odissi dance"
+      ]
+    },
+    "IN-32-589": {
+      "primaryCategoryId": "coastal-spice",
+      "summary": "Kannur is known for its rich culinary heritage, featuring dishes like Kozhikode biryani and Malabar parotta.",
+      "tags": [
+        "Kannur Biryani",
+        "Malabar",
+        "Seafood"
+      ],
+      "details": {
+        "dish": "Kannur Biryani & Mussels",
+        "origin": "Kannur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "Kozhikode biryani",
+        "Malabar parotta",
+        "St. Angelo Fort",
+        "Pazhassi Raja Museum",
+        "Kaliyattam"
+      ]
+    },
+    "IN-32-598": {
+      "primaryCategoryId": "coastal-spice",
+      "summary": "Alappuzha is known for its rich culinary heritage, including traditional Kerala dishes like fish curry and coconut-based sweets.",
+      "tags": [
+        "Karimeen",
+        "Kerala Sadya",
+        "Alappuzha"
+      ],
+      "details": {
+        "dish": "Karimeen Pollichathu & Sadya",
+        "origin": "Alappuzha"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "backwaters",
+        "houseboats",
+        "Kerala cuisine",
+        "art and culture",
+        "lighthouse"
+      ]
+    },
+    "IN-27-528": {
+      "primaryCategoryId": "coastal-spice",
+      "summary": "Ratnagiri is renowned for its Hapus or Alphonso mangoes, a prized variety of mangoes.",
+      "tags": [
+        "Malvani",
+        "Solkadhi",
+        "Chiplun"
+      ],
+      "details": {
+        "dish": "Malvani Fish Curry & Solkadhi",
+        "origin": "Chiplun / Ratnagiri"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "Hapus mangoes",
+        "Arabian Sea",
+        "Konkan division",
+        "Mango City"
+      ]
+    },
+    "IN-29-563": {
+      "primaryCategoryId": "coastal-spice",
+      "summary": "Uttara Kannada is known for its rich agricultural produce and diverse cuisine, influenced by both coastal and inland regions.",
+      "tags": [
+        "Karwar Thali",
+        "Konkani Seafood",
+        "Uttara Kannada"
+      ],
+      "details": {
+        "dish": "Karwar Fish Thali",
+        "origin": "Karwar"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "agriculture",
+        "coastal influence",
+        "diverse cuisine",
+        "landscapes",
+        "festivals"
+      ]
+    },
+    "IN-28-550": {
+      "primaryCategoryId": "coastal-spice",
+      "summary": "Nellore is celebrated for tangy Nellore Chepala Pulusu (tamarind fish curry) and fiery coastal Andhra fare.",
+      "tags": [
+        "Chepala Pulusu",
+        "Nellore",
+        "Andhra"
+      ],
+      "details": {
+        "dish": "Nellore Chepala Pulusu",
+        "origin": "Nellore"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05-064": {
+      "primaryCategoryId": "himalayan-ne",
+      "summary": "Almora is known for its rich Kumaoni cuisine, featuring dishes like Kumaoni dumplings and roasted meats.",
+      "tags": [
+        "Kumaoni",
+        "Ranikhet",
+        "Almora"
+      ],
+      "details": {
+        "dish": "Kumaoni Mutton & Bhatt ki Churkani",
+        "origin": "Ranikhet"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "Kumaon Hills",
+        "Himalayan views",
+        "Kumaoni cuisine",
+        "wood carvings",
+        "textiles"
+      ]
+    },
+    "IN-05-063": {
+      "primaryCategoryId": "himalayan-ne",
+      "summary": "Kausani in Bageshwar serves warm Kumaoni hill meals framed by panoramic views of the Nanda Devi massif.",
+      "tags": [
+        "Kausani",
+        "Kumaoni",
+        "Nanda Devi"
+      ],
+      "details": {
+        "dish": "Kumaoni Hill Thali",
+        "origin": "Kausani"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-486": {
+      "primaryCategoryId": "royal-desert",
+      "summary": "Vadodara is known for its rich culinary heritage, including dishes like Kadhi Kadamba and Kadhi Khandvi.",
+      "tags": [
+        "Gujarati cuisine",
+        "Bhakarwadi",
+        "Vadodara",
+        "Gujarat culture"
+      ],
+      "details": {
+        "origin": "Vadodara"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "banyan trees",
+        "Vishwamitri River",
+        "cultural heritage",
+        "artistic legacy",
+        "Kadhi Kadamba"
+      ]
+    },
+    "IN-24-482": {
+      "primaryCategoryId": "royal-desert",
+      "summary": "Anand is a town in Gujarat, India, known for its agricultural wealth and traditional Gujarati cuisine.",
+      "tags": [
+        "Gujarati cuisine",
+        "clay pot cooking",
+        "cultural heritage",
+        "textiles"
+      ],
+      "details": {
+        "origin": "Anand"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "agriculture",
+        "Gujarati cuisine",
+        "temples",
+        "festivals",
+        "local art"
+      ]
+    },
+    "IN-24-478": {
+      "primaryCategoryId": "royal-desert",
+      "summary": "Porbandar is known for its rich culinary heritage, though specific dishes are not widely documented.",
+      "tags": [
+        "coastal",
+        "vegetarian",
+        "spices",
+        "textiles"
+      ],
+      "details": {
+        "origin": "Porbandar"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "Mahatma Gandhi",
+        "birthplace",
+        "Gujarat",
+        "royal history",
+        "cultural heritage"
+      ]
+    },
+    "IN-25-494": {
+      "primaryCategoryId": "awadhi-north",
+      "summary": "Diu, a small city in India, is known for its local cuisine influenced by Portuguese and Gujarati flavors.",
+      "tags": [
+        "coastal",
+        "shark",
+        "Diu",
+        "Gujarat"
+      ],
+      "details": {
+        "origin": "Diu"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "Portuguese architecture",
+        "historical forts",
+        "local cuisine",
+        "Arabian Sea views",
+        "cultural diversity"
+      ]
+    },
+    "IN-09-175": {
+      "primaryCategoryId": "awadhi-north",
+      "summary": "Allahabad, now Prayagraj, is known for its rich cultural heritage and historical significance rather than specific culinary dishes.",
+      "tags": [
+        "Indian food",
+        "Kumbh Mela",
+        "Uttar Pradesh",
+        "Cultural hub"
+      ],
+      "details": {
+        "origin": "Allahabad"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "Kumbh Mela",
+        "Allahabad High Court",
+        "Cultural heritage",
+        "Historical landmarks"
+      ]
+    },
+    "IN-09-138": {
+      "primaryCategoryId": "awadhi-north",
+      "summary": "Meerut is known for its diverse culinary offerings, including local specialties like chana masala and kachori.",
+      "tags": [
+        "food",
+        "history",
+        "culture",
+        "cuisine"
+      ],
+      "details": {
+        "origin": "Meerut"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "administrative headquarters",
+        "diverse culinary offerings",
+        "historical landmarks",
+        "cultural heritage",
+        "trading center"
+      ]
+    },
+    "IN-05-060": {
+      "primaryCategoryId": "himalayan-ne",
+      "summary": "Dehradun's cuisine is influenced by the local culture and the surrounding Himalayan region, featuring dishes like chana masala and tandoori.",
+      "tags": [
+        "food tour",
+        "Dehradun",
+        "Uttarakhand",
+        "cultural journey"
+      ],
+      "details": {
+        "origin": "Dehradun"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "Winter capital",
+        "Doon Valley",
+        "Himalayan foothills",
+        "Temperate climate",
+        "Cultural heritage"
+      ]
+    },
+    "IN-02-033": {
+      "primaryCategoryId": "himalayan-ne",
+      "summary": "Shimla is known for its rich Himachali cuisine, featuring dishes like chowmein, momos, and thukpa.",
+      "tags": [
+        "food",
+        "cuisine",
+        "tourism",
+        "culture"
+      ],
+      "details": {
+        "origin": "Shimla"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "summer capital",
+        "Himachali cuisine",
+        "colonial architecture",
+        "cultural events"
+      ]
+    },
+    "IN-29-572": {
+      "primaryCategoryId": "deccan-millet",
+      "summary": "Bangalore is known for its diverse cuisine, blending South Indian, North Indian, and international flavors.",
+      "tags": [
+        "spicy food",
+        "IT hub",
+        "art culture",
+        "Bengaluru"
+      ],
+      "details": {
+        "origin": "Bangalore"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "Garden City",
+        "IT hub",
+        "cultural diversity",
+        "food",
+        "landmarks"
+      ]
+    },
+    "IN-20-364": {
+      "primaryCategoryId": "eastern-delta",
+      "summary": "Ranchi, the capital of Jharkhand, offers a blend of tribal and Indian cuisine, with dishes like Jharkhandi and Santhal Pargana specialties.",
+      "tags": [
+        "Ranchi",
+        "Jharkhand",
+        "local brew",
+        "capital city"
+      ],
+      "details": {
+        "origin": "Ranchi"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "Jharkhand movement",
+        "Smart City initiative",
+        "Tribal culture",
+        "Steel industry"
+      ]
+    },
+    "IN-03-048": {
+      "primaryCategoryId": "awadhi-north",
+      "summary": "Patiala is known for its rich Punjabi cuisine, including dishes like Patiala daal and Patiala roti.",
+      "tags": [
+        "Punjabi cuisine",
+        "Lohri festival",
+        "Patiala culture"
+      ],
+      "details": {
+        "origin": "Patiala"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "Punjabi cuisine",
+        "Qila Mubarak",
+        "Patiala daal",
+        "Patiala roti",
+        "Cultural heritage"
+      ]
+    },
+    "IN-04-055": {
+      "primaryCategoryId": "awadhi-north",
+      "summary": "Chandigarh's cuisine is a blend of Punjabi and Haryanvi flavors, known for its rich and diverse menu.",
+      "tags": [
+        "Punjabi cuisine",
+        "architectural marvel",
+        "cultural hub",
+        "foodie destination"
+      ],
+      "details": {
+        "origin": "Chandigarh"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "modern architecture",
+        "artistic culture",
+        "planned city",
+        "Punjabi cuisine",
+        "Haryanvi influence"
+      ]
+    },
+    "IN-13-265": {
+      "primaryCategoryId": "himalayan-ne",
+      "summary": "Dimapur, the commercial hub of Nagaland, offers a blend of local and Assamese cuisine.",
+      "tags": [
+        "Nagaland",
+        "Dimapur",
+        "cuisine",
+        "tribal culture"
+      ],
+      "details": {
+        "origin": "Dimapur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "commercial center",
+        "railway station",
+        "World War II logistics hub"
+      ]
+    },
+    "IN-33-603": {
+      "primaryCategoryId": "coastal-spice",
+      "summary": "Chennai, India's sixth-most-populous city, is known for its diverse culinary scene, blending traditional Tamil dishes with influences from South Indian, North Indian, and international cuisines.",
+      "tags": [
+        "South Indian cuisine",
+        "Chennai food",
+        "Tamil Nadu culture",
+        "Historical landmarks"
+      ],
+      "details": {
+        "origin": "Chennai"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "capital of Tamil Nadu",
+        "diverse culinary scene",
+        "artistic heritage",
+        "landmarks",
+        "cultural events"
+      ]
+    },
+    "IN-23-451": {
+      "primaryCategoryId": "deccan-millet",
+      "summary": "Jabalpur is known for its rich culinary heritage, including dishes like Malpua and Jowar Bhakri.",
+      "tags": [
+        "foodie",
+        "cultural",
+        "historical",
+        "adventure"
+      ],
+      "details": {
+        "origin": "Jabalpur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "Narmada River",
+        "Madhya Pradesh High Court",
+        "administrative headquarters",
+        "cultural heritage"
+      ]
+    },
+    "IN-06-089": {
+      "primaryCategoryId": "awadhi-north",
+      "summary": "Palwal is known for its cotton trade and is part of the Braj region, famous for its rich cultural heritage and historical significance.",
+      "tags": [
+        "food",
+        "cuisine",
+        "Haryana",
+        "Palwal"
+      ],
+      "details": {
+        "origin": "Palwal"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "cotton trade",
+        "Braj region",
+        "cultural heritage",
+        "historical significance",
+        "National Capital Region"
+      ]
+    },
+    "IN-06-076": {
+      "primaryCategoryId": "awadhi-north",
+      "summary": "Sonipat, a planned industrial city in Haryana, India, is known for its proximity to New Delhi and its historical significance as Swarnprastha.",
+      "tags": [
+        "Haryana",
+        "Indian cuisine",
+        "Sports school",
+        "Cultural hub"
+      ],
+      "details": {
+        "origin": "Sonipat"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "planned industrial city",
+        "administrative headquarters",
+        "National Capital Region",
+        "Yamuna River",
+        "historical significance"
+      ]
+    },
+    "IN-33-605": {
+      "primaryCategoryId": "coastal-spice",
+      "summary": "Vellore is known for its rich culinary heritage, including dishes like Vellore biryani and dosas.",
+      "tags": [
+        "education",
+        "food",
+        "healthcare",
+        "culture"
+      ],
+      "details": {
+        "origin": "Vellore"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "Vellore Fort",
+        "Vellore biryani",
+        "dosas",
+        "cultural heritage",
+        "UNESCO World Heritage site"
+      ]
+    },
+    "IN-23-421": {
+      "primaryCategoryId": "deccan-millet",
+      "summary": "Gwalior is known for its rich cultural heritage and historical significance, but specific restaurant or dish information is not provided in the given context.",
+      "tags": [
+        "food",
+        "culture",
+        "history",
+        "hockey"
+      ],
+      "details": {
+        "origin": "Gwalior"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "music",
+        "fortress",
+        "history",
+        "cultural heritage",
+        "Hindu numeral system"
+      ]
+    },
+    "IN-25-495": {
+      "primaryCategoryId": "awadhi-north",
+      "summary": "Daman, a Portuguese colony in India, is known for its fusion of Indian and Portuguese cuisine.",
+      "tags": [
+        "beaches",
+        "green pastures",
+        "chilled drinks",
+        "food"
+      ],
+      "details": {
+        "origin": "Daman"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "Portuguese influence",
+        "forts",
+        "cultural fusion",
+        "historical architecture",
+        "seafood"
+      ]
+    },
+    "IN-08-119": {
+      "primaryCategoryId": "royal-desert",
+      "summary": "Ajmer is known for its rich Rajasthani cuisine, featuring dishes like Laal Maas and Pyaz Kachori.",
+      "tags": [
+        "Rajasthan",
+        "Ajmer",
+        "RoadTrip",
+        "CulturalHeritage"
+      ],
+      "details": {
+        "origin": "Ajmer"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "Ajmer Sharif Dargah",
+        "Ajmer Fort",
+        "Rajasthani culture",
+        "Laal Maas",
+        "Pyaz Kachori"
+      ]
+    },
+    "IN-08-123": {
+      "primaryCategoryId": "royal-desert",
+      "summary": "Rajsamand is known for its proximity to Rajsamand Lake, which influences the local cuisine.",
+      "tags": [
+        "Rajasthan",
+        "Rajsamand Lake",
+        "Rajasthani Cuisine",
+        "Cultural Tourism"
+      ],
+      "details": {
+        "origin": "Rajsamand"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "Rajsamand Lake",
+        "Mewar culture",
+        "Historical significance",
+        "Rajnagar",
+        "Kankroli"
+      ]
+    },
+    "IN-08-121": {
+      "primaryCategoryId": "royal-desert",
+      "summary": "Bundi is known for its rich Rajasthani cuisine, featuring dishes like dal baati churma and laal maas.",
+      "tags": [
+        "NDTV Good Times"
+      ],
+      "details": {
+        "origin": "Bundi"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "Fort of Bundi",
+        "Rajasthani cuisine",
+        "Gangaur festival",
+        "Palace of Karauli",
+        "UNESCO World Heritage site"
+      ]
+    },
+    "IN-08-126": {
+      "primaryCategoryId": "royal-desert",
+      "summary": "Chittaurgarh, a historic city in Rajasthan, is known for its rich cultural heritage and traditional Rajasthani cuisine.",
+      "tags": [
+        "Rajasthan",
+        "Chittaurgarh Fort",
+        "Rajasthani Cuisine",
+        "UNESCO World Heritage"
+      ],
+      "details": {
+        "origin": "Chittaurgarh"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "Chittorgarh Fort",
+        "Rajasthani culture",
+        "Historic significance",
+        "Berach River",
+        "Miniature paintings"
+      ]
+    },
+    "IN-08-127": {
+      "primaryCategoryId": "royal-desert",
+      "summary": "Kota is known for its rich culinary heritage, particularly in the preparation of traditional Rajasthani dishes.",
+      "tags": [
+        "Rajasthan",
+        "Sadi",
+        "Seven Wonders Park",
+        "Kota"
+      ],
+      "details": {
+        "origin": "Kota"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "Rajasthani cuisine",
+        "Kota Fort",
+        "Kota Kalam",
+        "Chhatris",
+        "Historical landmarks"
+      ]
+    },
+    "IN-08-105": {
+      "primaryCategoryId": "royal-desert",
+      "summary": "Bharatpur is known for its rich culinary traditions, including dishes like Bharatpuri and Malwa roti.",
+      "tags": [
+        "Rajasthan",
+        "Bharatpur Bird Sanctuary",
+        "Mughal Architecture",
+        "Rajasthani Cuisine"
+      ],
+      "details": {
+        "origin": "Bharatpur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ],
+      "keywords": [
+        "Keoladeo National Park",
+        "Rajasthani cuisine",
+        "Cultural heritage",
+        "Birdwatching",
+        "Forts and temples"
       ]
     }
   }
