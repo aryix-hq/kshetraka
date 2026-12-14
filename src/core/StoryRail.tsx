@@ -88,6 +88,16 @@ export function StoryRail({
     }
   }, [stateScope?.stateCode]);
 
+  // Always show StoryRail automatically for election timelines so party-wise constituencies are immediately visible
+  useEffect(() => {
+    if (
+      activeManifest?.domain === "centre-elections" ||
+      activeManifest?.domain === "state-elections"
+    ) {
+      setCollapsed(false);
+    }
+  }, [activeManifest?.id]);
+
   // Merge curated tour stops with ALL district records in the active dataset (filtered by stateScope when active)
   const allTourStops = useMemo<TourStop[]>(() => {
     if (!domainStory) return [];
@@ -344,17 +354,27 @@ export function StoryRail({
     const details = dataset.records[activeTourStop.regionId]?.details as Record<string, unknown> | undefined;
     if (!details) return [];
     return Object.entries(details)
-      .filter(([, v]) => typeof v === "string" || typeof v === "number" || (v && typeof v === "object"))
-      .slice(0, 4)
-      .map(([k, v]) => {
-        if (typeof v === "string" || typeof v === "number") return [k, String(v)] as const;
-        if (Array.isArray(v)) return [k, v.join(", ")] as const;
-        const summary = Object.entries(v as Record<string, unknown>)
-          .map(([party, seats]) => `${party}: ${Array.isArray(seats) ? seats.join(", ") : String(seats)}`)
-          .join(" | ");
-        return [k, summary] as const;
-      });
+      .filter(([k, v]) => k !== "constituenciesByParty" && k !== "keyNationalConstituenciesByParty" && (typeof v === "string" || typeof v === "number"))
+      .slice(0, 3)
+      .map(([k, v]) => [k, String(v)] as const);
   }, [activeTourStop, dataset]);
+
+  const activeConstituenciesByParty = useMemo(() => {
+    if (!dataset || isTemporalDataset(dataset)) return null;
+    if (
+      activeManifest?.domain !== "centre-elections" &&
+      activeManifest?.domain !== "state-elections"
+    ) {
+      return null;
+    }
+    const stopRec = activeTourStop ? dataset.records[activeTourStop.regionId] : undefined;
+    const fallbackRec = Object.values(dataset.records)[0];
+    const details = (stopRec?.details ?? fallbackRec?.details) as Record<string, unknown> | undefined;
+    const raw = (details?.constituenciesByParty ?? details?.keyNationalConstituenciesByParty) as
+      | Record<string, unknown>
+      | undefined;
+    return raw && typeof raw === "object" ? raw : null;
+  }, [activeTourStop, activeManifest?.domain, dataset]);
 
   const activeStopMedia = useMemo(() => {
     if (!activeTourStop || !dataset || isTemporalDataset(dataset)) return null;
@@ -608,6 +628,41 @@ export function StoryRail({
           <span className="font-mono text-lg font-bold text-accent">{domainStory.calloutStat}</span>
           <span className="text-[11px] text-muted">{domainStory.calloutLabel}</span>
         </div>
+      )}
+
+      {activeConstituenciesByParty && (
+        <section aria-label="Party-Wise Constituencies Won" className="space-y-1.5 rounded-xl border border-[var(--border-subtle)] bg-elevated/80 p-3">
+          <p className="font-mono text-xs font-semibold uppercase tracking-wider text-accent">
+            Party-Wise Constituencies Won
+          </p>
+          <div className="space-y-1.5">
+            {Object.entries(activeConstituenciesByParty).map(([party, seats], idx) => {
+              const seatList = Array.isArray(seats) ? seats : [String(seats)];
+              return (
+                <details
+                  key={party}
+                  open={idx < 2}
+                  className="rounded-lg border border-[var(--border-subtle)] bg-surface px-2.5 py-1.5"
+                >
+                  <summary className="flex cursor-pointer items-center justify-between gap-2 text-xs font-semibold text-primary">
+                    <span className="text-accent">{party}</span>
+                    <span className="font-mono text-xs text-muted">{seatList.length} shown</span>
+                  </summary>
+                  <div className="mt-1.5 flex flex-wrap gap-1">
+                    {seatList.map((s) => (
+                      <span
+                        key={String(s)}
+                        className="rounded bg-elevated px-2 py-0.5 text-xs text-secondary"
+                      >
+                        {String(s)}
+                      </span>
+                    ))}
+                  </div>
+                </details>
+              );
+            })}
+          </div>
+        </section>
       )}
 
       {activeTourStop && (
