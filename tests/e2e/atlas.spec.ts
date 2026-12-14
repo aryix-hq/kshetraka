@@ -102,4 +102,15 @@ test.describe("Kshetraka Atlas E2E Gate (TC-001 to TC-029)", () => {
     await searchInput.fill("what is famous in Delhi");
     await expect(page.getByRole("button", { name: /in New Delhi|in Delhi/i }).first()).toBeVisible();
   });
+
+  test("Elections: centre and state elections immediately display party-wise constituencies", async ({ page }) => {
+    await page.goto("/explore?theme=centre-elections-2024");
+    await expect(page.getByText("Party-Wise Constituencies Won")).toBeVisible();
+    await expect(page.getByText("BJP (240 seats)")).toBeVisible();
+    await expect(page.getByText("Varanasi").first()).toBeVisible();
+
+    await page.goto("/explore?theme=state-elections-2024");
+    await expect(page.getByText("Party-Wise Constituencies Won")).toBeVisible();
+    await expect(page.getByText(/Constituencies Won/i)).toBeVisible();
+  });
 });
