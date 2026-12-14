@@ -85,11 +85,15 @@ export function CulturalDetailCard({ dataset, record }: CulturalCardProps) {
   return (
     <div className="space-y-3 rounded-lg border border-[var(--border-subtle)] bg-elevated p-3">
       {heroMedia && (
-        <figure className="overflow-hidden rounded-lg border border-[var(--border-subtle)] bg-surface">
+        <figure
+          key={heroMedia.url}
+          className="overflow-hidden rounded-lg border border-[var(--border-subtle)] bg-surface"
+        >
           <img
             src={heroMedia.url}
             alt={heroMedia.caption}
             loading="lazy"
+            referrerPolicy="no-referrer"
             className="h-36 w-full object-cover"
             onError={(e) => {
               (e.currentTarget.parentElement as HTMLElement).style.display = "none";
