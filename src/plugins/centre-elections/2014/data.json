@@ -3,45 +3,50 @@
   "year": 2014,
   "snapshotDate": "2014-05-26",
   "categories": {
-    "inc-majority": {
-      "categoryId": "inc-majority",
-      "label": "Indian National Congress Majority",
+    "bjp-nda": {
+      "categoryId": "bjp-nda",
+      "label": "BJP / NDA",
+      "paletteToken": "ochre-saffron"
+    },
+    "inc-upa": {
+      "categoryId": "inc-upa",
+      "label": "INC / UPA / INDIA",
       "paletteToken": "indus-cerulean"
     },
-    "inc-coalition": {
-      "categoryId": "inc-coalition",
-      "label": "Congress Minority / Coalition",
+    "left-front": {
+      "categoryId": "left-front",
+      "label": "Left Front / CPI(M) / CPI",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "regional-south": {
+      "categoryId": "regional-south",
+      "label": "DMK / AIADMK / TDP / YSRCP / BRS",
       "paletteToken": "peacock-teal"
     },
-    "janata-coalition": {
-      "categoryId": "janata-coalition",
-      "label": "Janata Party / National Front",
+    "regional-east": {
+      "categoryId": "regional-east",
+      "label": "AITC / BJD / JMM / NE Regional",
       "paletteToken": "cardamom-sage"
     },
-    "united-front": {
-      "categoryId": "united-front",
-      "label": "United Front Coalition",
-      "paletteToken": "deccan-slate"
-    },
-    "upa-coalition": {
-      "categoryId": "upa-coalition",
-      "label": "United Progressive Alliance (UPA)",
+    "regional-north": {
+      "categoryId": "regional-north",
+      "label": "SP / BSP / JD / RJD / AAP / SAD",
       "paletteToken": "turmeric-gold"
     },
-    "nda-coalition": {
-      "categoryId": "nda-coalition",
-      "label": "National Democratic Alliance (NDA)",
-      "paletteToken": "ochre-saffron"
+    "other-regional": {
+      "categoryId": "other-regional",
+      "label": "State & Independent Parties",
+      "paletteToken": "sandstone-rose"
     }
   },
   "stateDefaults": {
     "IN-01": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Jammu & Kashmir (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 4 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:4"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -79,7 +84,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -89,12 +95,12 @@
       ]
     },
     "IN-99": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Ladakh (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 0 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:0"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -132,7 +138,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -142,12 +149,12 @@
       ]
     },
     "IN-02": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Himachal Pradesh (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 3 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:3"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -185,7 +192,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -195,12 +203,12 @@
       ]
     },
     "IN-03": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "regional-north",
       "summary": "Punjab (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 7 Rajya Sabha seats.",
       "tags": [
+        "AAP / SAD / INC",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:7"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -238,7 +246,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "AAP / SAD / INC"
       },
       "sources": [
         {
@@ -248,12 +257,12 @@
       ]
     },
     "IN-04": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Chandigarh (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 0 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:0"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -291,7 +300,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -301,12 +311,12 @@
       ]
     },
     "IN-05": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Uttarakhand (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 3 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:3"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -344,7 +354,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -354,12 +365,12 @@
       ]
     },
     "IN-06": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Haryana (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 5 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:5"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -397,7 +408,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -407,12 +419,12 @@
       ]
     },
     "IN-07": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Delhi (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 3 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:3"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -450,7 +462,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -460,12 +473,12 @@
       ]
     },
     "IN-08": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Rajasthan (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 10 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:10"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -503,7 +516,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -513,12 +527,12 @@
       ]
     },
     "IN-09": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Uttar Pradesh (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 31 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:31"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -556,7 +570,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -566,12 +581,12 @@
       ]
     },
     "IN-10": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Bihar (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 16 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:16"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -609,7 +624,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -619,12 +635,12 @@
       ]
     },
     "IN-11": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Sikkim (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 1 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:1"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -662,7 +678,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -672,12 +689,12 @@
       ]
     },
     "IN-12": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Arunachal Pradesh (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 1 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:1"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -715,7 +732,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -725,12 +743,12 @@
       ]
     },
     "IN-13": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Nagaland (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 1 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:1"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -768,7 +786,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -778,12 +797,12 @@
       ]
     },
     "IN-14": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Manipur (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 1 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:1"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -821,7 +840,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -831,12 +851,12 @@
       ]
     },
     "IN-15": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Mizoram (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 1 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:1"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -874,7 +894,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -884,12 +905,12 @@
       ]
     },
     "IN-16": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "left-front",
       "summary": "Tripura (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 1 Rajya Sabha seats.",
       "tags": [
+        "CPI(M)",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:1"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -927,7 +948,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "CPI(M)"
       },
       "sources": [
         {
@@ -937,12 +959,12 @@
       ]
     },
     "IN-17": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Meghalaya (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 1 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:1"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -980,7 +1002,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -990,12 +1013,12 @@
       ]
     },
     "IN-18": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Assam (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 7 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:7"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -1033,7 +1056,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1043,12 +1067,12 @@
       ]
     },
     "IN-19": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "regional-east",
       "summary": "West Bengal (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 16 Rajya Sabha seats.",
       "tags": [
+        "AITC",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:16"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -1086,7 +1110,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "AITC"
       },
       "sources": [
         {
@@ -1096,12 +1121,12 @@
       ]
     },
     "IN-20": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Jharkhand (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 6 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:6"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -1139,7 +1164,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1149,12 +1175,12 @@
       ]
     },
     "IN-21": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "regional-east",
       "summary": "Odisha (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 10 Rajya Sabha seats.",
       "tags": [
+        "BJD",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:10"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -1192,7 +1218,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJD"
       },
       "sources": [
         {
@@ -1202,12 +1229,12 @@
       ]
     },
     "IN-22": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Chhattisgarh (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 5 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:5"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -1245,7 +1272,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1255,12 +1283,12 @@
       ]
     },
     "IN-23": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Madhya Pradesh (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 11 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:11"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -1298,7 +1326,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1308,12 +1337,12 @@
       ]
     },
     "IN-24": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Gujarat (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 11 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:11"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -1351,7 +1380,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1361,12 +1391,12 @@
       ]
     },
     "IN-25": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Daman & Diu (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 0 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:0"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -1404,7 +1434,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1414,12 +1445,12 @@
       ]
     },
     "IN-26": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Dadra & Nagar Haveli (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 0 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:0"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -1457,7 +1488,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1467,12 +1499,12 @@
       ]
     },
     "IN-27": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Maharashtra (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 19 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:19"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -1510,7 +1542,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1520,12 +1553,12 @@
       ]
     },
     "IN-28": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "regional-south",
       "summary": "Andhra Pradesh & Telangana (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 18 Rajya Sabha seats.",
       "tags": [
+        "TDP / TRS",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:18"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -1563,7 +1596,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "TDP / TRS"
       },
       "sources": [
         {
@@ -1573,12 +1607,12 @@
       ]
     },
     "IN-29": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Karnataka (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 12 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:12"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -1616,7 +1650,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1626,12 +1661,12 @@
       ]
     },
     "IN-30": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Goa (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 1 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:1"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -1669,7 +1704,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1679,12 +1715,12 @@
       ]
     },
     "IN-31": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Lakshadweep (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 0 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:0"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -1722,7 +1758,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1732,12 +1769,12 @@
       ]
     },
     "IN-32": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Kerala (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 9 Rajya Sabha seats.",
       "tags": [
+        "INC (UDF)",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:9"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -1775,7 +1812,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "INC (UDF)"
       },
       "sources": [
         {
@@ -1785,12 +1823,12 @@
       ]
     },
     "IN-33": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "regional-south",
       "summary": "Tamil Nadu (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 18 Rajya Sabha seats.",
       "tags": [
+        "AIADMK",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:18"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -1828,7 +1866,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "AIADMK"
       },
       "sources": [
         {
@@ -1838,12 +1877,12 @@
       ]
     },
     "IN-34": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Puducherry (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 1 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:1"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -1881,7 +1920,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1891,12 +1931,12 @@
       ]
     },
     "IN-35": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Andaman & Nicobar (2014 16th Lok Sabha): Union Govt led by Narendra Modi (National Democratic Alliance (BJP)); 0 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "16th Lok Sabha",
-        "Narendra Modi",
-        "RS:0"
+        "Narendra Modi"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
@@ -1934,7 +1974,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1946,7 +1987,7 @@
   },
   "records": {
     "IN-07-094": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "New Delhi (2014): 16th Lok Sabha — National Democratic Alliance (BJP) forms the Union Government with Narendra Modi as Prime Minister.",
       "tags": [
         "16th Lok Sabha",
@@ -1990,7 +2031,8 @@
             "Howrah",
             "Krishnanagar"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {

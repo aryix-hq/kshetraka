@@ -3,45 +3,50 @@
   "year": 1999,
   "snapshotDate": "1999-10-13",
   "categories": {
-    "inc-majority": {
-      "categoryId": "inc-majority",
-      "label": "Indian National Congress Majority",
+    "bjp-nda": {
+      "categoryId": "bjp-nda",
+      "label": "BJP / NDA",
+      "paletteToken": "ochre-saffron"
+    },
+    "inc-upa": {
+      "categoryId": "inc-upa",
+      "label": "INC / UPA / INDIA",
       "paletteToken": "indus-cerulean"
     },
-    "inc-coalition": {
-      "categoryId": "inc-coalition",
-      "label": "Congress Minority / Coalition",
+    "left-front": {
+      "categoryId": "left-front",
+      "label": "Left Front / CPI(M) / CPI",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "regional-south": {
+      "categoryId": "regional-south",
+      "label": "DMK / AIADMK / TDP / YSRCP / BRS",
       "paletteToken": "peacock-teal"
     },
-    "janata-coalition": {
-      "categoryId": "janata-coalition",
-      "label": "Janata Party / National Front",
+    "regional-east": {
+      "categoryId": "regional-east",
+      "label": "AITC / BJD / JMM / NE Regional",
       "paletteToken": "cardamom-sage"
     },
-    "united-front": {
-      "categoryId": "united-front",
-      "label": "United Front Coalition",
-      "paletteToken": "deccan-slate"
-    },
-    "upa-coalition": {
-      "categoryId": "upa-coalition",
-      "label": "United Progressive Alliance (UPA)",
+    "regional-north": {
+      "categoryId": "regional-north",
+      "label": "SP / BSP / JD / RJD / AAP / SAD",
       "paletteToken": "turmeric-gold"
     },
-    "nda-coalition": {
-      "categoryId": "nda-coalition",
-      "label": "National Democratic Alliance (NDA)",
-      "paletteToken": "ochre-saffron"
+    "other-regional": {
+      "categoryId": "other-regional",
+      "label": "State & Independent Parties",
+      "paletteToken": "sandstone-rose"
     }
   },
   "stateDefaults": {
     "IN-01": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Jammu & Kashmir (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 4 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:4"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -81,7 +86,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -91,12 +97,12 @@
       ]
     },
     "IN-99": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Ladakh (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:0"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -136,7 +142,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -146,12 +153,12 @@
       ]
     },
     "IN-02": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Himachal Pradesh (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 3 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:3"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -191,7 +198,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -201,12 +209,12 @@
       ]
     },
     "IN-03": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "regional-north",
       "summary": "Punjab (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 7 Rajya Sabha seats.",
       "tags": [
+        "SAD / INC",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:7"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -246,7 +254,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "SAD / INC"
       },
       "sources": [
         {
@@ -256,12 +265,12 @@
       ]
     },
     "IN-04": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Chandigarh (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:0"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -301,7 +310,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -311,12 +321,12 @@
       ]
     },
     "IN-05": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Uttarakhand (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 3 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:3"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -356,7 +366,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -366,12 +377,12 @@
       ]
     },
     "IN-06": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Haryana (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 5 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:5"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -411,7 +422,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -421,12 +433,12 @@
       ]
     },
     "IN-07": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Delhi (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 3 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:3"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -466,7 +478,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -476,12 +489,12 @@
       ]
     },
     "IN-08": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Rajasthan (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 10 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:10"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -521,7 +534,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -531,12 +545,12 @@
       ]
     },
     "IN-09": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Uttar Pradesh (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 31 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:31"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -576,7 +590,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -586,12 +601,12 @@
       ]
     },
     "IN-10": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "regional-north",
       "summary": "Bihar (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 16 Rajya Sabha seats.",
       "tags": [
+        "JD(U)-BJP",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:16"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -631,7 +646,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "JD(U)-BJP"
       },
       "sources": [
         {
@@ -641,12 +657,12 @@
       ]
     },
     "IN-11": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Sikkim (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:1"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -686,7 +702,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -696,12 +713,12 @@
       ]
     },
     "IN-12": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Arunachal Pradesh (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:1"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -741,7 +758,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -751,12 +769,12 @@
       ]
     },
     "IN-13": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Nagaland (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:1"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -796,7 +814,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -806,12 +825,12 @@
       ]
     },
     "IN-14": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Manipur (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:1"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -851,7 +870,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -861,12 +881,12 @@
       ]
     },
     "IN-15": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Mizoram (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:1"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -906,7 +926,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -916,12 +937,12 @@
       ]
     },
     "IN-16": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "left-front",
       "summary": "Tripura (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 1 Rajya Sabha seats.",
       "tags": [
+        "CPI(M) / Left",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:1"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -961,7 +982,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "CPI(M) / Left"
       },
       "sources": [
         {
@@ -971,12 +993,12 @@
       ]
     },
     "IN-17": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Meghalaya (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:1"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1016,7 +1038,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1026,12 +1049,12 @@
       ]
     },
     "IN-18": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Assam (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 7 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:7"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1071,7 +1094,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1081,12 +1105,12 @@
       ]
     },
     "IN-19": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "left-front",
       "summary": "West Bengal (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 16 Rajya Sabha seats.",
       "tags": [
+        "CPI(M) / Left",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:16"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1126,7 +1150,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "CPI(M) / Left"
       },
       "sources": [
         {
@@ -1136,12 +1161,12 @@
       ]
     },
     "IN-20": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Jharkhand (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 6 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:6"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1181,7 +1206,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1191,12 +1217,12 @@
       ]
     },
     "IN-21": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "regional-east",
       "summary": "Odisha (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 10 Rajya Sabha seats.",
       "tags": [
+        "BJD-BJP",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:10"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1236,7 +1262,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "BJD-BJP"
       },
       "sources": [
         {
@@ -1246,12 +1273,12 @@
       ]
     },
     "IN-22": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Chhattisgarh (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 5 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:5"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1291,7 +1318,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1301,12 +1329,12 @@
       ]
     },
     "IN-23": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Madhya Pradesh (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 11 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:11"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1346,7 +1374,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1356,12 +1385,12 @@
       ]
     },
     "IN-24": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Gujarat (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 11 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:11"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1401,7 +1430,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1411,12 +1441,12 @@
       ]
     },
     "IN-25": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Daman & Diu (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:0"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1456,7 +1486,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1466,12 +1497,12 @@
       ]
     },
     "IN-26": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Dadra & Nagar Haveli (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:0"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1511,7 +1542,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1521,12 +1553,12 @@
       ]
     },
     "IN-27": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Maharashtra (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 19 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:19"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1566,7 +1598,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1576,12 +1609,12 @@
       ]
     },
     "IN-28": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "regional-south",
       "summary": "Andhra Pradesh & Telangana (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 18 Rajya Sabha seats.",
       "tags": [
+        "TDP",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:18"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1621,7 +1654,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "TDP"
       },
       "sources": [
         {
@@ -1631,12 +1665,12 @@
       ]
     },
     "IN-29": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Karnataka (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 12 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:12"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1676,7 +1710,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1686,12 +1721,12 @@
       ]
     },
     "IN-30": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Goa (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:1"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1731,7 +1766,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1741,12 +1777,12 @@
       ]
     },
     "IN-31": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Lakshadweep (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:0"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1786,7 +1822,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1796,12 +1833,12 @@
       ]
     },
     "IN-32": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "left-front",
       "summary": "Kerala (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 9 Rajya Sabha seats.",
       "tags": [
+        "CPI(M) / Left",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:9"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1841,7 +1878,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "CPI(M) / Left"
       },
       "sources": [
         {
@@ -1851,12 +1889,12 @@
       ]
     },
     "IN-33": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "regional-south",
       "summary": "Tamil Nadu (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 18 Rajya Sabha seats.",
       "tags": [
+        "AIADMK / DMK",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:18"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1896,7 +1934,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "AIADMK / DMK"
       },
       "sources": [
         {
@@ -1906,12 +1945,12 @@
       ]
     },
     "IN-34": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Puducherry (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:1"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1951,7 +1990,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1961,12 +2001,12 @@
       ]
     },
     "IN-35": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Andaman & Nicobar (1999 13th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (NDA)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:0"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -2006,7 +2046,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -2018,7 +2059,7 @@
   },
   "records": {
     "IN-07-094": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "New Delhi (1999): 13th Lok Sabha — National Democratic Alliance (NDA) forms the Union Government with Atal Bihari Vajpayee as Prime Minister.",
       "tags": [
         "13th Lok Sabha",
@@ -2064,7 +2105,8 @@
             "Mainpuri",
             "Azamgarh"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {

@@ -3,45 +3,50 @@
   "year": 1977,
   "snapshotDate": "1977-03-24",
   "categories": {
-    "inc-majority": {
-      "categoryId": "inc-majority",
-      "label": "Indian National Congress Majority",
+    "bjp-nda": {
+      "categoryId": "bjp-nda",
+      "label": "BJP / NDA",
+      "paletteToken": "ochre-saffron"
+    },
+    "inc-upa": {
+      "categoryId": "inc-upa",
+      "label": "INC / UPA / INDIA",
       "paletteToken": "indus-cerulean"
     },
-    "inc-coalition": {
-      "categoryId": "inc-coalition",
-      "label": "Congress Minority / Coalition",
+    "left-front": {
+      "categoryId": "left-front",
+      "label": "Left Front / CPI(M) / CPI",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "regional-south": {
+      "categoryId": "regional-south",
+      "label": "DMK / AIADMK / TDP / YSRCP / BRS",
       "paletteToken": "peacock-teal"
     },
-    "janata-coalition": {
-      "categoryId": "janata-coalition",
-      "label": "Janata Party / National Front",
+    "regional-east": {
+      "categoryId": "regional-east",
+      "label": "AITC / BJD / JMM / NE Regional",
       "paletteToken": "cardamom-sage"
     },
-    "united-front": {
-      "categoryId": "united-front",
-      "label": "United Front Coalition",
-      "paletteToken": "deccan-slate"
-    },
-    "upa-coalition": {
-      "categoryId": "upa-coalition",
-      "label": "United Progressive Alliance (UPA)",
+    "regional-north": {
+      "categoryId": "regional-north",
+      "label": "SP / BSP / JD / RJD / AAP / SAD",
       "paletteToken": "turmeric-gold"
     },
-    "nda-coalition": {
-      "categoryId": "nda-coalition",
-      "label": "National Democratic Alliance (NDA)",
-      "paletteToken": "ochre-saffron"
+    "other-regional": {
+      "categoryId": "other-regional",
+      "label": "State & Independent Parties",
+      "paletteToken": "sandstone-rose"
     }
   },
   "stateDefaults": {
     "IN-01": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Jammu & Kashmir (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 4 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:4"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -77,7 +82,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -87,12 +93,12 @@
       ]
     },
     "IN-99": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Ladakh (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:0"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -128,7 +134,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -138,12 +145,12 @@
       ]
     },
     "IN-02": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "regional-north",
       "summary": "Himachal Pradesh (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 3 Rajya Sabha seats.",
       "tags": [
+        "Janata Party",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:3"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -179,7 +186,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "Janata Party"
       },
       "sources": [
         {
@@ -189,12 +197,12 @@
       ]
     },
     "IN-03": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "regional-north",
       "summary": "Punjab (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 7 Rajya Sabha seats.",
       "tags": [
+        "Janata Party",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:7"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -230,7 +238,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "Janata Party"
       },
       "sources": [
         {
@@ -240,12 +249,12 @@
       ]
     },
     "IN-04": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Chandigarh (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:0"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -281,7 +290,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -291,12 +301,12 @@
       ]
     },
     "IN-05": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Uttarakhand (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 3 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:3"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -332,7 +342,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -342,12 +353,12 @@
       ]
     },
     "IN-06": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "regional-north",
       "summary": "Haryana (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 5 Rajya Sabha seats.",
       "tags": [
+        "Janata Party",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:5"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -383,7 +394,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "Janata Party"
       },
       "sources": [
         {
@@ -393,12 +405,12 @@
       ]
     },
     "IN-07": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "regional-north",
       "summary": "Delhi (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 3 Rajya Sabha seats.",
       "tags": [
+        "Janata Party",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:3"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -434,7 +446,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "Janata Party"
       },
       "sources": [
         {
@@ -444,12 +457,12 @@
       ]
     },
     "IN-08": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "regional-north",
       "summary": "Rajasthan (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 10 Rajya Sabha seats.",
       "tags": [
+        "Janata Party",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:10"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -485,7 +498,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "Janata Party"
       },
       "sources": [
         {
@@ -495,12 +509,12 @@
       ]
     },
     "IN-09": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "regional-north",
       "summary": "Uttar Pradesh (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 31 Rajya Sabha seats.",
       "tags": [
+        "Janata Party",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:31"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -536,7 +550,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "Janata Party"
       },
       "sources": [
         {
@@ -546,12 +561,12 @@
       ]
     },
     "IN-10": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "regional-north",
       "summary": "Bihar (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 16 Rajya Sabha seats.",
       "tags": [
+        "Janata Party",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:16"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -587,7 +602,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "Janata Party"
       },
       "sources": [
         {
@@ -597,12 +613,12 @@
       ]
     },
     "IN-11": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Sikkim (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:1"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -638,7 +654,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -648,12 +665,12 @@
       ]
     },
     "IN-12": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Arunachal Pradesh (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:1"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -689,7 +706,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -699,12 +717,12 @@
       ]
     },
     "IN-13": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Nagaland (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:1"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -740,7 +758,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -750,12 +769,12 @@
       ]
     },
     "IN-14": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Manipur (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:1"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -791,7 +810,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -801,12 +821,12 @@
       ]
     },
     "IN-15": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Mizoram (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:1"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -842,7 +862,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -852,12 +873,12 @@
       ]
     },
     "IN-16": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "left-front",
       "summary": "Tripura (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 1 Rajya Sabha seats.",
       "tags": [
+        "CPI(M) / Left",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:1"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -893,7 +914,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "CPI(M) / Left"
       },
       "sources": [
         {
@@ -903,12 +925,12 @@
       ]
     },
     "IN-17": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Meghalaya (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:1"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -944,7 +966,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -954,12 +977,12 @@
       ]
     },
     "IN-18": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Assam (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 7 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:7"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -995,7 +1018,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1005,12 +1029,12 @@
       ]
     },
     "IN-19": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "left-front",
       "summary": "West Bengal (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 16 Rajya Sabha seats.",
       "tags": [
+        "CPI(M) / Left",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:16"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -1046,7 +1070,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "CPI(M) / Left"
       },
       "sources": [
         {
@@ -1056,12 +1081,12 @@
       ]
     },
     "IN-20": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "regional-north",
       "summary": "Jharkhand (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 6 Rajya Sabha seats.",
       "tags": [
+        "Janata Party",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:6"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -1097,7 +1122,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "Janata Party"
       },
       "sources": [
         {
@@ -1107,12 +1133,12 @@
       ]
     },
     "IN-21": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "regional-north",
       "summary": "Odisha (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 10 Rajya Sabha seats.",
       "tags": [
+        "Janata Party",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:10"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -1148,7 +1174,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "Janata Party"
       },
       "sources": [
         {
@@ -1158,12 +1185,12 @@
       ]
     },
     "IN-22": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "regional-north",
       "summary": "Chhattisgarh (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 5 Rajya Sabha seats.",
       "tags": [
+        "Janata Party",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:5"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -1199,7 +1226,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "Janata Party"
       },
       "sources": [
         {
@@ -1209,12 +1237,12 @@
       ]
     },
     "IN-23": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "regional-north",
       "summary": "Madhya Pradesh (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 11 Rajya Sabha seats.",
       "tags": [
+        "Janata Party",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:11"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -1250,7 +1278,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "Janata Party"
       },
       "sources": [
         {
@@ -1260,12 +1289,12 @@
       ]
     },
     "IN-24": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "regional-north",
       "summary": "Gujarat (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 11 Rajya Sabha seats.",
       "tags": [
+        "Janata Party",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:11"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -1301,7 +1330,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "Janata Party"
       },
       "sources": [
         {
@@ -1311,12 +1341,12 @@
       ]
     },
     "IN-25": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Daman & Diu (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:0"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -1352,7 +1382,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1362,12 +1393,12 @@
       ]
     },
     "IN-26": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Dadra & Nagar Haveli (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:0"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -1403,7 +1434,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1413,12 +1445,12 @@
       ]
     },
     "IN-27": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "regional-north",
       "summary": "Maharashtra (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 19 Rajya Sabha seats.",
       "tags": [
+        "Janata Party",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:19"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -1454,7 +1486,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "Janata Party"
       },
       "sources": [
         {
@@ -1464,12 +1497,12 @@
       ]
     },
     "IN-28": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Andhra Pradesh & Telangana (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 18 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:18"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -1505,7 +1538,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1515,12 +1549,12 @@
       ]
     },
     "IN-29": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Karnataka (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 12 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:12"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -1556,7 +1590,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1566,12 +1601,12 @@
       ]
     },
     "IN-30": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Goa (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:1"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -1607,7 +1642,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1617,12 +1653,12 @@
       ]
     },
     "IN-31": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Lakshadweep (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:0"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -1658,7 +1694,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1668,12 +1705,12 @@
       ]
     },
     "IN-32": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Kerala (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 9 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:9"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -1709,7 +1746,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1719,12 +1757,12 @@
       ]
     },
     "IN-33": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "regional-south",
       "summary": "Tamil Nadu (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 18 Rajya Sabha seats.",
       "tags": [
+        "AIADMK",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:18"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -1760,7 +1798,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "AIADMK"
       },
       "sources": [
         {
@@ -1770,12 +1809,12 @@
       ]
     },
     "IN-34": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Puducherry (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:1"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -1811,7 +1850,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1821,12 +1861,12 @@
       ]
     },
     "IN-35": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Andaman & Nicobar (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "6th Lok Sabha",
-        "Morarji Desai",
-        "RS:0"
+        "Morarji Desai"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
@@ -1862,7 +1902,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1874,7 +1915,7 @@
   },
   "records": {
     "IN-07-094": {
-      "primaryCategoryId": "janata-coalition",
+      "primaryCategoryId": "regional-north",
       "summary": "New Delhi (1977): 6th Lok Sabha — Janata Party forms the Union Government with Morarji Desai as Prime Minister.",
       "tags": [
         "6th Lok Sabha",
@@ -1916,7 +1957,8 @@
             "Thanjavur",
             "Tirunelveli"
           ]
-        }
+        },
+        "winningParty": "Janata Party"
       },
       "sources": [
         {

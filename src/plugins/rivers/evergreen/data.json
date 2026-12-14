@@ -1569,6 +1569,234 @@
           "confidence": "high"
         }
       ]
+    },
+    "IN-09-197": {
+      "primaryCategoryId": "ganga-basin",
+      "summary": "Varanasi Ganga Crescent: Northward-curving Uttaravahini crescent of the Ganga River at Varanasi.",
+      "tags": [
+        "Varanasi Ganga Crescent",
+        "ganga basin"
+      ],
+      "details": {
+        "riverCourse": "Varanasi Ganga Crescent",
+        "basin": "ganga-basin"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "pageOrSection": "Central Water Commission & India-WRIS River Basins",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-230": {
+      "primaryCategoryId": "ganga-basin",
+      "summary": "Patna Ganga-Son Confluence: Meeting of the Himalayan Ganga and central-Indian Son rivers near Patna.",
+      "tags": [
+        "Patna Ganga-Son Confluence",
+        "ganga basin"
+      ],
+      "details": {
+        "riverCourse": "Patna Ganga-Son Confluence",
+        "basin": "ganga-basin"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "pageOrSection": "Central Water Commission & India-WRIS River Basins",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-342": {
+      "primaryCategoryId": "ganga-basin",
+      "summary": "Hooghly Distributary (Kolkata): Tidal Bhagirathi-Hooghly distributary carrying Ganga waters to the Bay of Bengal.",
+      "tags": [
+        "Hooghly Distributary (Kolkata)",
+        "ganga basin"
+      ],
+      "details": {
+        "riverCourse": "Hooghly Distributary (Kolkata)",
+        "basin": "ganga-basin"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "pageOrSection": "Central Water Commission & India-WRIS River Basins",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03-049": {
+      "primaryCategoryId": "indus-basin",
+      "summary": "Beas-Sutlej Doab (Harike): Confluence of the Beas and Sutlej rivers at Harike Wetland in Punjab.",
+      "tags": [
+        "Beas-Sutlej Doab (Harike)",
+        "indus basin"
+      ],
+      "details": {
+        "riverCourse": "Beas-Sutlej Doab (Harike)",
+        "basin": "indus-basin"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "pageOrSection": "Central Water Commission & India-WRIS River Basins",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-01-010": {
+      "primaryCategoryId": "indus-basin",
+      "summary": "Jhelum Valley (Srinagar): Meandering Jhelum (Vitasta) river threading Dal Lake and Wular Lake in Kashmir.",
+      "tags": [
+        "Jhelum Valley (Srinagar)",
+        "indus basin"
+      ],
+      "details": {
+        "riverCourse": "Jhelum Valley (Srinagar)",
+        "basin": "indus-basin"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "pageOrSection": "Central Water Commission & India-WRIS River Basins",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-12-246": {
+      "primaryCategoryId": "brahmaputra-basin",
+      "summary": "Siang Entry (Pasighat): Yarlung Tsangpo enters Arunachal Pradesh as the Siang before reaching Assam.",
+      "tags": [
+        "Siang Entry (Pasighat)",
+        "brahmaputra basin"
+      ],
+      "details": {
+        "riverCourse": "Siang Entry (Pasighat)",
+        "basin": "brahmaputra-basin"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "pageOrSection": "Central Water Commission & India-WRIS River Basins",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-488": {
+      "primaryCategoryId": "narmada-tapi",
+      "summary": "Narmada Estuary (Bharuch): Broad tidal estuary of the Narmada entering the Gulf of Khambhat.",
+      "tags": [
+        "Narmada Estuary (Bharuch)",
+        "narmada tapi"
+      ],
+      "details": {
+        "riverCourse": "Narmada Estuary (Bharuch)",
+        "basin": "narmada-tapi"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "pageOrSection": "Central Water Commission & India-WRIS River Basins",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-492": {
+      "primaryCategoryId": "narmada-tapi",
+      "summary": "Tapi River (Surat): West-flowing Tapi River bisecting Surat on its way to the Arabian Sea.",
+      "tags": [
+        "Tapi River (Surat)",
+        "narmada tapi"
+      ],
+      "details": {
+        "riverCourse": "Tapi River (Surat)",
+        "basin": "narmada-tapi"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "pageOrSection": "Central Water Commission & India-WRIS River Basins",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-386": {
+      "primaryCategoryId": "mahanadi-basin",
+      "summary": "Mahanadi Delta (Cuttack): Mahanadi splits into Kathajodi and Kuakhai distributaries forming Odisha fertile delta.",
+      "tags": [
+        "Mahanadi Delta (Cuttack)",
+        "mahanadi basin"
+      ],
+      "details": {
+        "riverCourse": "Mahanadi Delta (Cuttack)",
+        "basin": "mahanadi-basin"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "pageOrSection": "Central Water Commission & India-WRIS River Basins",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22-410": {
+      "primaryCategoryId": "mahanadi-basin",
+      "summary": "Upper Mahanadi Plain (Raipur): Central Chhattisgarh basin drained by the Seonath and Mahanadi rivers.",
+      "tags": [
+        "Upper Mahanadi Plain (Raipur)",
+        "mahanadi basin"
+      ],
+      "details": {
+        "riverCourse": "Upper Mahanadi Plain (Raipur)",
+        "basin": "mahanadi-basin"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "pageOrSection": "Central Water Commission & India-WRIS River Basins",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-547": {
+      "primaryCategoryId": "krishna-basin",
+      "summary": "Krishna Delta (Vijayawada): Prakasam Barrage channels the Krishna across coastal Andhra Pradesh.",
+      "tags": [
+        "Krishna Delta (Vijayawada)",
+        "krishna basin"
+      ],
+      "details": {
+        "riverCourse": "Krishna Delta (Vijayawada)",
+        "basin": "krishna-basin"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "pageOrSection": "Central Water Commission & India-WRIS River Basins",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-595": {
+      "primaryCategoryId": "west-flowing",
+      "summary": "Periyar Basin (Ernakulam): Kerala longest river, the Periyar, feeding Kochi backwaters and Vembanad lagoon.",
+      "tags": [
+        "Periyar Basin (Ernakulam)",
+        "west flowing"
+      ],
+      "details": {
+        "riverCourse": "Periyar Basin (Ernakulam)",
+        "basin": "west-flowing"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "pageOrSection": "Central Water Commission & India-WRIS River Basins",
+          "confidence": "high"
+        }
+      ]
     }
   }
 }

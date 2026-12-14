@@ -3,45 +3,50 @@
   "year": 1984,
   "snapshotDate": "1984-12-31",
   "categories": {
-    "inc-majority": {
-      "categoryId": "inc-majority",
-      "label": "Indian National Congress Majority",
+    "bjp-nda": {
+      "categoryId": "bjp-nda",
+      "label": "BJP / NDA",
+      "paletteToken": "ochre-saffron"
+    },
+    "inc-upa": {
+      "categoryId": "inc-upa",
+      "label": "INC / UPA / INDIA",
       "paletteToken": "indus-cerulean"
     },
-    "inc-coalition": {
-      "categoryId": "inc-coalition",
-      "label": "Congress Minority / Coalition",
+    "left-front": {
+      "categoryId": "left-front",
+      "label": "Left Front / CPI(M) / CPI",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "regional-south": {
+      "categoryId": "regional-south",
+      "label": "DMK / AIADMK / TDP / YSRCP / BRS",
       "paletteToken": "peacock-teal"
     },
-    "janata-coalition": {
-      "categoryId": "janata-coalition",
-      "label": "Janata Party / National Front",
+    "regional-east": {
+      "categoryId": "regional-east",
+      "label": "AITC / BJD / JMM / NE Regional",
       "paletteToken": "cardamom-sage"
     },
-    "united-front": {
-      "categoryId": "united-front",
-      "label": "United Front Coalition",
-      "paletteToken": "deccan-slate"
-    },
-    "upa-coalition": {
-      "categoryId": "upa-coalition",
-      "label": "United Progressive Alliance (UPA)",
+    "regional-north": {
+      "categoryId": "regional-north",
+      "label": "SP / BSP / JD / RJD / AAP / SAD",
       "paletteToken": "turmeric-gold"
     },
-    "nda-coalition": {
-      "categoryId": "nda-coalition",
-      "label": "National Democratic Alliance (NDA)",
-      "paletteToken": "ochre-saffron"
+    "other-regional": {
+      "categoryId": "other-regional",
+      "label": "State & Independent Parties",
+      "paletteToken": "sandstone-rose"
     }
   },
   "stateDefaults": {
     "IN-01": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "other-regional",
       "summary": "Jammu & Kashmir (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 4 Rajya Sabha seats.",
       "tags": [
+        "JKNC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:4"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -74,7 +79,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "JKNC"
       },
       "sources": [
         {
@@ -84,12 +90,12 @@
       ]
     },
     "IN-99": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Ladakh (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:0"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -122,7 +128,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -132,12 +139,12 @@
       ]
     },
     "IN-02": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Himachal Pradesh (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 3 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:3"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -170,7 +177,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -180,12 +188,12 @@
       ]
     },
     "IN-03": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Punjab (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 7 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:7"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -218,7 +226,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -228,12 +237,12 @@
       ]
     },
     "IN-04": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Chandigarh (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:0"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -266,7 +275,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -276,12 +286,12 @@
       ]
     },
     "IN-05": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Uttarakhand (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 3 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:3"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -314,7 +324,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -324,12 +335,12 @@
       ]
     },
     "IN-06": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Haryana (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 5 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:5"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -362,7 +373,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -372,12 +384,12 @@
       ]
     },
     "IN-07": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Delhi (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 3 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:3"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -410,7 +422,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -420,12 +433,12 @@
       ]
     },
     "IN-08": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Rajasthan (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 10 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:10"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -458,7 +471,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -468,12 +482,12 @@
       ]
     },
     "IN-09": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Uttar Pradesh (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 31 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:31"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -506,7 +520,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -516,12 +531,12 @@
       ]
     },
     "IN-10": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Bihar (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 16 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:16"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -554,7 +569,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -564,12 +580,12 @@
       ]
     },
     "IN-11": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Sikkim (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:1"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -602,7 +618,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -612,12 +629,12 @@
       ]
     },
     "IN-12": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Arunachal Pradesh (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:1"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -650,7 +667,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -660,12 +678,12 @@
       ]
     },
     "IN-13": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Nagaland (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:1"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -698,7 +716,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -708,12 +727,12 @@
       ]
     },
     "IN-14": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Manipur (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:1"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -746,7 +765,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -756,12 +776,12 @@
       ]
     },
     "IN-15": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Mizoram (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:1"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -794,7 +814,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -804,12 +825,12 @@
       ]
     },
     "IN-16": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "left-front",
       "summary": "Tripura (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 1 Rajya Sabha seats.",
       "tags": [
+        "CPI(M)",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:1"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -842,7 +863,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "CPI(M)"
       },
       "sources": [
         {
@@ -852,12 +874,12 @@
       ]
     },
     "IN-17": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Meghalaya (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:1"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -890,7 +912,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -900,12 +923,12 @@
       ]
     },
     "IN-18": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Assam (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 7 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:7"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -938,7 +961,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -948,12 +972,12 @@
       ]
     },
     "IN-19": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "left-front",
       "summary": "West Bengal (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 16 Rajya Sabha seats.",
       "tags": [
+        "CPI(M)",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:16"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -986,7 +1010,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "CPI(M)"
       },
       "sources": [
         {
@@ -996,12 +1021,12 @@
       ]
     },
     "IN-20": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Jharkhand (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 6 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:6"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -1034,7 +1059,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1044,12 +1070,12 @@
       ]
     },
     "IN-21": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Odisha (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 10 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:10"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -1082,7 +1108,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1092,12 +1119,12 @@
       ]
     },
     "IN-22": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Chhattisgarh (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 5 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:5"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -1130,7 +1157,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1140,12 +1168,12 @@
       ]
     },
     "IN-23": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Madhya Pradesh (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 11 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:11"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -1178,7 +1206,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1188,12 +1217,12 @@
       ]
     },
     "IN-24": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Gujarat (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 11 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:11"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -1226,7 +1255,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1236,12 +1266,12 @@
       ]
     },
     "IN-25": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Daman & Diu (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:0"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -1274,7 +1304,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1284,12 +1315,12 @@
       ]
     },
     "IN-26": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Dadra & Nagar Haveli (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:0"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -1322,7 +1353,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1332,12 +1364,12 @@
       ]
     },
     "IN-27": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Maharashtra (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 19 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:19"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -1370,7 +1402,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1380,12 +1413,12 @@
       ]
     },
     "IN-28": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "regional-south",
       "summary": "Andhra Pradesh & Telangana (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 18 Rajya Sabha seats.",
       "tags": [
+        "TDP",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:18"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -1418,7 +1451,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "TDP"
       },
       "sources": [
         {
@@ -1428,12 +1462,12 @@
       ]
     },
     "IN-29": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Karnataka (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 12 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:12"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -1466,7 +1500,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1476,12 +1511,12 @@
       ]
     },
     "IN-30": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Goa (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:1"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -1514,7 +1549,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1524,12 +1560,12 @@
       ]
     },
     "IN-31": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Lakshadweep (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:0"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -1562,7 +1598,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1572,12 +1609,12 @@
       ]
     },
     "IN-32": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Kerala (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 9 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:9"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -1610,7 +1647,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1620,12 +1658,12 @@
       ]
     },
     "IN-33": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "regional-south",
       "summary": "Tamil Nadu (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 18 Rajya Sabha seats.",
       "tags": [
+        "AIADMK-INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:18"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -1658,7 +1696,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "AIADMK-INC"
       },
       "sources": [
         {
@@ -1668,12 +1707,12 @@
       ]
     },
     "IN-34": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Puducherry (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:1"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -1706,7 +1745,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1716,12 +1756,12 @@
       ]
     },
     "IN-35": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Andaman & Nicobar (1984 8th Lok Sabha): Union Govt led by Rajiv Gandhi (Indian National Congress); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "RS:0"
+        "Rajiv Gandhi"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
@@ -1754,7 +1794,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1766,7 +1807,7 @@
   },
   "records": {
     "IN-07-094": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "New Delhi (1984): 8th Lok Sabha — Indian National Congress forms the Union Government with Rajiv Gandhi as Prime Minister.",
       "tags": [
         "8th Lok Sabha",
@@ -1805,7 +1846,8 @@
             "Mehsana",
             "Hanamkonda"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {

@@ -3,45 +3,50 @@
   "year": 1967,
   "snapshotDate": "1967-03-16",
   "categories": {
-    "inc-majority": {
-      "categoryId": "inc-majority",
-      "label": "Indian National Congress Majority",
+    "bjp-nda": {
+      "categoryId": "bjp-nda",
+      "label": "BJP / NDA",
+      "paletteToken": "ochre-saffron"
+    },
+    "inc-upa": {
+      "categoryId": "inc-upa",
+      "label": "INC / UPA / INDIA",
       "paletteToken": "indus-cerulean"
     },
-    "inc-coalition": {
-      "categoryId": "inc-coalition",
-      "label": "Congress Minority / Coalition",
+    "left-front": {
+      "categoryId": "left-front",
+      "label": "Left Front / CPI(M) / CPI",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "regional-south": {
+      "categoryId": "regional-south",
+      "label": "DMK / AIADMK / TDP / YSRCP / BRS",
       "paletteToken": "peacock-teal"
     },
-    "janata-coalition": {
-      "categoryId": "janata-coalition",
-      "label": "Janata Party / National Front",
+    "regional-east": {
+      "categoryId": "regional-east",
+      "label": "AITC / BJD / JMM / NE Regional",
       "paletteToken": "cardamom-sage"
     },
-    "united-front": {
-      "categoryId": "united-front",
-      "label": "United Front Coalition",
-      "paletteToken": "deccan-slate"
-    },
-    "upa-coalition": {
-      "categoryId": "upa-coalition",
-      "label": "United Progressive Alliance (UPA)",
+    "regional-north": {
+      "categoryId": "regional-north",
+      "label": "SP / BSP / JD / RJD / AAP / SAD",
       "paletteToken": "turmeric-gold"
     },
-    "nda-coalition": {
-      "categoryId": "nda-coalition",
-      "label": "National Democratic Alliance (NDA)",
-      "paletteToken": "ochre-saffron"
+    "other-regional": {
+      "categoryId": "other-regional",
+      "label": "State & Independent Parties",
+      "paletteToken": "sandstone-rose"
     }
   },
   "stateDefaults": {
     "IN-01": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Jammu & Kashmir (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 4 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:4"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -81,7 +86,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -91,12 +97,12 @@
       ]
     },
     "IN-99": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Ladakh (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:0"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -136,7 +142,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -146,12 +153,12 @@
       ]
     },
     "IN-02": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Himachal Pradesh (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 3 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:3"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -191,7 +198,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -201,12 +209,12 @@
       ]
     },
     "IN-03": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Punjab (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 7 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:7"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -246,7 +254,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -256,12 +265,12 @@
       ]
     },
     "IN-04": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Chandigarh (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:0"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -301,7 +310,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -311,12 +321,12 @@
       ]
     },
     "IN-05": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Uttarakhand (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 3 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:3"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -356,7 +366,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -366,12 +377,12 @@
       ]
     },
     "IN-06": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Haryana (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 5 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:5"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -411,7 +422,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -421,12 +433,12 @@
       ]
     },
     "IN-07": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Delhi (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 3 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:3"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -466,7 +478,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -476,12 +489,12 @@
       ]
     },
     "IN-08": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "other-regional",
       "summary": "Rajasthan (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 10 Rajya Sabha seats.",
       "tags": [
+        "Swatantra / Coalition",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:10"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -521,7 +534,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "Swatantra / Coalition"
       },
       "sources": [
         {
@@ -531,12 +545,12 @@
       ]
     },
     "IN-09": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Uttar Pradesh (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 31 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:31"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -576,7 +590,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -586,12 +601,12 @@
       ]
     },
     "IN-10": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Bihar (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 16 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:16"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -631,7 +646,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -641,12 +657,12 @@
       ]
     },
     "IN-11": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Sikkim (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:1"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -686,7 +702,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -696,12 +713,12 @@
       ]
     },
     "IN-12": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Arunachal Pradesh (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:1"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -741,7 +758,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -751,12 +769,12 @@
       ]
     },
     "IN-13": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Nagaland (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:1"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -796,7 +814,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -806,12 +825,12 @@
       ]
     },
     "IN-14": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Manipur (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:1"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -851,7 +870,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -861,12 +881,12 @@
       ]
     },
     "IN-15": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Mizoram (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:1"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -906,7 +926,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -916,12 +937,12 @@
       ]
     },
     "IN-16": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Tripura (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:1"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -961,7 +982,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -971,12 +993,12 @@
       ]
     },
     "IN-17": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Meghalaya (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:1"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -1016,7 +1038,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1026,12 +1049,12 @@
       ]
     },
     "IN-18": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Assam (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 7 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:7"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -1071,7 +1094,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1081,12 +1105,12 @@
       ]
     },
     "IN-19": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "left-front",
       "summary": "West Bengal (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 16 Rajya Sabha seats.",
       "tags": [
+        "CPI(M) / UF",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:16"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -1126,7 +1150,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "CPI(M) / UF"
       },
       "sources": [
         {
@@ -1136,12 +1161,12 @@
       ]
     },
     "IN-20": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Jharkhand (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 6 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:6"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -1181,7 +1206,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1191,12 +1217,12 @@
       ]
     },
     "IN-21": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "other-regional",
       "summary": "Odisha (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 10 Rajya Sabha seats.",
       "tags": [
+        "Swatantra / Coalition",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:10"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -1236,7 +1262,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "Swatantra / Coalition"
       },
       "sources": [
         {
@@ -1246,12 +1273,12 @@
       ]
     },
     "IN-22": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Chhattisgarh (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 5 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:5"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -1291,7 +1318,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1301,12 +1329,12 @@
       ]
     },
     "IN-23": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Madhya Pradesh (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 11 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:11"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -1346,7 +1374,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1356,12 +1385,12 @@
       ]
     },
     "IN-24": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "other-regional",
       "summary": "Gujarat (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 11 Rajya Sabha seats.",
       "tags": [
+        "Swatantra / Coalition",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:11"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -1401,7 +1430,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "Swatantra / Coalition"
       },
       "sources": [
         {
@@ -1411,12 +1441,12 @@
       ]
     },
     "IN-25": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Daman & Diu (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:0"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -1456,7 +1486,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1466,12 +1497,12 @@
       ]
     },
     "IN-26": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Dadra & Nagar Haveli (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:0"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -1511,7 +1542,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1521,12 +1553,12 @@
       ]
     },
     "IN-27": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Maharashtra (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 19 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:19"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -1566,7 +1598,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1576,12 +1609,12 @@
       ]
     },
     "IN-28": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Andhra Pradesh & Telangana (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 18 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:18"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -1621,7 +1654,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1631,12 +1665,12 @@
       ]
     },
     "IN-29": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Karnataka (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 12 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:12"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -1676,7 +1710,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1686,12 +1721,12 @@
       ]
     },
     "IN-30": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Goa (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:1"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -1731,7 +1766,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1741,12 +1777,12 @@
       ]
     },
     "IN-31": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Lakshadweep (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:0"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -1786,7 +1822,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1796,12 +1833,12 @@
       ]
     },
     "IN-32": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "left-front",
       "summary": "Kerala (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 9 Rajya Sabha seats.",
       "tags": [
+        "CPI(M) / Left",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:9"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -1841,7 +1878,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "CPI(M) / Left"
       },
       "sources": [
         {
@@ -1851,12 +1889,12 @@
       ]
     },
     "IN-33": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "regional-south",
       "summary": "Tamil Nadu (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 18 Rajya Sabha seats.",
       "tags": [
+        "DMK",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:18"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -1896,7 +1934,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "DMK"
       },
       "sources": [
         {
@@ -1906,12 +1945,12 @@
       ]
     },
     "IN-34": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Puducherry (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:1"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -1951,7 +1990,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1961,12 +2001,12 @@
       ]
     },
     "IN-35": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "Andaman & Nicobar (1967 4th Lok Sabha): Union Govt led by Indira Gandhi (Indian National Congress); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "4th Lok Sabha",
-        "Indira Gandhi",
-        "RS:0"
+        "Indira Gandhi"
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
@@ -2006,7 +2046,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -2018,7 +2059,7 @@
   },
   "records": {
     "IN-07-094": {
-      "primaryCategoryId": "inc-majority",
+      "primaryCategoryId": "inc-upa",
       "summary": "New Delhi (1967): 4th Lok Sabha — Indian National Congress forms the Union Government with Indira Gandhi as Prime Minister.",
       "tags": [
         "4th Lok Sabha",
@@ -2064,7 +2105,8 @@
             "Kasaragod",
             "Burdwan"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {

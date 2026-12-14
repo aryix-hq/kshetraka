@@ -36,7 +36,7 @@
   },
   "stateDefaults": {
     "IN-01": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Jammu & Kashmir Vidhan Sabha (1967 era): 90-seat Legislative Assembly electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -46,19 +46,19 @@
         "legislature": "90-seat Legislative Assembly",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "JKNC": [
-            "Ganderbal",
-            "Budgam",
-            "Eidgah",
-            "Pampore"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "BJP": [
-            "Jammu West",
-            "Nagrota",
-            "Udhampur West",
-            "Kathua"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -68,7 +68,7 @@
       ]
     },
     "IN-99": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Ladakh Vidhan Sabha (1967 era): Hill Development Councils electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -83,13 +83,14 @@
             "Mylapore",
             "Coimbatore East"
           ],
-          "SVD / Opposition": [
+          "SVD / UF Coalitions": [
             "Patiala",
             "Lucknow Central",
             "Patna West",
             "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -99,7 +100,7 @@
       ]
     },
     "IN-02": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Himachal Pradesh Vidhan Sabha (1967 era): 68-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -109,19 +110,19 @@
         "legislature": "68-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "INC": [
-            "Nadaun",
-            "Shimla Rural",
-            "Rohru",
-            "Haroli"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "BJP": [
-            "Seraj",
-            "Shimla",
-            "Hamirpur",
-            "Mandi"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -141,18 +142,19 @@
         "legislature": "117-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "AAP": [
-            "Dhuri",
-            "Dirba",
-            "Sunam",
-            "Amritsar East"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "INC": [
-            "Gidderbaha",
-            "Bholath",
-            "Qadian"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "SVD / Coalition"
       },
       "sources": [
         {
@@ -162,7 +164,7 @@
       ]
     },
     "IN-04": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Chandigarh Vidhan Sabha (1967 era): Union Territory electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -177,13 +179,14 @@
             "Mylapore",
             "Coimbatore East"
           ],
-          "SVD / Opposition": [
+          "SVD / UF Coalitions": [
             "Patiala",
             "Lucknow Central",
             "Patna West",
             "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -193,7 +196,7 @@
       ]
     },
     "IN-05": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Uttarakhand Vidhan Sabha (1967 era): 70-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -203,18 +206,19 @@
         "legislature": "70-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "BJP": [
-            "Khatima",
-            "Rishikesh",
-            "Haridwar",
-            "Doiwala"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "INC": [
-            "Chakrata",
-            "Haldwani",
-            "Manglaur"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -234,18 +238,19 @@
         "legislature": "90-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "BJP": [
-            "Ladwa",
-            "Ambala Cantt",
-            "Karnal",
-            "Hisar"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "INC": [
-            "Garhi Sampla-Kiloi",
-            "Nuh",
-            "Thanesar"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "SVD / Coalition"
       },
       "sources": [
         {
@@ -255,7 +260,7 @@
       ]
     },
     "IN-07": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Delhi Vidhan Sabha (1967 era): 70-seat Delhi Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -265,19 +270,19 @@
         "legislature": "70-seat Delhi Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "BJP": [
-            "New Delhi",
-            "Kalkaji",
-            "Patparganj",
-            "Rohini"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "AAP": [
-            "Burari",
-            "Okhla",
-            "Seelampur",
-            "Ballimaran"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -287,7 +292,7 @@
       ]
     },
     "IN-08": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Rajasthan Vidhan Sabha (1967 era): 200-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -297,18 +302,19 @@
         "legislature": "200-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "BJP": [
-            "Sanganer",
-            "Vidhyadhar Nagar",
-            "Jhalrapatan",
-            "Udaipur"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "INC": [
-            "Sardarpura",
-            "Tonk",
-            "Laxmangarh"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -328,19 +334,19 @@
         "legislature": "403-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "BJP": [
-            "Gorakhpur Urban",
-            "Lucknow Cantt",
-            "Varanasi North",
-            "Ayodhya"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "SP": [
-            "Karhal",
-            "Jaswantnagar",
-            "Kannauj",
-            "Rampur"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "SVD / Coalition"
       },
       "sources": [
         {
@@ -360,17 +366,19 @@
         "legislature": "243-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "JD(U)": [
-            "Nalanda",
-            "Harnaut",
-            "Mokama"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "BJP": [
-            "Lakhisarai",
-            "Bankipur",
-            "Darbhanga"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "SVD / Coalition"
       },
       "sources": [
         {
@@ -380,7 +388,7 @@
       ]
     },
     "IN-11": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Sikkim Vidhan Sabha (1967 era): 32-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -390,13 +398,19 @@
         "legislature": "32-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "SKM": [
-            "Soreng-Chakung",
-            "Rhenock",
-            "Gangtok",
-            "Namchi-Singhithang"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
+          ],
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -406,7 +420,7 @@
       ]
     },
     "IN-12": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Arunachal Pradesh Vidhan Sabha (1967 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -416,17 +430,19 @@
         "legislature": "60-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "BJP": [
-            "Mukto",
-            "Itanagar",
-            "Pasighat West",
-            "Namsai"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "NPP": [
-            "Bordumsa-Diyun",
-            "Mebo"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -436,7 +452,7 @@
       ]
     },
     "IN-13": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Nagaland Vidhan Sabha (1967 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -446,16 +462,19 @@
         "legislature": "60-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "NDPP": [
-            "Northern Angami II",
-            "Chizami",
-            "Ghaspani I"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "BJP": [
-            "Alongtaki",
-            "Dimapur III"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -465,7 +484,7 @@
       ]
     },
     "IN-14": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Manipur Vidhan Sabha (1967 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -475,16 +494,19 @@
         "legislature": "60-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "BJP": [
-            "Heingang",
-            "Thongju",
-            "Nambol"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "NPP": [
-            "Tadubi",
-            "Wangoi"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -494,7 +516,7 @@
       ]
     },
     "IN-15": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Mizoram Vidhan Sabha (1967 era): 40-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -504,16 +526,19 @@
         "legislature": "40-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "ZPM": [
-            "Serchhip",
-            "Aizawl East I",
-            "Lunglei East"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "MNF": [
-            "Aizawl West III",
-            "Hachhek"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -523,7 +548,7 @@
       ]
     },
     "IN-16": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Tripura Vidhan Sabha (1967 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -533,16 +558,19 @@
         "legislature": "60-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "BJP": [
-            "Town Bordowali",
-            "Banamalipur",
-            "Dhanpur"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "TIPRA": [
-            "Takarjala",
-            "Charilam"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -552,7 +580,7 @@
       ]
     },
     "IN-17": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Meghalaya Vidhan Sabha (1967 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -562,16 +590,19 @@
         "legislature": "60-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "NPP": [
-            "South Tura",
-            "Nongstoin",
-            "Jowai"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "UDP": [
-            "Mairang",
-            "Sohra"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -581,7 +612,7 @@
       ]
     },
     "IN-18": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Assam Vidhan Sabha (1967 era): 126-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -591,18 +622,19 @@
         "legislature": "126-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "BJP": [
-            "Jalukbari",
-            "Dispur",
-            "Majuli",
-            "Dibrugarh"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "INC": [
-            "Titabor",
-            "Nazira",
-            "Dhubri"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -622,18 +654,19 @@
         "legislature": "294-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "AITC": [
-            "Bhabanipur",
-            "Singur",
-            "Tamluk",
-            "Ballygunge"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "BJP": [
-            "Nandigram",
-            "Siliguri",
-            "Alipurduar"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "SVD / Coalition"
       },
       "sources": [
         {
@@ -643,7 +676,7 @@
       ]
     },
     "IN-20": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Jharkhand Vidhan Sabha (1967 era): 81-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -653,18 +686,19 @@
         "legislature": "81-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "JMM": [
-            "Barhait",
-            "Dumka",
-            "Ghatshila",
-            "Chaibasa"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "BJP": [
-            "Jamshedpur East",
-            "Ranchi",
-            "Hazaribagh"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -684,18 +718,19 @@
         "legislature": "147-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "BJP": [
-            "Keonjhar",
-            "Sambalpur",
-            "Bhubaneswar Central",
-            "Puri"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "BJD": [
-            "Hinjili",
-            "Kantabanji (prior)",
-            "Bhandaripokhari"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "SVD / Coalition"
       },
       "sources": [
         {
@@ -705,7 +740,7 @@
       ]
     },
     "IN-22": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Chhattisgarh Vidhan Sabha (1967 era): 90-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -715,18 +750,19 @@
         "legislature": "90-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "BJP": [
-            "Kunkuri",
-            "Raipur City South",
-            "Bilaspur",
-            "Jagdalpur"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "INC": [
-            "Patan",
-            "Ambikapur (prior)",
-            "Konta"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -746,18 +782,19 @@
         "legislature": "230-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "BJP": [
-            "Budhni",
-            "Indore-1",
-            "Ujjain South",
-            "Gwalior"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "INC": [
-            "Raghogarh",
-            "Chhindwara",
-            "Laharpur"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "SVD / Coalition"
       },
       "sources": [
         {
@@ -767,7 +804,7 @@
       ]
     },
     "IN-24": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Gujarat Vidhan Sabha (1967 era): 182-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -777,18 +814,19 @@
         "legislature": "182-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "BJP": [
-            "Ghatlodia",
-            "Surat City West",
-            "Rajkot West",
-            "Maninagar"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "INC": [
-            "Vav",
-            "Danta",
-            "Jamjodhpur (AAP)"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -798,7 +836,7 @@
       ]
     },
     "IN-25": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Daman & Diu Vidhan Sabha (1967 era): Union Territory electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -813,13 +851,14 @@
             "Mylapore",
             "Coimbatore East"
           ],
-          "SVD / Opposition": [
+          "SVD / UF Coalitions": [
             "Patiala",
             "Lucknow Central",
             "Patna West",
             "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -829,7 +868,7 @@
       ]
     },
     "IN-26": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Dadra & Nagar Haveli Vidhan Sabha (1967 era): Union Territory electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -844,13 +883,14 @@
             "Mylapore",
             "Coimbatore East"
           ],
-          "SVD / Opposition": [
+          "SVD / UF Coalitions": [
             "Patiala",
             "Lucknow Central",
             "Patna West",
             "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -860,7 +900,7 @@
       ]
     },
     "IN-27": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Maharashtra Vidhan Sabha (1967 era): 288-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -870,17 +910,19 @@
         "legislature": "288-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "BJP": [
-            "Nagpur South West",
-            "Kamthi",
-            "Malabar Hill",
-            "Colaba"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "SS": [
-            "Kopri-Pachpakhadi",
-            "Kudal"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -890,7 +932,7 @@
       ]
     },
     "IN-28": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Andhra Pradesh & Telangana Vidhan Sabha (1967 era): 175-seat AP & 119-seat Telangana Vidhan Sabhas electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -900,17 +942,19 @@
         "legislature": "175-seat AP & 119-seat Telangana Vidhan Sabhas",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "TDP": [
-            "Kuppam",
-            "Mangalagiri",
-            "Vijayawada East",
-            "Guntur West"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "JSP": [
-            "Pithapuram",
-            "Bhimavaram"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -920,7 +964,7 @@
       ]
     },
     "IN-29": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Karnataka Vidhan Sabha (1967 era): 224-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -930,18 +974,19 @@
         "legislature": "224-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "INC": [
-            "Varuna",
-            "Kanakapura",
-            "Shantinagar",
-            "Channapatna"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "BJP": [
-            "Shikaripura",
-            "Padmanabhanagar",
-            "Hubli-Dharwad Central"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -951,7 +996,7 @@
       ]
     },
     "IN-30": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Goa Vidhan Sabha (1967 era): 40-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -961,18 +1006,19 @@
         "legislature": "40-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "BJP": [
-            "Sanquelim",
-            "Panaji",
-            "Dabolim",
-            "Valpoi"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "INC": [
-            "Margao (prior)",
-            "Cuncolim",
-            "Aldona"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -982,7 +1028,7 @@
       ]
     },
     "IN-31": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Lakshadweep Vidhan Sabha (1967 era): Union Territory electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -997,13 +1043,14 @@
             "Mylapore",
             "Coimbatore East"
           ],
-          "SVD / Opposition": [
+          "SVD / UF Coalitions": [
             "Patiala",
             "Lucknow Central",
             "Patna West",
             "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1013,7 +1060,7 @@
       ]
     },
     "IN-32": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "left-regional",
       "summary": "Kerala Vidhan Sabha (1967 era): 140-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -1023,18 +1070,19 @@
         "legislature": "140-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "CPI(M)": [
-            "Dharmadam",
-            "Mattanur",
-            "Kazhakootam",
-            "Thrissur"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "INC": [
-            "Puthuppally",
-            "Nemom (prior)",
-            "Aluva"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "CPI(M)-led United Front"
       },
       "sources": [
         {
@@ -1054,18 +1102,19 @@
         "legislature": "234-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "DMK": [
-            "Kolathur",
-            "Chepauk-Thiruvallikeni",
-            "Thiruvarur",
-            "Tiruvannamalai"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "AIADMK": [
-            "Edappadi",
-            "Bodinayakanur",
-            "Gummidipoondi (PMK)"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "DMK (C. N. Annadurai)"
       },
       "sources": [
         {
@@ -1075,7 +1124,7 @@
       ]
     },
     "IN-34": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Puducherry Vidhan Sabha (1967 era): 30-seat Puducherry Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -1085,16 +1134,19 @@
         "legislature": "30-seat Puducherry Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "AINRC": [
-            "Thattanchavady",
-            "Yanama (Ind)",
-            "Oulgaret (Ind)"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "BJP": [
-            "Lawspet",
-            "Kamaraj Nagar"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1104,7 +1156,7 @@
       ]
     },
     "IN-35": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Andaman & Nicobar Vidhan Sabha (1967 era): Union Territory electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1967",
@@ -1119,13 +1171,14 @@
             "Mylapore",
             "Coimbatore East"
           ],
-          "SVD / Opposition": [
+          "SVD / UF Coalitions": [
             "Patiala",
             "Lucknow Central",
             "Patna West",
             "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1137,7 +1190,7 @@
   },
   "records": {
     "IN-01-010": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Srinagar / Jammu (Jammu & Kashmir, 1967): Seat of the 90-seat Legislative Assembly during 1967 Vidhan Sabhas — Non-Congress Wave.",
       "tags": [
         "Jammu & Kashmir",
@@ -1147,24 +1200,19 @@
         "assembly": "90-seat Legislative Assembly",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "JKNC": [
-            "Ganderbal",
-            "Budgam",
-            "Eidgah",
-            "Pampore"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "BJP": [
-            "Jammu West",
-            "Nagrota",
-            "Udhampur West",
-            "Kathua"
-          ],
-          "INC": [
-            "Rajouri",
-            "Banihal",
-            "Dooru"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1178,7 +1226,7 @@
       ]
     },
     "IN-02-024": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Shimla / Kangra (Himachal Pradesh, 1967): Seat of the 68-seat Vidhan Sabha during 1967 Vidhan Sabhas — Non-Congress Wave.",
       "tags": [
         "Himachal Pradesh",
@@ -1188,19 +1236,19 @@
         "assembly": "68-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "INC": [
-            "Nadaun",
-            "Shimla Rural",
-            "Rohru",
-            "Haroli"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "BJP": [
-            "Seraj",
-            "Shimla",
-            "Hamirpur",
-            "Mandi"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1224,22 +1272,19 @@
         "assembly": "117-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "AAP": [
-            "Dhuri",
-            "Dirba",
-            "Sunam",
-            "Amritsar East"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "INC": [
-            "Gidderbaha",
-            "Bholath",
-            "Qadian"
-          ],
-          "SAD": [
-            "Majitha",
-            "Dera Baba Nanak"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "SVD / Coalition"
       },
       "sources": [
         {
@@ -1253,7 +1298,7 @@
       ]
     },
     "IN-05-060": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Dehradun (Uttarakhand, 1967): Seat of the 70-seat Vidhan Sabha during 1967 Vidhan Sabhas — Non-Congress Wave.",
       "tags": [
         "Uttarakhand",
@@ -1263,18 +1308,19 @@
         "assembly": "70-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "BJP": [
-            "Khatima",
-            "Rishikesh",
-            "Haridwar",
-            "Doiwala"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "INC": [
-            "Chakrata",
-            "Haldwani",
-            "Manglaur"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1288,7 +1334,7 @@
       ]
     },
     "IN-07-094": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "New Delhi (Delhi, 1967): Seat of the 70-seat Delhi Vidhan Sabha during 1967 Vidhan Sabhas — Non-Congress Wave.",
       "tags": [
         "Delhi",
@@ -1298,19 +1344,19 @@
         "assembly": "70-seat Delhi Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "BJP": [
-            "New Delhi",
-            "Kalkaji",
-            "Patparganj",
-            "Rohini"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "AAP": [
-            "Burari",
-            "Okhla",
-            "Seelampur",
-            "Ballimaran"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1324,7 +1370,7 @@
       ]
     },
     "IN-08-110": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Jaipur (Rajasthan, 1967): Seat of the 200-seat Vidhan Sabha during 1967 Vidhan Sabhas — Non-Congress Wave.",
       "tags": [
         "Rajasthan",
@@ -1334,18 +1380,19 @@
         "assembly": "200-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "BJP": [
-            "Sanganer",
-            "Vidhyadhar Nagar",
-            "Jhalrapatan",
-            "Udaipur"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "INC": [
-            "Sardarpura",
-            "Tonk",
-            "Laxmangarh"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1369,19 +1416,19 @@
         "assembly": "403-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "BJP": [
-            "Gorakhpur Urban",
-            "Lucknow Cantt",
-            "Varanasi North",
-            "Ayodhya"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "SP": [
-            "Karhal",
-            "Jaswantnagar",
-            "Kannauj",
-            "Rampur"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "SVD / Coalition"
       },
       "sources": [
         {
@@ -1405,22 +1452,19 @@
         "assembly": "243-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "JD(U)": [
-            "Nalanda",
-            "Harnaut",
-            "Mokama"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "BJP": [
-            "Lakhisarai",
-            "Bankipur",
-            "Darbhanga"
-          ],
-          "RJD": [
-            "Raghopur",
-            "Danapur",
-            "Mahua"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "SVD / Coalition"
       },
       "sources": [
         {
@@ -1434,7 +1478,7 @@
       ]
     },
     "IN-14-278": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Imphal (Manipur, 1967): Seat of the 60-seat Vidhan Sabha during 1967 Vidhan Sabhas — Non-Congress Wave.",
       "tags": [
         "Manipur",
@@ -1444,20 +1488,19 @@
         "assembly": "60-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "BJP": [
-            "Heingang",
-            "Thongju",
-            "Nambol"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "NPP": [
-            "Tadubi",
-            "Wangoi"
-          ],
-          "INC": [
-            "Thoubal",
-            "Wangkhem"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1471,7 +1514,7 @@
       ]
     },
     "IN-17-298": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Shillong (Meghalaya, 1967): Seat of the 60-seat Vidhan Sabha during 1967 Vidhan Sabhas — Non-Congress Wave.",
       "tags": [
         "Meghalaya",
@@ -1481,20 +1524,19 @@
         "assembly": "60-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "NPP": [
-            "South Tura",
-            "Nongstoin",
-            "Jowai"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "UDP": [
-            "Mairang",
-            "Sohra"
-          ],
-          "INC": [
-            "Nongpoh",
-            "Mawhati"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1508,7 +1550,7 @@
       ]
     },
     "IN-18-321": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Dispur / Kamrup (Assam, 1967): Seat of the 126-seat Vidhan Sabha during 1967 Vidhan Sabhas — Non-Congress Wave.",
       "tags": [
         "Assam",
@@ -1518,18 +1560,19 @@
         "assembly": "126-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "BJP": [
-            "Jalukbari",
-            "Dispur",
-            "Majuli",
-            "Dibrugarh"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "INC": [
-            "Titabor",
-            "Nazira",
-            "Dhubri"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1553,18 +1596,19 @@
         "assembly": "294-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "AITC": [
-            "Bhabanipur",
-            "Singur",
-            "Tamluk",
-            "Ballygunge"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "BJP": [
-            "Nandigram",
-            "Siliguri",
-            "Alipurduar"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "SVD / Coalition"
       },
       "sources": [
         {
@@ -1578,7 +1622,7 @@
       ]
     },
     "IN-20-364": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Ranchi (Jharkhand, 1967): Seat of the 81-seat Vidhan Sabha during 1967 Vidhan Sabhas — Non-Congress Wave.",
       "tags": [
         "Jharkhand",
@@ -1588,18 +1632,19 @@
         "assembly": "81-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "JMM": [
-            "Barhait",
-            "Dumka",
-            "Ghatshila",
-            "Chaibasa"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "BJP": [
-            "Jamshedpur East",
-            "Ranchi",
-            "Hazaribagh"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1623,18 +1668,19 @@
         "assembly": "147-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "BJP": [
-            "Keonjhar",
-            "Sambalpur",
-            "Bhubaneswar Central",
-            "Puri"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "BJD": [
-            "Hinjili",
-            "Kantabanji (prior)",
-            "Bhandaripokhari"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "SVD / Coalition"
       },
       "sources": [
         {
@@ -1648,7 +1694,7 @@
       ]
     },
     "IN-22-410": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Raipur (Chhattisgarh, 1967): Seat of the 90-seat Vidhan Sabha during 1967 Vidhan Sabhas — Non-Congress Wave.",
       "tags": [
         "Chhattisgarh",
@@ -1658,18 +1704,19 @@
         "assembly": "90-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "BJP": [
-            "Kunkuri",
-            "Raipur City South",
-            "Bilaspur",
-            "Jagdalpur"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "INC": [
-            "Patan",
-            "Ambikapur (prior)",
-            "Konta"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1693,18 +1740,19 @@
         "assembly": "230-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "BJP": [
-            "Budhni",
-            "Indore-1",
-            "Ujjain South",
-            "Gwalior"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "INC": [
-            "Raghogarh",
-            "Chhindwara",
-            "Laharpur"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "SVD / Coalition"
       },
       "sources": [
         {
@@ -1718,7 +1766,7 @@
       ]
     },
     "IN-24-474": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Gandhinagar / Ahmedabad (Gujarat, 1967): Seat of the 182-seat Vidhan Sabha during 1967 Vidhan Sabhas — Non-Congress Wave.",
       "tags": [
         "Gujarat",
@@ -1728,18 +1776,19 @@
         "assembly": "182-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "BJP": [
-            "Ghatlodia",
-            "Surat City West",
-            "Rajkot West",
-            "Maninagar"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "INC": [
-            "Vav",
-            "Danta",
-            "Jamjodhpur (AAP)"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1753,7 +1802,7 @@
       ]
     },
     "IN-27-519": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Mumbai (Maharashtra, 1967): Seat of the 288-seat Vidhan Sabha during 1967 Vidhan Sabhas — Non-Congress Wave.",
       "tags": [
         "Maharashtra",
@@ -1763,21 +1812,19 @@
         "assembly": "288-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "BJP": [
-            "Nagpur South West",
-            "Kamthi",
-            "Malabar Hill",
-            "Colaba"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "SS": [
-            "Kopri-Pachpakhadi",
-            "Kudal"
-          ],
-          "NCP": [
-            "Baramati",
-            "Yeola"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1791,7 +1838,7 @@
       ]
     },
     "IN-28-536": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Hyderabad / Amaravati (Andhra Pradesh & Telangana, 1967): Seat of the 175-seat AP & 119-seat Telangana Vidhan Sabhas during 1967 Vidhan Sabhas — Non-Congress Wave.",
       "tags": [
         "Andhra Pradesh & Telangana",
@@ -1801,21 +1848,19 @@
         "assembly": "175-seat AP & 119-seat Telangana Vidhan Sabhas",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "TDP": [
-            "Kuppam",
-            "Mangalagiri",
-            "Vijayawada East",
-            "Guntur West"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "JSP": [
-            "Pithapuram",
-            "Bhimavaram"
-          ],
-          "YSRCP": [
-            "Pulivendula",
-            "Punganur"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1829,7 +1874,7 @@
       ]
     },
     "IN-29-572": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Bengaluru (Karnataka, 1967): Seat of the 224-seat Vidhan Sabha during 1967 Vidhan Sabhas — Non-Congress Wave.",
       "tags": [
         "Karnataka",
@@ -1839,22 +1884,19 @@
         "assembly": "224-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "INC": [
-            "Varuna",
-            "Kanakapura",
-            "Shantinagar",
-            "Channapatna"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "BJP": [
-            "Shikaripura",
-            "Padmanabhanagar",
-            "Hubli-Dharwad Central"
-          ],
-          "JD(S)": [
-            "Holenarasipura",
-            "Channarayapatna"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1868,7 +1910,7 @@
       ]
     },
     "IN-30-585": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "congress-states",
       "summary": "Panaji (Goa, 1967): Seat of the 40-seat Vidhan Sabha during 1967 Vidhan Sabhas — Non-Congress Wave.",
       "tags": [
         "Goa",
@@ -1878,18 +1920,19 @@
         "assembly": "40-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "BJP": [
-            "Sanquelim",
-            "Panaji",
-            "Dabolim",
-            "Valpoi"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "INC": [
-            "Margao (prior)",
-            "Cuncolim",
-            "Aldona"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1903,7 +1946,7 @@
       ]
     },
     "IN-32-601": {
-      "primaryCategoryId": "regional-coalition",
+      "primaryCategoryId": "left-regional",
       "summary": "Thiruvananthapuram (Kerala, 1967): Seat of the 140-seat Vidhan Sabha during 1967 Vidhan Sabhas — Non-Congress Wave.",
       "tags": [
         "Kerala",
@@ -1913,18 +1956,19 @@
         "assembly": "140-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "CPI(M)": [
-            "Dharmadam",
-            "Mattanur",
-            "Kazhakootam",
-            "Thrissur"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "INC": [
-            "Puthuppally",
-            "Nemom (prior)",
-            "Aluva"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "CPI(M)-led United Front"
       },
       "sources": [
         {
@@ -1948,18 +1992,19 @@
         "assembly": "234-seat Vidhan Sabha",
         "era": "1967 Vidhan Sabhas — Non-Congress Wave",
         "constituenciesByParty": {
-          "DMK": [
-            "Kolathur",
-            "Chepauk-Thiruvallikeni",
-            "Thiruvarur",
-            "Tiruvannamalai"
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
           ],
-          "AIADMK": [
-            "Edappadi",
-            "Bodinayakanur",
-            "Gummidipoondi (PMK)"
+          "SVD / UF Coalitions": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
           ]
-        }
+        },
+        "rulingParty": "DMK (C. N. Annadurai)"
       },
       "sources": [
         {

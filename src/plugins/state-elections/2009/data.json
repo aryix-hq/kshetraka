@@ -63,7 +63,8 @@
             "Banihal",
             "Dooru"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -81,7 +82,8 @@
       ],
       "details": {
         "legislature": "Hill Development Councils",
-        "era": "2009–2010 Vidhan Sabhas"
+        "era": "2009–2010 Vidhan Sabhas",
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -91,7 +93,7 @@
       ]
     },
     "IN-02": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "bjp-nda-states",
       "summary": "Himachal Pradesh Vidhan Sabha (2009 era): 68-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 2009",
@@ -113,7 +115,8 @@
             "Hamirpur",
             "Mandi"
           ]
-        }
+        },
+        "rulingParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -123,7 +126,7 @@
       ]
     },
     "IN-03": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "bjp-nda-states",
       "summary": "Punjab Vidhan Sabha (2009 era): 117-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 2009",
@@ -148,7 +151,8 @@
             "Majitha",
             "Dera Baba Nanak"
           ]
-        }
+        },
+        "rulingParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -166,7 +170,8 @@
       ],
       "details": {
         "legislature": "Union Territory",
-        "era": "2009–2010 Vidhan Sabhas"
+        "era": "2009–2010 Vidhan Sabhas",
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -176,7 +181,7 @@
       ]
     },
     "IN-05": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "bjp-nda-states",
       "summary": "Uttarakhand Vidhan Sabha (2009 era): 70-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 2009",
@@ -197,7 +202,8 @@
             "Haldwani",
             "Manglaur"
           ]
-        }
+        },
+        "rulingParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -228,7 +234,8 @@
             "Nuh",
             "Thanesar"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -260,7 +267,8 @@
             "Seelampur",
             "Ballimaran"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -291,7 +299,8 @@
             "Tonk",
             "Laxmangarh"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -301,7 +310,7 @@
       ]
     },
     "IN-09": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "regional-coalition",
       "summary": "Uttar Pradesh Vidhan Sabha (2009 era): 403-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 2009",
@@ -323,7 +332,8 @@
             "Kannauj",
             "Rampur"
           ]
-        }
+        },
+        "rulingParty": "BSP / SP"
       },
       "sources": [
         {
@@ -333,7 +343,7 @@
       ]
     },
     "IN-10": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "bjp-nda-states",
       "summary": "Bihar Vidhan Sabha (2009 era): 243-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 2009",
@@ -358,7 +368,8 @@
             "Danapur",
             "Mahua"
           ]
-        }
+        },
+        "rulingParty": "JD(U)-BJP"
       },
       "sources": [
         {
@@ -384,7 +395,8 @@
             "Gangtok",
             "Namchi-Singhithang"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -414,7 +426,8 @@
             "Bordumsa-Diyun",
             "Mebo"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -443,7 +456,8 @@
             "Alongtaki",
             "Dimapur III"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -476,7 +490,8 @@
             "Thoubal",
             "Wangkhem"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -505,7 +520,8 @@
             "Aizawl West III",
             "Hachhek"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -515,7 +531,7 @@
       ]
     },
     "IN-16": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "left-regional",
       "summary": "Tripura Vidhan Sabha (2009 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 2009",
@@ -538,7 +554,8 @@
             "Sabroom",
             "Kailashahar"
           ]
-        }
+        },
+        "rulingParty": "Left Front"
       },
       "sources": [
         {
@@ -571,7 +588,8 @@
             "Nongpoh",
             "Mawhati"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -602,7 +620,8 @@
             "Nazira",
             "Dhubri"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -612,7 +631,7 @@
       ]
     },
     "IN-19": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "left-regional",
       "summary": "West Bengal Vidhan Sabha (2009 era): 294-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 2009",
@@ -633,7 +652,8 @@
             "Siliguri",
             "Alipurduar"
           ]
-        }
+        },
+        "rulingParty": "Left Front"
       },
       "sources": [
         {
@@ -664,7 +684,8 @@
             "Ranchi",
             "Hazaribagh"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -674,7 +695,7 @@
       ]
     },
     "IN-21": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "regional-coalition",
       "summary": "Odisha Vidhan Sabha (2009 era): 147-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 2009",
@@ -695,7 +716,8 @@
             "Kantabanji (prior)",
             "Bhandaripokhari"
           ]
-        }
+        },
+        "rulingParty": "BJD"
       },
       "sources": [
         {
@@ -705,7 +727,7 @@
       ]
     },
     "IN-22": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "bjp-nda-states",
       "summary": "Chhattisgarh Vidhan Sabha (2009 era): 90-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 2009",
@@ -726,7 +748,8 @@
             "Ambikapur (prior)",
             "Konta"
           ]
-        }
+        },
+        "rulingParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -736,7 +759,7 @@
       ]
     },
     "IN-23": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "bjp-nda-states",
       "summary": "Madhya Pradesh Vidhan Sabha (2009 era): 230-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 2009",
@@ -757,7 +780,8 @@
             "Chhindwara",
             "Laharpur"
           ]
-        }
+        },
+        "rulingParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -767,7 +791,7 @@
       ]
     },
     "IN-24": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "bjp-nda-states",
       "summary": "Gujarat Vidhan Sabha (2009 era): 182-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 2009",
@@ -788,7 +812,8 @@
             "Danta",
             "Jamjodhpur (AAP)"
           ]
-        }
+        },
+        "rulingParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -806,7 +831,8 @@
       ],
       "details": {
         "legislature": "Union Territory",
-        "era": "2009–2010 Vidhan Sabhas"
+        "era": "2009–2010 Vidhan Sabhas",
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -824,7 +850,8 @@
       ],
       "details": {
         "legislature": "Union Territory",
-        "era": "2009–2010 Vidhan Sabhas"
+        "era": "2009–2010 Vidhan Sabhas",
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -858,7 +885,8 @@
             "Baramati",
             "Yeola"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -892,7 +920,8 @@
             "Pulivendula",
             "Punganur"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -902,7 +931,7 @@
       ]
     },
     "IN-29": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "bjp-nda-states",
       "summary": "Karnataka Vidhan Sabha (2009 era): 224-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 2009",
@@ -927,7 +956,8 @@
             "Holenarasipura",
             "Channarayapatna"
           ]
-        }
+        },
+        "rulingParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -958,7 +988,8 @@
             "Cuncolim",
             "Aldona"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -976,7 +1007,8 @@
       ],
       "details": {
         "legislature": "Union Territory",
-        "era": "2009–2010 Vidhan Sabhas"
+        "era": "2009–2010 Vidhan Sabhas",
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -986,7 +1018,7 @@
       ]
     },
     "IN-32": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "left-regional",
       "summary": "Kerala Vidhan Sabha (2009 era): 140-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 2009",
@@ -1007,7 +1039,8 @@
             "Nemom (prior)",
             "Aluva"
           ]
-        }
+        },
+        "rulingParty": "CPI(M) (LDF)"
       },
       "sources": [
         {
@@ -1017,7 +1050,7 @@
       ]
     },
     "IN-33": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "regional-coalition",
       "summary": "Tamil Nadu Vidhan Sabha (2009 era): 234-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 2009",
@@ -1038,7 +1071,8 @@
             "Bodinayakanur",
             "Gummidipoondi (PMK)"
           ]
-        }
+        },
+        "rulingParty": "DMK / AIADMK"
       },
       "sources": [
         {
@@ -1067,7 +1101,8 @@
             "Lawspet",
             "Kamaraj Nagar"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1085,7 +1120,8 @@
       ],
       "details": {
         "legislature": "Union Territory",
-        "era": "2009–2010 Vidhan Sabhas"
+        "era": "2009–2010 Vidhan Sabhas",
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1124,7 +1160,8 @@
             "Banihal",
             "Dooru"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1138,7 +1175,7 @@
       ]
     },
     "IN-02-024": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "bjp-nda-states",
       "summary": "Shimla / Kangra (Himachal Pradesh, 2009): Seat of the 68-seat Vidhan Sabha during 2009–2010 Vidhan Sabhas.",
       "tags": [
         "Himachal Pradesh",
@@ -1160,7 +1197,8 @@
             "Hamirpur",
             "Mandi"
           ]
-        }
+        },
+        "rulingParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1174,7 +1212,7 @@
       ]
     },
     "IN-03-041": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "bjp-nda-states",
       "summary": "Punjab (Chandigarh) (Punjab, 2009): Seat of the 117-seat Vidhan Sabha during 2009–2010 Vidhan Sabhas.",
       "tags": [
         "Punjab",
@@ -1199,7 +1237,8 @@
             "Majitha",
             "Dera Baba Nanak"
           ]
-        }
+        },
+        "rulingParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1213,7 +1252,7 @@
       ]
     },
     "IN-05-060": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "bjp-nda-states",
       "summary": "Dehradun (Uttarakhand, 2009): Seat of the 70-seat Vidhan Sabha during 2009–2010 Vidhan Sabhas.",
       "tags": [
         "Uttarakhand",
@@ -1234,7 +1273,8 @@
             "Haldwani",
             "Manglaur"
           ]
-        }
+        },
+        "rulingParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1270,7 +1310,8 @@
             "Seelampur",
             "Ballimaran"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1305,7 +1346,8 @@
             "Tonk",
             "Laxmangarh"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1319,7 +1361,7 @@
       ]
     },
     "IN-09-157": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "regional-coalition",
       "summary": "Lucknow (Uttar Pradesh, 2009): Seat of the 403-seat Vidhan Sabha during 2009–2010 Vidhan Sabhas.",
       "tags": [
         "Uttar Pradesh",
@@ -1341,7 +1383,8 @@
             "Kannauj",
             "Rampur"
           ]
-        }
+        },
+        "rulingParty": "BSP / SP"
       },
       "sources": [
         {
@@ -1355,7 +1398,7 @@
       ]
     },
     "IN-10-230": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "bjp-nda-states",
       "summary": "Patna (Bihar, 2009): Seat of the 243-seat Vidhan Sabha during 2009–2010 Vidhan Sabhas.",
       "tags": [
         "Bihar",
@@ -1380,7 +1423,8 @@
             "Danapur",
             "Mahua"
           ]
-        }
+        },
+        "rulingParty": "JD(U)-BJP"
       },
       "sources": [
         {
@@ -1417,7 +1461,8 @@
             "Thoubal",
             "Wangkhem"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1454,7 +1499,8 @@
             "Nongpoh",
             "Mawhati"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1489,7 +1535,8 @@
             "Nazira",
             "Dhubri"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1503,7 +1550,7 @@
       ]
     },
     "IN-19-342": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "left-regional",
       "summary": "Kolkata (West Bengal, 2009): Seat of the 294-seat Vidhan Sabha during 2009–2010 Vidhan Sabhas.",
       "tags": [
         "West Bengal",
@@ -1524,7 +1571,8 @@
             "Siliguri",
             "Alipurduar"
           ]
-        }
+        },
+        "rulingParty": "Left Front"
       },
       "sources": [
         {
@@ -1559,7 +1607,8 @@
             "Ranchi",
             "Hazaribagh"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1573,7 +1622,7 @@
       ]
     },
     "IN-21-386": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "regional-coalition",
       "summary": "Bhubaneswar (Odisha, 2009): Seat of the 147-seat Vidhan Sabha during 2009–2010 Vidhan Sabhas.",
       "tags": [
         "Odisha",
@@ -1594,7 +1643,8 @@
             "Kantabanji (prior)",
             "Bhandaripokhari"
           ]
-        }
+        },
+        "rulingParty": "BJD"
       },
       "sources": [
         {
@@ -1608,7 +1658,7 @@
       ]
     },
     "IN-22-410": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "bjp-nda-states",
       "summary": "Raipur (Chhattisgarh, 2009): Seat of the 90-seat Vidhan Sabha during 2009–2010 Vidhan Sabhas.",
       "tags": [
         "Chhattisgarh",
@@ -1629,7 +1679,8 @@
             "Ambikapur (prior)",
             "Konta"
           ]
-        }
+        },
+        "rulingParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1643,7 +1694,7 @@
       ]
     },
     "IN-23-444": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "bjp-nda-states",
       "summary": "Bhopal (Madhya Pradesh, 2009): Seat of the 230-seat Vidhan Sabha during 2009–2010 Vidhan Sabhas.",
       "tags": [
         "Madhya Pradesh",
@@ -1664,7 +1715,8 @@
             "Chhindwara",
             "Laharpur"
           ]
-        }
+        },
+        "rulingParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1678,7 +1730,7 @@
       ]
     },
     "IN-24-474": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "bjp-nda-states",
       "summary": "Gandhinagar / Ahmedabad (Gujarat, 2009): Seat of the 182-seat Vidhan Sabha during 2009–2010 Vidhan Sabhas.",
       "tags": [
         "Gujarat",
@@ -1699,7 +1751,8 @@
             "Danta",
             "Jamjodhpur (AAP)"
           ]
-        }
+        },
+        "rulingParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1737,7 +1790,8 @@
             "Baramati",
             "Yeola"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1775,7 +1829,8 @@
             "Pulivendula",
             "Punganur"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1789,7 +1844,7 @@
       ]
     },
     "IN-29-572": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "bjp-nda-states",
       "summary": "Bengaluru (Karnataka, 2009): Seat of the 224-seat Vidhan Sabha during 2009–2010 Vidhan Sabhas.",
       "tags": [
         "Karnataka",
@@ -1814,7 +1869,8 @@
             "Holenarasipura",
             "Channarayapatna"
           ]
-        }
+        },
+        "rulingParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1849,7 +1905,8 @@
             "Cuncolim",
             "Aldona"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1863,7 +1920,7 @@
       ]
     },
     "IN-32-601": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "left-regional",
       "summary": "Thiruvananthapuram (Kerala, 2009): Seat of the 140-seat Vidhan Sabha during 2009–2010 Vidhan Sabhas.",
       "tags": [
         "Kerala",
@@ -1884,7 +1941,8 @@
             "Nemom (prior)",
             "Aluva"
           ]
-        }
+        },
+        "rulingParty": "CPI(M) (LDF)"
       },
       "sources": [
         {
@@ -1898,7 +1956,7 @@
       ]
     },
     "IN-33-603": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "regional-coalition",
       "summary": "Chennai (Tamil Nadu, 2009): Seat of the 234-seat Vidhan Sabha during 2009–2010 Vidhan Sabhas.",
       "tags": [
         "Tamil Nadu",
@@ -1919,7 +1977,8 @@
             "Bodinayakanur",
             "Gummidipoondi (PMK)"
           ]
-        }
+        },
+        "rulingParty": "DMK / AIADMK"
       },
       "sources": [
         {

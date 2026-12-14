@@ -36,7 +36,7 @@
   },
   "stateDefaults": {
     "IN-01": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "regional-coalition",
       "summary": "Jammu & Kashmir Vidhan Sabha (1977 era): 90-seat Legislative Assembly electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1977",
@@ -46,19 +46,23 @@
         "legislature": "90-seat Legislative Assembly",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "JKNC": [
-            "Ganderbal",
-            "Budgam",
-            "Eidgah",
-            "Pampore"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "BJP": [
-            "Jammu West",
-            "Nagrota",
-            "Udhampur West",
-            "Kathua"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "JKNC (Sheikh Abdullah)"
       },
       "sources": [
         {
@@ -68,7 +72,7 @@
       ]
     },
     "IN-99": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Ladakh Vidhan Sabha (1977 era): Hill Development Councils electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1977",
@@ -84,16 +88,17 @@
             "Jaipur",
             "Bhopal"
           ],
-          "CPI(M) (WB)": [
+          "CPI(M) Left Front": [
             "Jadavpur",
             "Ballygunge",
             "Burdwan"
           ],
-          "AIADMK (TN)": [
+          "AIADMK": [
             "Aruppukkottai",
             "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -113,19 +118,23 @@
         "legislature": "68-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "INC": [
-            "Nadaun",
-            "Shimla Rural",
-            "Rohru",
-            "Haroli"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "BJP": [
-            "Seraj",
-            "Shimla",
-            "Hamirpur",
-            "Mandi"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "Janata Party"
       },
       "sources": [
         {
@@ -145,18 +154,23 @@
         "legislature": "117-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "AAP": [
-            "Dhuri",
-            "Dirba",
-            "Sunam",
-            "Amritsar East"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "INC": [
-            "Gidderbaha",
-            "Bholath",
-            "Qadian"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "Janata Party"
       },
       "sources": [
         {
@@ -166,7 +180,7 @@
       ]
     },
     "IN-04": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Chandigarh Vidhan Sabha (1977 era): Union Territory electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1977",
@@ -182,16 +196,17 @@
             "Jaipur",
             "Bhopal"
           ],
-          "CPI(M) (WB)": [
+          "CPI(M) Left Front": [
             "Jadavpur",
             "Ballygunge",
             "Burdwan"
           ],
-          "AIADMK (TN)": [
+          "AIADMK": [
             "Aruppukkottai",
             "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -201,7 +216,7 @@
       ]
     },
     "IN-05": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Uttarakhand Vidhan Sabha (1977 era): 70-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1977",
@@ -211,18 +226,23 @@
         "legislature": "70-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "BJP": [
-            "Khatima",
-            "Rishikesh",
-            "Haridwar",
-            "Doiwala"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "INC": [
-            "Chakrata",
-            "Haldwani",
-            "Manglaur"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -242,18 +262,23 @@
         "legislature": "90-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "BJP": [
-            "Ladwa",
-            "Ambala Cantt",
-            "Karnal",
-            "Hisar"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "INC": [
-            "Garhi Sampla-Kiloi",
-            "Nuh",
-            "Thanesar"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "Janata Party"
       },
       "sources": [
         {
@@ -273,19 +298,23 @@
         "legislature": "70-seat Delhi Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "BJP": [
-            "New Delhi",
-            "Kalkaji",
-            "Patparganj",
-            "Rohini"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "AAP": [
-            "Burari",
-            "Okhla",
-            "Seelampur",
-            "Ballimaran"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "Janata Party"
       },
       "sources": [
         {
@@ -305,18 +334,23 @@
         "legislature": "200-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "BJP": [
-            "Sanganer",
-            "Vidhyadhar Nagar",
-            "Jhalrapatan",
-            "Udaipur"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "INC": [
-            "Sardarpura",
-            "Tonk",
-            "Laxmangarh"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "Janata Party"
       },
       "sources": [
         {
@@ -336,19 +370,23 @@
         "legislature": "403-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "BJP": [
-            "Gorakhpur Urban",
-            "Lucknow Cantt",
-            "Varanasi North",
-            "Ayodhya"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "SP": [
-            "Karhal",
-            "Jaswantnagar",
-            "Kannauj",
-            "Rampur"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "Janata Party"
       },
       "sources": [
         {
@@ -368,17 +406,23 @@
         "legislature": "243-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "JD(U)": [
-            "Nalanda",
-            "Harnaut",
-            "Mokama"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "BJP": [
-            "Lakhisarai",
-            "Bankipur",
-            "Darbhanga"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "Janata Party"
       },
       "sources": [
         {
@@ -388,7 +432,7 @@
       ]
     },
     "IN-11": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Sikkim Vidhan Sabha (1977 era): 32-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1977",
@@ -398,13 +442,23 @@
         "legislature": "32-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "SKM": [
-            "Soreng-Chakung",
-            "Rhenock",
-            "Gangtok",
-            "Namchi-Singhithang"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
+          ],
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -414,7 +468,7 @@
       ]
     },
     "IN-12": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Arunachal Pradesh Vidhan Sabha (1977 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1977",
@@ -424,17 +478,23 @@
         "legislature": "60-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "BJP": [
-            "Mukto",
-            "Itanagar",
-            "Pasighat West",
-            "Namsai"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "NPP": [
-            "Bordumsa-Diyun",
-            "Mebo"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -444,7 +504,7 @@
       ]
     },
     "IN-13": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Nagaland Vidhan Sabha (1977 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1977",
@@ -454,16 +514,23 @@
         "legislature": "60-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "NDPP": [
-            "Northern Angami II",
-            "Chizami",
-            "Ghaspani I"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "BJP": [
-            "Alongtaki",
-            "Dimapur III"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -473,7 +540,7 @@
       ]
     },
     "IN-14": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Manipur Vidhan Sabha (1977 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1977",
@@ -483,16 +550,23 @@
         "legislature": "60-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "BJP": [
-            "Heingang",
-            "Thongju",
-            "Nambol"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "NPP": [
-            "Tadubi",
-            "Wangoi"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -502,7 +576,7 @@
       ]
     },
     "IN-15": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Mizoram Vidhan Sabha (1977 era): 40-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1977",
@@ -512,16 +586,23 @@
         "legislature": "40-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "ZPM": [
-            "Serchhip",
-            "Aizawl East I",
-            "Lunglei East"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "MNF": [
-            "Aizawl West III",
-            "Hachhek"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -531,7 +612,7 @@
       ]
     },
     "IN-16": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "left-regional",
       "summary": "Tripura Vidhan Sabha (1977 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1977",
@@ -541,16 +622,23 @@
         "legislature": "60-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "BJP": [
-            "Town Bordowali",
-            "Banamalipur",
-            "Dhanpur"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "TIPRA": [
-            "Takarjala",
-            "Charilam"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "CPI(M) Left Front"
       },
       "sources": [
         {
@@ -560,7 +648,7 @@
       ]
     },
     "IN-17": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Meghalaya Vidhan Sabha (1977 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1977",
@@ -570,16 +658,23 @@
         "legislature": "60-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "NPP": [
-            "South Tura",
-            "Nongstoin",
-            "Jowai"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "UDP": [
-            "Mairang",
-            "Sohra"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -589,7 +684,7 @@
       ]
     },
     "IN-18": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Assam Vidhan Sabha (1977 era): 126-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1977",
@@ -599,18 +694,23 @@
         "legislature": "126-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "BJP": [
-            "Jalukbari",
-            "Dispur",
-            "Majuli",
-            "Dibrugarh"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "INC": [
-            "Titabor",
-            "Nazira",
-            "Dhubri"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -620,7 +720,7 @@
       ]
     },
     "IN-19": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "left-regional",
       "summary": "West Bengal Vidhan Sabha (1977 era): 294-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1977",
@@ -630,18 +730,23 @@
         "legislature": "294-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "AITC": [
-            "Bhabanipur",
-            "Singur",
-            "Tamluk",
-            "Ballygunge"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "BJP": [
-            "Nandigram",
-            "Siliguri",
-            "Alipurduar"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "CPI(M) Left Front"
       },
       "sources": [
         {
@@ -651,7 +756,7 @@
       ]
     },
     "IN-20": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Jharkhand Vidhan Sabha (1977 era): 81-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1977",
@@ -661,18 +766,23 @@
         "legislature": "81-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "JMM": [
-            "Barhait",
-            "Dumka",
-            "Ghatshila",
-            "Chaibasa"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "BJP": [
-            "Jamshedpur East",
-            "Ranchi",
-            "Hazaribagh"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -692,18 +802,23 @@
         "legislature": "147-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "BJP": [
-            "Keonjhar",
-            "Sambalpur",
-            "Bhubaneswar Central",
-            "Puri"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "BJD": [
-            "Hinjili",
-            "Kantabanji (prior)",
-            "Bhandaripokhari"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "Janata Party"
       },
       "sources": [
         {
@@ -713,7 +828,7 @@
       ]
     },
     "IN-22": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Chhattisgarh Vidhan Sabha (1977 era): 90-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1977",
@@ -723,18 +838,23 @@
         "legislature": "90-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "BJP": [
-            "Kunkuri",
-            "Raipur City South",
-            "Bilaspur",
-            "Jagdalpur"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "INC": [
-            "Patan",
-            "Ambikapur (prior)",
-            "Konta"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -754,18 +874,23 @@
         "legislature": "230-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "BJP": [
-            "Budhni",
-            "Indore-1",
-            "Ujjain South",
-            "Gwalior"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "INC": [
-            "Raghogarh",
-            "Chhindwara",
-            "Laharpur"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "Janata Party"
       },
       "sources": [
         {
@@ -785,18 +910,23 @@
         "legislature": "182-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "BJP": [
-            "Ghatlodia",
-            "Surat City West",
-            "Rajkot West",
-            "Maninagar"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "INC": [
-            "Vav",
-            "Danta",
-            "Jamjodhpur (AAP)"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "Janata Party"
       },
       "sources": [
         {
@@ -806,7 +936,7 @@
       ]
     },
     "IN-25": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Daman & Diu Vidhan Sabha (1977 era): Union Territory electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1977",
@@ -822,16 +952,17 @@
             "Jaipur",
             "Bhopal"
           ],
-          "CPI(M) (WB)": [
+          "CPI(M) Left Front": [
             "Jadavpur",
             "Ballygunge",
             "Burdwan"
           ],
-          "AIADMK (TN)": [
+          "AIADMK": [
             "Aruppukkottai",
             "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -841,7 +972,7 @@
       ]
     },
     "IN-26": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Dadra & Nagar Haveli Vidhan Sabha (1977 era): Union Territory electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1977",
@@ -857,16 +988,17 @@
             "Jaipur",
             "Bhopal"
           ],
-          "CPI(M) (WB)": [
+          "CPI(M) Left Front": [
             "Jadavpur",
             "Ballygunge",
             "Burdwan"
           ],
-          "AIADMK (TN)": [
+          "AIADMK": [
             "Aruppukkottai",
             "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -876,7 +1008,7 @@
       ]
     },
     "IN-27": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Maharashtra Vidhan Sabha (1977 era): 288-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1977",
@@ -886,17 +1018,23 @@
         "legislature": "288-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "BJP": [
-            "Nagpur South West",
-            "Kamthi",
-            "Malabar Hill",
-            "Colaba"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "SS": [
-            "Kopri-Pachpakhadi",
-            "Kudal"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -906,7 +1044,7 @@
       ]
     },
     "IN-28": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Andhra Pradesh & Telangana Vidhan Sabha (1977 era): 175-seat AP & 119-seat Telangana Vidhan Sabhas electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1977",
@@ -916,17 +1054,23 @@
         "legislature": "175-seat AP & 119-seat Telangana Vidhan Sabhas",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "TDP": [
-            "Kuppam",
-            "Mangalagiri",
-            "Vijayawada East",
-            "Guntur West"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "JSP": [
-            "Pithapuram",
-            "Bhimavaram"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -936,7 +1080,7 @@
       ]
     },
     "IN-29": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Karnataka Vidhan Sabha (1977 era): 224-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1977",
@@ -946,18 +1090,23 @@
         "legislature": "224-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "INC": [
-            "Varuna",
-            "Kanakapura",
-            "Shantinagar",
-            "Channapatna"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "BJP": [
-            "Shikaripura",
-            "Padmanabhanagar",
-            "Hubli-Dharwad Central"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -967,7 +1116,7 @@
       ]
     },
     "IN-30": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Goa Vidhan Sabha (1977 era): 40-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1977",
@@ -977,18 +1126,23 @@
         "legislature": "40-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "BJP": [
-            "Sanquelim",
-            "Panaji",
-            "Dabolim",
-            "Valpoi"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "INC": [
-            "Margao (prior)",
-            "Cuncolim",
-            "Aldona"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -998,7 +1152,7 @@
       ]
     },
     "IN-31": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Lakshadweep Vidhan Sabha (1977 era): Union Territory electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1977",
@@ -1014,16 +1168,17 @@
             "Jaipur",
             "Bhopal"
           ],
-          "CPI(M) (WB)": [
+          "CPI(M) Left Front": [
             "Jadavpur",
             "Ballygunge",
             "Burdwan"
           ],
-          "AIADMK (TN)": [
+          "AIADMK": [
             "Aruppukkottai",
             "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1033,7 +1188,7 @@
       ]
     },
     "IN-32": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Kerala Vidhan Sabha (1977 era): 140-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1977",
@@ -1043,18 +1198,23 @@
         "legislature": "140-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "CPI(M)": [
-            "Dharmadam",
-            "Mattanur",
-            "Kazhakootam",
-            "Thrissur"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "INC": [
-            "Puthuppally",
-            "Nemom (prior)",
-            "Aluva"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1064,7 +1224,7 @@
       ]
     },
     "IN-33": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "regional-coalition",
       "summary": "Tamil Nadu Vidhan Sabha (1977 era): 234-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1977",
@@ -1074,18 +1234,23 @@
         "legislature": "234-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "DMK": [
-            "Kolathur",
-            "Chepauk-Thiruvallikeni",
-            "Thiruvarur",
-            "Tiruvannamalai"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
+          ],
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
           ],
           "AIADMK": [
-            "Edappadi",
-            "Bodinayakanur",
-            "Gummidipoondi (PMK)"
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "AIADMK (M. G. Ramachandran)"
       },
       "sources": [
         {
@@ -1095,7 +1260,7 @@
       ]
     },
     "IN-34": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Puducherry Vidhan Sabha (1977 era): 30-seat Puducherry Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1977",
@@ -1105,16 +1270,23 @@
         "legislature": "30-seat Puducherry Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "AINRC": [
-            "Thattanchavady",
-            "Yanama (Ind)",
-            "Oulgaret (Ind)"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "BJP": [
-            "Lawspet",
-            "Kamaraj Nagar"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1124,7 +1296,7 @@
       ]
     },
     "IN-35": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Andaman & Nicobar Vidhan Sabha (1977 era): Union Territory electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1977",
@@ -1140,16 +1312,17 @@
             "Jaipur",
             "Bhopal"
           ],
-          "CPI(M) (WB)": [
+          "CPI(M) Left Front": [
             "Jadavpur",
             "Ballygunge",
             "Burdwan"
           ],
-          "AIADMK (TN)": [
+          "AIADMK": [
             "Aruppukkottai",
             "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1161,7 +1334,7 @@
   },
   "records": {
     "IN-01-010": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "regional-coalition",
       "summary": "Srinagar / Jammu (Jammu & Kashmir, 1977): Seat of the 90-seat Legislative Assembly during 1977 Vidhan Sabhas — Janata & Left Front.",
       "tags": [
         "Jammu & Kashmir",
@@ -1171,24 +1344,23 @@
         "assembly": "90-seat Legislative Assembly",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "JKNC": [
-            "Ganderbal",
-            "Budgam",
-            "Eidgah",
-            "Pampore"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "BJP": [
-            "Jammu West",
-            "Nagrota",
-            "Udhampur West",
-            "Kathua"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
           ],
-          "INC": [
-            "Rajouri",
-            "Banihal",
-            "Dooru"
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "JKNC (Sheikh Abdullah)"
       },
       "sources": [
         {
@@ -1212,19 +1384,23 @@
         "assembly": "68-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "INC": [
-            "Nadaun",
-            "Shimla Rural",
-            "Rohru",
-            "Haroli"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "BJP": [
-            "Seraj",
-            "Shimla",
-            "Hamirpur",
-            "Mandi"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "Janata Party"
       },
       "sources": [
         {
@@ -1248,22 +1424,23 @@
         "assembly": "117-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "AAP": [
-            "Dhuri",
-            "Dirba",
-            "Sunam",
-            "Amritsar East"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "INC": [
-            "Gidderbaha",
-            "Bholath",
-            "Qadian"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
           ],
-          "SAD": [
-            "Majitha",
-            "Dera Baba Nanak"
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "Janata Party"
       },
       "sources": [
         {
@@ -1277,7 +1454,7 @@
       ]
     },
     "IN-05-060": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Dehradun (Uttarakhand, 1977): Seat of the 70-seat Vidhan Sabha during 1977 Vidhan Sabhas — Janata & Left Front.",
       "tags": [
         "Uttarakhand",
@@ -1287,18 +1464,23 @@
         "assembly": "70-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "BJP": [
-            "Khatima",
-            "Rishikesh",
-            "Haridwar",
-            "Doiwala"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "INC": [
-            "Chakrata",
-            "Haldwani",
-            "Manglaur"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1322,19 +1504,23 @@
         "assembly": "70-seat Delhi Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "BJP": [
-            "New Delhi",
-            "Kalkaji",
-            "Patparganj",
-            "Rohini"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "AAP": [
-            "Burari",
-            "Okhla",
-            "Seelampur",
-            "Ballimaran"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "Janata Party"
       },
       "sources": [
         {
@@ -1358,18 +1544,23 @@
         "assembly": "200-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "BJP": [
-            "Sanganer",
-            "Vidhyadhar Nagar",
-            "Jhalrapatan",
-            "Udaipur"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "INC": [
-            "Sardarpura",
-            "Tonk",
-            "Laxmangarh"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "Janata Party"
       },
       "sources": [
         {
@@ -1393,19 +1584,23 @@
         "assembly": "403-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "BJP": [
-            "Gorakhpur Urban",
-            "Lucknow Cantt",
-            "Varanasi North",
-            "Ayodhya"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "SP": [
-            "Karhal",
-            "Jaswantnagar",
-            "Kannauj",
-            "Rampur"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "Janata Party"
       },
       "sources": [
         {
@@ -1429,22 +1624,23 @@
         "assembly": "243-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "JD(U)": [
-            "Nalanda",
-            "Harnaut",
-            "Mokama"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "BJP": [
-            "Lakhisarai",
-            "Bankipur",
-            "Darbhanga"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
           ],
-          "RJD": [
-            "Raghopur",
-            "Danapur",
-            "Mahua"
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "Janata Party"
       },
       "sources": [
         {
@@ -1458,7 +1654,7 @@
       ]
     },
     "IN-14-278": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Imphal (Manipur, 1977): Seat of the 60-seat Vidhan Sabha during 1977 Vidhan Sabhas — Janata & Left Front.",
       "tags": [
         "Manipur",
@@ -1468,20 +1664,23 @@
         "assembly": "60-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "BJP": [
-            "Heingang",
-            "Thongju",
-            "Nambol"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "NPP": [
-            "Tadubi",
-            "Wangoi"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
           ],
-          "INC": [
-            "Thoubal",
-            "Wangkhem"
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1495,7 +1694,7 @@
       ]
     },
     "IN-17-298": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Shillong (Meghalaya, 1977): Seat of the 60-seat Vidhan Sabha during 1977 Vidhan Sabhas — Janata & Left Front.",
       "tags": [
         "Meghalaya",
@@ -1505,20 +1704,23 @@
         "assembly": "60-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "NPP": [
-            "South Tura",
-            "Nongstoin",
-            "Jowai"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "UDP": [
-            "Mairang",
-            "Sohra"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
           ],
-          "INC": [
-            "Nongpoh",
-            "Mawhati"
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1532,7 +1734,7 @@
       ]
     },
     "IN-18-321": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Dispur / Kamrup (Assam, 1977): Seat of the 126-seat Vidhan Sabha during 1977 Vidhan Sabhas — Janata & Left Front.",
       "tags": [
         "Assam",
@@ -1542,18 +1744,23 @@
         "assembly": "126-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "BJP": [
-            "Jalukbari",
-            "Dispur",
-            "Majuli",
-            "Dibrugarh"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "INC": [
-            "Titabor",
-            "Nazira",
-            "Dhubri"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1567,7 +1774,7 @@
       ]
     },
     "IN-19-342": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "left-regional",
       "summary": "Kolkata (West Bengal, 1977): Seat of the 294-seat Vidhan Sabha during 1977 Vidhan Sabhas — Janata & Left Front.",
       "tags": [
         "West Bengal",
@@ -1577,18 +1784,23 @@
         "assembly": "294-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "AITC": [
-            "Bhabanipur",
-            "Singur",
-            "Tamluk",
-            "Ballygunge"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "BJP": [
-            "Nandigram",
-            "Siliguri",
-            "Alipurduar"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "CPI(M) Left Front"
       },
       "sources": [
         {
@@ -1602,7 +1814,7 @@
       ]
     },
     "IN-20-364": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Ranchi (Jharkhand, 1977): Seat of the 81-seat Vidhan Sabha during 1977 Vidhan Sabhas — Janata & Left Front.",
       "tags": [
         "Jharkhand",
@@ -1612,18 +1824,23 @@
         "assembly": "81-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "JMM": [
-            "Barhait",
-            "Dumka",
-            "Ghatshila",
-            "Chaibasa"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "BJP": [
-            "Jamshedpur East",
-            "Ranchi",
-            "Hazaribagh"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1647,18 +1864,23 @@
         "assembly": "147-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "BJP": [
-            "Keonjhar",
-            "Sambalpur",
-            "Bhubaneswar Central",
-            "Puri"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "BJD": [
-            "Hinjili",
-            "Kantabanji (prior)",
-            "Bhandaripokhari"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "Janata Party"
       },
       "sources": [
         {
@@ -1672,7 +1894,7 @@
       ]
     },
     "IN-22-410": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Raipur (Chhattisgarh, 1977): Seat of the 90-seat Vidhan Sabha during 1977 Vidhan Sabhas — Janata & Left Front.",
       "tags": [
         "Chhattisgarh",
@@ -1682,18 +1904,23 @@
         "assembly": "90-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "BJP": [
-            "Kunkuri",
-            "Raipur City South",
-            "Bilaspur",
-            "Jagdalpur"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "INC": [
-            "Patan",
-            "Ambikapur (prior)",
-            "Konta"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1717,18 +1944,23 @@
         "assembly": "230-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "BJP": [
-            "Budhni",
-            "Indore-1",
-            "Ujjain South",
-            "Gwalior"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "INC": [
-            "Raghogarh",
-            "Chhindwara",
-            "Laharpur"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "Janata Party"
       },
       "sources": [
         {
@@ -1752,18 +1984,23 @@
         "assembly": "182-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "BJP": [
-            "Ghatlodia",
-            "Surat City West",
-            "Rajkot West",
-            "Maninagar"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "INC": [
-            "Vav",
-            "Danta",
-            "Jamjodhpur (AAP)"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "Janata Party"
       },
       "sources": [
         {
@@ -1777,7 +2014,7 @@
       ]
     },
     "IN-27-519": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Mumbai (Maharashtra, 1977): Seat of the 288-seat Vidhan Sabha during 1977 Vidhan Sabhas — Janata & Left Front.",
       "tags": [
         "Maharashtra",
@@ -1787,21 +2024,23 @@
         "assembly": "288-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "BJP": [
-            "Nagpur South West",
-            "Kamthi",
-            "Malabar Hill",
-            "Colaba"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "SS": [
-            "Kopri-Pachpakhadi",
-            "Kudal"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
           ],
-          "NCP": [
-            "Baramati",
-            "Yeola"
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1815,7 +2054,7 @@
       ]
     },
     "IN-28-536": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Hyderabad / Amaravati (Andhra Pradesh & Telangana, 1977): Seat of the 175-seat AP & 119-seat Telangana Vidhan Sabhas during 1977 Vidhan Sabhas — Janata & Left Front.",
       "tags": [
         "Andhra Pradesh & Telangana",
@@ -1825,21 +2064,23 @@
         "assembly": "175-seat AP & 119-seat Telangana Vidhan Sabhas",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "TDP": [
-            "Kuppam",
-            "Mangalagiri",
-            "Vijayawada East",
-            "Guntur West"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "JSP": [
-            "Pithapuram",
-            "Bhimavaram"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
           ],
-          "YSRCP": [
-            "Pulivendula",
-            "Punganur"
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1853,7 +2094,7 @@
       ]
     },
     "IN-29-572": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Bengaluru (Karnataka, 1977): Seat of the 224-seat Vidhan Sabha during 1977 Vidhan Sabhas — Janata & Left Front.",
       "tags": [
         "Karnataka",
@@ -1863,22 +2104,23 @@
         "assembly": "224-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "INC": [
-            "Varuna",
-            "Kanakapura",
-            "Shantinagar",
-            "Channapatna"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "BJP": [
-            "Shikaripura",
-            "Padmanabhanagar",
-            "Hubli-Dharwad Central"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
           ],
-          "JD(S)": [
-            "Holenarasipura",
-            "Channarayapatna"
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1892,7 +2134,7 @@
       ]
     },
     "IN-30-585": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Panaji (Goa, 1977): Seat of the 40-seat Vidhan Sabha during 1977 Vidhan Sabhas — Janata & Left Front.",
       "tags": [
         "Goa",
@@ -1902,18 +2144,23 @@
         "assembly": "40-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "BJP": [
-            "Sanquelim",
-            "Panaji",
-            "Dabolim",
-            "Valpoi"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "INC": [
-            "Margao (prior)",
-            "Cuncolim",
-            "Aldona"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1927,7 +2174,7 @@
       ]
     },
     "IN-32-601": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "congress-states",
       "summary": "Thiruvananthapuram (Kerala, 1977): Seat of the 140-seat Vidhan Sabha during 1977 Vidhan Sabhas — Janata & Left Front.",
       "tags": [
         "Kerala",
@@ -1937,18 +2184,23 @@
         "assembly": "140-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "CPI(M)": [
-            "Dharmadam",
-            "Mattanur",
-            "Kazhakootam",
-            "Thrissur"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
           ],
-          "INC": [
-            "Puthuppally",
-            "Nemom (prior)",
-            "Aluva"
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
+          ],
+          "AIADMK": [
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1962,7 +2214,7 @@
       ]
     },
     "IN-33-603": {
-      "primaryCategoryId": "janata-regional",
+      "primaryCategoryId": "regional-coalition",
       "summary": "Chennai (Tamil Nadu, 1977): Seat of the 234-seat Vidhan Sabha during 1977 Vidhan Sabhas — Janata & Left Front.",
       "tags": [
         "Tamil Nadu",
@@ -1972,18 +2224,23 @@
         "assembly": "234-seat Vidhan Sabha",
         "era": "1977 Vidhan Sabhas — Janata & Left Front",
         "constituenciesByParty": {
-          "DMK": [
-            "Kolathur",
-            "Chepauk-Thiruvallikeni",
-            "Thiruvarur",
-            "Tiruvannamalai"
+          "Janata Party": [
+            "Lucknow",
+            "Patna",
+            "Jaipur",
+            "Bhopal"
+          ],
+          "CPI(M) Left Front": [
+            "Jadavpur",
+            "Ballygunge",
+            "Burdwan"
           ],
           "AIADMK": [
-            "Edappadi",
-            "Bodinayakanur",
-            "Gummidipoondi (PMK)"
+            "Aruppukkottai",
+            "Madurai West"
           ]
-        }
+        },
+        "rulingParty": "AIADMK (M. G. Ramachandran)"
       },
       "sources": [
         {

@@ -13,6 +13,6 @@
 ## Datasets
 - [Regional Art Forms & Performing Arts](https://www.kshetraka.in/layer/art-forms): Evergreen cultural layer (`CC BY 4.0`).
 - [Heritage Sites & Landmarks](https://www.kshetraka.in/layer/landmarks): Evergreen cultural layer (`CC BY 4.0`).
-- [Major Spoken Languages (2011 Census)](https://www.kshetraka.in/year/2011): Time-series linguistic layer (`CC BY 4.0`).
+- [Major Spoken Languages (2011 Census)](https://www.kshetraka.in/layer/languages-2011): Time-series linguistic layer (`CC BY 4.0`).
 - [Dominion of India & Princely Accessions (1947)](https://www.kshetraka.in/year/1947): Time-series historical snapshot (`CC BY 4.0`).
 - [States Reorganisation (1956)](https://www.kshetraka.in/year/1956): Time-series historical snapshot (`CC BY 4.0`).

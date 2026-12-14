@@ -103,24 +103,23 @@ function main() {
   ];
 
   for (const p of catalog.plugins) {
-    if (p.temporalMode === "time-series" && p.year) {
+    routes.push({
+      file: path.join("layer", `${p.id}.html`),
+      canonicalPath: `/layer/${p.id}`,
+      title: `${p.name} — Kshetraka Atlas`,
+      description: p.description,
+      jsonLd: {
+        "@context": "https://schema.org",
+        "@type": "Dataset",
+        name: p.name,
+        description: p.description,
+        license: p.licenseMetadata.licenseUrl
+      }
+    });
+    if (p.domain === "polities" && p.year) {
       routes.push({
         file: path.join("year", `${p.year}.html`),
         canonicalPath: `/year/${p.year}`,
-        title: `${p.name} — Kshetraka Atlas`,
-        description: p.description,
-        jsonLd: {
-          "@context": "https://schema.org",
-          "@type": "Dataset",
-          name: p.name,
-          description: p.description,
-          license: p.licenseMetadata.licenseUrl
-        }
-      });
-    } else {
-      routes.push({
-        file: path.join("layer", `${p.id}.html`),
-        canonicalPath: `/layer/${p.id}`,
         title: `${p.name} — Kshetraka Atlas`,
         description: p.description,
         jsonLd: {
@@ -144,7 +143,8 @@ function main() {
     }
   }
 
-  const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
+  const uniqueUrls = Array.from(new Set(urls));
+  const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${uniqueUrls
     .map((u) => `  <url><loc>${u}</loc></url>`)
     .join("\n")}\n</urlset>\n`;
   fs.writeFileSync(path.join(distDir, "sitemap.xml"), sitemapXml);

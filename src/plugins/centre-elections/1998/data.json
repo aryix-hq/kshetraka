@@ -3,45 +3,50 @@
   "year": 1998,
   "snapshotDate": "1998-03-19",
   "categories": {
-    "inc-majority": {
-      "categoryId": "inc-majority",
-      "label": "Indian National Congress Majority",
+    "bjp-nda": {
+      "categoryId": "bjp-nda",
+      "label": "BJP / NDA",
+      "paletteToken": "ochre-saffron"
+    },
+    "inc-upa": {
+      "categoryId": "inc-upa",
+      "label": "INC / UPA / INDIA",
       "paletteToken": "indus-cerulean"
     },
-    "inc-coalition": {
-      "categoryId": "inc-coalition",
-      "label": "Congress Minority / Coalition",
+    "left-front": {
+      "categoryId": "left-front",
+      "label": "Left Front / CPI(M) / CPI",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "regional-south": {
+      "categoryId": "regional-south",
+      "label": "DMK / AIADMK / TDP / YSRCP / BRS",
       "paletteToken": "peacock-teal"
     },
-    "janata-coalition": {
-      "categoryId": "janata-coalition",
-      "label": "Janata Party / National Front",
+    "regional-east": {
+      "categoryId": "regional-east",
+      "label": "AITC / BJD / JMM / NE Regional",
       "paletteToken": "cardamom-sage"
     },
-    "united-front": {
-      "categoryId": "united-front",
-      "label": "United Front Coalition",
-      "paletteToken": "deccan-slate"
-    },
-    "upa-coalition": {
-      "categoryId": "upa-coalition",
-      "label": "United Progressive Alliance (UPA)",
+    "regional-north": {
+      "categoryId": "regional-north",
+      "label": "SP / BSP / JD / RJD / AAP / SAD",
       "paletteToken": "turmeric-gold"
     },
-    "nda-coalition": {
-      "categoryId": "nda-coalition",
-      "label": "National Democratic Alliance (NDA)",
-      "paletteToken": "ochre-saffron"
+    "other-regional": {
+      "categoryId": "other-regional",
+      "label": "State & Independent Parties",
+      "paletteToken": "sandstone-rose"
     }
   },
   "stateDefaults": {
     "IN-01": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Jammu & Kashmir (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 4 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:4"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -75,7 +80,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -85,12 +91,12 @@
       ]
     },
     "IN-99": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Ladakh (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:0"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -124,7 +130,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -134,12 +141,12 @@
       ]
     },
     "IN-02": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Himachal Pradesh (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 3 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:3"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -173,7 +180,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -183,12 +191,12 @@
       ]
     },
     "IN-03": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "regional-north",
       "summary": "Punjab (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 7 Rajya Sabha seats.",
       "tags": [
+        "SAD / INC",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:7"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -222,7 +230,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "SAD / INC"
       },
       "sources": [
         {
@@ -232,12 +241,12 @@
       ]
     },
     "IN-04": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Chandigarh (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:0"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -271,7 +280,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -281,12 +291,12 @@
       ]
     },
     "IN-05": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Uttarakhand (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 3 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:3"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -320,7 +330,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -330,12 +341,12 @@
       ]
     },
     "IN-06": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Haryana (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 5 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:5"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -369,7 +380,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -379,12 +391,12 @@
       ]
     },
     "IN-07": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Delhi (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 3 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:3"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -418,7 +430,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -428,12 +441,12 @@
       ]
     },
     "IN-08": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Rajasthan (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 10 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:10"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -467,7 +480,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -477,12 +491,12 @@
       ]
     },
     "IN-09": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Uttar Pradesh (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 31 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:31"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -516,7 +530,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -526,12 +541,12 @@
       ]
     },
     "IN-10": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "regional-north",
       "summary": "Bihar (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 16 Rajya Sabha seats.",
       "tags": [
+        "Janata Dal / RJD",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:16"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -565,7 +580,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "Janata Dal / RJD"
       },
       "sources": [
         {
@@ -575,12 +591,12 @@
       ]
     },
     "IN-11": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Sikkim (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:1"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -614,7 +630,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -624,12 +641,12 @@
       ]
     },
     "IN-12": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Arunachal Pradesh (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:1"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -663,7 +680,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -673,12 +691,12 @@
       ]
     },
     "IN-13": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Nagaland (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:1"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -712,7 +730,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -722,12 +741,12 @@
       ]
     },
     "IN-14": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Manipur (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:1"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -761,7 +780,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -771,12 +791,12 @@
       ]
     },
     "IN-15": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Mizoram (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:1"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -810,7 +830,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -820,12 +841,12 @@
       ]
     },
     "IN-16": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "left-front",
       "summary": "Tripura (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 1 Rajya Sabha seats.",
       "tags": [
+        "CPI(M) / Left",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:1"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -859,7 +880,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "CPI(M) / Left"
       },
       "sources": [
         {
@@ -869,12 +891,12 @@
       ]
     },
     "IN-17": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Meghalaya (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:1"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -908,7 +930,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -918,12 +941,12 @@
       ]
     },
     "IN-18": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Assam (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 7 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:7"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -957,7 +980,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -967,12 +991,12 @@
       ]
     },
     "IN-19": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "left-front",
       "summary": "West Bengal (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 16 Rajya Sabha seats.",
       "tags": [
+        "CPI(M) / Left",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:16"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1006,7 +1030,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "CPI(M) / Left"
       },
       "sources": [
         {
@@ -1016,12 +1041,12 @@
       ]
     },
     "IN-20": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Jharkhand (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 6 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:6"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1055,7 +1080,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1065,12 +1091,12 @@
       ]
     },
     "IN-21": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "regional-east",
       "summary": "Odisha (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 10 Rajya Sabha seats.",
       "tags": [
+        "BJD-BJP",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:10"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1104,7 +1130,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "BJD-BJP"
       },
       "sources": [
         {
@@ -1114,12 +1141,12 @@
       ]
     },
     "IN-22": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Chhattisgarh (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 5 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:5"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1153,7 +1180,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1163,12 +1191,12 @@
       ]
     },
     "IN-23": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Madhya Pradesh (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 11 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:11"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1202,7 +1230,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1212,12 +1241,12 @@
       ]
     },
     "IN-24": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Gujarat (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 11 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:11"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1251,7 +1280,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1261,12 +1291,12 @@
       ]
     },
     "IN-25": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Daman & Diu (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:0"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1300,7 +1330,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1310,12 +1341,12 @@
       ]
     },
     "IN-26": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Dadra & Nagar Haveli (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:0"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1349,7 +1380,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1359,12 +1391,12 @@
       ]
     },
     "IN-27": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "Maharashtra (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 19 Rajya Sabha seats.",
       "tags": [
+        "BJP / NDA",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:19"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1398,7 +1430,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {
@@ -1408,12 +1441,12 @@
       ]
     },
     "IN-28": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "regional-south",
       "summary": "Andhra Pradesh & Telangana (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 18 Rajya Sabha seats.",
       "tags": [
+        "INC / TDP",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:18"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1447,7 +1480,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "INC / TDP"
       },
       "sources": [
         {
@@ -1457,12 +1491,12 @@
       ]
     },
     "IN-29": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Karnataka (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 12 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:12"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1496,7 +1530,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1506,12 +1541,12 @@
       ]
     },
     "IN-30": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Goa (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:1"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1545,7 +1580,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1555,12 +1591,12 @@
       ]
     },
     "IN-31": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Lakshadweep (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:0"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1594,7 +1630,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1604,12 +1641,12 @@
       ]
     },
     "IN-32": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "left-front",
       "summary": "Kerala (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 9 Rajya Sabha seats.",
       "tags": [
+        "CPI(M) / Left",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:9"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1643,7 +1680,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "CPI(M) / Left"
       },
       "sources": [
         {
@@ -1653,12 +1691,12 @@
       ]
     },
     "IN-33": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "regional-south",
       "summary": "Tamil Nadu (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 18 Rajya Sabha seats.",
       "tags": [
+        "AIADMK / DMK",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:18"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1692,7 +1730,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "AIADMK / DMK"
       },
       "sources": [
         {
@@ -1702,12 +1741,12 @@
       ]
     },
     "IN-34": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Puducherry (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 1 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:1"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1741,7 +1780,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1751,12 +1791,12 @@
       ]
     },
     "IN-35": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "inc-upa",
       "summary": "Andaman & Nicobar (1998 12th Lok Sabha): Union Govt led by Atal Bihari Vajpayee (National Democratic Alliance (BJP-led)); 0 Rajya Sabha seats.",
       "tags": [
+        "INC",
         "12th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "RS:0"
+        "Atal Bihari Vajpayee"
       ],
       "details": {
         "lokSabha": "12th Lok Sabha — PM Atal Bihari Vajpayee",
@@ -1790,7 +1830,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "INC"
       },
       "sources": [
         {
@@ -1802,7 +1843,7 @@
   },
   "records": {
     "IN-07-094": {
-      "primaryCategoryId": "nda-coalition",
+      "primaryCategoryId": "bjp-nda",
       "summary": "New Delhi (1998): 12th Lok Sabha — National Democratic Alliance (BJP-led) forms the Union Government with Atal Bihari Vajpayee as Prime Minister.",
       "tags": [
         "12th Lok Sabha",
@@ -1842,7 +1883,8 @@
             "Kannauj",
             "Etawah"
           ]
-        }
+        },
+        "winningParty": "BJP / NDA"
       },
       "sources": [
         {

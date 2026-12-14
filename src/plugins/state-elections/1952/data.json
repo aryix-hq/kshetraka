@@ -46,19 +46,14 @@
         "legislature": "90-seat Legislative Assembly",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "JKNC": [
-            "Ganderbal",
-            "Budgam",
-            "Eidgah",
-            "Pampore"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "BJP": [
-            "Jammu West",
-            "Nagrota",
-            "Udhampur West",
-            "Kathua"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -81,11 +76,11 @@
           "INC": [
             "Statewide Assembly Majority"
           ],
-          "Regional/Opposition": [
-            "CPI (Hyderabad/Madras/Travancore)",
-            "SP (Bihar/UP)"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -106,18 +101,13 @@
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
           "INC": [
-            "Nadaun",
-            "Shimla Rural",
-            "Rohru",
-            "Haroli"
+            "Statewide Assembly Majority"
           ],
-          "BJP": [
-            "Seraj",
-            "Shimla",
-            "Hamirpur",
-            "Mandi"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -137,18 +127,14 @@
         "legislature": "117-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "AAP": [
-            "Dhuri",
-            "Dirba",
-            "Sunam",
-            "Amritsar East"
-          ],
           "INC": [
-            "Gidderbaha",
-            "Bholath",
-            "Qadian"
+            "Statewide Assembly Majority"
+          ],
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -171,11 +157,11 @@
           "INC": [
             "Statewide Assembly Majority"
           ],
-          "Regional/Opposition": [
-            "CPI (Hyderabad/Madras/Travancore)",
-            "SP (Bihar/UP)"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -195,18 +181,14 @@
         "legislature": "70-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "BJP": [
-            "Khatima",
-            "Rishikesh",
-            "Haridwar",
-            "Doiwala"
-          ],
           "INC": [
-            "Chakrata",
-            "Haldwani",
-            "Manglaur"
+            "Statewide Assembly Majority"
+          ],
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -226,18 +208,14 @@
         "legislature": "90-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "BJP": [
-            "Ladwa",
-            "Ambala Cantt",
-            "Karnal",
-            "Hisar"
-          ],
           "INC": [
-            "Garhi Sampla-Kiloi",
-            "Nuh",
-            "Thanesar"
+            "Statewide Assembly Majority"
+          ],
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -257,19 +235,14 @@
         "legislature": "70-seat Delhi Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "BJP": [
-            "New Delhi",
-            "Kalkaji",
-            "Patparganj",
-            "Rohini"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "AAP": [
-            "Burari",
-            "Okhla",
-            "Seelampur",
-            "Ballimaran"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -289,18 +262,14 @@
         "legislature": "200-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "BJP": [
-            "Sanganer",
-            "Vidhyadhar Nagar",
-            "Jhalrapatan",
-            "Udaipur"
-          ],
           "INC": [
-            "Sardarpura",
-            "Tonk",
-            "Laxmangarh"
+            "Statewide Assembly Majority"
+          ],
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -320,19 +289,14 @@
         "legislature": "403-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "BJP": [
-            "Gorakhpur Urban",
-            "Lucknow Cantt",
-            "Varanasi North",
-            "Ayodhya"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "SP": [
-            "Karhal",
-            "Jaswantnagar",
-            "Kannauj",
-            "Rampur"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -352,17 +316,14 @@
         "legislature": "243-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "JD(U)": [
-            "Nalanda",
-            "Harnaut",
-            "Mokama"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "BJP": [
-            "Lakhisarai",
-            "Bankipur",
-            "Darbhanga"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -372,7 +333,7 @@
       ]
     },
     "IN-11": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "regional-coalition",
       "summary": "Sikkim Vidhan Sabha (1952 era): 32-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1952",
@@ -382,13 +343,14 @@
         "legislature": "32-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "SKM": [
-            "Soreng-Chakung",
-            "Rhenock",
-            "Gangtok",
-            "Namchi-Singhithang"
+          "INC": [
+            "Statewide Assembly Majority"
+          ],
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "State Council (Sikkim)"
       },
       "sources": [
         {
@@ -408,17 +370,14 @@
         "legislature": "60-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "BJP": [
-            "Mukto",
-            "Itanagar",
-            "Pasighat West",
-            "Namsai"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "NPP": [
-            "Bordumsa-Diyun",
-            "Mebo"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -438,16 +397,14 @@
         "legislature": "60-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "NDPP": [
-            "Northern Angami II",
-            "Chizami",
-            "Ghaspani I"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "BJP": [
-            "Alongtaki",
-            "Dimapur III"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -467,16 +424,14 @@
         "legislature": "60-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "BJP": [
-            "Heingang",
-            "Thongju",
-            "Nambol"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "NPP": [
-            "Tadubi",
-            "Wangoi"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -496,16 +451,14 @@
         "legislature": "40-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "ZPM": [
-            "Serchhip",
-            "Aizawl East I",
-            "Lunglei East"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "MNF": [
-            "Aizawl West III",
-            "Hachhek"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -525,16 +478,14 @@
         "legislature": "60-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "BJP": [
-            "Town Bordowali",
-            "Banamalipur",
-            "Dhanpur"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "TIPRA": [
-            "Takarjala",
-            "Charilam"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -554,16 +505,14 @@
         "legislature": "60-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "NPP": [
-            "South Tura",
-            "Nongstoin",
-            "Jowai"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "UDP": [
-            "Mairang",
-            "Sohra"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -583,18 +532,14 @@
         "legislature": "126-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "BJP": [
-            "Jalukbari",
-            "Dispur",
-            "Majuli",
-            "Dibrugarh"
-          ],
           "INC": [
-            "Titabor",
-            "Nazira",
-            "Dhubri"
+            "Statewide Assembly Majority"
+          ],
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -614,18 +559,14 @@
         "legislature": "294-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "AITC": [
-            "Bhabanipur",
-            "Singur",
-            "Tamluk",
-            "Ballygunge"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "BJP": [
-            "Nandigram",
-            "Siliguri",
-            "Alipurduar"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -645,18 +586,14 @@
         "legislature": "81-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "JMM": [
-            "Barhait",
-            "Dumka",
-            "Ghatshila",
-            "Chaibasa"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "BJP": [
-            "Jamshedpur East",
-            "Ranchi",
-            "Hazaribagh"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -676,18 +613,14 @@
         "legislature": "147-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "BJP": [
-            "Keonjhar",
-            "Sambalpur",
-            "Bhubaneswar Central",
-            "Puri"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "BJD": [
-            "Hinjili",
-            "Kantabanji (prior)",
-            "Bhandaripokhari"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -707,18 +640,14 @@
         "legislature": "90-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "BJP": [
-            "Kunkuri",
-            "Raipur City South",
-            "Bilaspur",
-            "Jagdalpur"
-          ],
           "INC": [
-            "Patan",
-            "Ambikapur (prior)",
-            "Konta"
+            "Statewide Assembly Majority"
+          ],
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -738,18 +667,14 @@
         "legislature": "230-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "BJP": [
-            "Budhni",
-            "Indore-1",
-            "Ujjain South",
-            "Gwalior"
-          ],
           "INC": [
-            "Raghogarh",
-            "Chhindwara",
-            "Laharpur"
+            "Statewide Assembly Majority"
+          ],
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -769,18 +694,14 @@
         "legislature": "182-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "BJP": [
-            "Ghatlodia",
-            "Surat City West",
-            "Rajkot West",
-            "Maninagar"
-          ],
           "INC": [
-            "Vav",
-            "Danta",
-            "Jamjodhpur (AAP)"
+            "Statewide Assembly Majority"
+          ],
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -803,11 +724,11 @@
           "INC": [
             "Statewide Assembly Majority"
           ],
-          "Regional/Opposition": [
-            "CPI (Hyderabad/Madras/Travancore)",
-            "SP (Bihar/UP)"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -830,11 +751,11 @@
           "INC": [
             "Statewide Assembly Majority"
           ],
-          "Regional/Opposition": [
-            "CPI (Hyderabad/Madras/Travancore)",
-            "SP (Bihar/UP)"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -854,17 +775,14 @@
         "legislature": "288-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "BJP": [
-            "Nagpur South West",
-            "Kamthi",
-            "Malabar Hill",
-            "Colaba"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "SS": [
-            "Kopri-Pachpakhadi",
-            "Kudal"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -884,17 +802,14 @@
         "legislature": "175-seat AP & 119-seat Telangana Vidhan Sabhas",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "TDP": [
-            "Kuppam",
-            "Mangalagiri",
-            "Vijayawada East",
-            "Guntur West"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "JSP": [
-            "Pithapuram",
-            "Bhimavaram"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -915,17 +830,13 @@
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
           "INC": [
-            "Varuna",
-            "Kanakapura",
-            "Shantinagar",
-            "Channapatna"
+            "Statewide Assembly Majority"
           ],
-          "BJP": [
-            "Shikaripura",
-            "Padmanabhanagar",
-            "Hubli-Dharwad Central"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -945,18 +856,14 @@
         "legislature": "40-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "BJP": [
-            "Sanquelim",
-            "Panaji",
-            "Dabolim",
-            "Valpoi"
-          ],
           "INC": [
-            "Margao (prior)",
-            "Cuncolim",
-            "Aldona"
+            "Statewide Assembly Majority"
+          ],
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -979,11 +886,11 @@
           "INC": [
             "Statewide Assembly Majority"
           ],
-          "Regional/Opposition": [
-            "CPI (Hyderabad/Madras/Travancore)",
-            "SP (Bihar/UP)"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -993,7 +900,7 @@
       ]
     },
     "IN-32": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "regional-coalition",
       "summary": "Kerala Vidhan Sabha (1952 era): 140-seat Vidhan Sabha electing state representatives under ECI oversight.",
       "tags": [
         "Vidhan Sabha 1952",
@@ -1003,18 +910,14 @@
         "legislature": "140-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "CPI(M)": [
-            "Dharmadam",
-            "Mattanur",
-            "Kazhakootam",
-            "Thrissur"
-          ],
           "INC": [
-            "Puthuppally",
-            "Nemom (prior)",
-            "Aluva"
+            "Statewide Assembly Majority"
+          ],
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC / Travancore-Cochin"
       },
       "sources": [
         {
@@ -1034,18 +937,14 @@
         "legislature": "234-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "DMK": [
-            "Kolathur",
-            "Chepauk-Thiruvallikeni",
-            "Thiruvarur",
-            "Tiruvannamalai"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "AIADMK": [
-            "Edappadi",
-            "Bodinayakanur",
-            "Gummidipoondi (PMK)"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1065,16 +964,14 @@
         "legislature": "30-seat Puducherry Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "AINRC": [
-            "Thattanchavady",
-            "Yanama (Ind)",
-            "Oulgaret (Ind)"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "BJP": [
-            "Lawspet",
-            "Kamaraj Nagar"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1097,11 +994,11 @@
           "INC": [
             "Statewide Assembly Majority"
           ],
-          "Regional/Opposition": [
-            "CPI (Hyderabad/Madras/Travancore)",
-            "SP (Bihar/UP)"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1123,24 +1020,14 @@
         "assembly": "90-seat Legislative Assembly",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "JKNC": [
-            "Ganderbal",
-            "Budgam",
-            "Eidgah",
-            "Pampore"
-          ],
-          "BJP": [
-            "Jammu West",
-            "Nagrota",
-            "Udhampur West",
-            "Kathua"
-          ],
           "INC": [
-            "Rajouri",
-            "Banihal",
-            "Dooru"
+            "Statewide Assembly Majority"
+          ],
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1165,18 +1052,13 @@
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
           "INC": [
-            "Nadaun",
-            "Shimla Rural",
-            "Rohru",
-            "Haroli"
+            "Statewide Assembly Majority"
           ],
-          "BJP": [
-            "Seraj",
-            "Shimla",
-            "Hamirpur",
-            "Mandi"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1200,22 +1082,14 @@
         "assembly": "117-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "AAP": [
-            "Dhuri",
-            "Dirba",
-            "Sunam",
-            "Amritsar East"
-          ],
           "INC": [
-            "Gidderbaha",
-            "Bholath",
-            "Qadian"
+            "Statewide Assembly Majority"
           ],
-          "SAD": [
-            "Majitha",
-            "Dera Baba Nanak"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1239,18 +1113,14 @@
         "assembly": "70-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "BJP": [
-            "Khatima",
-            "Rishikesh",
-            "Haridwar",
-            "Doiwala"
-          ],
           "INC": [
-            "Chakrata",
-            "Haldwani",
-            "Manglaur"
+            "Statewide Assembly Majority"
+          ],
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1274,19 +1144,14 @@
         "assembly": "70-seat Delhi Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "BJP": [
-            "New Delhi",
-            "Kalkaji",
-            "Patparganj",
-            "Rohini"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "AAP": [
-            "Burari",
-            "Okhla",
-            "Seelampur",
-            "Ballimaran"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1310,18 +1175,14 @@
         "assembly": "200-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "BJP": [
-            "Sanganer",
-            "Vidhyadhar Nagar",
-            "Jhalrapatan",
-            "Udaipur"
-          ],
           "INC": [
-            "Sardarpura",
-            "Tonk",
-            "Laxmangarh"
+            "Statewide Assembly Majority"
+          ],
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1345,19 +1206,14 @@
         "assembly": "403-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "BJP": [
-            "Gorakhpur Urban",
-            "Lucknow Cantt",
-            "Varanasi North",
-            "Ayodhya"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "SP": [
-            "Karhal",
-            "Jaswantnagar",
-            "Kannauj",
-            "Rampur"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1381,22 +1237,14 @@
         "assembly": "243-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "JD(U)": [
-            "Nalanda",
-            "Harnaut",
-            "Mokama"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "BJP": [
-            "Lakhisarai",
-            "Bankipur",
-            "Darbhanga"
-          ],
-          "RJD": [
-            "Raghopur",
-            "Danapur",
-            "Mahua"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1420,20 +1268,14 @@
         "assembly": "60-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "BJP": [
-            "Heingang",
-            "Thongju",
-            "Nambol"
-          ],
-          "NPP": [
-            "Tadubi",
-            "Wangoi"
-          ],
           "INC": [
-            "Thoubal",
-            "Wangkhem"
+            "Statewide Assembly Majority"
+          ],
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1457,20 +1299,14 @@
         "assembly": "60-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "NPP": [
-            "South Tura",
-            "Nongstoin",
-            "Jowai"
-          ],
-          "UDP": [
-            "Mairang",
-            "Sohra"
-          ],
           "INC": [
-            "Nongpoh",
-            "Mawhati"
+            "Statewide Assembly Majority"
+          ],
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1494,18 +1330,14 @@
         "assembly": "126-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "BJP": [
-            "Jalukbari",
-            "Dispur",
-            "Majuli",
-            "Dibrugarh"
-          ],
           "INC": [
-            "Titabor",
-            "Nazira",
-            "Dhubri"
+            "Statewide Assembly Majority"
+          ],
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1529,18 +1361,14 @@
         "assembly": "294-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "AITC": [
-            "Bhabanipur",
-            "Singur",
-            "Tamluk",
-            "Ballygunge"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "BJP": [
-            "Nandigram",
-            "Siliguri",
-            "Alipurduar"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1564,18 +1392,14 @@
         "assembly": "81-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "JMM": [
-            "Barhait",
-            "Dumka",
-            "Ghatshila",
-            "Chaibasa"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "BJP": [
-            "Jamshedpur East",
-            "Ranchi",
-            "Hazaribagh"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1599,18 +1423,14 @@
         "assembly": "147-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "BJP": [
-            "Keonjhar",
-            "Sambalpur",
-            "Bhubaneswar Central",
-            "Puri"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "BJD": [
-            "Hinjili",
-            "Kantabanji (prior)",
-            "Bhandaripokhari"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1634,18 +1454,14 @@
         "assembly": "90-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "BJP": [
-            "Kunkuri",
-            "Raipur City South",
-            "Bilaspur",
-            "Jagdalpur"
-          ],
           "INC": [
-            "Patan",
-            "Ambikapur (prior)",
-            "Konta"
+            "Statewide Assembly Majority"
+          ],
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1669,18 +1485,14 @@
         "assembly": "230-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "BJP": [
-            "Budhni",
-            "Indore-1",
-            "Ujjain South",
-            "Gwalior"
-          ],
           "INC": [
-            "Raghogarh",
-            "Chhindwara",
-            "Laharpur"
+            "Statewide Assembly Majority"
+          ],
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1704,18 +1516,14 @@
         "assembly": "182-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "BJP": [
-            "Ghatlodia",
-            "Surat City West",
-            "Rajkot West",
-            "Maninagar"
-          ],
           "INC": [
-            "Vav",
-            "Danta",
-            "Jamjodhpur (AAP)"
+            "Statewide Assembly Majority"
+          ],
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1739,21 +1547,14 @@
         "assembly": "288-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "BJP": [
-            "Nagpur South West",
-            "Kamthi",
-            "Malabar Hill",
-            "Colaba"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "SS": [
-            "Kopri-Pachpakhadi",
-            "Kudal"
-          ],
-          "NCP": [
-            "Baramati",
-            "Yeola"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1777,21 +1578,14 @@
         "assembly": "175-seat AP & 119-seat Telangana Vidhan Sabhas",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "TDP": [
-            "Kuppam",
-            "Mangalagiri",
-            "Vijayawada East",
-            "Guntur West"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "JSP": [
-            "Pithapuram",
-            "Bhimavaram"
-          ],
-          "YSRCP": [
-            "Pulivendula",
-            "Punganur"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1816,21 +1610,13 @@
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
           "INC": [
-            "Varuna",
-            "Kanakapura",
-            "Shantinagar",
-            "Channapatna"
+            "Statewide Assembly Majority"
           ],
-          "BJP": [
-            "Shikaripura",
-            "Padmanabhanagar",
-            "Hubli-Dharwad Central"
-          ],
-          "JD(S)": [
-            "Holenarasipura",
-            "Channarayapatna"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1854,18 +1640,14 @@
         "assembly": "40-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "BJP": [
-            "Sanquelim",
-            "Panaji",
-            "Dabolim",
-            "Valpoi"
-          ],
           "INC": [
-            "Margao (prior)",
-            "Cuncolim",
-            "Aldona"
+            "Statewide Assembly Majority"
+          ],
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1879,7 +1661,7 @@
       ]
     },
     "IN-32-601": {
-      "primaryCategoryId": "congress-states",
+      "primaryCategoryId": "regional-coalition",
       "summary": "Thiruvananthapuram (Kerala, 1952): Seat of the 140-seat Vidhan Sabha during Inaugural Vidhan Sabhas (1952).",
       "tags": [
         "Kerala",
@@ -1889,18 +1671,14 @@
         "assembly": "140-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "CPI(M)": [
-            "Dharmadam",
-            "Mattanur",
-            "Kazhakootam",
-            "Thrissur"
-          ],
           "INC": [
-            "Puthuppally",
-            "Nemom (prior)",
-            "Aluva"
+            "Statewide Assembly Majority"
+          ],
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC / Travancore-Cochin"
       },
       "sources": [
         {
@@ -1924,18 +1702,14 @@
         "assembly": "234-seat Vidhan Sabha",
         "era": "Inaugural Vidhan Sabhas (1952)",
         "constituenciesByParty": {
-          "DMK": [
-            "Kolathur",
-            "Chepauk-Thiruvallikeni",
-            "Thiruvarur",
-            "Tiruvannamalai"
+          "INC": [
+            "Statewide Assembly Majority"
           ],
-          "AIADMK": [
-            "Edappadi",
-            "Bodinayakanur",
-            "Gummidipoondi (PMK)"
+          "Opposition / Independents": [
+            "Key Regional & Socialist Seats"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {

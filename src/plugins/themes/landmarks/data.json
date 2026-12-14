@@ -1,5 +1,5 @@
 {
-  "coverageMode": "partial",
+  "coverageMode": "complete",
   "categories": {
     "unesco": {
       "categoryId": "unesco",
@@ -2315,6 +2315,692 @@
         "Cultural heritage",
         "Birdwatching",
         "Forts and temples"
+      ]
+    }
+  },
+  "stateDefaults": {
+    "IN-01": {
+      "primaryCategoryId": "temple",
+      "summary": "Martand Sun Temple, Shankaracharya Hill, and Mughal gardens of Kashmir.",
+      "tags": [
+        "Heritage",
+        "IN-01"
+      ],
+      "details": {
+        "category": "temple",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-99": {
+      "primaryCategoryId": "temple",
+      "summary": "Hemis Monastery, Thiksey Gompa, and Leh Palace across Ladakh.",
+      "tags": [
+        "Heritage",
+        "IN-99"
+      ],
+      "details": {
+        "category": "temple",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-02": {
+      "primaryCategoryId": "temple",
+      "summary": "Hadimba Devi Temple (Manali), Kangra Fort, and Key Monastery in Spiti.",
+      "tags": [
+        "Heritage",
+        "IN-02"
+      ],
+      "details": {
+        "category": "temple",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03": {
+      "primaryCategoryId": "temple",
+      "summary": "Harmandir Sahib (Amritsar), Qila Mubarak (Patiala), and Anandpur Sahib.",
+      "tags": [
+        "Heritage",
+        "IN-03"
+      ],
+      "details": {
+        "category": "temple",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04": {
+      "primaryCategoryId": "unesco",
+      "summary": "Capitol Complex (UNESCO) and Sukhna architectural heritage in Chandigarh.",
+      "tags": [
+        "Heritage",
+        "IN-04"
+      ],
+      "details": {
+        "category": "unesco",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05": {
+      "primaryCategoryId": "temple",
+      "summary": "Badrinath, Kedarnath, Jageshwar temple cluster, and Baijnath.",
+      "tags": [
+        "Heritage",
+        "IN-05"
+      ],
+      "details": {
+        "category": "temple",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06": {
+      "primaryCategoryId": "fort",
+      "summary": "Pinjore Gardens, Kurukshetra Brahma Sarovar, and Star Monument (Bhiwani).",
+      "tags": [
+        "Heritage",
+        "IN-06"
+      ],
+      "details": {
+        "category": "fort",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07": {
+      "primaryCategoryId": "unesco",
+      "summary": "Qutb Minar, Humayun Tomb, and Red Fort UNESCO monuments of Delhi.",
+      "tags": [
+        "Heritage",
+        "IN-07"
+      ],
+      "details": {
+        "category": "unesco",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08": {
+      "primaryCategoryId": "fort",
+      "summary": "Hill Forts of Rajasthan (UNESCO): Amer, Chittorgarh, Kumbhalgarh, and Jaisalmer.",
+      "tags": [
+        "Heritage",
+        "IN-08"
+      ],
+      "details": {
+        "category": "fort",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09": {
+      "primaryCategoryId": "unesco",
+      "summary": "Taj Mahal, Fatehpur Sikri, Agra Fort, Sarnath, and Kashi Vishwanath.",
+      "tags": [
+        "Heritage",
+        "IN-09"
+      ],
+      "details": {
+        "category": "unesco",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10": {
+      "primaryCategoryId": "unesco",
+      "summary": "Mahabodhi Temple (Bodh Gaya) and Nalanda Mahavihara UNESCO complexes.",
+      "tags": [
+        "Heritage",
+        "IN-10"
+      ],
+      "details": {
+        "category": "unesco",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-11": {
+      "primaryCategoryId": "temple",
+      "summary": "Rumtek Monastery, Pemayangtse, and Rabdentse ruins in Sikkim.",
+      "tags": [
+        "Heritage",
+        "IN-11"
+      ],
+      "details": {
+        "category": "temple",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-12": {
+      "primaryCategoryId": "temple",
+      "summary": "Tawang Monastery, Ita Fort, and Bhismaknagar ruins in Arunachal Pradesh.",
+      "tags": [
+        "Heritage",
+        "IN-12"
+      ],
+      "details": {
+        "category": "temple",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13": {
+      "primaryCategoryId": "fort",
+      "summary": "Kachari Ruins (Dimapur) and Kohima World War II Memorial.",
+      "tags": [
+        "Heritage",
+        "IN-13"
+      ],
+      "details": {
+        "category": "fort",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14": {
+      "primaryCategoryId": "fort",
+      "summary": "Kangla Fort (Imphal) and INA Memorial Complex (Moirang).",
+      "tags": [
+        "Heritage",
+        "IN-14"
+      ],
+      "details": {
+        "category": "fort",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-15": {
+      "primaryCategoryId": "temple",
+      "summary": "Vantawng heritage sites and Phawngpui cultural landmarks of Mizoram.",
+      "tags": [
+        "Heritage",
+        "IN-15"
+      ],
+      "details": {
+        "category": "temple",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-16": {
+      "primaryCategoryId": "temple",
+      "summary": "Unakoti rock-cut reliefs, Neermahal Water Palace, and Ujjayanta Palace.",
+      "tags": [
+        "Heritage",
+        "IN-16"
+      ],
+      "details": {
+        "category": "temple",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17": {
+      "primaryCategoryId": "temple",
+      "summary": "Nartiang Monoliths and Living Root Bridges of Meghalaya.",
+      "tags": [
+        "Heritage",
+        "IN-17"
+      ],
+      "details": {
+        "category": "temple",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18": {
+      "primaryCategoryId": "unesco",
+      "summary": "Moidams of Charaideo (UNESCO), Kamakhya Temple, and Rang Ghar (Sivasagar).",
+      "tags": [
+        "Heritage",
+        "IN-18"
+      ],
+      "details": {
+        "category": "unesco",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19": {
+      "primaryCategoryId": "unesco",
+      "summary": "Victoria Memorial, Santiniketan (UNESCO), Dakshineswar, and Bishnupur terracotta temples.",
+      "tags": [
+        "Heritage",
+        "IN-19"
+      ],
+      "details": {
+        "category": "unesco",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20": {
+      "primaryCategoryId": "temple",
+      "summary": "Baidyanath Dham (Deoghar), Parasnath Hill, and Maluti terracotta temples.",
+      "tags": [
+        "Heritage",
+        "IN-20"
+      ],
+      "details": {
+        "category": "temple",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21": {
+      "primaryCategoryId": "unesco",
+      "summary": "Konark Sun Temple (UNESCO), Jagannath Puri, and Lingaraja Temple.",
+      "tags": [
+        "Heritage",
+        "IN-21"
+      ],
+      "details": {
+        "category": "unesco",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22": {
+      "primaryCategoryId": "temple",
+      "summary": "Sirpur archaeological complex, Bhoramdeo Temple, and Ratanpur Fort.",
+      "tags": [
+        "Heritage",
+        "IN-22"
+      ],
+      "details": {
+        "category": "temple",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23": {
+      "primaryCategoryId": "unesco",
+      "summary": "Khajuraho Group of Monuments, Sanchi Stupa, and Bhimbetka Rock Shelters (UNESCO).",
+      "tags": [
+        "Heritage",
+        "IN-23"
+      ],
+      "details": {
+        "category": "unesco",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24": {
+      "primaryCategoryId": "unesco",
+      "summary": "Rani ki Vav (Patan), Dholavira, Champaner-Pavagadh, and Modhera Sun Temple.",
+      "tags": [
+        "Heritage",
+        "IN-24"
+      ],
+      "details": {
+        "category": "unesco",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25": {
+      "primaryCategoryId": "fort",
+      "summary": "Moti Daman Fort and Diu Fort coastal Portuguese-era heritage.",
+      "tags": [
+        "Heritage",
+        "IN-25"
+      ],
+      "details": {
+        "category": "fort",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-26": {
+      "primaryCategoryId": "fort",
+      "summary": "Silvassa heritage museums and Khanvel forest shrines.",
+      "tags": [
+        "Heritage",
+        "IN-26"
+      ],
+      "details": {
+        "category": "fort",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27": {
+      "primaryCategoryId": "unesco",
+      "summary": "Ajanta & Ellora Caves, Elephanta Caves, and Raigad-Pratapgad Maratha forts.",
+      "tags": [
+        "Heritage",
+        "IN-27"
+      ],
+      "details": {
+        "category": "unesco",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28": {
+      "primaryCategoryId": "fort",
+      "summary": "Charminar, Golconda Fort, Ramappa Temple (UNESCO), and Lepakshi.",
+      "tags": [
+        "Heritage",
+        "IN-28"
+      ],
+      "details": {
+        "category": "fort",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29": {
+      "primaryCategoryId": "unesco",
+      "summary": "Hampi, Pattadakal, Hoysala Temples (Belur-Halebidu), and Mysore Palace.",
+      "tags": [
+        "Heritage",
+        "IN-29"
+      ],
+      "details": {
+        "category": "unesco",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30": {
+      "primaryCategoryId": "unesco",
+      "summary": "Churches and Convents of Old Goa (UNESCO) and Aguada Fort.",
+      "tags": [
+        "Heritage",
+        "IN-30"
+      ],
+      "details": {
+        "category": "unesco",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-31": {
+      "primaryCategoryId": "temple",
+      "summary": "Minicoy Lighthouse and coral-stone heritage mosques of Lakshadweep.",
+      "tags": [
+        "Heritage",
+        "IN-31"
+      ],
+      "details": {
+        "category": "temple",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32": {
+      "primaryCategoryId": "temple",
+      "summary": "Padmanabhaswamy Temple, Mattancherry Palace, and Bekal Fort.",
+      "tags": [
+        "Heritage",
+        "IN-32"
+      ],
+      "details": {
+        "category": "temple",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33": {
+      "primaryCategoryId": "unesco",
+      "summary": "Great Living Chola Temples, Mahabalipuram (UNESCO), and Madurai Meenakshi.",
+      "tags": [
+        "Heritage",
+        "IN-33"
+      ],
+      "details": {
+        "category": "unesco",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34": {
+      "primaryCategoryId": "fort",
+      "summary": "Arikamedu archaeological site and French Quarter heritage of Puducherry.",
+      "tags": [
+        "Heritage",
+        "IN-34"
+      ],
+      "details": {
+        "category": "fort",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-35": {
+      "primaryCategoryId": "fort",
+      "summary": "Cellular Jail National Memorial (Sri Vijaya Puram) and Ross Island ruins.",
+      "tags": [
+        "Heritage",
+        "IN-35"
+      ],
+      "details": {
+        "category": "fort",
+        "source": "ASI / UNESCO"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "ASI Centrally Protected Monuments & UNESCO World Heritage Sites",
+          "confidence": "high"
+        }
       ]
     }
   }
