@@ -62,7 +62,6 @@ export function StoryRail({
   const [stopIdx, setStopIdx] = useState(0);
   const [speaking, setSpeaking] = useState(false);
   const [speed, setSpeed] = useState<1 | 1.25 | 1.5>(1);
-  const [audioMode, setAudioMode] = useState<"studio" | "browser">("studio");
   const [shareFeedback, setShareFeedback] = useState<string | null>(null);
 
   const genIdRef = useRef(0);
@@ -189,7 +188,7 @@ export function StoryRail({
     stopSpeech();
     const myGen = genIdRef.current;
 
-    const pregenUrl = audioMode === "studio" ? resolveAudioUrl(audioKey, fallbackKey) : undefined;
+    const pregenUrl = resolveAudioUrl(audioKey, fallbackKey);
     if (pregenUrl) {
       const el = audioElRef.current ?? new Audio();
       audioElRef.current = el;
@@ -345,9 +344,16 @@ export function StoryRail({
     const details = dataset.records[activeTourStop.regionId]?.details as Record<string, unknown> | undefined;
     if (!details) return [];
     return Object.entries(details)
-      .filter(([, v]) => typeof v === "string" || typeof v === "number")
-      .slice(0, 3)
-      .map(([k, v]) => [k, String(v)] as const);
+      .filter(([, v]) => typeof v === "string" || typeof v === "number" || (v && typeof v === "object"))
+      .slice(0, 4)
+      .map(([k, v]) => {
+        if (typeof v === "string" || typeof v === "number") return [k, String(v)] as const;
+        if (Array.isArray(v)) return [k, v.join(", ")] as const;
+        const summary = Object.entries(v as Record<string, unknown>)
+          .map(([party, seats]) => `${party}: ${Array.isArray(seats) ? seats.join(", ") : String(seats)}`)
+          .join(" | ");
+        return [k, summary] as const;
+      });
   }, [activeTourStop, dataset]);
 
   const activeStopMedia = useMemo(() => {
@@ -742,31 +748,8 @@ export function StoryRail({
       </div>
 
       <div className="flex items-center justify-between gap-2 text-[11px] text-muted">
-        <span>Voice Engine:</span>
-        <div className="flex items-center gap-1">
-          <button
-            type="button"
-            onClick={() => setAudioMode("studio")}
-            className={`min-h-8 rounded-md px-2 font-medium transition ${
-              audioMode === "studio"
-                ? "bg-subtle text-accent ring-1 ring-[var(--accent-primary)]"
-                : "text-muted hover:text-primary"
-            }`}
-          >
-            Pre-rendered Audio
-          </button>
-          <button
-            type="button"
-            onClick={() => setAudioMode("browser")}
-            className={`min-h-8 rounded-md px-2 font-medium transition ${
-              audioMode === "browser"
-                ? "bg-subtle text-accent ring-1 ring-[var(--accent-primary)]"
-                : "text-muted hover:text-primary"
-            }`}
-          >
-            Browser TTS
-          </button>
-        </div>
+        <span>Voice:</span>
+        <span className="font-medium text-accent">Kokoro Studio (Single Voice)</span>
       </div>
 
       <div className="flex items-center justify-between gap-2 text-xs">

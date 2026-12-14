@@ -110,7 +110,11 @@ export function RegionDrawer({
             {region.stateName} ·{" "}
             <span className="font-mono text-muted">{region.regionId}</span> ·{" "}
             <span className="font-mono text-muted">
-              {region.areaSqKm.toLocaleString()} km²
+              {(region.areaSqKm > 500_000_000
+                ? Math.max(1, Math.round(510_064_472 - region.areaSqKm))
+                : region.areaSqKm
+              ).toLocaleString()}{" "}
+              km²
             </span>
           </p>
         </div>
@@ -174,11 +178,13 @@ export function RegionDrawer({
                 locale: "en-IN",
                 languageLabel: "English (India)",
                 audioUrl: activeManifest
-                  ? activeManifest.domain === "polities"
+                  ? activeManifest.domain === "polities" || activeManifest.domain === "centre-elections"
                     ? resolveAudioUrl(activeManifest.id)
                     : resolveAudioUrl(
                         `stop-${activeManifest.domain}-${region.regionId}`,
-                        `state-${activeManifest.domain}-${region.stateCode}`
+                        activeManifest.domain === "state-elections"
+                          ? activeManifest.id
+                          : `state-${activeManifest.domain}-${region.stateCode}`
                       )
                   : undefined,
                 inlineText: inlineNarration

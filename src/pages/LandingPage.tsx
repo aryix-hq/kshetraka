@@ -222,13 +222,6 @@ export function LandingPage({
         <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3">
           <p>
             Stewarded by{" "}
-            <button
-              type="button"
-              onClick={() => onExplore("polities-1947", true)}
-              className="min-h-11 rounded-xl border border-[var(--accent-primary)] bg-elevated px-5 py-2.5 text-sm font-semibold text-accent hover:bg-subtle"
-            >
-              ▶ Guided Story: India 1947–2026
-            </button>
             <a
               href={BRAND.url}
               target="_blank"

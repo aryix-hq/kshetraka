@@ -137,9 +137,22 @@ export function CulturalDetailCard({ dataset, record }: CulturalCardProps) {
           {Object.entries(record.details).map(([k, v]) => (
             <div key={k} className="flex flex-col gap-0.5">
               <dt className="capitalize text-muted">{k.replace(/([A-Z])/g, " $1")}</dt>
-              <dd className="font-medium text-primary">
-                {Array.isArray(v) ? v.join(", ") : String(v)}
-              </dd>
+              {v && typeof v === "object" && !Array.isArray(v) ? (
+                <dd className="mt-1 space-y-1.5">
+                  {Object.entries(v as Record<string, unknown>).map(([party, seats]) => (
+                    <div key={party} className="rounded-md border border-[var(--border-subtle)] bg-surface px-2 py-1.5">
+                      <span className="font-semibold text-accent">{party}: </span>
+                      <span className="text-secondary">
+                        {Array.isArray(seats) ? seats.join(", ") : String(seats)}
+                      </span>
+                    </div>
+                  ))}
+                </dd>
+              ) : (
+                <dd className="font-medium text-primary">
+                  {Array.isArray(v) ? v.join(", ") : String(v)}
+                </dd>
+              )}
             </div>
           ))}
         </dl>

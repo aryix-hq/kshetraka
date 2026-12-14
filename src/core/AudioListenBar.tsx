@@ -78,7 +78,11 @@ export function AudioListenBar({ defaultLocale, tracks, regionKey }: AudioListen
         el.onerror = () => {
           playingRef.current = false;
           setPlaying(false);
-          setStatusMsg("Audio stream unavailable.");
+          if (activeTrack.inlineText && typeof window !== "undefined" && "speechSynthesis" in window) {
+            void startSpeechFallback();
+          } else {
+            setStatusMsg("Audio stream unavailable.");
+          }
         };
         try {
           await el.play();
@@ -86,19 +90,25 @@ export function AudioListenBar({ defaultLocale, tracks, regionKey }: AudioListen
           setPlaying(true);
           return;
         } catch {
+          if (activeTrack.inlineText && typeof window !== "undefined" && "speechSynthesis" in window) {
+            await startSpeechFallback();
+            return;
+          }
           setStatusMsg("Playback blocked or unavailable.");
         }
       }
     }
 
-    if ((activeTrack.transcriptUrl || activeTrack.inlineText) && typeof window !== "undefined" && "speechSynthesis" in window) {
-      const voices = window.speechSynthesis.getVoices();
-      const baseLang = activeTrack.locale.split("-")[0].toLowerCase();
-      const matchVoice = voices.find((v) => v.lang.toLowerCase().startsWith(baseLang));
-      if (voices.length > 0 && !matchVoice) {
-        setStatusMsg(`No device voice for ${activeTrack.languageLabel}.`);
+    async function startSpeechFallback() {
+      if (!(activeTrack.transcriptUrl || activeTrack.inlineText) || typeof window === "undefined" || !("speechSynthesis" in window)) {
+        setStatusMsg("Audio coming soon for this language.");
         return;
       }
+      const voices = window.speechSynthesis.getVoices();
+      const baseLang = activeTrack.locale.split("-")[0].toLowerCase();
+      const matchVoice =
+        voices.find((v) => v.lang.toLowerCase().startsWith("en-in")) ??
+        voices.find((v) => v.lang.toLowerCase().startsWith(baseLang));
 
       try {
         let text = activeTrack.inlineText ?? "";
@@ -127,10 +137,9 @@ export function AudioListenBar({ defaultLocale, tracks, regionKey }: AudioListen
       } catch {
         setStatusMsg("Narration script unavailable.");
       }
-      return;
     }
 
-    setStatusMsg("Audio coming soon for this language.");
+    await startSpeechFallback();
   };
 
   return (
@@ -156,7 +165,7 @@ export function AudioListenBar({ defaultLocale, tracks, regionKey }: AudioListen
         >
           {tracks.map((t) => (
             <option key={t.locale} value={t.locale}>
-              {t.languageLabel} {t.audioUrl ? "• Studio TTS" : "• Browser Voice"}
+              {t.languageLabel} • Kokoro Voice
             </option>
           ))}
         </select>
