@@ -1,0 +1,18 @@
+{
+  "id": "industries-of-india",
+  "domain": "industries-of-india",
+  "temporalMode": "evergreen",
+  "name": "Types of Industries & Corridors (DPIIT)",
+  "description": "India's major industrial belts—Iron & Steel, IT & Electronics, Textiles, Petrochemicals, Automobiles, and Agro-Processing.",
+  "cardLayout": "thematic-kv",
+  "keywords": ["industry", "industries", "manufacturing", "steel", "it", "textiles", "petrochemical", "automobile", "dpiit"],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "DPIIT / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    { "sourceId": "dpiit-industry", "pageOrSection": "Industrial Corridors & Clusters", "confidence": "high" }
+  ]
+}

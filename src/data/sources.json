@@ -87,6 +87,38 @@
       "author": "Rocky Singh & Mayur Sharma (Rocky and Mayur)",
       "publication": "NDTV Good Times / Penguin Random House India",
       "url": "https://www.youtube.com/playlist?list=PLJuI8TslmruC0MPmnU0UCsCs3l5uNoudH"
+    },
+    "icar-nbsslup": {
+      "sourceId": "icar-nbsslup",
+      "tier": "tier-1-primary",
+      "title": "Soil Map of India & Agro-Ecological Regions",
+      "author": "ICAR — National Bureau of Soil Survey and Land Use Planning (NBSS&LUP)",
+      "publication": "Indian Council of Agricultural Research, Government of India",
+      "url": "https://www.nbsslup.in/"
+    },
+    "moefcc-wii": {
+      "sourceId": "moefcc-wii",
+      "tier": "tier-1-primary",
+      "title": "National Wildlife Database & Protected Area Network of India",
+      "author": "Ministry of Environment, Forest and Climate Change / Wildlife Institute of India",
+      "publication": "Government of India",
+      "url": "https://wiienvis.nic.in/"
+    },
+    "fsi-india": {
+      "sourceId": "fsi-india",
+      "tier": "tier-1-primary",
+      "title": "India State of Forest Report (Forest & Vegetation Types)",
+      "author": "Forest Survey of India (FSI)",
+      "publication": "Ministry of Environment, Forest and Climate Change, Government of India",
+      "url": "https://fsi.nic.in/"
+    },
+    "dpiit-industry": {
+      "sourceId": "dpiit-industry",
+      "tier": "tier-1-primary",
+      "title": "Industrial Corridors, Clusters & Manufacturing Profiles of India",
+      "author": "Department for Promotion of Industry and Internal Trade (DPIIT)",
+      "publication": "Ministry of Commerce & Industry, Government of India",
+      "url": "https://dpiit.gov.in/"
     }
   }
 }

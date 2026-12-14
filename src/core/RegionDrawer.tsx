@@ -176,7 +176,10 @@ export function RegionDrawer({
                 audioUrl: activeManifest
                   ? activeManifest.domain === "polities"
                     ? resolveAudioUrl(activeManifest.id)
-                    : resolveAudioUrl(`stop-${activeManifest.domain}-${region.regionId}`)
+                    : resolveAudioUrl(
+                        `stop-${activeManifest.domain}-${region.regionId}`,
+                        `state-${activeManifest.domain}-${region.stateCode}`
+                      )
                   : undefined,
                 inlineText: inlineNarration
               }
