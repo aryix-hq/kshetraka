@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import type { Topology } from "topojson-specification";
 import { AttributionBar } from "./core/AttributionBar";
+import { preloadDomainAudio } from "./core/audioUrl";
 import { DynamicLegend } from "./core/DynamicLegend";
 import { ElectionsPanel } from "./core/ElectionsPanel";
 import { AtlasBrowser } from "./core/AtlasBrowser";
@@ -461,6 +462,12 @@ export function App() {
 
   const isElectionDomain =
     activeManifest?.domain === "centre-elections" || activeManifest?.domain === "state-elections";
+
+  useEffect(() => {
+    if (activeManifest?.domain) {
+      preloadDomainAudio(activeManifest.domain);
+    }
+  }, [activeManifest?.domain]);
 
   useEffect(() => {
     if (!isElectionDomain) {
