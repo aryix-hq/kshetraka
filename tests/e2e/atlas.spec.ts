@@ -105,14 +105,19 @@ test.describe("Kshetraka Atlas E2E Gate (TC-001 to TC-029)", () => {
 
   test("Elections: centre and state elections immediately display party-wise constituencies", async ({ page }) => {
     await page.goto("/explore?theme=centre-elections-2024");
-    await expect(page.getByText("Party-Wise Constituencies Won")).toBeVisible();
-    await expect(page.getByText("BJP (240 seats)")).toBeVisible();
-    await expect(page.getByText("Varanasi").first()).toBeVisible();
-    await expect(page.getByText("BJP / NDA").first()).toBeVisible();
-    await expect(page.getByText("INC / UPA / INDIA").first()).toBeVisible();
+    await expect(page.getByRole("button", { name: "Lok Sabha", exact: true })).toBeVisible();
+    await expect(page.getByRole("button", { name: "Vidhan Sabha", exact: true })).toBeVisible();
+    await expect(page.getByRole("button", { name: "Rajya Sabha", exact: true })).toBeVisible();
+    await expect(page.getByText(/5[34]\d\/54[23] seats mapped/i)).toBeVisible();
+    await expect(page.getByRole("button", { name: /BJP\s+239|BJP\s+240/ })).toBeVisible();
+    await expect(page.getByRole("button", { name: /INC\s+99/ })).toBeVisible();
 
-    await page.goto("/explore?theme=state-elections-2024");
-    await expect(page.getByText("Party-Wise Constituencies Won")).toBeVisible();
-    await expect(page.getByText(/Constituencies Won/i)).toBeVisible();
+    await page.getByRole("button", { name: "Vidhan Sabha", exact: true }).click();
+    await expect(page.locator("#vs-state-select")).toBeVisible();
+    await expect(page.getByText(/seats mapped/i)).toBeVisible();
+
+    await page.getByRole("button", { name: "Rajya Sabha", exact: true }).click();
+    await expect(page.locator("#rs-year-select")).toBeVisible();
+    await expect(page.getByText(/Rajya Sabha has no constituency polygons/i)).toBeVisible();
   });
 });

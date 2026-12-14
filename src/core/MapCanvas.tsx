@@ -29,6 +29,9 @@ interface MapCanvasProps {
   showStateBorders?: boolean;
   showDistrictBorders?: boolean;
   hasOpenDrawer?: boolean;
+  electionTopology?: Topology | null;
+  electionFills?: Record<string, string> | null;
+  electionMeta?: Record<string, { name: string; stateName: string; stateCode?: string }> | null;
   onSelectRegion: (regionId: string | null) => void;
   onCanvasReady?: (canvas: HTMLCanvasElement | null) => void;
 }
@@ -78,6 +81,9 @@ export function MapCanvas({
   showStateBorders = true,
   showDistrictBorders = true,
   hasOpenDrawer = false,
+  electionTopology = null,
+  electionFills = null,
+  electionMeta = null,
   onSelectRegion,
   onCanvasReady
 }: MapCanvasProps) {
@@ -85,6 +91,7 @@ export function MapCanvas({
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const svgGroupRef = useRef<SVGGElement>(null);
   const compiledRef = useRef<CompiledRegion[]>([]);
+  const gridRef = useRef<Map<number, CompiledRegion[]>>(new Map());
   const externalPath2DRef = useRef<Path2D | null>(null);
   const statePath2DRef = useRef<Path2D | null>(null);
   const districtPath2DRef = useRef<Path2D | null>(null);
@@ -125,16 +132,20 @@ export function MapCanvas({
   };
 
   useEffect(() => {
-    if (!topology) return;
-    const districtsObj = topology.objects.districts;
-    if (!districtsObj) return;
+    const activeTopo = electionTopology ?? topology;
+    if (!activeTopo) return;
+    const targetObj = electionTopology
+      ? activeTopo.objects.constituencies
+      : activeTopo.objects.districts;
+    if (!targetObj) return;
 
-    const fc = topojson.feature(topology, districtsObj) as unknown as GeoJSON.FeatureCollection;
+    const fc = topojson.feature(activeTopo, targetObj) as unknown as GeoJSON.FeatureCollection;
     const strGen = geoPath();
     const compiled: CompiledRegion[] = [];
 
     for (const feat of fc.features) {
-      const regionId = String(feat.id ?? (feat.properties as Record<string, unknown>)?.regionId ?? "");
+      const props = (feat.properties ?? {}) as Record<string, unknown>;
+      const regionId = String(feat.id ?? props.regionId ?? "");
       if (!regionId) continue;
       const svgPath = strGen(feat) ?? "";
       const p2d = new Path2D(svgPath);
@@ -151,9 +162,10 @@ export function MapCanvas({
       }
 
       const meta = regionsIndex?.regions[regionId];
+      const eMeta = electionMeta?.[regionId];
       compiled.push({
         regionId,
-        stateCode: meta?.stateCode,
+        stateCode: meta?.stateCode ?? eMeta?.stateCode ?? (props.stateCode ? String(props.stateCode) : undefined),
         path2d: p2d,
         svgPath,
         bbox: [bounds[0][0], bounds[0][1], bounds[1][0], bounds[1][1]],
@@ -164,6 +176,27 @@ export function MapCanvas({
     }
 
     compiledRef.current = compiled;
+    // Build 32x32 spatial grid for O(1) hit-testing
+    const grid = new Map<number, CompiledRegion[]>();
+    const cellSize = 32;
+    for (const r of compiled) {
+      const x0 = Math.floor(r.bbox[0] / cellSize);
+      const x1 = Math.floor(r.bbox[2] / cellSize);
+      const y0 = Math.floor(r.bbox[1] / cellSize);
+      const y1 = Math.floor(r.bbox[3] / cellSize);
+      for (let gx = x0; gx <= x1; gx++) {
+        for (let gy = y0; gy <= y1; gy++) {
+          const key = (gx + 50) * 1000 + (gy + 50);
+          let bucket = grid.get(key);
+          if (!bucket) {
+            bucket = [];
+            grid.set(key, bucket);
+          }
+          bucket.push(r);
+        }
+      }
+    }
+    gridRef.current = grid;
     const TELANGANA_IDS = new Set([
       "IN-28-532", "IN-28-533", "IN-28-534", "IN-28-535", "IN-28-536",
       "IN-28-537", "IN-28-538", "IN-28-539", "IN-28-540", "IN-28-541"
@@ -180,14 +213,14 @@ export function MapCanvas({
       return sc === "IN-99" ? "IN-01" : sc;
     };
 
-    if (topology.objects.externalBoundary) {
+    if (topology?.objects.externalBoundary) {
       const ext = topojson.feature(topology, topology.objects.externalBoundary);
       const extSvg = strGen(ext as unknown as GeoJSON.FeatureCollection) ?? "";
       externalPath2DRef.current = extSvg ? new Path2D(extSvg) : null;
     } else {
       const extMesh = topojson.mesh(
-        topology,
-        districtsObj as unknown as Parameters<typeof topojson.mesh>[1],
+        activeTopo,
+        targetObj as unknown as Parameters<typeof topojson.mesh>[1],
         (a, b) => a === b
       );
       const extSvg = strGen(extMesh) ?? "";
@@ -195,16 +228,16 @@ export function MapCanvas({
     }
 
     const stateMesh = topojson.mesh(
-      topology,
-      districtsObj as unknown as Parameters<typeof topojson.mesh>[1],
+      activeTopo,
+      targetObj as unknown as Parameters<typeof topojson.mesh>[1],
       (a, b) => a !== b && normState(a) !== normState(b)
     );
     const stateSvg = strGen(stateMesh) ?? "";
     statePath2DRef.current = stateSvg ? new Path2D(stateSvg) : null;
 
     const districtMesh = topojson.mesh(
-      topology,
-      districtsObj as unknown as Parameters<typeof topojson.mesh>[1],
+      activeTopo,
+      targetObj as unknown as Parameters<typeof topojson.mesh>[1],
       (a, b) => a !== b && normState(a) === normState(b)
     );
     const districtSvg = strGen(districtMesh) ?? "";
@@ -212,7 +245,7 @@ export function MapCanvas({
 
     fitCamera();
     scheduleDraw();
-  }, [topology, regionsIndex]);
+  }, [topology, electionTopology, regionsIndex, electionMeta]);
 
   const scheduleDraw = () => {
     if (rafRef.current !== null) return;
@@ -265,15 +298,18 @@ export function MapCanvas({
     const normScope = stateScopeCode === "IN-99" ? "IN-01" : stateScopeCode;
 
     for (const r of compiledRef.current) {
-      const paint = resolveRegionPaint(
-        dataset,
-        r.regionId,
-        r.stateCode,
-        theme,
-        unmappedFill,
-        disputedStripe,
-        activeFilterIds
-      );
+      const customColor = electionFills?.[r.regionId];
+      const paint = customColor
+        ? { primaryColor: customColor, pattern: "solid" as const, sliceStops: undefined }
+        : resolveRegionPaint(
+            dataset,
+            r.regionId,
+            r.stateCode,
+            theme,
+            unmappedFill,
+            disputedStripe,
+            activeFilterIds
+          );
       const rState = r.stateCode === "IN-99" ? "IN-01" : r.stateCode;
       const dimmedByState = Boolean(normScope && rState !== normScope);
       ctx.fillStyle = paint.primaryColor;
@@ -524,7 +560,7 @@ export function MapCanvas({
 
   useEffect(() => {
     scheduleDraw();
-  }, [dataset, theme, activeFilterIds, showStateBorders, showDistrictBorders, stateScopeCode]);
+  }, [dataset, theme, activeFilterIds, showStateBorders, showDistrictBorders, stateScopeCode, electionFills]);
 
   useEffect(() => {
     const el = containerRef.current;
@@ -546,7 +582,9 @@ export function MapCanvas({
     const mx = (sx - tx) / k;
     const my = (sy - ty) / k;
 
-    for (const r of compiledRef.current) {
+    const key = (Math.floor(mx / 32) + 50) * 1000 + (Math.floor(my / 32) + 50);
+    const candidates = gridRef.current.get(key) ?? compiledRef.current;
+    for (const r of candidates) {
       if (r.isPointHint && k < 3.5) {
         const cx = r.centroidPx[0] * k + tx;
         const cy = r.centroidPx[1] * k + ty;
@@ -626,7 +664,12 @@ export function MapCanvas({
   const selectedRegion = activeHighlightId
     ? compiledRef.current.find((r) => r.regionId === activeHighlightId)
     : null;
-  const hoveredMeta = hoveredId ? regionsIndex?.regions[hoveredId] : null;
+  const hoveredMeta = hoveredId
+    ? regionsIndex?.regions[hoveredId] ??
+      (electionMeta?.[hoveredId]
+        ? { regionId: hoveredId, ...electionMeta[hoveredId] }
+        : null)
+    : null;
 
   return (
     <div
@@ -692,7 +735,7 @@ export function MapCanvas({
       <div
         onPointerDown={(e) => e.stopPropagation()}
         onPointerUp={(e) => e.stopPropagation()}
-        className={`pointer-events-auto absolute bottom-14 z-30 flex flex-col gap-2 transition-[right] ${
+        className={`pointer-events-auto absolute bottom-32 z-40 flex flex-col gap-2 transition-[right] md:bottom-14 ${
           hasOpenDrawer ? "right-4 md:right-[364px] lg:right-[424px]" : "right-4"
         }`}
       >
