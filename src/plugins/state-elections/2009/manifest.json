@@ -2,14 +2,15 @@
   "id": "state-elections-2009",
   "domain": "state-elections",
   "temporalMode": "time-series",
-  "name": "State Elections: 2009–2011 Vidhan Sabhas",
-  "description": "2009-11 State Elections: TMC ends Left Front rule in West Bengal (2011) while UPA, NDA, and regional parties (BJD, AIADMK, BSP, SP) govern major states.",
+  "name": "State Elections: 2009–2010 Vidhan Sabhas",
+  "description": "2009-10 State Elections: UPA, NDA, and regional parties (BJD, AIADMK, JD(U), BSP) lead major State Vidhan Sabhas.",
   "year": 2009,
   "snapshotDate": "2009-05-22",
   "cardLayout": "thematic-kv",
   "keywords": [
     "state elections",
     "vidhan sabha",
+    "chief minister",
     "legislative assembly",
     "2009"
   ],

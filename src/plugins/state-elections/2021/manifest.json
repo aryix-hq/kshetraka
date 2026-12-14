@@ -1,0 +1,35 @@
+{
+  "id": "state-elections-2021",
+  "domain": "state-elections",
+  "temporalMode": "time-series",
+  "name": "State Elections: 2021 Vidhan Sabhas — WB, TN, KL, AS, PY",
+  "description": "2021 State Elections: TMC wins third term in West Bengal, DMK returns in Tamil Nadu, LDF retains Kerala, and NDA holds Assam and Puducherry.",
+  "year": 2021,
+  "snapshotDate": "2021-05-02",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "state elections",
+    "vidhan sabha",
+    "chief minister",
+    "legislative assembly",
+    "2021"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "State Vidhan Sabhas (2021)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "State Legislative Assemblies",
+      "confidence": "high"
+    }
+  ]
+}

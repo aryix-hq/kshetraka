@@ -1,0 +1,35 @@
+{
+  "id": "state-elections-2016",
+  "domain": "state-elections",
+  "temporalMode": "time-series",
+  "name": "State Elections: 2016 Vidhan Sabhas — AS, WB, TN, KL, PY",
+  "description": "2016 State Elections: BJP forms its first Assam government, TMC retains West Bengal, AIADMK retains TN, and LDF wins Kerala.",
+  "year": 2016,
+  "snapshotDate": "2016-05-19",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "state elections",
+    "vidhan sabha",
+    "chief minister",
+    "legislative assembly",
+    "2016"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "State Vidhan Sabhas (2016)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "State Legislative Assemblies",
+      "confidence": "high"
+    }
+  ]
+}

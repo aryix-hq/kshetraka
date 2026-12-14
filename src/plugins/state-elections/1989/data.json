@@ -30,7 +30,7 @@
     },
     "federal-mix": {
       "categoryId": "federal-mix",
-      "label": "2024 Federal Multi-Party Landscape",
+      "label": "Current Federal Multi-Party Landscape",
       "paletteToken": "turmeric-gold"
     }
   },
@@ -685,74 +685,508 @@
     }
   },
   "records": {
-    "IN-32-601": {
-      "primaryCategoryId": "left-regional",
-      "summary": "Thiruvananthapuram (Kerala Vidhan Sabha, 1989): 140-seat assembly noted for the historic 1957 CPI mandate and alternating LDF/UDF alliances.",
-      "tags": [
-        "Kerala Vidhan Sabha",
-        "1989"
-      ],
-      "details": {
-        "seats": "140 Seats",
-        "pattern": "LDF / UDF"
-      },
-      "sources": [
-        {
-          "sourceId": "eci-india",
-          "confidence": "high"
-        }
-      ]
-    },
-    "IN-33-603": {
+    "IN-01-010": {
       "primaryCategoryId": "regional-coalition",
-      "summary": "Chennai (Tamil Nadu Vidhan Sabha, 1989): 234-seat assembly led by Dravidian parties DMK and AIADMK since 1967.",
+      "summary": "Srinagar / Jammu (Jammu & Kashmir, 1989): Seat of the 90-seat Legislative Assembly during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
       "tags": [
-        "Tamil Nadu Vidhan Sabha",
+        "Jammu & Kashmir",
         "1989"
       ],
       "details": {
-        "seats": "234 Seats",
-        "pattern": "DMK / AIADMK"
+        "assembly": "90-seat Legislative Assembly",
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
       },
       "sources": [
         {
           "sourceId": "eci-india",
           "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
         }
       ]
     },
-    "IN-19-342": {
-      "primaryCategoryId": "left-regional",
-      "summary": "Kolkata (West Bengal Vidhan Sabha, 1989): 294-seat assembly marked by 34-year Left Front rule (1977–2011) and TMC mandates since 2011.",
+    "IN-02-024": {
+      "primaryCategoryId": "regional-coalition",
+      "summary": "Shimla / Kangra (Himachal Pradesh, 1989): Seat of the 68-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
       "tags": [
-        "West Bengal Vidhan Sabha",
+        "Himachal Pradesh",
         "1989"
       ],
       "details": {
-        "seats": "294 Seats",
-        "pattern": "Left Front / TMC"
+        "assembly": "68-seat Vidhan Sabha",
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03-041": {
+      "primaryCategoryId": "regional-coalition",
+      "summary": "Punjab (Chandigarh) (Punjab, 1989): Seat of the 117-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
+      "tags": [
+        "Punjab",
+        "1989"
+      ],
+      "details": {
+        "assembly": "117-seat Vidhan Sabha",
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05-060": {
+      "primaryCategoryId": "regional-coalition",
+      "summary": "Dehradun (Uttarakhand, 1989): Seat of the 70-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
+      "tags": [
+        "Uttarakhand",
+        "1989"
+      ],
+      "details": {
+        "assembly": "70-seat Vidhan Sabha",
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07-094": {
+      "primaryCategoryId": "regional-coalition",
+      "summary": "New Delhi (Delhi, 1989): Seat of the 70-seat Delhi Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
+      "tags": [
+        "Delhi",
+        "1989"
+      ],
+      "details": {
+        "assembly": "70-seat Delhi Vidhan Sabha",
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-110": {
+      "primaryCategoryId": "regional-coalition",
+      "summary": "Jaipur (Rajasthan, 1989): Seat of the 200-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
+      "tags": [
+        "Rajasthan",
+        "1989"
+      ],
+      "details": {
+        "assembly": "200-seat Vidhan Sabha",
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-09-157": {
       "primaryCategoryId": "regional-coalition",
-      "summary": "Lucknow (Uttar Pradesh Vidhan Sabha, 1989): India largest 403-seat state legislature alongside a 100-seat Vidhan Parishad.",
+      "summary": "Lucknow (Uttar Pradesh, 1989): Seat of the 403-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
       "tags": [
-        "UP Vidhan Sabha",
+        "Uttar Pradesh",
         "1989"
       ],
       "details": {
-        "seats": "403 Seats",
-        "council": "100-seat Vidhan Parishad"
+        "assembly": "403-seat Vidhan Sabha",
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-230": {
+      "primaryCategoryId": "regional-coalition",
+      "summary": "Patna (Bihar, 1989): Seat of the 243-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
+      "tags": [
+        "Bihar",
+        "1989"
+      ],
+      "details": {
+        "assembly": "243-seat Vidhan Sabha",
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14-278": {
+      "primaryCategoryId": "regional-coalition",
+      "summary": "Imphal (Manipur, 1989): Seat of the 60-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
+      "tags": [
+        "Manipur",
+        "1989"
+      ],
+      "details": {
+        "assembly": "60-seat Vidhan Sabha",
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17-298": {
+      "primaryCategoryId": "regional-coalition",
+      "summary": "Shillong (Meghalaya, 1989): Seat of the 60-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
+      "tags": [
+        "Meghalaya",
+        "1989"
+      ],
+      "details": {
+        "assembly": "60-seat Vidhan Sabha",
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18-321": {
+      "primaryCategoryId": "regional-coalition",
+      "summary": "Dispur / Kamrup (Assam, 1989): Seat of the 126-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
+      "tags": [
+        "Assam",
+        "1989"
+      ],
+      "details": {
+        "assembly": "126-seat Vidhan Sabha",
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-342": {
+      "primaryCategoryId": "regional-coalition",
+      "summary": "Kolkata (West Bengal, 1989): Seat of the 294-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
+      "tags": [
+        "West Bengal",
+        "1989"
+      ],
+      "details": {
+        "assembly": "294-seat Vidhan Sabha",
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20-364": {
+      "primaryCategoryId": "regional-coalition",
+      "summary": "Ranchi (Jharkhand, 1989): Seat of the 81-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
+      "tags": [
+        "Jharkhand",
+        "1989"
+      ],
+      "details": {
+        "assembly": "81-seat Vidhan Sabha",
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-386": {
+      "primaryCategoryId": "regional-coalition",
+      "summary": "Bhubaneswar (Odisha, 1989): Seat of the 147-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
+      "tags": [
+        "Odisha",
+        "1989"
+      ],
+      "details": {
+        "assembly": "147-seat Vidhan Sabha",
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22-410": {
+      "primaryCategoryId": "regional-coalition",
+      "summary": "Raipur (Chhattisgarh, 1989): Seat of the 90-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
+      "tags": [
+        "Chhattisgarh",
+        "1989"
+      ],
+      "details": {
+        "assembly": "90-seat Vidhan Sabha",
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-444": {
+      "primaryCategoryId": "regional-coalition",
+      "summary": "Bhopal (Madhya Pradesh, 1989): Seat of the 230-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
+      "tags": [
+        "Madhya Pradesh",
+        "1989"
+      ],
+      "details": {
+        "assembly": "230-seat Vidhan Sabha",
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-474": {
+      "primaryCategoryId": "regional-coalition",
+      "summary": "Gandhinagar / Ahmedabad (Gujarat, 1989): Seat of the 182-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
+      "tags": [
+        "Gujarat",
+        "1989"
+      ],
+      "details": {
+        "assembly": "182-seat Vidhan Sabha",
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-519": {
+      "primaryCategoryId": "regional-coalition",
+      "summary": "Mumbai (Maharashtra, 1989): Seat of the 288-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
+      "tags": [
+        "Maharashtra",
+        "1989"
+      ],
+      "details": {
+        "assembly": "288-seat Vidhan Sabha",
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-536": {
+      "primaryCategoryId": "regional-coalition",
+      "summary": "Hyderabad / Amaravati (Andhra Pradesh & Telangana, 1989): Seat of the 175-seat AP & 119-seat Telangana Vidhan Sabhas during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
+      "tags": [
+        "Andhra Pradesh & Telangana",
+        "1989"
+      ],
+      "details": {
+        "assembly": "175-seat AP & 119-seat Telangana Vidhan Sabhas",
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-572": {
+      "primaryCategoryId": "regional-coalition",
+      "summary": "Bengaluru (Karnataka, 1989): Seat of the 224-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
+      "tags": [
+        "Karnataka",
+        "1989"
+      ],
+      "details": {
+        "assembly": "224-seat Vidhan Sabha",
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30-585": {
+      "primaryCategoryId": "regional-coalition",
+      "summary": "Panaji (Goa, 1989): Seat of the 40-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
+      "tags": [
+        "Goa",
+        "1989"
+      ],
+      "details": {
+        "assembly": "40-seat Vidhan Sabha",
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-601": {
+      "primaryCategoryId": "regional-coalition",
+      "summary": "Thiruvananthapuram (Kerala, 1989): Seat of the 140-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
+      "tags": [
+        "Kerala",
+        "1989"
+      ],
+      "details": {
+        "assembly": "140-seat Vidhan Sabha",
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-603": {
+      "primaryCategoryId": "regional-coalition",
+      "summary": "Chennai (Tamil Nadu, 1989): Seat of the 234-seat Vidhan Sabha during 1989–1991 Vidhan Sabhas — Regional Pluralism.",
+      "tags": [
+        "Tamil Nadu",
+        "1989"
+      ],
+      "details": {
+        "assembly": "234-seat Vidhan Sabha",
+        "era": "1989–1991 Vidhan Sabhas — Regional Pluralism"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]

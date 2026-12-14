@@ -1,0 +1,35 @@
+{
+  "id": "state-elections-2011",
+  "domain": "state-elections",
+  "temporalMode": "time-series",
+  "name": "State Elections: 2011 Vidhan Sabhas — WB, TN, KL, AS, PY",
+  "description": "2011 State Elections: Trinamool Congress ends 34 years of Left Front rule in West Bengal; AIADMK wins TN; UDF wins Kerala; Congress holds Assam.",
+  "year": 2011,
+  "snapshotDate": "2011-05-13",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "state elections",
+    "vidhan sabha",
+    "chief minister",
+    "legislative assembly",
+    "2011"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "State Vidhan Sabhas (2011)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "State Legislative Assemblies",
+      "confidence": "high"
+    }
+  ]
+}

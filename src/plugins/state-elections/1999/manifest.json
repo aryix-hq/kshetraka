@@ -3,13 +3,14 @@
   "domain": "state-elections",
   "temporalMode": "time-series",
   "name": "State Elections: 1999–2000 Vidhan Sabhas & New States",
-  "description": "1999-2000 State Assemblies: New Vidhan Sabhas constituted for Chhattisgarh, Uttarakhand, and Jharkhand alongside coalition-era state politics.",
+  "description": "1999-2000 State Assemblies: New Vidhan Sabhas constituted for Chhattisgarh, Uttarakhand, and Jharkhand.",
   "year": 1999,
   "snapshotDate": "1999-10-13",
   "cardLayout": "thematic-kv",
   "keywords": [
     "state elections",
     "vidhan sabha",
+    "chief minister",
     "legislative assembly",
     "1999"
   ],

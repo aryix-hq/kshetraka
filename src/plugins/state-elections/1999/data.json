@@ -30,7 +30,7 @@
     },
     "federal-mix": {
       "categoryId": "federal-mix",
-      "label": "2024 Federal Multi-Party Landscape",
+      "label": "Current Federal Multi-Party Landscape",
       "paletteToken": "turmeric-gold"
     }
   },
@@ -685,74 +685,508 @@
     }
   },
   "records": {
-    "IN-32-601": {
-      "primaryCategoryId": "left-regional",
-      "summary": "Thiruvananthapuram (Kerala Vidhan Sabha, 1999): 140-seat assembly noted for the historic 1957 CPI mandate and alternating LDF/UDF alliances.",
+    "IN-01-010": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Srinagar / Jammu (Jammu & Kashmir, 1999): Seat of the 90-seat Legislative Assembly during 1999–2000 Vidhan Sabhas & New States.",
       "tags": [
-        "Kerala Vidhan Sabha",
+        "Jammu & Kashmir",
         "1999"
       ],
       "details": {
-        "seats": "140 Seats",
-        "pattern": "LDF / UDF"
+        "assembly": "90-seat Legislative Assembly",
+        "era": "1999–2000 Vidhan Sabhas & New States"
       },
       "sources": [
         {
           "sourceId": "eci-india",
           "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
         }
       ]
     },
-    "IN-33-603": {
-      "primaryCategoryId": "regional-coalition",
-      "summary": "Chennai (Tamil Nadu Vidhan Sabha, 1999): 234-seat assembly led by Dravidian parties DMK and AIADMK since 1967.",
+    "IN-02-024": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Shimla / Kangra (Himachal Pradesh, 1999): Seat of the 68-seat Vidhan Sabha during 1999–2000 Vidhan Sabhas & New States.",
       "tags": [
-        "Tamil Nadu Vidhan Sabha",
+        "Himachal Pradesh",
         "1999"
       ],
       "details": {
-        "seats": "234 Seats",
-        "pattern": "DMK / AIADMK"
+        "assembly": "68-seat Vidhan Sabha",
+        "era": "1999–2000 Vidhan Sabhas & New States"
       },
       "sources": [
         {
           "sourceId": "eci-india",
           "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
         }
       ]
     },
-    "IN-19-342": {
-      "primaryCategoryId": "left-regional",
-      "summary": "Kolkata (West Bengal Vidhan Sabha, 1999): 294-seat assembly marked by 34-year Left Front rule (1977–2011) and TMC mandates since 2011.",
+    "IN-03-041": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Punjab (Chandigarh) (Punjab, 1999): Seat of the 117-seat Vidhan Sabha during 1999–2000 Vidhan Sabhas & New States.",
       "tags": [
-        "West Bengal Vidhan Sabha",
+        "Punjab",
         "1999"
       ],
       "details": {
-        "seats": "294 Seats",
-        "pattern": "Left Front / TMC"
+        "assembly": "117-seat Vidhan Sabha",
+        "era": "1999–2000 Vidhan Sabhas & New States"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05-060": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Dehradun (Uttarakhand, 1999): Seat of the 70-seat Vidhan Sabha during 1999–2000 Vidhan Sabhas & New States.",
+      "tags": [
+        "Uttarakhand",
+        "1999"
+      ],
+      "details": {
+        "assembly": "70-seat Vidhan Sabha",
+        "era": "1999–2000 Vidhan Sabhas & New States"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07-094": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "New Delhi (Delhi, 1999): Seat of the 70-seat Delhi Vidhan Sabha during 1999–2000 Vidhan Sabhas & New States.",
+      "tags": [
+        "Delhi",
+        "1999"
+      ],
+      "details": {
+        "assembly": "70-seat Delhi Vidhan Sabha",
+        "era": "1999–2000 Vidhan Sabhas & New States"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-110": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Jaipur (Rajasthan, 1999): Seat of the 200-seat Vidhan Sabha during 1999–2000 Vidhan Sabhas & New States.",
+      "tags": [
+        "Rajasthan",
+        "1999"
+      ],
+      "details": {
+        "assembly": "200-seat Vidhan Sabha",
+        "era": "1999–2000 Vidhan Sabhas & New States"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-09-157": {
-      "primaryCategoryId": "regional-coalition",
-      "summary": "Lucknow (Uttar Pradesh Vidhan Sabha, 1999): India largest 403-seat state legislature alongside a 100-seat Vidhan Parishad.",
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Lucknow (Uttar Pradesh, 1999): Seat of the 403-seat Vidhan Sabha during 1999–2000 Vidhan Sabhas & New States.",
       "tags": [
-        "UP Vidhan Sabha",
+        "Uttar Pradesh",
         "1999"
       ],
       "details": {
-        "seats": "403 Seats",
-        "council": "100-seat Vidhan Parishad"
+        "assembly": "403-seat Vidhan Sabha",
+        "era": "1999–2000 Vidhan Sabhas & New States"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-230": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Patna (Bihar, 1999): Seat of the 243-seat Vidhan Sabha during 1999–2000 Vidhan Sabhas & New States.",
+      "tags": [
+        "Bihar",
+        "1999"
+      ],
+      "details": {
+        "assembly": "243-seat Vidhan Sabha",
+        "era": "1999–2000 Vidhan Sabhas & New States"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14-278": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Imphal (Manipur, 1999): Seat of the 60-seat Vidhan Sabha during 1999–2000 Vidhan Sabhas & New States.",
+      "tags": [
+        "Manipur",
+        "1999"
+      ],
+      "details": {
+        "assembly": "60-seat Vidhan Sabha",
+        "era": "1999–2000 Vidhan Sabhas & New States"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17-298": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Shillong (Meghalaya, 1999): Seat of the 60-seat Vidhan Sabha during 1999–2000 Vidhan Sabhas & New States.",
+      "tags": [
+        "Meghalaya",
+        "1999"
+      ],
+      "details": {
+        "assembly": "60-seat Vidhan Sabha",
+        "era": "1999–2000 Vidhan Sabhas & New States"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18-321": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Dispur / Kamrup (Assam, 1999): Seat of the 126-seat Vidhan Sabha during 1999–2000 Vidhan Sabhas & New States.",
+      "tags": [
+        "Assam",
+        "1999"
+      ],
+      "details": {
+        "assembly": "126-seat Vidhan Sabha",
+        "era": "1999–2000 Vidhan Sabhas & New States"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-342": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Kolkata (West Bengal, 1999): Seat of the 294-seat Vidhan Sabha during 1999–2000 Vidhan Sabhas & New States.",
+      "tags": [
+        "West Bengal",
+        "1999"
+      ],
+      "details": {
+        "assembly": "294-seat Vidhan Sabha",
+        "era": "1999–2000 Vidhan Sabhas & New States"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20-364": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Ranchi (Jharkhand, 1999): Seat of the 81-seat Vidhan Sabha during 1999–2000 Vidhan Sabhas & New States.",
+      "tags": [
+        "Jharkhand",
+        "1999"
+      ],
+      "details": {
+        "assembly": "81-seat Vidhan Sabha",
+        "era": "1999–2000 Vidhan Sabhas & New States"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-386": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Bhubaneswar (Odisha, 1999): Seat of the 147-seat Vidhan Sabha during 1999–2000 Vidhan Sabhas & New States.",
+      "tags": [
+        "Odisha",
+        "1999"
+      ],
+      "details": {
+        "assembly": "147-seat Vidhan Sabha",
+        "era": "1999–2000 Vidhan Sabhas & New States"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22-410": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Raipur (Chhattisgarh, 1999): Seat of the 90-seat Vidhan Sabha during 1999–2000 Vidhan Sabhas & New States.",
+      "tags": [
+        "Chhattisgarh",
+        "1999"
+      ],
+      "details": {
+        "assembly": "90-seat Vidhan Sabha",
+        "era": "1999–2000 Vidhan Sabhas & New States"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-444": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Bhopal (Madhya Pradesh, 1999): Seat of the 230-seat Vidhan Sabha during 1999–2000 Vidhan Sabhas & New States.",
+      "tags": [
+        "Madhya Pradesh",
+        "1999"
+      ],
+      "details": {
+        "assembly": "230-seat Vidhan Sabha",
+        "era": "1999–2000 Vidhan Sabhas & New States"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-474": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Gandhinagar / Ahmedabad (Gujarat, 1999): Seat of the 182-seat Vidhan Sabha during 1999–2000 Vidhan Sabhas & New States.",
+      "tags": [
+        "Gujarat",
+        "1999"
+      ],
+      "details": {
+        "assembly": "182-seat Vidhan Sabha",
+        "era": "1999–2000 Vidhan Sabhas & New States"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-519": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Mumbai (Maharashtra, 1999): Seat of the 288-seat Vidhan Sabha during 1999–2000 Vidhan Sabhas & New States.",
+      "tags": [
+        "Maharashtra",
+        "1999"
+      ],
+      "details": {
+        "assembly": "288-seat Vidhan Sabha",
+        "era": "1999–2000 Vidhan Sabhas & New States"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-536": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Hyderabad / Amaravati (Andhra Pradesh & Telangana, 1999): Seat of the 175-seat AP & 119-seat Telangana Vidhan Sabhas during 1999–2000 Vidhan Sabhas & New States.",
+      "tags": [
+        "Andhra Pradesh & Telangana",
+        "1999"
+      ],
+      "details": {
+        "assembly": "175-seat AP & 119-seat Telangana Vidhan Sabhas",
+        "era": "1999–2000 Vidhan Sabhas & New States"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-572": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Bengaluru (Karnataka, 1999): Seat of the 224-seat Vidhan Sabha during 1999–2000 Vidhan Sabhas & New States.",
+      "tags": [
+        "Karnataka",
+        "1999"
+      ],
+      "details": {
+        "assembly": "224-seat Vidhan Sabha",
+        "era": "1999–2000 Vidhan Sabhas & New States"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30-585": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Panaji (Goa, 1999): Seat of the 40-seat Vidhan Sabha during 1999–2000 Vidhan Sabhas & New States.",
+      "tags": [
+        "Goa",
+        "1999"
+      ],
+      "details": {
+        "assembly": "40-seat Vidhan Sabha",
+        "era": "1999–2000 Vidhan Sabhas & New States"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-601": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Thiruvananthapuram (Kerala, 1999): Seat of the 140-seat Vidhan Sabha during 1999–2000 Vidhan Sabhas & New States.",
+      "tags": [
+        "Kerala",
+        "1999"
+      ],
+      "details": {
+        "assembly": "140-seat Vidhan Sabha",
+        "era": "1999–2000 Vidhan Sabhas & New States"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-603": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Chennai (Tamil Nadu, 1999): Seat of the 234-seat Vidhan Sabha during 1999–2000 Vidhan Sabhas & New States.",
+      "tags": [
+        "Tamil Nadu",
+        "1999"
+      ],
+      "details": {
+        "assembly": "234-seat Vidhan Sabha",
+        "era": "1999–2000 Vidhan Sabhas & New States"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]

@@ -5516,19 +5516,175 @@
       "sha256": "8048480a99a2",
       "bytes": 42088,
       "contentType": "audio/mp4"
+    },
+    "state-elections-2011.m4a": {
+      "key": "audio/stories/state-elections-2011.d5d0cacb865a.m4a",
+      "sha256": "d5d0cacb865a",
+      "bytes": 39482,
+      "contentType": "audio/mp4"
+    },
+    "state-elections-2016.m4a": {
+      "key": "audio/stories/state-elections-2016.77fda620eebf.m4a",
+      "sha256": "77fda620eebf",
+      "bytes": 61017,
+      "contentType": "audio/mp4"
+    },
+    "state-elections-2018.m4a": {
+      "key": "audio/stories/state-elections-2018.807949f98943.m4a",
+      "sha256": "807949f98943",
+      "bytes": 47840,
+      "contentType": "audio/mp4"
+    },
+    "state-elections-2021.m4a": {
+      "key": "audio/stories/state-elections-2021.d87c9183ffa8.m4a",
+      "sha256": "d87c9183ffa8",
+      "bytes": 61362,
+      "contentType": "audio/mp4"
+    },
+    "state-elections-2022.m4a": {
+      "key": "audio/stories/state-elections-2022.0fa453c6609b.m4a",
+      "sha256": "0fa453c6609b",
+      "bytes": 42526,
+      "contentType": "audio/mp4"
+    },
+    "state-elections-2023.m4a": {
+      "key": "audio/stories/state-elections-2023.8a52bc23eb21.m4a",
+      "sha256": "8a52bc23eb21",
+      "bytes": 57013,
+      "contentType": "audio/mp4"
+    },
+    "state-elections-2026.m4a": {
+      "key": "audio/stories/state-elections-2026.33413a61b060.m4a",
+      "sha256": "33413a61b060",
+      "bytes": 59165,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-01-010.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-01-010.894bf81aa291.m4a",
+      "sha256": "894bf81aa291",
+      "bytes": 91654,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-02-024.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-02-024.4fc872fbe84b.m4a",
+      "sha256": "4fc872fbe84b",
+      "bytes": 88255,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-03-041.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-03-041.a7d9a0bb0a9f.m4a",
+      "sha256": "a7d9a0bb0a9f",
+      "bytes": 89474,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-05-060.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-05-060.6ca301ec5473.m4a",
+      "sha256": "6ca301ec5473",
+      "bytes": 77883,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-07-094.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-07-094.d6a75e52d53b.m4a",
+      "sha256": "d6a75e52d53b",
+      "bytes": 77903,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-08-110.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-08-110.ac6e256f59ea.m4a",
+      "sha256": "ac6e256f59ea",
+      "bytes": 77817,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-10-230.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-10-230.3c1b1e8513ae.m4a",
+      "sha256": "3c1b1e8513ae",
+      "bytes": 79914,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-14-278.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-14-278.f7326389d193.m4a",
+      "sha256": "f7326389d193",
+      "bytes": 75808,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-17-298.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-17-298.93d95c31c632.m4a",
+      "sha256": "93d95c31c632",
+      "bytes": 74430,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-18-321.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-18-321.9b41565baeaa.m4a",
+      "sha256": "9b41565baeaa",
+      "bytes": 90028,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-20-364.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-20-364.3f53eb4e8a8c.m4a",
+      "sha256": "3f53eb4e8a8c",
+      "bytes": 77228,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-21-386.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-21-386.1f4d7489a540.m4a",
+      "sha256": "1f4d7489a540",
+      "bytes": 84534,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-22-410.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-22-410.0060f7ffebb0.m4a",
+      "sha256": "0060f7ffebb0",
+      "bytes": 74288,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-23-444.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-23-444.bf6ffc67ecc9.m4a",
+      "sha256": "bf6ffc67ecc9",
+      "bytes": 82671,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-24-474.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-24-474.1897f57caf35.m4a",
+      "sha256": "1897f57caf35",
+      "bytes": 92456,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-27-519.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-27-519.df52dd043036.m4a",
+      "sha256": "df52dd043036",
+      "bytes": 82562,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-28-536.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-28-536.8e61ca50ddd6.m4a",
+      "sha256": "8e61ca50ddd6",
+      "bytes": 120441,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-29-572.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-29-572.6710d45641dd.m4a",
+      "sha256": "6710d45641dd",
+      "bytes": 85425,
+      "contentType": "audio/mp4"
+    },
+    "stop-state-elections-IN-30-585.m4a": {
+      "key": "audio/stories/stop-state-elections-IN-30-585.ad71ed56ff86.m4a",
+      "sha256": "ad71ed56ff86",
+      "bytes": 72938,
+      "contentType": "audio/mp4"
     }
   },
   "bundles": {
     "plugins-catalog.json": {
-      "key": "datasets/catalog/plugins-catalog.a7d4a575a11f.json",
-      "sha256": "a7d4a575a11f",
-      "bytes": 47946,
+      "key": "datasets/catalog/plugins-catalog.b1d6290ef31b.json",
+      "sha256": "b1d6290ef31b",
+      "bytes": 54401,
       "contentType": "application/json"
     },
     "atlas-index.json": {
-      "key": "datasets/search/atlas-index.29a5ce598345.json",
-      "sha256": "29a5ce598345",
-      "bytes": 26103,
+      "key": "datasets/search/atlas-index.d4b1a627b8ad.json",
+      "sha256": "d4b1a627b8ad",
+      "bytes": 29660,
       "contentType": "application/json"
     }
   }

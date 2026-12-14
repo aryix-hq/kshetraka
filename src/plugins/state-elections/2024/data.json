@@ -30,25 +30,30 @@
     },
     "federal-mix": {
       "categoryId": "federal-mix",
-      "label": "2024 Federal Multi-Party Landscape",
+      "label": "Current Federal Multi-Party Landscape",
       "paletteToken": "turmeric-gold"
     }
   },
   "stateDefaults": {
     "IN-01": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Jammu & Kashmir Vidhan Sabha (2024 era): 90-seat Legislative Assembly electing state representatives under ECI oversight.",
+      "summary": "Jammu & Kashmir Vidhan Sabha (2024): Led by Chief Minister Omar Abdullah (JKNC) in the 90-seat Legislative Assembly.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Jammu & Kashmir"
+        "CM: Omar Abdullah",
+        "JKNC"
       ],
       "details": {
-        "legislature": "90-seat Legislative Assembly",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "Omar Abdullah",
+        "party": "JKNC",
+        "legislature": "90-seat Legislative Assembly"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
@@ -62,7 +67,7 @@
       ],
       "details": {
         "legislature": "Hill Development Councils",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "era": "2024 Vidhan Sabhas — AP, OD, MH, HR, JH, J&K"
       },
       "sources": [
         {
@@ -73,36 +78,46 @@
     },
     "IN-02": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Himachal Pradesh Vidhan Sabha (2024 era): 68-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "Himachal Pradesh Vidhan Sabha (2024): Led by Chief Minister Sukhvinder Singh Sukhu (INC) in the 68-seat Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Himachal Pradesh"
+        "CM: Sukhvinder Singh Sukhu",
+        "INC"
       ],
       "details": {
-        "legislature": "68-seat Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "Sukhvinder Singh Sukhu",
+        "party": "INC",
+        "legislature": "68-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-03": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Punjab Vidhan Sabha (2024 era): 117-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "Punjab Vidhan Sabha (2024): Led by Chief Minister Bhagwant Mann (AAP) in the 117-seat Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Punjab"
+        "CM: Bhagwant Mann",
+        "AAP"
       ],
       "details": {
-        "legislature": "117-seat Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "Bhagwant Mann",
+        "party": "AAP",
+        "legislature": "117-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
@@ -116,7 +131,7 @@
       ],
       "details": {
         "legislature": "Union Territory",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "era": "2024 Vidhan Sabhas — AP, OD, MH, HR, JH, J&K"
       },
       "sources": [
         {
@@ -127,360 +142,460 @@
     },
     "IN-05": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Uttarakhand Vidhan Sabha (2024 era): 70-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "Uttarakhand Vidhan Sabha (2024): Led by Chief Minister Pushkar Singh Dhami (Dhami II) in the 70-seat Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Uttarakhand"
+        "CM: Pushkar Singh Dhami",
+        "Dhami II"
       ],
       "details": {
-        "legislature": "70-seat Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "Pushkar Singh Dhami",
+        "party": "Dhami II",
+        "legislature": "70-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-06": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Haryana Vidhan Sabha (2024 era): 90-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "Haryana Vidhan Sabha (2024): Led by Chief Minister Nayab Singh Saini (Saini II) in the 90-seat Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Haryana"
+        "CM: Nayab Singh Saini",
+        "Saini II"
       ],
       "details": {
-        "legislature": "90-seat Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "Nayab Singh Saini",
+        "party": "Saini II",
+        "legislature": "90-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-07": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Delhi Vidhan Sabha (2024 era): 70-seat Delhi Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "Delhi Vidhan Sabha (2024): Led by Chief Minister Rekha Gupta (Gupta) in the 70-seat Delhi Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Delhi"
+        "CM: Rekha Gupta",
+        "Gupta"
       ],
       "details": {
-        "legislature": "70-seat Delhi Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "Rekha Gupta",
+        "party": "Gupta",
+        "legislature": "70-seat Delhi Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-08": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Rajasthan Vidhan Sabha (2024 era): 200-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "Rajasthan Vidhan Sabha (2024): Led by Chief Minister Bhajan Lal Sharma (BJP) in the 200-seat Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Rajasthan"
+        "CM: Bhajan Lal Sharma",
+        "BJP"
       ],
       "details": {
-        "legislature": "200-seat Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "Bhajan Lal Sharma",
+        "party": "BJP",
+        "legislature": "200-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-09": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Uttar Pradesh Vidhan Sabha (2024 era): 403-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "Uttar Pradesh Vidhan Sabha (2024): Led by Chief Minister Yogi Adityanath (NDA) in the 403-seat Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Uttar Pradesh"
+        "CM: Yogi Adityanath",
+        "NDA"
       ],
       "details": {
-        "legislature": "403-seat Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "Yogi Adityanath",
+        "party": "NDA",
+        "legislature": "403-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-10": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Bihar Vidhan Sabha (2024 era): 243-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "Bihar Vidhan Sabha (2024): Led by Chief Minister Samrat Choudhary (NDA) in the 243-seat Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Bihar"
+        "CM: Samrat Choudhary",
+        "NDA"
       ],
       "details": {
-        "legislature": "243-seat Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "Samrat Choudhary",
+        "party": "NDA",
+        "legislature": "243-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-11": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Sikkim Vidhan Sabha (2024 era): 32-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "Sikkim Vidhan Sabha (2024): Led by Chief Minister Prem Singh Tamang (SKM) in the 32-seat Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Sikkim"
+        "CM: Prem Singh Tamang",
+        "SKM"
       ],
       "details": {
-        "legislature": "32-seat Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "Prem Singh Tamang",
+        "party": "SKM",
+        "legislature": "32-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-12": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Arunachal Pradesh Vidhan Sabha (2024 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "Arunachal Pradesh Vidhan Sabha (2024): Led by Chief Minister Pema Khandu (BJP) in the 60-seat Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Arunachal Pradesh"
+        "CM: Pema Khandu",
+        "BJP"
       ],
       "details": {
-        "legislature": "60-seat Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "Pema Khandu",
+        "party": "BJP",
+        "legislature": "60-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-13": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Nagaland Vidhan Sabha (2024 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "Nagaland Vidhan Sabha (2024): Led by Chief Minister Neiphiu Rio (NPF) in the 60-seat Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Nagaland"
+        "CM: Neiphiu Rio",
+        "NPF"
       ],
       "details": {
-        "legislature": "60-seat Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "Neiphiu Rio",
+        "party": "NPF",
+        "legislature": "60-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-14": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Manipur Vidhan Sabha (2024 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "Manipur Vidhan Sabha (2024): Led by Chief Minister Yumnam Khemchand Singh (NEDA) in the 60-seat Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Manipur"
+        "CM: Yumnam Khemchand Singh",
+        "NEDA"
       ],
       "details": {
-        "legislature": "60-seat Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "Yumnam Khemchand Singh",
+        "party": "NEDA",
+        "legislature": "60-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-15": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Mizoram Vidhan Sabha (2024 era): 40-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "Mizoram Vidhan Sabha (2024): Led by Chief Minister Lalduhoma (ZPM) in the 40-seat Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Mizoram"
+        "CM: Lalduhoma",
+        "ZPM"
       ],
       "details": {
-        "legislature": "40-seat Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "Lalduhoma",
+        "party": "ZPM",
+        "legislature": "40-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-16": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Tripura Vidhan Sabha (2024 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "Tripura Vidhan Sabha (2024): Led by Chief Minister Manik Saha (BJP) in the 60-seat Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Tripura"
+        "CM: Manik Saha",
+        "BJP"
       ],
       "details": {
-        "legislature": "60-seat Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "Manik Saha",
+        "party": "BJP",
+        "legislature": "60-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-17": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Meghalaya Vidhan Sabha (2024 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "Meghalaya Vidhan Sabha (2024): Led by Chief Minister Conrad Sangma (NPP) in the 60-seat Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Meghalaya"
+        "CM: Conrad Sangma",
+        "NPP"
       ],
       "details": {
-        "legislature": "60-seat Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "Conrad Sangma",
+        "party": "NPP",
+        "legislature": "60-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-18": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Assam Vidhan Sabha (2024 era): 126-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "Assam Vidhan Sabha (2024): Led by Chief Minister Himanta Biswa Sarma (Sarma II) in the 126-seat Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Assam"
+        "CM: Himanta Biswa Sarma",
+        "Sarma II"
       ],
       "details": {
-        "legislature": "126-seat Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "Himanta Biswa Sarma",
+        "party": "Sarma II",
+        "legislature": "126-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-19": {
       "primaryCategoryId": "federal-mix",
-      "summary": "West Bengal Vidhan Sabha (2024 era): 294-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "West Bengal Vidhan Sabha (2024): Led by Chief Minister Suvendu Adhikari (Adhikari) in the 294-seat Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "West Bengal"
+        "CM: Suvendu Adhikari",
+        "Adhikari"
       ],
       "details": {
-        "legislature": "294-seat Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "Suvendu Adhikari",
+        "party": "Adhikari",
+        "legislature": "294-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-20": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Jharkhand Vidhan Sabha (2024 era): 81-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "Jharkhand Vidhan Sabha (2024): Led by Chief Minister Hemant Soren (JMM) in the 81-seat Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Jharkhand"
+        "CM: Hemant Soren",
+        "JMM"
       ],
       "details": {
-        "legislature": "81-seat Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "Hemant Soren",
+        "party": "JMM",
+        "legislature": "81-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-21": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Odisha Vidhan Sabha (2024 era): 147-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "Odisha Vidhan Sabha (2024): Led by Chief Minister Mohan Charan Majhi (BJP) in the 147-seat Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Odisha"
+        "CM: Mohan Charan Majhi",
+        "BJP"
       ],
       "details": {
-        "legislature": "147-seat Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "Mohan Charan Majhi",
+        "party": "BJP",
+        "legislature": "147-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-22": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Chhattisgarh Vidhan Sabha (2024 era): 90-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "Chhattisgarh Vidhan Sabha (2024): Led by Chief Minister Vishnu Deo Sai (Sai) in the 90-seat Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Chhattisgarh"
+        "CM: Vishnu Deo Sai",
+        "Sai"
       ],
       "details": {
-        "legislature": "90-seat Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "Vishnu Deo Sai",
+        "party": "Sai",
+        "legislature": "90-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-23": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Madhya Pradesh Vidhan Sabha (2024 era): 230-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "Madhya Pradesh Vidhan Sabha (2024): Led by Chief Minister Mohan Yadav (BJP) in the 230-seat Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Madhya Pradesh"
+        "CM: Mohan Yadav",
+        "BJP"
       ],
       "details": {
-        "legislature": "230-seat Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "Mohan Yadav",
+        "party": "BJP",
+        "legislature": "230-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-24": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Gujarat Vidhan Sabha (2024 era): 182-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "Gujarat Vidhan Sabha (2024): Led by Chief Minister Bhupendrabhai Patel (Patel II) in the 182-seat Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Gujarat"
+        "CM: Bhupendrabhai Patel",
+        "Patel II"
       ],
       "details": {
-        "legislature": "182-seat Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "Bhupendrabhai Patel",
+        "party": "Patel II",
+        "legislature": "182-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
@@ -494,7 +609,7 @@
       ],
       "details": {
         "legislature": "Union Territory",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "era": "2024 Vidhan Sabhas — AP, OD, MH, HR, JH, J&K"
       },
       "sources": [
         {
@@ -512,7 +627,7 @@
       ],
       "details": {
         "legislature": "Union Territory",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "era": "2024 Vidhan Sabhas — AP, OD, MH, HR, JH, J&K"
       },
       "sources": [
         {
@@ -523,72 +638,92 @@
     },
     "IN-27": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Maharashtra Vidhan Sabha (2024 era): 288-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "Maharashtra Vidhan Sabha (2024): Led by Chief Minister Devendra Fadnavis (MY) in the 288-seat Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Maharashtra"
+        "CM: Devendra Fadnavis",
+        "MY"
       ],
       "details": {
-        "legislature": "288-seat Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "Devendra Fadnavis",
+        "party": "MY",
+        "legislature": "288-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-28": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Andhra Pradesh & Telangana Vidhan Sabha (2024 era): 175-seat AP & 119-seat Telangana Vidhan Sabhas electing state representatives under ECI oversight.",
+      "summary": "Andhra Pradesh & Telangana Vidhan Sabha (2024): Led by Chief Minister N. Chandrababu Naidu (TDP) in the 175-seat AP & 119-seat Telangana Vidhan Sabhas.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Andhra Pradesh & Telangana"
+        "CM: N. Chandrababu Naidu",
+        "TDP"
       ],
       "details": {
-        "legislature": "175-seat AP & 119-seat Telangana Vidhan Sabhas",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "N. Chandrababu Naidu",
+        "party": "TDP",
+        "legislature": "175-seat AP & 119-seat Telangana Vidhan Sabhas"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-29": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Karnataka Vidhan Sabha (2024 era): 224-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "Karnataka Vidhan Sabha (2024): Led by Chief Minister D. K. Shivakumar (INC) in the 224-seat Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Karnataka"
+        "CM: D. K. Shivakumar",
+        "INC"
       ],
       "details": {
-        "legislature": "224-seat Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "D. K. Shivakumar",
+        "party": "INC",
+        "legislature": "224-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-30": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Goa Vidhan Sabha (2024 era): 40-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "Goa Vidhan Sabha (2024): Led by Chief Minister Pramod Sawant (Sawant II) in the 40-seat Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Goa"
+        "CM: Pramod Sawant",
+        "Sawant II"
       ],
       "details": {
-        "legislature": "40-seat Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "Pramod Sawant",
+        "party": "Sawant II",
+        "legislature": "40-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
@@ -602,7 +737,7 @@
       ],
       "details": {
         "legislature": "Union Territory",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "era": "2024 Vidhan Sabhas — AP, OD, MH, HR, JH, J&K"
       },
       "sources": [
         {
@@ -613,54 +748,69 @@
     },
     "IN-32": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Kerala Vidhan Sabha (2024 era): 140-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "Kerala Vidhan Sabha (2024): Led by Chief Minister V. D. Satheesan (UDF) in the 140-seat Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Kerala"
+        "CM: V. D. Satheesan",
+        "UDF"
       ],
       "details": {
-        "legislature": "140-seat Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "V. D. Satheesan",
+        "party": "UDF",
+        "legislature": "140-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-33": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Tamil Nadu Vidhan Sabha (2024 era): 234-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "Tamil Nadu Vidhan Sabha (2024): Led by Chief Minister C. Joseph Vijay (TVK) in the 234-seat Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Tamil Nadu"
+        "CM: C. Joseph Vijay",
+        "TVK"
       ],
       "details": {
-        "legislature": "234-seat Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "C. Joseph Vijay",
+        "party": "TVK",
+        "legislature": "234-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-34": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Puducherry Vidhan Sabha (2024 era): 30-seat Puducherry Vidhan Sabha electing state representatives under ECI oversight.",
+      "summary": "Puducherry Vidhan Sabha (2024): Led by Chief Minister N. Rangaswamy (AINRC) in the 30-seat Puducherry Vidhan Sabha.",
       "tags": [
-        "Vidhan Sabha 2024",
-        "Puducherry"
+        "CM: N. Rangaswamy",
+        "AINRC"
       ],
       "details": {
-        "legislature": "30-seat Puducherry Vidhan Sabha",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "chiefMinister": "N. Rangaswamy",
+        "party": "AINRC",
+        "legislature": "30-seat Puducherry Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
@@ -674,7 +824,7 @@
       ],
       "details": {
         "legislature": "Union Territory",
-        "era": "2024 State Vidhan Sabhas (Current Federal Map)"
+        "era": "2024 Vidhan Sabhas — AP, OD, MH, HR, JH, J&K"
       },
       "sources": [
         {
@@ -685,74 +835,554 @@
     }
   },
   "records": {
-    "IN-32-601": {
-      "primaryCategoryId": "left-regional",
-      "summary": "Thiruvananthapuram (Kerala Vidhan Sabha, 2024): 140-seat assembly noted for the historic 1957 CPI mandate and alternating LDF/UDF alliances.",
+    "IN-01-010": {
+      "primaryCategoryId": "federal-mix",
+      "summary": "Srinagar / Jammu (Jammu & Kashmir, 2024): 90-seat Legislative Assembly led by Chief Minister Omar Abdullah (JKNC).",
       "tags": [
-        "Kerala Vidhan Sabha",
+        "Omar Abdullah",
+        "JKNC",
         "2024"
       ],
       "details": {
-        "seats": "140 Seats",
-        "pattern": "LDF / UDF"
+        "chiefMinister": "Omar Abdullah",
+        "party": "JKNC",
+        "assembly": "90-seat Legislative Assembly"
       },
       "sources": [
         {
           "sourceId": "eci-india",
           "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
         }
       ]
     },
-    "IN-33-603": {
-      "primaryCategoryId": "regional-coalition",
-      "summary": "Chennai (Tamil Nadu Vidhan Sabha, 2024): 234-seat assembly led by Dravidian parties DMK and AIADMK since 1967.",
+    "IN-02-024": {
+      "primaryCategoryId": "federal-mix",
+      "summary": "Shimla / Kangra (Himachal Pradesh, 2024): 68-seat Vidhan Sabha led by Chief Minister Sukhvinder Singh Sukhu (INC).",
       "tags": [
-        "Tamil Nadu Vidhan Sabha",
+        "Sukhvinder Singh Sukhu",
+        "INC",
         "2024"
       ],
       "details": {
-        "seats": "234 Seats",
-        "pattern": "DMK / AIADMK"
+        "chiefMinister": "Sukhvinder Singh Sukhu",
+        "party": "INC",
+        "assembly": "68-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
           "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
         }
       ]
     },
-    "IN-19-342": {
-      "primaryCategoryId": "left-regional",
-      "summary": "Kolkata (West Bengal Vidhan Sabha, 2024): 294-seat assembly marked by 34-year Left Front rule (1977–2011) and TMC mandates since 2011.",
+    "IN-03-041": {
+      "primaryCategoryId": "federal-mix",
+      "summary": "Punjab (Chandigarh) (Punjab, 2024): 117-seat Vidhan Sabha led by Chief Minister Bhagwant Mann (AAP).",
       "tags": [
-        "West Bengal Vidhan Sabha",
+        "Bhagwant Mann",
+        "AAP",
         "2024"
       ],
       "details": {
-        "seats": "294 Seats",
-        "pattern": "Left Front / TMC"
+        "chiefMinister": "Bhagwant Mann",
+        "party": "AAP",
+        "assembly": "117-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05-060": {
+      "primaryCategoryId": "federal-mix",
+      "summary": "Dehradun (Uttarakhand, 2024): 70-seat Vidhan Sabha led by Chief Minister Pushkar Singh Dhami (Dhami II).",
+      "tags": [
+        "Pushkar Singh Dhami",
+        "Dhami II",
+        "2024"
+      ],
+      "details": {
+        "chiefMinister": "Pushkar Singh Dhami",
+        "party": "Dhami II",
+        "assembly": "70-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07-094": {
+      "primaryCategoryId": "federal-mix",
+      "summary": "New Delhi (Delhi, 2024): 70-seat Delhi Vidhan Sabha led by Chief Minister Rekha Gupta (Gupta).",
+      "tags": [
+        "Rekha Gupta",
+        "Gupta",
+        "2024"
+      ],
+      "details": {
+        "chiefMinister": "Rekha Gupta",
+        "party": "Gupta",
+        "assembly": "70-seat Delhi Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-110": {
+      "primaryCategoryId": "federal-mix",
+      "summary": "Jaipur (Rajasthan, 2024): 200-seat Vidhan Sabha led by Chief Minister Bhajan Lal Sharma (BJP).",
+      "tags": [
+        "Bhajan Lal Sharma",
+        "BJP",
+        "2024"
+      ],
+      "details": {
+        "chiefMinister": "Bhajan Lal Sharma",
+        "party": "BJP",
+        "assembly": "200-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-09-157": {
-      "primaryCategoryId": "bjp-nda-states",
-      "summary": "Lucknow (Uttar Pradesh Vidhan Sabha, 2024): India largest 403-seat state legislature alongside a 100-seat Vidhan Parishad.",
+      "primaryCategoryId": "federal-mix",
+      "summary": "Lucknow (Uttar Pradesh, 2024): 403-seat Vidhan Sabha led by Chief Minister Yogi Adityanath (NDA).",
       "tags": [
-        "UP Vidhan Sabha",
+        "Yogi Adityanath",
+        "NDA",
         "2024"
       ],
       "details": {
-        "seats": "403 Seats",
-        "council": "100-seat Vidhan Parishad"
+        "chiefMinister": "Yogi Adityanath",
+        "party": "NDA",
+        "assembly": "403-seat Vidhan Sabha"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-230": {
+      "primaryCategoryId": "federal-mix",
+      "summary": "Patna (Bihar, 2024): 243-seat Vidhan Sabha led by Chief Minister Samrat Choudhary (NDA).",
+      "tags": [
+        "Samrat Choudhary",
+        "NDA",
+        "2024"
+      ],
+      "details": {
+        "chiefMinister": "Samrat Choudhary",
+        "party": "NDA",
+        "assembly": "243-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14-278": {
+      "primaryCategoryId": "federal-mix",
+      "summary": "Imphal (Manipur, 2024): 60-seat Vidhan Sabha led by Chief Minister Yumnam Khemchand Singh (NEDA).",
+      "tags": [
+        "Yumnam Khemchand Singh",
+        "NEDA",
+        "2024"
+      ],
+      "details": {
+        "chiefMinister": "Yumnam Khemchand Singh",
+        "party": "NEDA",
+        "assembly": "60-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17-298": {
+      "primaryCategoryId": "federal-mix",
+      "summary": "Shillong (Meghalaya, 2024): 60-seat Vidhan Sabha led by Chief Minister Conrad Sangma (NPP).",
+      "tags": [
+        "Conrad Sangma",
+        "NPP",
+        "2024"
+      ],
+      "details": {
+        "chiefMinister": "Conrad Sangma",
+        "party": "NPP",
+        "assembly": "60-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18-321": {
+      "primaryCategoryId": "federal-mix",
+      "summary": "Dispur / Kamrup (Assam, 2024): 126-seat Vidhan Sabha led by Chief Minister Himanta Biswa Sarma (Sarma II).",
+      "tags": [
+        "Himanta Biswa Sarma",
+        "Sarma II",
+        "2024"
+      ],
+      "details": {
+        "chiefMinister": "Himanta Biswa Sarma",
+        "party": "Sarma II",
+        "assembly": "126-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-342": {
+      "primaryCategoryId": "federal-mix",
+      "summary": "Kolkata (West Bengal, 2024): 294-seat Vidhan Sabha led by Chief Minister Suvendu Adhikari (Adhikari).",
+      "tags": [
+        "Suvendu Adhikari",
+        "Adhikari",
+        "2024"
+      ],
+      "details": {
+        "chiefMinister": "Suvendu Adhikari",
+        "party": "Adhikari",
+        "assembly": "294-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20-364": {
+      "primaryCategoryId": "federal-mix",
+      "summary": "Ranchi (Jharkhand, 2024): 81-seat Vidhan Sabha led by Chief Minister Hemant Soren (JMM).",
+      "tags": [
+        "Hemant Soren",
+        "JMM",
+        "2024"
+      ],
+      "details": {
+        "chiefMinister": "Hemant Soren",
+        "party": "JMM",
+        "assembly": "81-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-386": {
+      "primaryCategoryId": "federal-mix",
+      "summary": "Bhubaneswar (Odisha, 2024): 147-seat Vidhan Sabha led by Chief Minister Mohan Charan Majhi (BJP).",
+      "tags": [
+        "Mohan Charan Majhi",
+        "BJP",
+        "2024"
+      ],
+      "details": {
+        "chiefMinister": "Mohan Charan Majhi",
+        "party": "BJP",
+        "assembly": "147-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22-410": {
+      "primaryCategoryId": "federal-mix",
+      "summary": "Raipur (Chhattisgarh, 2024): 90-seat Vidhan Sabha led by Chief Minister Vishnu Deo Sai (Sai).",
+      "tags": [
+        "Vishnu Deo Sai",
+        "Sai",
+        "2024"
+      ],
+      "details": {
+        "chiefMinister": "Vishnu Deo Sai",
+        "party": "Sai",
+        "assembly": "90-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-444": {
+      "primaryCategoryId": "federal-mix",
+      "summary": "Bhopal (Madhya Pradesh, 2024): 230-seat Vidhan Sabha led by Chief Minister Mohan Yadav (BJP).",
+      "tags": [
+        "Mohan Yadav",
+        "BJP",
+        "2024"
+      ],
+      "details": {
+        "chiefMinister": "Mohan Yadav",
+        "party": "BJP",
+        "assembly": "230-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-474": {
+      "primaryCategoryId": "federal-mix",
+      "summary": "Gandhinagar / Ahmedabad (Gujarat, 2024): 182-seat Vidhan Sabha led by Chief Minister Bhupendrabhai Patel (Patel II).",
+      "tags": [
+        "Bhupendrabhai Patel",
+        "Patel II",
+        "2024"
+      ],
+      "details": {
+        "chiefMinister": "Bhupendrabhai Patel",
+        "party": "Patel II",
+        "assembly": "182-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-519": {
+      "primaryCategoryId": "federal-mix",
+      "summary": "Mumbai (Maharashtra, 2024): 288-seat Vidhan Sabha led by Chief Minister Devendra Fadnavis (MY).",
+      "tags": [
+        "Devendra Fadnavis",
+        "MY",
+        "2024"
+      ],
+      "details": {
+        "chiefMinister": "Devendra Fadnavis",
+        "party": "MY",
+        "assembly": "288-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-536": {
+      "primaryCategoryId": "federal-mix",
+      "summary": "Hyderabad / Amaravati (Andhra Pradesh & Telangana, 2024): 175-seat AP & 119-seat Telangana Vidhan Sabhas led by Chief Minister N. Chandrababu Naidu (TDP).",
+      "tags": [
+        "N. Chandrababu Naidu",
+        "TDP",
+        "2024"
+      ],
+      "details": {
+        "chiefMinister": "N. Chandrababu Naidu",
+        "party": "TDP",
+        "assembly": "175-seat AP & 119-seat Telangana Vidhan Sabhas"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-572": {
+      "primaryCategoryId": "federal-mix",
+      "summary": "Bengaluru (Karnataka, 2024): 224-seat Vidhan Sabha led by Chief Minister D. K. Shivakumar (INC).",
+      "tags": [
+        "D. K. Shivakumar",
+        "INC",
+        "2024"
+      ],
+      "details": {
+        "chiefMinister": "D. K. Shivakumar",
+        "party": "INC",
+        "assembly": "224-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30-585": {
+      "primaryCategoryId": "federal-mix",
+      "summary": "Panaji (Goa, 2024): 40-seat Vidhan Sabha led by Chief Minister Pramod Sawant (Sawant II).",
+      "tags": [
+        "Pramod Sawant",
+        "Sawant II",
+        "2024"
+      ],
+      "details": {
+        "chiefMinister": "Pramod Sawant",
+        "party": "Sawant II",
+        "assembly": "40-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-601": {
+      "primaryCategoryId": "federal-mix",
+      "summary": "Thiruvananthapuram (Kerala, 2024): 140-seat Vidhan Sabha led by Chief Minister V. D. Satheesan (UDF).",
+      "tags": [
+        "V. D. Satheesan",
+        "UDF",
+        "2024"
+      ],
+      "details": {
+        "chiefMinister": "V. D. Satheesan",
+        "party": "UDF",
+        "assembly": "140-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-603": {
+      "primaryCategoryId": "federal-mix",
+      "summary": "Chennai (Tamil Nadu, 2024): 234-seat Vidhan Sabha led by Chief Minister C. Joseph Vijay (TVK).",
+      "tags": [
+        "C. Joseph Vijay",
+        "TVK",
+        "2024"
+      ],
+      "details": {
+        "chiefMinister": "C. Joseph Vijay",
+        "party": "TVK",
+        "assembly": "234-seat Vidhan Sabha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]

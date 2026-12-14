@@ -2,14 +2,15 @@
   "id": "state-elections-2024",
   "domain": "state-elections",
   "temporalMode": "time-series",
-  "name": "State Elections: 2024 State Vidhan Sabhas (Current Federal Map)",
-  "description": "2024 State Assemblies: NDA wins Andhra Pradesh (TDP-JSP-BJP), Odisha (BJP), Haryana, and Maharashtra; INDIA bloc wins Jharkhand and Jammu & Kashmir.",
+  "name": "State Elections: 2024 Vidhan Sabhas — AP, OD, MH, HR, JH, J&K",
+  "description": "2024 State Elections: NDA wins Andhra Pradesh (TDP-JSP-BJP), Odisha (BJP), Haryana, and Maharashtra; JMM wins Jharkhand; JKNC-INC wins J&K.",
   "year": 2024,
   "snapshotDate": "2024-06-09",
   "cardLayout": "thematic-kv",
   "keywords": [
     "state elections",
     "vidhan sabha",
+    "chief minister",
     "legislative assembly",
     "2024"
   ],

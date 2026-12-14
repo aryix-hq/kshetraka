@@ -3,13 +3,14 @@
   "domain": "state-elections",
   "temporalMode": "time-series",
   "name": "State Elections: 1957 Vidhan Sabhas — Kerala CPI Milestone",
-  "description": "1957 State Elections: Congress holds most states while CPI under E. M. S. Namboodiripad forms the world first elected Communist state government in Kerala.",
+  "description": "1957 State Elections: Congress holds most states while CPI under E. M. S. Namboodiripad forms Kerala first Communist state ministry.",
   "year": 1957,
   "snapshotDate": "1957-04-05",
   "cardLayout": "thematic-kv",
   "keywords": [
     "state elections",
     "vidhan sabha",
+    "chief minister",
     "legislative assembly",
     "1957"
   ],

@@ -1,0 +1,35 @@
+{
+  "id": "state-elections-2026",
+  "domain": "state-elections",
+  "temporalMode": "time-series",
+  "name": "State Elections: 2026 Current State Vidhan Sabhas (All 31 Legislatures)",
+  "description": "2026 State Assemblies: Current ruling parties and Chief Ministers across all 28 States and 3 Union Territory Vidhan Sabhas.",
+  "year": 2026,
+  "snapshotDate": "2026-05-20",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "state elections",
+    "vidhan sabha",
+    "chief minister",
+    "legislative assembly",
+    "2026"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "State Vidhan Sabhas (2026)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "State Legislative Assemblies",
+      "confidence": "high"
+    }
+  ]
+}

@@ -30,7 +30,7 @@
     },
     "federal-mix": {
       "categoryId": "federal-mix",
-      "label": "2024 Federal Multi-Party Landscape",
+      "label": "Current Federal Multi-Party Landscape",
       "paletteToken": "turmeric-gold"
     }
   },
@@ -44,7 +44,7 @@
       ],
       "details": {
         "legislature": "90-seat Legislative Assembly",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -62,7 +62,7 @@
       ],
       "details": {
         "legislature": "Hill Development Councils",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -80,7 +80,7 @@
       ],
       "details": {
         "legislature": "68-seat Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -98,7 +98,7 @@
       ],
       "details": {
         "legislature": "117-seat Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -116,7 +116,7 @@
       ],
       "details": {
         "legislature": "Union Territory",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -134,7 +134,7 @@
       ],
       "details": {
         "legislature": "70-seat Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -152,7 +152,7 @@
       ],
       "details": {
         "legislature": "90-seat Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -170,7 +170,7 @@
       ],
       "details": {
         "legislature": "70-seat Delhi Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -188,7 +188,7 @@
       ],
       "details": {
         "legislature": "200-seat Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -206,7 +206,7 @@
       ],
       "details": {
         "legislature": "403-seat Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -224,7 +224,7 @@
       ],
       "details": {
         "legislature": "243-seat Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -242,7 +242,7 @@
       ],
       "details": {
         "legislature": "32-seat Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -260,7 +260,7 @@
       ],
       "details": {
         "legislature": "60-seat Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -278,7 +278,7 @@
       ],
       "details": {
         "legislature": "60-seat Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -296,7 +296,7 @@
       ],
       "details": {
         "legislature": "60-seat Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -314,7 +314,7 @@
       ],
       "details": {
         "legislature": "40-seat Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -332,7 +332,7 @@
       ],
       "details": {
         "legislature": "60-seat Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -350,7 +350,7 @@
       ],
       "details": {
         "legislature": "60-seat Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -368,7 +368,7 @@
       ],
       "details": {
         "legislature": "126-seat Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -386,7 +386,7 @@
       ],
       "details": {
         "legislature": "294-seat Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -404,7 +404,7 @@
       ],
       "details": {
         "legislature": "81-seat Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -422,7 +422,7 @@
       ],
       "details": {
         "legislature": "147-seat Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -440,7 +440,7 @@
       ],
       "details": {
         "legislature": "90-seat Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -458,7 +458,7 @@
       ],
       "details": {
         "legislature": "230-seat Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -476,7 +476,7 @@
       ],
       "details": {
         "legislature": "182-seat Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -494,7 +494,7 @@
       ],
       "details": {
         "legislature": "Union Territory",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -512,7 +512,7 @@
       ],
       "details": {
         "legislature": "Union Territory",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -530,7 +530,7 @@
       ],
       "details": {
         "legislature": "288-seat Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -548,7 +548,7 @@
       ],
       "details": {
         "legislature": "175-seat AP & 119-seat Telangana Vidhan Sabhas",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -566,7 +566,7 @@
       ],
       "details": {
         "legislature": "224-seat Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -584,7 +584,7 @@
       ],
       "details": {
         "legislature": "40-seat Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -602,7 +602,7 @@
       ],
       "details": {
         "legislature": "Union Territory",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -620,7 +620,7 @@
       ],
       "details": {
         "legislature": "140-seat Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -638,7 +638,7 @@
       ],
       "details": {
         "legislature": "234-seat Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -656,7 +656,7 @@
       ],
       "details": {
         "legislature": "30-seat Puducherry Vidhan Sabha",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -674,7 +674,7 @@
       ],
       "details": {
         "legislature": "Union Territory",
-        "era": "2014–2016 Vidhan Sabhas & Telangana"
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
@@ -685,74 +685,508 @@
     }
   },
   "records": {
-    "IN-32-601": {
-      "primaryCategoryId": "left-regional",
-      "summary": "Thiruvananthapuram (Kerala Vidhan Sabha, 2014): 140-seat assembly noted for the historic 1957 CPI mandate and alternating LDF/UDF alliances.",
+    "IN-01-010": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Srinagar / Jammu (Jammu & Kashmir, 2014): Seat of the 90-seat Legislative Assembly during 2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL.",
       "tags": [
-        "Kerala Vidhan Sabha",
+        "Jammu & Kashmir",
         "2014"
       ],
       "details": {
-        "seats": "140 Seats",
-        "pattern": "LDF / UDF"
+        "assembly": "90-seat Legislative Assembly",
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
           "sourceId": "eci-india",
           "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
         }
       ]
     },
-    "IN-33-603": {
-      "primaryCategoryId": "regional-coalition",
-      "summary": "Chennai (Tamil Nadu Vidhan Sabha, 2014): 234-seat assembly led by Dravidian parties DMK and AIADMK since 1967.",
+    "IN-02-024": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Shimla / Kangra (Himachal Pradesh, 2014): Seat of the 68-seat Vidhan Sabha during 2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL.",
       "tags": [
-        "Tamil Nadu Vidhan Sabha",
+        "Himachal Pradesh",
         "2014"
       ],
       "details": {
-        "seats": "234 Seats",
-        "pattern": "DMK / AIADMK"
+        "assembly": "68-seat Vidhan Sabha",
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
           "sourceId": "eci-india",
           "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
         }
       ]
     },
-    "IN-19-342": {
-      "primaryCategoryId": "left-regional",
-      "summary": "Kolkata (West Bengal Vidhan Sabha, 2014): 294-seat assembly marked by 34-year Left Front rule (1977–2011) and TMC mandates since 2011.",
+    "IN-03-041": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Punjab (Chandigarh) (Punjab, 2014): Seat of the 117-seat Vidhan Sabha during 2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL.",
       "tags": [
-        "West Bengal Vidhan Sabha",
+        "Punjab",
         "2014"
       ],
       "details": {
-        "seats": "294 Seats",
-        "pattern": "Left Front / TMC"
+        "assembly": "117-seat Vidhan Sabha",
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05-060": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Dehradun (Uttarakhand, 2014): Seat of the 70-seat Vidhan Sabha during 2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL.",
+      "tags": [
+        "Uttarakhand",
+        "2014"
+      ],
+      "details": {
+        "assembly": "70-seat Vidhan Sabha",
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07-094": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "New Delhi (Delhi, 2014): Seat of the 70-seat Delhi Vidhan Sabha during 2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL.",
+      "tags": [
+        "Delhi",
+        "2014"
+      ],
+      "details": {
+        "assembly": "70-seat Delhi Vidhan Sabha",
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-110": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Jaipur (Rajasthan, 2014): Seat of the 200-seat Vidhan Sabha during 2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL.",
+      "tags": [
+        "Rajasthan",
+        "2014"
+      ],
+      "details": {
+        "assembly": "200-seat Vidhan Sabha",
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
     },
     "IN-09-157": {
       "primaryCategoryId": "bjp-nda-states",
-      "summary": "Lucknow (Uttar Pradesh Vidhan Sabha, 2014): India largest 403-seat state legislature alongside a 100-seat Vidhan Parishad.",
+      "summary": "Lucknow (Uttar Pradesh, 2014): Seat of the 403-seat Vidhan Sabha during 2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL.",
       "tags": [
-        "UP Vidhan Sabha",
+        "Uttar Pradesh",
         "2014"
       ],
       "details": {
-        "seats": "403 Seats",
-        "council": "100-seat Vidhan Parishad"
+        "assembly": "403-seat Vidhan Sabha",
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-230": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Patna (Bihar, 2014): Seat of the 243-seat Vidhan Sabha during 2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL.",
+      "tags": [
+        "Bihar",
+        "2014"
+      ],
+      "details": {
+        "assembly": "243-seat Vidhan Sabha",
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14-278": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Imphal (Manipur, 2014): Seat of the 60-seat Vidhan Sabha during 2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL.",
+      "tags": [
+        "Manipur",
+        "2014"
+      ],
+      "details": {
+        "assembly": "60-seat Vidhan Sabha",
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17-298": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Shillong (Meghalaya, 2014): Seat of the 60-seat Vidhan Sabha during 2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL.",
+      "tags": [
+        "Meghalaya",
+        "2014"
+      ],
+      "details": {
+        "assembly": "60-seat Vidhan Sabha",
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18-321": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Dispur / Kamrup (Assam, 2014): Seat of the 126-seat Vidhan Sabha during 2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL.",
+      "tags": [
+        "Assam",
+        "2014"
+      ],
+      "details": {
+        "assembly": "126-seat Vidhan Sabha",
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-342": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Kolkata (West Bengal, 2014): Seat of the 294-seat Vidhan Sabha during 2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL.",
+      "tags": [
+        "West Bengal",
+        "2014"
+      ],
+      "details": {
+        "assembly": "294-seat Vidhan Sabha",
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20-364": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Ranchi (Jharkhand, 2014): Seat of the 81-seat Vidhan Sabha during 2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL.",
+      "tags": [
+        "Jharkhand",
+        "2014"
+      ],
+      "details": {
+        "assembly": "81-seat Vidhan Sabha",
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-386": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Bhubaneswar (Odisha, 2014): Seat of the 147-seat Vidhan Sabha during 2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL.",
+      "tags": [
+        "Odisha",
+        "2014"
+      ],
+      "details": {
+        "assembly": "147-seat Vidhan Sabha",
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22-410": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Raipur (Chhattisgarh, 2014): Seat of the 90-seat Vidhan Sabha during 2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL.",
+      "tags": [
+        "Chhattisgarh",
+        "2014"
+      ],
+      "details": {
+        "assembly": "90-seat Vidhan Sabha",
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-444": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Bhopal (Madhya Pradesh, 2014): Seat of the 230-seat Vidhan Sabha during 2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL.",
+      "tags": [
+        "Madhya Pradesh",
+        "2014"
+      ],
+      "details": {
+        "assembly": "230-seat Vidhan Sabha",
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-474": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Gandhinagar / Ahmedabad (Gujarat, 2014): Seat of the 182-seat Vidhan Sabha during 2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL.",
+      "tags": [
+        "Gujarat",
+        "2014"
+      ],
+      "details": {
+        "assembly": "182-seat Vidhan Sabha",
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-519": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Mumbai (Maharashtra, 2014): Seat of the 288-seat Vidhan Sabha during 2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL.",
+      "tags": [
+        "Maharashtra",
+        "2014"
+      ],
+      "details": {
+        "assembly": "288-seat Vidhan Sabha",
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-536": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Hyderabad / Amaravati (Andhra Pradesh & Telangana, 2014): Seat of the 175-seat AP & 119-seat Telangana Vidhan Sabhas during 2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL.",
+      "tags": [
+        "Andhra Pradesh & Telangana",
+        "2014"
+      ],
+      "details": {
+        "assembly": "175-seat AP & 119-seat Telangana Vidhan Sabhas",
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-572": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Bengaluru (Karnataka, 2014): Seat of the 224-seat Vidhan Sabha during 2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL.",
+      "tags": [
+        "Karnataka",
+        "2014"
+      ],
+      "details": {
+        "assembly": "224-seat Vidhan Sabha",
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30-585": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Panaji (Goa, 2014): Seat of the 40-seat Vidhan Sabha during 2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL.",
+      "tags": [
+        "Goa",
+        "2014"
+      ],
+      "details": {
+        "assembly": "40-seat Vidhan Sabha",
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-601": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Thiruvananthapuram (Kerala, 2014): Seat of the 140-seat Vidhan Sabha during 2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL.",
+      "tags": [
+        "Kerala",
+        "2014"
+      ],
+      "details": {
+        "assembly": "140-seat Vidhan Sabha",
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-603": {
+      "primaryCategoryId": "bjp-nda-states",
+      "summary": "Chennai (Tamil Nadu, 2014): Seat of the 234-seat Vidhan Sabha during 2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL.",
+      "tags": [
+        "Tamil Nadu",
+        "2014"
+      ],
+      "details": {
+        "assembly": "234-seat Vidhan Sabha",
+        "era": "2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "wikipedia-elections",
           "confidence": "high"
         }
       ]
