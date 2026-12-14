@@ -154,21 +154,29 @@ export function AudioListenBar({ defaultLocale, tracks, regionKey }: AudioListen
           <span>{playing ? "❚❚ Pause" : "▶ Listen"}</span>
         </button>
 
-        <label htmlFor="audio-lang-select" className="sr-only">
-          Narration language
-        </label>
-        <select
-          id="audio-lang-select"
-          value={selectedLocale}
-          onChange={(e) => setSelectedLocale(e.target.value)}
-          className="min-h-11 flex-1 rounded-lg border border-[var(--border-strong)] bg-surface px-2 text-xs text-primary"
-        >
-          {tracks.map((t) => (
-            <option key={t.locale} value={t.locale}>
-              {t.languageLabel} • Kokoro Voice
-            </option>
-          ))}
-        </select>
+        {tracks.length <= 1 ? (
+          <span className="flex min-h-11 flex-1 items-center rounded-lg border border-[var(--border-subtle)] bg-surface px-2.5 text-xs text-secondary">
+            {activeTrack.languageLabel} • Kokoro Voice
+          </span>
+        ) : (
+          <>
+            <label htmlFor="audio-lang-select" className="sr-only">
+              Narration language
+            </label>
+            <select
+              id="audio-lang-select"
+              value={selectedLocale}
+              onChange={(e) => setSelectedLocale(e.target.value)}
+              className="min-h-11 flex-1 rounded-lg border border-[var(--border-strong)] bg-surface px-2 text-xs text-primary"
+            >
+              {tracks.map((t) => (
+                <option key={t.locale} value={t.locale}>
+                  {t.languageLabel} • Kokoro Voice
+                </option>
+              ))}
+            </select>
+          </>
+        )}
 
         <button
           type="button"

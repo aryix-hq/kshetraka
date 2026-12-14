@@ -28,6 +28,7 @@ interface MapCanvasProps {
   activeFilterIds: Set<string>;
   showStateBorders?: boolean;
   showDistrictBorders?: boolean;
+  hasOpenDrawer?: boolean;
   onSelectRegion: (regionId: string | null) => void;
   onCanvasReady?: (canvas: HTMLCanvasElement | null) => void;
 }
@@ -76,6 +77,7 @@ export function MapCanvas({
   activeFilterIds,
   showStateBorders = true,
   showDistrictBorders = true,
+  hasOpenDrawer = false,
   onSelectRegion,
   onCanvasReady
 }: MapCanvasProps) {
@@ -667,7 +669,7 @@ export function MapCanvas({
       {hoveredMeta && (
         <div
           aria-live="polite"
-          className="pointer-events-none fixed right-4 bottom-3 z-20 hidden rounded-lg border border-[var(--border-subtle)] bg-surface/90 px-3 py-1 font-mono text-[11px] text-secondary shadow md:block"
+          className="pointer-events-none fixed bottom-3 left-1/2 z-20 hidden -translate-x-1/2 rounded-lg border border-[var(--border-subtle)] bg-surface/90 px-3 py-1 font-mono text-xs text-secondary shadow lg:block"
         >
           {hoveredMeta.regionId} · {hoveredMeta.name.toUpperCase()} · {hoveredMeta.stateName.toUpperCase()}
         </div>
@@ -677,7 +679,10 @@ export function MapCanvas({
         <div
           role="tooltip"
           className="pointer-events-none fixed z-50 rounded-lg border border-[var(--border-subtle)] bg-elevated px-2.5 py-1.5 text-xs shadow-lg"
-          style={{ left: tooltipPos.x + 12, top: tooltipPos.y + 12 }}
+          style={{
+            left: Math.min(tooltipPos.x + 12, (typeof window !== "undefined" ? window.innerWidth : 1280) - 220),
+            top: Math.min(tooltipPos.y + 12, (typeof window !== "undefined" ? window.innerHeight : 800) - 80)
+          }}
         >
           <p className="font-semibold text-primary">{hoveredMeta.name}</p>
           <p className="text-muted">{hoveredMeta.stateName}</p>
@@ -687,7 +692,9 @@ export function MapCanvas({
       <div
         onPointerDown={(e) => e.stopPropagation()}
         onPointerUp={(e) => e.stopPropagation()}
-        className="pointer-events-auto absolute right-4 bottom-14 z-30 flex flex-col gap-2"
+        className={`pointer-events-auto absolute bottom-14 z-30 flex flex-col gap-2 transition-[right] ${
+          hasOpenDrawer ? "right-4 md:right-[364px] lg:right-[424px]" : "right-4"
+        }`}
       >
         <button
           type="button"

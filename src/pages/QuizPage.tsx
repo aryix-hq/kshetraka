@@ -90,6 +90,125 @@ const QUESTION_BANK: QuizQuestion[] = [
     explanation: "Nalanda Mahavihara in Bihar operated from the 5th to the 12th–14th century CE as a global centre of learning.",
     exploreTheme: "landmarks",
     exploreRegion: "IN-10-229"
+  },
+  {
+    id: "q-1950-part-b",
+    topic: "Constitutional History",
+    prompt: "Under the First Schedule of the Constitution of India (1950), which of these was classified as a Part B State?",
+    options: ["Assam", "PEPSU", "Delhi", "Coorg"],
+    answerIndex: 1,
+    explanation: "PEPSU (Patiala and East Punjab States Union) was one of the 8 Part B princely unions in 1950.",
+    exploreTheme: "polities-1950",
+    exploreRegion: "IN-03-048"
+  },
+  {
+    id: "q-1956-reorg",
+    topic: "Constitutional History",
+    prompt: "How many States and Union Territories were created by the States Reorganisation Act of November 1, 1956?",
+    options: ["14 States & 6 UTs", "16 States & 4 UTs", "22 States & 9 UTs", "28 States & 8 UTs"],
+    answerIndex: 0,
+    explanation: "The States Reorganisation Act abolished Part A/B/C distinctions and created 14 linguistic States and 6 Union Territories.",
+    exploreTheme: "polities-1956"
+  },
+  {
+    id: "q-1957-kerala",
+    topic: "State Elections",
+    prompt: "Which state elected India's first non-Congress (CPI) state ministry under E. M. S. Namboodiripad in 1957?",
+    options: ["West Bengal", "Tripura", "Kerala", "Tamil Nadu"],
+    answerIndex: 2,
+    explanation: "Kerala's 1957 Vidhan Sabha election produced the world's first democratically elected Communist state government.",
+    exploreTheme: "state-elections-1957",
+    exploreRegion: "IN-32-601"
+  },
+  {
+    id: "q-1967-dmk",
+    topic: "State Elections",
+    prompt: "Which regional party swept Madras State in 1967, inaugurating an unbroken era of Dravidian governance in Tamil Nadu?",
+    options: ["DMK", "TDP", "AGP", "SAD"],
+    answerIndex: 0,
+    explanation: "The Dravida Munnetra Kazhagam (DMK) under C. N. Annadurai won Madras State in 1967.",
+    exploreTheme: "state-elections-1967",
+    exploreRegion: "IN-33-603"
+  },
+  {
+    id: "q-1984-lok-sabha",
+    topic: "Centre Elections",
+    prompt: "How many Lok Sabha seats did the Indian National Congress win in the 1984 general election—an all-time parliamentary record?",
+    options: ["282", "352", "414", "303"],
+    answerIndex: 2,
+    explanation: "In the 8th Lok Sabha (1984), Congress won 414 out of 541 seats under Prime Minister Rajiv Gandhi.",
+    exploreTheme: "centre-elections-1984",
+    exploreRegion: "IN-07-094"
+  },
+  {
+    id: "q-kaveri-origin",
+    topic: "Rivers & Basins",
+    prompt: "In which Karnataka district does the Kaveri River originate at Talakaveri in the Brahmagiri hills?",
+    options: ["Mysuru", "Kodagu", "Hassan", "Chikkamagaluru"],
+    answerIndex: 1,
+    explanation: "Talakaveri in Kodagu district is the source of the Kaveri River before it flows across Karnataka and Tamil Nadu.",
+    exploreTheme: "rivers",
+    exploreRegion: "IN-29-576"
+  },
+  {
+    id: "q-manipuri-script",
+    topic: "Languages & Scripts",
+    prompt: "What is the indigenous script used to write Meitei (Manipuri), a classical Scheduled Language of India?",
+    options: ["Ol Chiki", "Meitei Mayek", "Modi", "Grantha"],
+    answerIndex: 1,
+    explanation: "Meitei is written in the indigenous Meitei Mayek abugida script.",
+    exploreTheme: "languages-2011",
+    exploreRegion: "IN-14-277"
+  },
+  {
+    id: "q-kathakali",
+    topic: "Performing Arts",
+    prompt: "Which classical dance-drama tradition of Kerala is renowned for its elaborate hand-painted makeup (vesham) and mudras?",
+    options: ["Kuchipudi", "Kathakali", "Sattriya", "Manipuri"],
+    answerIndex: 1,
+    explanation: "Kathakali originated in Kerala's temple theatres and combines storytelling, music, and intricate facial makeup.",
+    exploreTheme: "art-forms",
+    exploreRegion: "IN-32-594"
+  },
+  {
+    id: "q-regur-soil",
+    topic: "Soils of India",
+    prompt: "Black cotton soil (Regur), known for moisture retention across the Deccan Plateau, is predominantly derived from which rock?",
+    options: ["Alluvial silt", "Deccan Trap Basalt", "Laterite", "Himalayan granite"],
+    answerIndex: 1,
+    explanation: "Weathering of Cretaceous Deccan Trap basaltic lava flows formed India's fertile Black Cotton (Vertisol) soils.",
+    exploreTheme: "soils-of-india",
+    exploreRegion: "IN-27-505"
+  },
+  {
+    id: "q-darjeeling-tea",
+    topic: "Crops & Agriculture",
+    prompt: "Which Himalayan hill district's tea became India's very first Geographical Indication (GI) tagged product in 2004?",
+    options: ["Kangra", "Darjeeling", "Nilgiris", "Idukki"],
+    answerIndex: 1,
+    explanation: "Darjeeling Tea from West Bengal received India's first GI tag in 2004.",
+    exploreTheme: "crops",
+    exploreRegion: "IN-19-327"
+  },
+  {
+    id: "q-kaziranga-rhino",
+    topic: "Wildlife & Fauna",
+    prompt: "Kaziranga National Park in Assam is world-famous for harbouring the largest population of which endangered mammal?",
+    options: ["Asiatic Lion", "Greater One-Horned Rhinoceros", "Snow Leopard", "Nilgiri Tahr"],
+    answerIndex: 1,
+    explanation: "Kaziranga's Brahmaputra floodplains protect over two-thirds of the world's Greater One-Horned Rhinoceroses.",
+    exploreTheme: "wildlife-and-fauna",
+    exploreRegion: "IN-18-314"
+  },
+  {
+    id: "q-great-indian-bustard",
+    topic: "Birds of India",
+    prompt: "In which arid grassland region of Rajasthan is the critically endangered Great Indian Bustard primarily conserved?",
+    options: ["Keoladeo Ghana", "Desert National Park, Jaisalmer", "Ranthambore", "Sariska"],
+    answerIndex: 1,
+    explanation: "Desert National Park in Jaisalmer and Barmer districts is the last major stronghold of the Great Indian Bustard.",
+    exploreTheme: "birds-of-india",
+    exploreRegion: "IN-08-114"
   }
 ];
 
@@ -120,6 +239,7 @@ export function QuizPage({
   }, []);
 
   const [answers, setAnswers] = useState<Record<string, number>>({});
+  const [sharedScore, setSharedScore] = useState(false);
   const [streak, setStreak] = useState<number>(() => {
     try {
       return Number(localStorage.getItem("kshetraka-quiz-streak") || "0");
@@ -244,6 +364,25 @@ export function QuizPage({
             <p className="mt-1 text-xs text-secondary">
               Zero-PII local streak updated. Come back tomorrow for 5 new questions across India.
             </p>
+            <button
+              type="button"
+              onClick={async () => {
+                const grid = dailyQuestions
+                  .map((q) => (answers[q.id] === q.answerIndex ? "🟩" : "⬜"))
+                  .join("");
+                const text = `Kshetraka Daily Atlas Quiz: ${correctCount}/${dailyQuestions.length} ${grid}\nhttps://www.kshetraka.in/quiz`;
+                try {
+                  await navigator.clipboard.writeText(text);
+                  setSharedScore(true);
+                  window.setTimeout(() => setSharedScore(false), 2500);
+                } catch {
+                  // Ignore clipboard failures
+                }
+              }}
+              className="mt-3 min-h-11 rounded-lg bg-[var(--accent-primary)] px-4 text-xs font-semibold text-[var(--text-inverse)] hover:bg-[var(--accent-primary-hover)]"
+            >
+              {sharedScore ? "Score Copied ✓" : "Share Score"}
+            </button>
           </div>
         )}
       </div>

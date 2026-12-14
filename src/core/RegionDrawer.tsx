@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { resolveAudioUrl } from "./audioUrl";
 import {
   getCulturalRecord,
@@ -37,6 +37,33 @@ export function RegionDrawer({
   onSelectPlugin
 }: RegionDrawerProps) {
   const [copied, setCopied] = useState(false);
+  const [savedIds, setSavedIds] = useState<string[]>(() => {
+    try {
+      const raw = localStorage.getItem("kshetraka-saved-regions");
+      return raw ? (JSON.parse(raw) as string[]) : [];
+    } catch {
+      return [];
+    }
+  });
+  const closeBtnRef = useRef<HTMLButtonElement | null>(null);
+
+  useEffect(() => {
+    if (region) {
+      closeBtnRef.current?.focus();
+    }
+  }, [region?.regionId]);
+
+  const toggleSaved = (regionId: string) => {
+    setSavedIds((prev) => {
+      const next = prev.includes(regionId) ? prev.filter((id) => id !== regionId) : [...prev, regionId];
+      try {
+        localStorage.setItem("kshetraka-saved-regions", JSON.stringify(next));
+      } catch {
+        // Ignore storage quota errors
+      }
+      return next;
+    });
+  };
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
@@ -119,6 +146,7 @@ export function RegionDrawer({
           </p>
         </div>
         <button
+          ref={closeBtnRef}
           type="button"
           onClick={onClose}
           aria-label="Close region drawer"
@@ -129,17 +157,30 @@ export function RegionDrawer({
       </div>
 
       <div className="mt-3 flex-1 space-y-4 overflow-y-auto pr-1">
-        {dataset && (isDisputed || confidenceLabel === "Medium Confidence") && (
-          <div className="flex items-center gap-2">
-            <span
-              className={`rounded-full px-2.5 py-0.5 text-xs font-medium ${
-                isDisputed
-                  ? "bg-[#3B1C19] text-[#F28474]"
-                  : "bg-[#332A16] text-[#E6B84C]"
-              }`}
-            >
-              {confidenceLabel}
-            </span>
+        {dataset && (
+          <div className="flex flex-wrap items-center gap-2">
+            {(isDisputed || confidenceLabel === "Medium Confidence") && (
+              <span
+                className={`rounded-full px-2.5 py-0.5 text-xs font-medium ${
+                  isDisputed
+                    ? "bg-[var(--status-danger-bg)] text-[var(--status-danger-fg)]"
+                    : "bg-[var(--status-warning-bg)] text-[var(--status-warning-fg)]"
+                }`}
+              >
+                {confidenceLabel}
+              </span>
+            )}
+            {!isTemporalDataset(dataset) && culturalRecord && (
+              <span
+                className={`rounded-full px-2.5 py-0.5 text-xs font-medium ${
+                  dataset.records[region.regionId]
+                    ? "bg-[var(--status-info-bg)] text-[var(--status-info-fg)]"
+                    : "bg-[var(--status-warning-bg)] text-[var(--status-warning-fg)]"
+                }`}
+              >
+                {dataset.records[region.regionId] ? "District Record" : "State Overview · District data needed"}
+              </span>
+            )}
           </div>
         )}
 
@@ -235,6 +276,14 @@ export function RegionDrawer({
       </div>
 
       <div className="mt-3 flex items-center gap-2 border-t border-[var(--border-subtle)] pt-3">
+        <button
+          type="button"
+          onClick={() => toggleSaved(region.regionId)}
+          aria-pressed={savedIds.includes(region.regionId)}
+          className="min-h-11 rounded-lg border border-[var(--border-strong)] bg-elevated px-3 text-xs font-medium text-primary hover:bg-subtle"
+        >
+          {savedIds.includes(region.regionId) ? "★ Saved" : "☆ Save"}
+        </button>
         <button
           type="button"
           onClick={copyLink}
