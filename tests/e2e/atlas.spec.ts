@@ -120,4 +120,15 @@ test.describe("Kshetraka Atlas E2E Gate (TC-001 to TC-029)", () => {
     await expect(page.locator("#rs-year-select")).toBeVisible();
     await expect(page.getByText(/Rajya Sabha has no constituency polygons/i)).toBeVisible();
   });
+
+  test("Phase 1 Multi-Map: Polities District Constitutional Timeline & Companion Ledger", async ({ page }) => {
+    await page.goto("/explore?theme=polities-2026&region=IN-29-572");
+    await expect(page.getByText("Constitutional Timeline (1947 → 2026)")).toBeVisible();
+    await expect(
+      page.getByRole("region", { name: "District Constitutional Timeline" }).getByRole("button", { name: "1947", exact: true })
+    ).toBeVisible();
+
+    await page.goto("/explore?theme=polities-1947&story=1");
+    await expect(page.getByText(/Unmerged Enclaves & Key Princely Accessions/i)).toBeVisible();
+  });
 });

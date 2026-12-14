@@ -687,3 +687,40 @@ export const POLITIES_CHRONICLES: Record<number, YearChronicle> = {
     narrationText: "2026. India today comprises 28 States and 8 Union Territories across the Republic."
   }
 };
+
+export interface CompanionLedgerItem {
+  name: string;
+  scope: string;
+  note: string;
+}
+
+export const COMPANION_LEDGERS: Record<string, { title: string; items: CompanionLedgerItem[] }> = {
+  "polities-1947": {
+    title: "Unmerged Enclaves & Key Princely Accessions (1947)",
+    items: [
+      { name: "Hyderabad State", scope: "Deccan", note: "Standstill Agreement (Nov 1947); integrated Sept 1948" },
+      { name: "Junagadh & Mangrol", scope: "Saurashtra", note: "Integrated Feb 1948 following plebiscite" },
+      { name: "Travancore & Cochin", scope: "Malabar Coast", note: "Acceded 1947; merged into Travancore-Cochin (1949)" },
+      { name: "French India (Pondicherry, Karaikal, Yanam, Mahe, Chandernagore)", scope: "Coastal Enclaves", note: "French administration until 1950–1954" },
+      { name: "Portuguese India (Goa, Daman, Diu, Dadra & Nagar Haveli)", scope: "Western Enclaves", note: "Portuguese administration until 1954–1961" }
+    ]
+  },
+  rivers: {
+    title: "Trans-Regional River Corridors & Paleochannels",
+    items: [
+      { name: "Ganga-Padma-Meghna System", scope: "2,525 km · 11 States", note: "Uttarkashi to Bay of Bengal delta" },
+      { name: "Brahmaputra (Siang-Jamuna)", scope: "2,900 km · Arunachal & Assam", note: "Braided valley across upper & lower Assam" },
+      { name: "Godavari (Dakshin Ganga)", scope: "1,465 km · MH, TS, AP", note: "Trimbakeshwar to Konaseema delta" },
+      { name: "Ghaggar-Hakra Paleochannel", scope: "HR, PB, RJ", note: "Seasonal Himalayan piedmont drainage" }
+    ]
+  },
+  landmarks: {
+    title: "Multi-State UNESCO & Heritage Circuits",
+    items: [
+      { name: "Hill Forts of Rajasthan (6 Forts)", scope: "Chittorgarh, Kumbhalgarh, Ranthambore, Gagron, Amer, Jaisalmer", note: "Serial UNESCO inscription (2013)" },
+      { name: "Great Living Chola Temples", scope: "Thanjavur, Gangaikonda Cholapuram, Darasuram", note: "11th–12th century Chola architecture" },
+      { name: "Mountain Railways of India", scope: "Darjeeling, Nilgiris, Kalka–Shimla", note: "Serial UNESCO narrow-gauge heritage" },
+      { name: "Maratha Military Landscapes", scope: "Maharashtra & Tamil Nadu (Gingee)", note: "12-fort network across Sahyadri & Konkan" }
+    ]
+  }
+};
