@@ -614,11 +614,15 @@ export function StoryRail({
           </div>
           <p className="text-xs font-semibold text-primary">{activeTourStop.title}</p>
           {activeStopMedia && (
-            <figure className="overflow-hidden rounded-lg border border-[var(--border-subtle)] bg-surface">
+            <figure
+              key={activeStopMedia.url}
+              className="overflow-hidden rounded-lg border border-[var(--border-subtle)] bg-surface"
+            >
               <img
                 src={activeStopMedia.url}
                 alt={activeStopMedia.caption}
                 loading="lazy"
+                referrerPolicy="no-referrer"
                 className="h-28 w-full object-cover"
                 onError={(e) => {
                   (e.currentTarget.parentElement as HTMLElement).style.display = "none";
