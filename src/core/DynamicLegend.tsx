@@ -36,7 +36,7 @@ export function DynamicLegend({
           type="button"
           onClick={() => setIsCollapsed((c) => !c)}
           aria-expanded={!isCollapsed}
-          className="flex min-h-9 items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-secondary hover:text-primary"
+          className="flex min-h-11 items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-secondary hover:text-primary"
         >
           <span>Legend ({items.length})</span>
           <span aria-hidden="true">{isCollapsed ? "▴" : "▾"}</span>
@@ -45,7 +45,7 @@ export function DynamicLegend({
           <button
             type="button"
             onClick={onClearFilters}
-            className="min-h-9 px-2 text-xs font-medium text-accent hover:underline"
+            className="min-h-11 px-2 text-xs font-medium text-accent hover:underline"
           >
             Clear
           </button>

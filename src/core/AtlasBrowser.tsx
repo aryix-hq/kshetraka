@@ -193,7 +193,7 @@ export function AtlasBrowser({
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Filter datasets by topic, year, or keyword (e.g. rivers, 1956, languages)…"
             aria-label="Filter datasets"
-            className="min-h-11 w-full bg-transparent text-sm text-primary placeholder:text-muted focus:outline-none"
+            className="min-h-11 w-full bg-transparent text-sm text-primary placeholder:text-muted focus-visible:outline-none"
           />
           <button
             type="button"
@@ -209,7 +209,7 @@ export function AtlasBrowser({
             <button
               type="button"
               onClick={() => setDomainFilter("all")}
-              className={`min-h-9 rounded-full px-3 text-xs font-medium transition ${
+              className={`min-h-11 rounded-full px-3 text-xs font-medium transition ${
                 domainFilter === "all"
                   ? "bg-[var(--accent-primary)] text-[var(--text-inverse)]"
                   : "bg-surface text-secondary hover:bg-subtle"
@@ -222,7 +222,7 @@ export function AtlasBrowser({
                 key={d}
                 type="button"
                 onClick={() => setDomainFilter(d)}
-                className={`min-h-9 rounded-full px-3 text-xs font-medium capitalize transition ${
+                className={`min-h-11 rounded-full px-3 text-xs font-medium capitalize transition ${
                   domainFilter === d
                     ? "bg-[var(--accent-primary)] text-[var(--text-inverse)]"
                     : "bg-surface text-secondary hover:bg-subtle"
@@ -239,7 +239,7 @@ export function AtlasBrowser({
                 key={mode}
                 type="button"
                 onClick={() => setTemporalFilter(mode)}
-                className={`min-h-9 rounded-lg px-2.5 text-[11px] font-medium capitalize ${
+                className={`min-h-11 rounded-lg px-2.5 text-xs font-medium capitalize ${
                   temporalFilter === mode
                     ? "bg-subtle font-semibold text-primary ring-1 ring-[var(--border-strong)]"
                     : "text-muted hover:text-primary"
@@ -289,7 +289,7 @@ export function AtlasBrowser({
                     key={rp.id}
                     type="button"
                     onClick={() => choosePlugin(rp.id)}
-                    className="min-h-9 rounded-full border border-[var(--border-subtle)] bg-elevated px-3 text-xs text-secondary hover:border-[var(--accent-primary)] hover:text-primary"
+                    className="min-h-11 rounded-full border border-[var(--border-subtle)] bg-elevated px-3 text-xs text-secondary hover:border-[var(--accent-primary)] hover:text-primary"
                   >
                     {rp.name}
                   </button>

@@ -62,7 +62,6 @@ export function StoryRail({
   const [stopIdx, setStopIdx] = useState(0);
   const [speaking, setSpeaking] = useState(false);
   const [speed, setSpeed] = useState<1 | 1.25 | 1.5>(1);
-  const [audioMode, setAudioMode] = useState<"studio" | "browser">("studio");
   const [shareFeedback, setShareFeedback] = useState<string | null>(null);
 
   const genIdRef = useRef(0);
@@ -189,7 +188,7 @@ export function StoryRail({
     stopSpeech();
     const myGen = genIdRef.current;
 
-    const pregenUrl = audioMode === "studio" ? resolveAudioUrl(audioKey, fallbackKey) : undefined;
+    const pregenUrl = resolveAudioUrl(audioKey, fallbackKey);
     if (pregenUrl) {
       const el = audioElRef.current ?? new Audio();
       audioElRef.current = el;
@@ -345,9 +344,16 @@ export function StoryRail({
     const details = dataset.records[activeTourStop.regionId]?.details as Record<string, unknown> | undefined;
     if (!details) return [];
     return Object.entries(details)
-      .filter(([, v]) => typeof v === "string" || typeof v === "number")
-      .slice(0, 3)
-      .map(([k, v]) => [k, String(v)] as const);
+      .filter(([, v]) => typeof v === "string" || typeof v === "number" || (v && typeof v === "object"))
+      .slice(0, 4)
+      .map(([k, v]) => {
+        if (typeof v === "string" || typeof v === "number") return [k, String(v)] as const;
+        if (Array.isArray(v)) return [k, v.join(", ")] as const;
+        const summary = Object.entries(v as Record<string, unknown>)
+          .map(([party, seats]) => `${party}: ${Array.isArray(seats) ? seats.join(", ") : String(seats)}`)
+          .join(" | ");
+        return [k, summary] as const;
+      });
   }, [activeTourStop, dataset]);
 
   const activeStopMedia = useMemo(() => {
@@ -457,7 +463,8 @@ export function StoryRail({
     const ctx = out.getContext("2d");
     if (!ctx) return;
 
-    ctx.fillStyle = "#12110F";
+    const isLight = document.documentElement.dataset.theme === "light";
+    ctx.fillStyle = isLight ? "#EFECE4" : "#12110F";
     ctx.fillRect(0, 0, 1200, 630);
 
     // Draw live map canvas on right half
@@ -467,9 +474,9 @@ export function StoryRail({
     ctx.drawImage(mapCanvas, 500 + (680 - dw) / 2, (630 - dh) / 2, dw, dh);
 
     // Editorial left panel
-    ctx.fillStyle = "#1B1915";
+    ctx.fillStyle = isLight ? "#FAF8F3" : "#1B1915";
     ctx.fillRect(0, 0, 500, 630);
-    ctx.fillStyle = "#D99338";
+    ctx.fillStyle = isLight ? "#9E5A14" : "#D99338";
     ctx.font = "700 18px monospace";
     ctx.fillText(
       chronicle ? `POLITIES · ${chronicle.year}` : activeManifest.domain.toUpperCase(),
@@ -477,7 +484,7 @@ export function StoryRail({
       72
     );
 
-    ctx.fillStyle = "#F3EFE6";
+    ctx.fillStyle = isLight ? "#1C1915" : "#F3EFE6";
     ctx.font = "700 32px Georgia, serif";
     const headline = chronicle ? chronicle.headline : activeManifest.name;
     const words = headline.split(" ");
@@ -495,7 +502,7 @@ export function StoryRail({
     }
     if (line) ctx.fillText(line, 40, y);
 
-    ctx.fillStyle = "#C9C1B2";
+    ctx.fillStyle = isLight ? "#4A433B" : "#C9C1B2";
     ctx.font = "400 18px system-ui, sans-serif";
     const summary = chronicle ? chronicle.summary : domainStory.thesis;
     const sWords = summary.split(" ");
@@ -614,14 +621,14 @@ export function StoryRail({
                 type="button"
                 disabled={stopIdx === 0}
                 onClick={() => stepTo(Math.max(0, stopIdx - 1))}
-                className="min-h-8 rounded px-2 text-secondary hover:bg-subtle disabled:opacity-40"
+                className="min-h-11 rounded px-2.5 text-xs text-secondary hover:bg-subtle disabled:opacity-40"
               >
                 Prev
               </button>
               <button
                 type="button"
                 onClick={() => stepTo((stopIdx + 1) % allTourStops.length)}
-                className="min-h-8 rounded px-2 text-accent hover:bg-subtle"
+                className="min-h-11 rounded px-2.5 text-xs text-accent hover:bg-subtle"
               >
                 Next →
               </button>
@@ -689,14 +696,14 @@ export function StoryRail({
             <button
               type="button"
               onClick={handleListenOnce}
-              className="min-h-9 rounded-lg border border-[var(--border-strong)] bg-surface px-2.5 text-[11px] font-semibold text-primary hover:border-[var(--accent-primary)]"
+              className="min-h-11 rounded-lg border border-[var(--border-strong)] bg-surface px-3 text-xs font-semibold text-primary hover:border-[var(--accent-primary)]"
             >
               {speaking && !tourActive ? "❚❚ Pause Card Audio" : "▶ Listen to This Card"}
             </button>
             <button
               type="button"
               onClick={() => onInspectRegion(activeTourStop.regionId)}
-              className="min-h-8 text-[11px] font-medium text-accent hover:underline"
+              className="min-h-11 px-2 text-xs font-medium text-accent hover:underline"
             >
               Inspect Details →
             </button>
@@ -742,31 +749,8 @@ export function StoryRail({
       </div>
 
       <div className="flex items-center justify-between gap-2 text-[11px] text-muted">
-        <span>Voice Engine:</span>
-        <div className="flex items-center gap-1">
-          <button
-            type="button"
-            onClick={() => setAudioMode("studio")}
-            className={`min-h-8 rounded-md px-2 font-medium transition ${
-              audioMode === "studio"
-                ? "bg-subtle text-accent ring-1 ring-[var(--accent-primary)]"
-                : "text-muted hover:text-primary"
-            }`}
-          >
-            Pre-rendered Audio
-          </button>
-          <button
-            type="button"
-            onClick={() => setAudioMode("browser")}
-            className={`min-h-8 rounded-md px-2 font-medium transition ${
-              audioMode === "browser"
-                ? "bg-subtle text-accent ring-1 ring-[var(--accent-primary)]"
-                : "text-muted hover:text-primary"
-            }`}
-          >
-            Browser TTS
-          </button>
-        </div>
+        <span>Voice:</span>
+        <span className="font-medium text-accent">Kokoro Studio (Single Voice)</span>
       </div>
 
       <div className="flex items-center justify-between gap-2 text-xs">
@@ -774,14 +758,14 @@ export function StoryRail({
           <button
             type="button"
             onClick={handleShareLink}
-            className="min-h-10 rounded-lg border border-[var(--border-subtle)] bg-elevated px-2.5 text-xs font-medium text-secondary hover:text-primary"
+            className="min-h-11 rounded-lg border border-[var(--border-subtle)] bg-elevated px-3 text-xs font-medium text-secondary hover:text-primary"
           >
             Share Link
           </button>
           <button
             type="button"
             onClick={handleExportCard}
-            className="min-h-10 rounded-lg border border-[var(--border-subtle)] bg-elevated px-2.5 text-xs font-medium text-secondary hover:text-primary"
+            className="min-h-11 rounded-lg border border-[var(--border-subtle)] bg-elevated px-3 text-xs font-medium text-secondary hover:text-primary"
           >
             Save Card
           </button>

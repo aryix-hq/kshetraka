@@ -78,7 +78,11 @@ export function AudioListenBar({ defaultLocale, tracks, regionKey }: AudioListen
         el.onerror = () => {
           playingRef.current = false;
           setPlaying(false);
-          setStatusMsg("Audio stream unavailable.");
+          if (activeTrack.inlineText && typeof window !== "undefined" && "speechSynthesis" in window) {
+            void startSpeechFallback();
+          } else {
+            setStatusMsg("Audio stream unavailable.");
+          }
         };
         try {
           await el.play();
@@ -86,19 +90,25 @@ export function AudioListenBar({ defaultLocale, tracks, regionKey }: AudioListen
           setPlaying(true);
           return;
         } catch {
+          if (activeTrack.inlineText && typeof window !== "undefined" && "speechSynthesis" in window) {
+            await startSpeechFallback();
+            return;
+          }
           setStatusMsg("Playback blocked or unavailable.");
         }
       }
     }
 
-    if ((activeTrack.transcriptUrl || activeTrack.inlineText) && typeof window !== "undefined" && "speechSynthesis" in window) {
-      const voices = window.speechSynthesis.getVoices();
-      const baseLang = activeTrack.locale.split("-")[0].toLowerCase();
-      const matchVoice = voices.find((v) => v.lang.toLowerCase().startsWith(baseLang));
-      if (voices.length > 0 && !matchVoice) {
-        setStatusMsg(`No device voice for ${activeTrack.languageLabel}.`);
+    async function startSpeechFallback() {
+      if (!(activeTrack.transcriptUrl || activeTrack.inlineText) || typeof window === "undefined" || !("speechSynthesis" in window)) {
+        setStatusMsg("Audio coming soon for this language.");
         return;
       }
+      const voices = window.speechSynthesis.getVoices();
+      const baseLang = activeTrack.locale.split("-")[0].toLowerCase();
+      const matchVoice =
+        voices.find((v) => v.lang.toLowerCase().startsWith("en-in")) ??
+        voices.find((v) => v.lang.toLowerCase().startsWith(baseLang));
 
       try {
         let text = activeTrack.inlineText ?? "";
@@ -127,10 +137,9 @@ export function AudioListenBar({ defaultLocale, tracks, regionKey }: AudioListen
       } catch {
         setStatusMsg("Narration script unavailable.");
       }
-      return;
     }
 
-    setStatusMsg("Audio coming soon for this language.");
+    await startSpeechFallback();
   };
 
   return (
@@ -145,21 +154,29 @@ export function AudioListenBar({ defaultLocale, tracks, regionKey }: AudioListen
           <span>{playing ? "❚❚ Pause" : "▶ Listen"}</span>
         </button>
 
-        <label htmlFor="audio-lang-select" className="sr-only">
-          Narration language
-        </label>
-        <select
-          id="audio-lang-select"
-          value={selectedLocale}
-          onChange={(e) => setSelectedLocale(e.target.value)}
-          className="min-h-11 flex-1 rounded-lg border border-[var(--border-strong)] bg-surface px-2 text-xs text-primary"
-        >
-          {tracks.map((t) => (
-            <option key={t.locale} value={t.locale}>
-              {t.languageLabel} {t.audioUrl ? "• Studio TTS" : "• Browser Voice"}
-            </option>
-          ))}
-        </select>
+        {tracks.length <= 1 ? (
+          <span className="flex min-h-11 flex-1 items-center rounded-lg border border-[var(--border-subtle)] bg-surface px-2.5 text-xs text-secondary">
+            {activeTrack.languageLabel} • Kokoro Voice
+          </span>
+        ) : (
+          <>
+            <label htmlFor="audio-lang-select" className="sr-only">
+              Narration language
+            </label>
+            <select
+              id="audio-lang-select"
+              value={selectedLocale}
+              onChange={(e) => setSelectedLocale(e.target.value)}
+              className="min-h-11 flex-1 rounded-lg border border-[var(--border-strong)] bg-surface px-2 text-xs text-primary"
+            >
+              {tracks.map((t) => (
+                <option key={t.locale} value={t.locale}>
+                  {t.languageLabel} • Kokoro Voice
+                </option>
+              ))}
+            </select>
+          </>
+        )}
 
         <button
           type="button"

@@ -78,6 +78,7 @@ export function App() {
   const [quizOpen, setQuizOpen] = useState<boolean>(
     () => window.location.pathname.replace(/\/$/, "") === "/quiz"
   );
+  const [mobileMenuOpen, setMobileMenuOpen] = useState<boolean>(false);
   const [inMapView, setInMapView] = useState<boolean>(detectInitialMapView);
   const [initialStoryOpen, setInitialStoryOpen] = useState<boolean>(() => {
     const params = new URLSearchParams(window.location.search);
@@ -321,30 +322,33 @@ export function App() {
 
   return (
     <div className="relative h-dvh w-full overflow-hidden bg-canvas text-primary">
-      <MapCanvas
-        topology={topology}
-        regionsIndex={regionsIndex}
-        dataset={dataset}
-        theme={theme}
-        selectedRegionId={selectedRegionId}
-        flyToRegionId={flyToRegionId}
-        stateScopeCode={stateScope?.stateCode ?? null}
-        activeFilterIds={activeFilterIds}
-        showStateBorders={showStateBorders}
-        showDistrictBorders={showDistrictBorders}
-        onSelectRegion={handleSelectRegion}
-        onCanvasReady={setMapCanvasEl}
-      />
+      <main aria-label="Interactive Map of India" className="h-full w-full">
+        <MapCanvas
+          topology={topology}
+          regionsIndex={regionsIndex}
+          dataset={dataset}
+          theme={theme}
+          selectedRegionId={selectedRegionId}
+          flyToRegionId={flyToRegionId}
+          stateScopeCode={stateScope?.stateCode ?? null}
+          activeFilterIds={activeFilterIds}
+          showStateBorders={showStateBorders}
+          showDistrictBorders={showDistrictBorders}
+          hasOpenDrawer={Boolean(selectedRegion)}
+          onSelectRegion={handleSelectRegion}
+          onCanvasReady={setMapCanvasEl}
+        />
+      </main>
 
-      <header className="pointer-events-none fixed top-3 right-3 left-3 z-30 flex flex-wrap items-center justify-between gap-2 md:top-4 md:right-4 md:left-4">
-        <div className="pointer-events-auto flex max-w-full flex-wrap items-center gap-1.5 rounded-xl border border-[var(--border-subtle)] bg-surface/95 px-2.5 py-1 shadow-md">
+      <header className="pointer-events-none fixed top-2.5 right-2.5 left-2.5 z-30 flex items-center justify-between gap-2 md:top-3 md:right-4 md:left-4">
+        <div className="pointer-events-auto flex min-w-0 flex-1 items-center gap-1.5 overflow-x-auto rounded-xl border border-[var(--border-subtle)] bg-surface/95 px-2.5 py-1 shadow-md md:flex-initial md:overflow-visible">
           <button
             type="button"
             onClick={() => {
               setInMapView(false);
               window.history.pushState({}, "", "/");
             }}
-            className="min-h-11 font-display text-base font-semibold tracking-tight text-primary hover:text-accent"
+            className="min-h-11 shrink-0 font-display text-base font-semibold tracking-tight text-primary hover:text-accent"
           >
             Kshetraka
           </button>
@@ -355,7 +359,7 @@ export function App() {
             onSelectPlugin={handleSelectPlugin}
             onSurpriseMe={handleSurpriseMe}
           />
-          <div role="group" aria-label="Boundary layers" className="flex items-center gap-1">
+          <div role="group" aria-label="Boundary layers" className="flex shrink-0 items-center gap-1">
             <button
               type="button"
               onClick={() => setShowStateBorders((v) => !v)}
@@ -385,33 +389,40 @@ export function App() {
 
         <nav
           aria-label="Global links and theme"
-          className="pointer-events-auto flex items-center gap-1.5 rounded-xl border border-[var(--border-subtle)] bg-surface/95 px-2 py-1 shadow-md"
+          className="pointer-events-auto relative flex shrink-0 items-center gap-1 rounded-xl border border-[var(--border-subtle)] bg-surface/95 px-1.5 py-1 shadow-md md:gap-1.5 md:px-2"
         >
           <button
             type="button"
+            onClick={() => setQuizOpen(true)}
+            className="hidden min-h-11 rounded-lg px-2.5 text-xs font-medium text-accent hover:bg-subtle lg:inline-flex lg:items-center"
+          >
+            Daily Quiz
+          </button>
+          <button
+            type="button"
             onClick={() => setInfoRoute("sources")}
-            className="min-h-11 rounded-lg px-2.5 text-xs font-medium text-secondary hover:bg-subtle hover:text-primary"
+            className="hidden min-h-11 rounded-lg px-2.5 text-xs font-medium text-secondary hover:bg-subtle hover:text-primary md:inline-flex md:items-center"
           >
             Sources
           </button>
           <button
             type="button"
             onClick={() => setInfoRoute("support")}
-            className="min-h-11 rounded-lg px-2.5 text-xs font-medium text-secondary hover:bg-subtle hover:text-primary"
+            className="hidden min-h-11 rounded-lg px-2.5 text-xs font-medium text-secondary hover:bg-subtle hover:text-primary md:inline-flex md:items-center"
           >
             Support
           </button>
           <button
             type="button"
             onClick={() => setInfoRoute("privacy")}
-            className="min-h-11 rounded-lg px-2.5 text-xs font-medium text-secondary hover:bg-subtle hover:text-primary"
+            className="hidden min-h-11 rounded-lg px-2.5 text-xs font-medium text-secondary hover:bg-subtle hover:text-primary md:inline-flex md:items-center"
           >
             Privacy
           </button>
           <button
             type="button"
             onClick={() => setInfoRoute("correct-data")}
-            className="min-h-11 rounded-lg px-2.5 text-xs font-medium text-accent hover:bg-subtle"
+            className="hidden min-h-11 rounded-lg px-2.5 text-xs font-medium text-accent hover:bg-subtle lg:inline-flex lg:items-center"
           >
             Correct Data
           </button>
@@ -419,10 +430,73 @@ export function App() {
             type="button"
             onClick={() => setTheme((t) => (t === "dark" ? "light" : "dark"))}
             aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} theme`}
-            className="min-h-11 min-w-11 rounded-lg border border-[var(--border-subtle)] bg-elevated px-3 text-xs font-medium text-primary hover:bg-subtle"
+            className="min-h-11 min-w-11 rounded-lg border border-[var(--border-subtle)] bg-elevated px-2.5 text-xs font-medium text-primary hover:bg-subtle md:px-3"
           >
             {theme === "dark" ? "Light" : "Dark"}
           </button>
+          <button
+            type="button"
+            onClick={() => setMobileMenuOpen((v) => !v)}
+            aria-expanded={mobileMenuOpen}
+            aria-label="More navigation and boundary options"
+            className="flex min-h-11 min-w-11 items-center justify-center rounded-lg border border-[var(--border-subtle)] bg-elevated text-sm font-semibold text-primary hover:bg-subtle md:hidden"
+          >
+            ⋯
+          </button>
+          {mobileMenuOpen && (
+            <div className="absolute top-14 right-0 z-50 flex w-48 flex-col gap-1 rounded-xl border border-[var(--border-strong)] bg-surface p-2 shadow-xl md:hidden">
+              <button
+                type="button"
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  setQuizOpen(true);
+                }}
+                className="flex min-h-11 items-center rounded-lg px-3 text-xs font-medium text-accent hover:bg-subtle"
+              >
+                Daily Quiz
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  setInfoRoute("sources");
+                }}
+                className="flex min-h-11 items-center rounded-lg px-3 text-xs font-medium text-secondary hover:bg-subtle"
+              >
+                Sources
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  setInfoRoute("support");
+                }}
+                className="flex min-h-11 items-center rounded-lg px-3 text-xs font-medium text-secondary hover:bg-subtle"
+              >
+                Support
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  setInfoRoute("privacy");
+                }}
+                className="flex min-h-11 items-center rounded-lg px-3 text-xs font-medium text-secondary hover:bg-subtle"
+              >
+                Privacy
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  setInfoRoute("correct-data");
+                }}
+                className="flex min-h-11 items-center rounded-lg px-3 text-xs font-medium text-accent hover:bg-subtle"
+              >
+                Correct Data
+              </button>
+            </div>
+          )}
         </nav>
       </header>
 

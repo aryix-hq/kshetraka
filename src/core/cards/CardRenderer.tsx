@@ -137,9 +137,38 @@ export function CulturalDetailCard({ dataset, record }: CulturalCardProps) {
           {Object.entries(record.details).map(([k, v]) => (
             <div key={k} className="flex flex-col gap-0.5">
               <dt className="capitalize text-muted">{k.replace(/([A-Z])/g, " $1")}</dt>
-              <dd className="font-medium text-primary">
-                {Array.isArray(v) ? v.join(", ") : String(v)}
-              </dd>
+              {v && typeof v === "object" && !Array.isArray(v) ? (
+                <dd className="mt-1 space-y-1.5">
+                  {Object.entries(v as Record<string, unknown>).map(([party, seats]) => {
+                    const seatList = Array.isArray(seats) ? seats : [String(seats)];
+                    return (
+                      <details
+                        key={party}
+                        className="rounded-md border border-[var(--border-subtle)] bg-surface px-2.5 py-1.5"
+                      >
+                        <summary className="flex cursor-pointer items-center justify-between gap-2 text-xs font-semibold text-accent">
+                          <span>{party}</span>
+                          <span className="font-mono text-xs text-muted">{seatList.length} constituencies</span>
+                        </summary>
+                        <div className="mt-1.5 flex flex-wrap gap-1">
+                          {seatList.map((s) => (
+                            <span
+                              key={String(s)}
+                              className="rounded bg-elevated px-1.5 py-0.5 text-xs text-secondary"
+                            >
+                              {String(s)}
+                            </span>
+                          ))}
+                        </div>
+                      </details>
+                    );
+                  })}
+                </dd>
+              ) : (
+                <dd className="font-medium text-primary">
+                  {Array.isArray(v) ? v.join(", ") : String(v)}
+                </dd>
+              )}
             </div>
           ))}
         </dl>

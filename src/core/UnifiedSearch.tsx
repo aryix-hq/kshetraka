@@ -58,6 +58,10 @@ export function UnifiedSearch({ activeDomain, plugins = [], onSelectEntry }: Uni
     const shardsToLoad = activeDomain
       ? [activeDomain]
       : [
+          "polities",
+          "rivers",
+          "languages",
+          "crops",
           "food",
           "landmarks",
           "art-forms",
@@ -71,18 +75,23 @@ export function UnifiedSearch({ activeDomain, plugins = [], onSelectEntry }: Uni
           "centre-elections",
           "state-elections"
         ];
-    for (const domain of shardsToLoad) {
-      if (!loadedShardsRef.current.has(domain)) {
-        loadedShardsRef.current.add(domain);
-        try {
+    const pending = shardsToLoad.filter((d) => !loadedShardsRef.current.has(d));
+    if (pending.length > 0) {
+      pending.forEach((d) => loadedShardsRef.current.add(d));
+      const settled = await Promise.allSettled(
+        pending.map(async (domain) => {
           const shardRes = await fetch(`/data/search/${domain}.json`);
-          if (shardRes.ok) {
-            const shardData = (await shardRes.json()) as SearchIndexEntry[];
-            setEntries((prev) => [...(prev ?? []), ...shardData]);
-          }
-        } catch {
-          // Optional domain shard
+          return shardRes.ok ? ((await shardRes.json()) as SearchIndexEntry[]) : [];
+        })
+      );
+      const merged: SearchIndexEntry[] = [];
+      for (const r of settled) {
+        if (r.status === "fulfilled" && r.value.length > 0) {
+          merged.push(...r.value);
         }
+      }
+      if (merged.length > 0) {
+        setEntries((prev) => [...(prev ?? []), ...merged]);
       }
     }
   };
@@ -246,6 +255,7 @@ export function UnifiedSearch({ activeDomain, plugins = [], onSelectEntry }: Uni
           <input
             ref={inputRef}
             type="search"
+            aria-label="Search districts, themes, polities, or queries"
             value={query}
             onChange={(e) => {
               setQuery(e.target.value);
@@ -264,7 +274,7 @@ export function UnifiedSearch({ activeDomain, plugins = [], onSelectEntry }: Uni
               }
             }}
             placeholder="Type a district, art form, polity, or year…"
-            className="min-h-11 w-full bg-transparent text-sm text-primary placeholder:text-muted focus:outline-none"
+            className="min-h-11 w-full bg-transparent text-sm text-primary placeholder:text-muted focus-visible:outline-none"
           />
           <button
             type="button"
@@ -280,9 +290,9 @@ export function UnifiedSearch({ activeDomain, plugins = [], onSelectEntry }: Uni
           {!loading && results.length === 0 && (
             <p className="p-3 text-xs text-muted">No matching regions, layers, or polities found.</p>
           )}
-          <ul className="space-y-1">
+          <ul role="listbox" aria-label="Search results" className="space-y-1">
             {results.map((entry, idx) => (
-              <li key={entry.id}>
+              <li key={entry.id} role="option" aria-selected={idx === activeIdx}>
                 <button
                   type="button"
                   onClick={() => handleSelect(entry)}

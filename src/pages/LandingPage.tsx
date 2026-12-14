@@ -14,19 +14,19 @@ interface LandingPageProps {
 
 const WHATS_NEW = [
   {
-    badge: "Map Engine",
-    title: "641-District Albers Equal-Area Canvas",
-    detail: "Pre-projected DataMeet district geometry rendered at 60 FPS with zero distortion."
+    badge: "Atlas",
+    title: "641 Districts Across India",
+    detail: "Explore every district's borders, rivers, soil, wildlife, and local traditions on one interactive map."
   },
   {
-    badge: "Datasets",
-    title: "Evergreen & Time-Series Plugins",
-    detail: "Explore Regional Art Forms or scrub historical eras with pure-data JSON modules."
+    badge: "Timelines",
+    title: "1947–2026 Borders & Elections",
+    detail: "Scrub through state reorganisations, Lok Sabha mandates, and Vidhan Sabha histories with narrated stories."
   },
   {
     badge: "Search",
-    title: "Unified Indexed Search (⌘K)",
-    detail: "Jump instantaneously to any district, historical alias, polity, or cultural tradition."
+    title: "Instant Topic & Place Search (⌘K)",
+    detail: "Ask for any district, dish, landmark, or query like \"food in Karnataka\" to jump straight there."
   }
 ];
 
@@ -172,7 +172,7 @@ export function LandingPage({
               </div>
               <div className="grid gap-4 md:grid-cols-2">
                 {volumes.map(({ domain, rep, count, isSeries, span }) => (
-                  <div
+                  <article
                     key={domain}
                     className="flex flex-col justify-between rounded-xl border border-[var(--border-subtle)] bg-surface p-5"
                   >
@@ -210,7 +210,7 @@ export function LandingPage({
                         ▶ Story Mode
                       </button>
                     </div>
-                  </div>
+                  </article>
                 ))}
               </div>
             </section>
@@ -222,13 +222,6 @@ export function LandingPage({
         <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3">
           <p>
             Stewarded by{" "}
-            <button
-              type="button"
-              onClick={() => onExplore("polities-1947", true)}
-              className="min-h-11 rounded-xl border border-[var(--accent-primary)] bg-elevated px-5 py-2.5 text-sm font-semibold text-accent hover:bg-subtle"
-            >
-              ▶ Guided Story: India 1947–2026
-            </button>
             <a
               href={BRAND.url}
               target="_blank"

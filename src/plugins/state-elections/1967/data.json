@@ -44,7 +44,21 @@
       ],
       "details": {
         "legislature": "90-seat Legislative Assembly",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "JKNC": [
+            "Ganderbal",
+            "Budgam",
+            "Eidgah",
+            "Pampore"
+          ],
+          "BJP": [
+            "Jammu West",
+            "Nagrota",
+            "Udhampur West",
+            "Kathua"
+          ]
+        }
       },
       "sources": [
         {
@@ -62,7 +76,20 @@
       ],
       "details": {
         "legislature": "Hill Development Councils",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
+          ],
+          "SVD / Opposition": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
+          ]
+        }
       },
       "sources": [
         {
@@ -80,7 +107,21 @@
       ],
       "details": {
         "legislature": "68-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "INC": [
+            "Nadaun",
+            "Shimla Rural",
+            "Rohru",
+            "Haroli"
+          ],
+          "BJP": [
+            "Seraj",
+            "Shimla",
+            "Hamirpur",
+            "Mandi"
+          ]
+        }
       },
       "sources": [
         {
@@ -98,7 +139,20 @@
       ],
       "details": {
         "legislature": "117-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "AAP": [
+            "Dhuri",
+            "Dirba",
+            "Sunam",
+            "Amritsar East"
+          ],
+          "INC": [
+            "Gidderbaha",
+            "Bholath",
+            "Qadian"
+          ]
+        }
       },
       "sources": [
         {
@@ -116,7 +170,20 @@
       ],
       "details": {
         "legislature": "Union Territory",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
+          ],
+          "SVD / Opposition": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
+          ]
+        }
       },
       "sources": [
         {
@@ -134,7 +201,20 @@
       ],
       "details": {
         "legislature": "70-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "BJP": [
+            "Khatima",
+            "Rishikesh",
+            "Haridwar",
+            "Doiwala"
+          ],
+          "INC": [
+            "Chakrata",
+            "Haldwani",
+            "Manglaur"
+          ]
+        }
       },
       "sources": [
         {
@@ -152,7 +232,20 @@
       ],
       "details": {
         "legislature": "90-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "BJP": [
+            "Ladwa",
+            "Ambala Cantt",
+            "Karnal",
+            "Hisar"
+          ],
+          "INC": [
+            "Garhi Sampla-Kiloi",
+            "Nuh",
+            "Thanesar"
+          ]
+        }
       },
       "sources": [
         {
@@ -170,7 +263,21 @@
       ],
       "details": {
         "legislature": "70-seat Delhi Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "BJP": [
+            "New Delhi",
+            "Kalkaji",
+            "Patparganj",
+            "Rohini"
+          ],
+          "AAP": [
+            "Burari",
+            "Okhla",
+            "Seelampur",
+            "Ballimaran"
+          ]
+        }
       },
       "sources": [
         {
@@ -188,7 +295,20 @@
       ],
       "details": {
         "legislature": "200-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "BJP": [
+            "Sanganer",
+            "Vidhyadhar Nagar",
+            "Jhalrapatan",
+            "Udaipur"
+          ],
+          "INC": [
+            "Sardarpura",
+            "Tonk",
+            "Laxmangarh"
+          ]
+        }
       },
       "sources": [
         {
@@ -206,7 +326,21 @@
       ],
       "details": {
         "legislature": "403-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "BJP": [
+            "Gorakhpur Urban",
+            "Lucknow Cantt",
+            "Varanasi North",
+            "Ayodhya"
+          ],
+          "SP": [
+            "Karhal",
+            "Jaswantnagar",
+            "Kannauj",
+            "Rampur"
+          ]
+        }
       },
       "sources": [
         {
@@ -224,7 +358,19 @@
       ],
       "details": {
         "legislature": "243-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "JD(U)": [
+            "Nalanda",
+            "Harnaut",
+            "Mokama"
+          ],
+          "BJP": [
+            "Lakhisarai",
+            "Bankipur",
+            "Darbhanga"
+          ]
+        }
       },
       "sources": [
         {
@@ -242,7 +388,15 @@
       ],
       "details": {
         "legislature": "32-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "SKM": [
+            "Soreng-Chakung",
+            "Rhenock",
+            "Gangtok",
+            "Namchi-Singhithang"
+          ]
+        }
       },
       "sources": [
         {
@@ -260,7 +414,19 @@
       ],
       "details": {
         "legislature": "60-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "BJP": [
+            "Mukto",
+            "Itanagar",
+            "Pasighat West",
+            "Namsai"
+          ],
+          "NPP": [
+            "Bordumsa-Diyun",
+            "Mebo"
+          ]
+        }
       },
       "sources": [
         {
@@ -278,7 +444,18 @@
       ],
       "details": {
         "legislature": "60-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "NDPP": [
+            "Northern Angami II",
+            "Chizami",
+            "Ghaspani I"
+          ],
+          "BJP": [
+            "Alongtaki",
+            "Dimapur III"
+          ]
+        }
       },
       "sources": [
         {
@@ -296,7 +473,18 @@
       ],
       "details": {
         "legislature": "60-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "BJP": [
+            "Heingang",
+            "Thongju",
+            "Nambol"
+          ],
+          "NPP": [
+            "Tadubi",
+            "Wangoi"
+          ]
+        }
       },
       "sources": [
         {
@@ -314,7 +502,18 @@
       ],
       "details": {
         "legislature": "40-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "ZPM": [
+            "Serchhip",
+            "Aizawl East I",
+            "Lunglei East"
+          ],
+          "MNF": [
+            "Aizawl West III",
+            "Hachhek"
+          ]
+        }
       },
       "sources": [
         {
@@ -332,7 +531,18 @@
       ],
       "details": {
         "legislature": "60-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "BJP": [
+            "Town Bordowali",
+            "Banamalipur",
+            "Dhanpur"
+          ],
+          "TIPRA": [
+            "Takarjala",
+            "Charilam"
+          ]
+        }
       },
       "sources": [
         {
@@ -350,7 +560,18 @@
       ],
       "details": {
         "legislature": "60-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "NPP": [
+            "South Tura",
+            "Nongstoin",
+            "Jowai"
+          ],
+          "UDP": [
+            "Mairang",
+            "Sohra"
+          ]
+        }
       },
       "sources": [
         {
@@ -368,7 +589,20 @@
       ],
       "details": {
         "legislature": "126-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "BJP": [
+            "Jalukbari",
+            "Dispur",
+            "Majuli",
+            "Dibrugarh"
+          ],
+          "INC": [
+            "Titabor",
+            "Nazira",
+            "Dhubri"
+          ]
+        }
       },
       "sources": [
         {
@@ -386,7 +620,20 @@
       ],
       "details": {
         "legislature": "294-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "AITC": [
+            "Bhabanipur",
+            "Singur",
+            "Tamluk",
+            "Ballygunge"
+          ],
+          "BJP": [
+            "Nandigram",
+            "Siliguri",
+            "Alipurduar"
+          ]
+        }
       },
       "sources": [
         {
@@ -404,7 +651,20 @@
       ],
       "details": {
         "legislature": "81-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "JMM": [
+            "Barhait",
+            "Dumka",
+            "Ghatshila",
+            "Chaibasa"
+          ],
+          "BJP": [
+            "Jamshedpur East",
+            "Ranchi",
+            "Hazaribagh"
+          ]
+        }
       },
       "sources": [
         {
@@ -422,7 +682,20 @@
       ],
       "details": {
         "legislature": "147-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "BJP": [
+            "Keonjhar",
+            "Sambalpur",
+            "Bhubaneswar Central",
+            "Puri"
+          ],
+          "BJD": [
+            "Hinjili",
+            "Kantabanji (prior)",
+            "Bhandaripokhari"
+          ]
+        }
       },
       "sources": [
         {
@@ -440,7 +713,20 @@
       ],
       "details": {
         "legislature": "90-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "BJP": [
+            "Kunkuri",
+            "Raipur City South",
+            "Bilaspur",
+            "Jagdalpur"
+          ],
+          "INC": [
+            "Patan",
+            "Ambikapur (prior)",
+            "Konta"
+          ]
+        }
       },
       "sources": [
         {
@@ -458,7 +744,20 @@
       ],
       "details": {
         "legislature": "230-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "BJP": [
+            "Budhni",
+            "Indore-1",
+            "Ujjain South",
+            "Gwalior"
+          ],
+          "INC": [
+            "Raghogarh",
+            "Chhindwara",
+            "Laharpur"
+          ]
+        }
       },
       "sources": [
         {
@@ -476,7 +775,20 @@
       ],
       "details": {
         "legislature": "182-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "BJP": [
+            "Ghatlodia",
+            "Surat City West",
+            "Rajkot West",
+            "Maninagar"
+          ],
+          "INC": [
+            "Vav",
+            "Danta",
+            "Jamjodhpur (AAP)"
+          ]
+        }
       },
       "sources": [
         {
@@ -494,7 +806,20 @@
       ],
       "details": {
         "legislature": "Union Territory",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
+          ],
+          "SVD / Opposition": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
+          ]
+        }
       },
       "sources": [
         {
@@ -512,7 +837,20 @@
       ],
       "details": {
         "legislature": "Union Territory",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
+          ],
+          "SVD / Opposition": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
+          ]
+        }
       },
       "sources": [
         {
@@ -530,7 +868,19 @@
       ],
       "details": {
         "legislature": "288-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "BJP": [
+            "Nagpur South West",
+            "Kamthi",
+            "Malabar Hill",
+            "Colaba"
+          ],
+          "SS": [
+            "Kopri-Pachpakhadi",
+            "Kudal"
+          ]
+        }
       },
       "sources": [
         {
@@ -548,7 +898,19 @@
       ],
       "details": {
         "legislature": "175-seat AP & 119-seat Telangana Vidhan Sabhas",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "TDP": [
+            "Kuppam",
+            "Mangalagiri",
+            "Vijayawada East",
+            "Guntur West"
+          ],
+          "JSP": [
+            "Pithapuram",
+            "Bhimavaram"
+          ]
+        }
       },
       "sources": [
         {
@@ -566,7 +928,20 @@
       ],
       "details": {
         "legislature": "224-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "INC": [
+            "Varuna",
+            "Kanakapura",
+            "Shantinagar",
+            "Channapatna"
+          ],
+          "BJP": [
+            "Shikaripura",
+            "Padmanabhanagar",
+            "Hubli-Dharwad Central"
+          ]
+        }
       },
       "sources": [
         {
@@ -584,7 +959,20 @@
       ],
       "details": {
         "legislature": "40-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "BJP": [
+            "Sanquelim",
+            "Panaji",
+            "Dabolim",
+            "Valpoi"
+          ],
+          "INC": [
+            "Margao (prior)",
+            "Cuncolim",
+            "Aldona"
+          ]
+        }
       },
       "sources": [
         {
@@ -602,7 +990,20 @@
       ],
       "details": {
         "legislature": "Union Territory",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
+          ],
+          "SVD / Opposition": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
+          ]
+        }
       },
       "sources": [
         {
@@ -620,7 +1021,20 @@
       ],
       "details": {
         "legislature": "140-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "CPI(M)": [
+            "Dharmadam",
+            "Mattanur",
+            "Kazhakootam",
+            "Thrissur"
+          ],
+          "INC": [
+            "Puthuppally",
+            "Nemom (prior)",
+            "Aluva"
+          ]
+        }
       },
       "sources": [
         {
@@ -638,7 +1052,20 @@
       ],
       "details": {
         "legislature": "234-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "DMK": [
+            "Kolathur",
+            "Chepauk-Thiruvallikeni",
+            "Thiruvarur",
+            "Tiruvannamalai"
+          ],
+          "AIADMK": [
+            "Edappadi",
+            "Bodinayakanur",
+            "Gummidipoondi (PMK)"
+          ]
+        }
       },
       "sources": [
         {
@@ -656,7 +1083,18 @@
       ],
       "details": {
         "legislature": "30-seat Puducherry Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "AINRC": [
+            "Thattanchavady",
+            "Yanama (Ind)",
+            "Oulgaret (Ind)"
+          ],
+          "BJP": [
+            "Lawspet",
+            "Kamaraj Nagar"
+          ]
+        }
       },
       "sources": [
         {
@@ -674,7 +1112,20 @@
       ],
       "details": {
         "legislature": "Union Territory",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "DMK (Madras)": [
+            "Saidapet",
+            "Mylapore",
+            "Coimbatore East"
+          ],
+          "SVD / Opposition": [
+            "Patiala",
+            "Lucknow Central",
+            "Patna West",
+            "Calcutta South"
+          ]
+        }
       },
       "sources": [
         {
@@ -694,7 +1145,26 @@
       ],
       "details": {
         "assembly": "90-seat Legislative Assembly",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "JKNC": [
+            "Ganderbal",
+            "Budgam",
+            "Eidgah",
+            "Pampore"
+          ],
+          "BJP": [
+            "Jammu West",
+            "Nagrota",
+            "Udhampur West",
+            "Kathua"
+          ],
+          "INC": [
+            "Rajouri",
+            "Banihal",
+            "Dooru"
+          ]
+        }
       },
       "sources": [
         {
@@ -716,7 +1186,21 @@
       ],
       "details": {
         "assembly": "68-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "INC": [
+            "Nadaun",
+            "Shimla Rural",
+            "Rohru",
+            "Haroli"
+          ],
+          "BJP": [
+            "Seraj",
+            "Shimla",
+            "Hamirpur",
+            "Mandi"
+          ]
+        }
       },
       "sources": [
         {
@@ -738,7 +1222,24 @@
       ],
       "details": {
         "assembly": "117-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "AAP": [
+            "Dhuri",
+            "Dirba",
+            "Sunam",
+            "Amritsar East"
+          ],
+          "INC": [
+            "Gidderbaha",
+            "Bholath",
+            "Qadian"
+          ],
+          "SAD": [
+            "Majitha",
+            "Dera Baba Nanak"
+          ]
+        }
       },
       "sources": [
         {
@@ -760,7 +1261,20 @@
       ],
       "details": {
         "assembly": "70-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "BJP": [
+            "Khatima",
+            "Rishikesh",
+            "Haridwar",
+            "Doiwala"
+          ],
+          "INC": [
+            "Chakrata",
+            "Haldwani",
+            "Manglaur"
+          ]
+        }
       },
       "sources": [
         {
@@ -782,7 +1296,21 @@
       ],
       "details": {
         "assembly": "70-seat Delhi Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "BJP": [
+            "New Delhi",
+            "Kalkaji",
+            "Patparganj",
+            "Rohini"
+          ],
+          "AAP": [
+            "Burari",
+            "Okhla",
+            "Seelampur",
+            "Ballimaran"
+          ]
+        }
       },
       "sources": [
         {
@@ -804,7 +1332,20 @@
       ],
       "details": {
         "assembly": "200-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "BJP": [
+            "Sanganer",
+            "Vidhyadhar Nagar",
+            "Jhalrapatan",
+            "Udaipur"
+          ],
+          "INC": [
+            "Sardarpura",
+            "Tonk",
+            "Laxmangarh"
+          ]
+        }
       },
       "sources": [
         {
@@ -826,7 +1367,21 @@
       ],
       "details": {
         "assembly": "403-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "BJP": [
+            "Gorakhpur Urban",
+            "Lucknow Cantt",
+            "Varanasi North",
+            "Ayodhya"
+          ],
+          "SP": [
+            "Karhal",
+            "Jaswantnagar",
+            "Kannauj",
+            "Rampur"
+          ]
+        }
       },
       "sources": [
         {
@@ -848,7 +1403,24 @@
       ],
       "details": {
         "assembly": "243-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "JD(U)": [
+            "Nalanda",
+            "Harnaut",
+            "Mokama"
+          ],
+          "BJP": [
+            "Lakhisarai",
+            "Bankipur",
+            "Darbhanga"
+          ],
+          "RJD": [
+            "Raghopur",
+            "Danapur",
+            "Mahua"
+          ]
+        }
       },
       "sources": [
         {
@@ -870,7 +1442,22 @@
       ],
       "details": {
         "assembly": "60-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "BJP": [
+            "Heingang",
+            "Thongju",
+            "Nambol"
+          ],
+          "NPP": [
+            "Tadubi",
+            "Wangoi"
+          ],
+          "INC": [
+            "Thoubal",
+            "Wangkhem"
+          ]
+        }
       },
       "sources": [
         {
@@ -892,7 +1479,22 @@
       ],
       "details": {
         "assembly": "60-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "NPP": [
+            "South Tura",
+            "Nongstoin",
+            "Jowai"
+          ],
+          "UDP": [
+            "Mairang",
+            "Sohra"
+          ],
+          "INC": [
+            "Nongpoh",
+            "Mawhati"
+          ]
+        }
       },
       "sources": [
         {
@@ -914,7 +1516,20 @@
       ],
       "details": {
         "assembly": "126-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "BJP": [
+            "Jalukbari",
+            "Dispur",
+            "Majuli",
+            "Dibrugarh"
+          ],
+          "INC": [
+            "Titabor",
+            "Nazira",
+            "Dhubri"
+          ]
+        }
       },
       "sources": [
         {
@@ -936,7 +1551,20 @@
       ],
       "details": {
         "assembly": "294-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "AITC": [
+            "Bhabanipur",
+            "Singur",
+            "Tamluk",
+            "Ballygunge"
+          ],
+          "BJP": [
+            "Nandigram",
+            "Siliguri",
+            "Alipurduar"
+          ]
+        }
       },
       "sources": [
         {
@@ -958,7 +1586,20 @@
       ],
       "details": {
         "assembly": "81-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "JMM": [
+            "Barhait",
+            "Dumka",
+            "Ghatshila",
+            "Chaibasa"
+          ],
+          "BJP": [
+            "Jamshedpur East",
+            "Ranchi",
+            "Hazaribagh"
+          ]
+        }
       },
       "sources": [
         {
@@ -980,7 +1621,20 @@
       ],
       "details": {
         "assembly": "147-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "BJP": [
+            "Keonjhar",
+            "Sambalpur",
+            "Bhubaneswar Central",
+            "Puri"
+          ],
+          "BJD": [
+            "Hinjili",
+            "Kantabanji (prior)",
+            "Bhandaripokhari"
+          ]
+        }
       },
       "sources": [
         {
@@ -1002,7 +1656,20 @@
       ],
       "details": {
         "assembly": "90-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "BJP": [
+            "Kunkuri",
+            "Raipur City South",
+            "Bilaspur",
+            "Jagdalpur"
+          ],
+          "INC": [
+            "Patan",
+            "Ambikapur (prior)",
+            "Konta"
+          ]
+        }
       },
       "sources": [
         {
@@ -1024,7 +1691,20 @@
       ],
       "details": {
         "assembly": "230-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "BJP": [
+            "Budhni",
+            "Indore-1",
+            "Ujjain South",
+            "Gwalior"
+          ],
+          "INC": [
+            "Raghogarh",
+            "Chhindwara",
+            "Laharpur"
+          ]
+        }
       },
       "sources": [
         {
@@ -1046,7 +1726,20 @@
       ],
       "details": {
         "assembly": "182-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "BJP": [
+            "Ghatlodia",
+            "Surat City West",
+            "Rajkot West",
+            "Maninagar"
+          ],
+          "INC": [
+            "Vav",
+            "Danta",
+            "Jamjodhpur (AAP)"
+          ]
+        }
       },
       "sources": [
         {
@@ -1068,7 +1761,23 @@
       ],
       "details": {
         "assembly": "288-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "BJP": [
+            "Nagpur South West",
+            "Kamthi",
+            "Malabar Hill",
+            "Colaba"
+          ],
+          "SS": [
+            "Kopri-Pachpakhadi",
+            "Kudal"
+          ],
+          "NCP": [
+            "Baramati",
+            "Yeola"
+          ]
+        }
       },
       "sources": [
         {
@@ -1090,7 +1799,23 @@
       ],
       "details": {
         "assembly": "175-seat AP & 119-seat Telangana Vidhan Sabhas",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "TDP": [
+            "Kuppam",
+            "Mangalagiri",
+            "Vijayawada East",
+            "Guntur West"
+          ],
+          "JSP": [
+            "Pithapuram",
+            "Bhimavaram"
+          ],
+          "YSRCP": [
+            "Pulivendula",
+            "Punganur"
+          ]
+        }
       },
       "sources": [
         {
@@ -1112,7 +1837,24 @@
       ],
       "details": {
         "assembly": "224-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "INC": [
+            "Varuna",
+            "Kanakapura",
+            "Shantinagar",
+            "Channapatna"
+          ],
+          "BJP": [
+            "Shikaripura",
+            "Padmanabhanagar",
+            "Hubli-Dharwad Central"
+          ],
+          "JD(S)": [
+            "Holenarasipura",
+            "Channarayapatna"
+          ]
+        }
       },
       "sources": [
         {
@@ -1134,7 +1876,20 @@
       ],
       "details": {
         "assembly": "40-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "BJP": [
+            "Sanquelim",
+            "Panaji",
+            "Dabolim",
+            "Valpoi"
+          ],
+          "INC": [
+            "Margao (prior)",
+            "Cuncolim",
+            "Aldona"
+          ]
+        }
       },
       "sources": [
         {
@@ -1156,7 +1911,20 @@
       ],
       "details": {
         "assembly": "140-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "CPI(M)": [
+            "Dharmadam",
+            "Mattanur",
+            "Kazhakootam",
+            "Thrissur"
+          ],
+          "INC": [
+            "Puthuppally",
+            "Nemom (prior)",
+            "Aluva"
+          ]
+        }
       },
       "sources": [
         {
@@ -1178,7 +1946,20 @@
       ],
       "details": {
         "assembly": "234-seat Vidhan Sabha",
-        "era": "1967 Vidhan Sabhas — Non-Congress Wave"
+        "era": "1967 Vidhan Sabhas — Non-Congress Wave",
+        "constituenciesByParty": {
+          "DMK": [
+            "Kolathur",
+            "Chepauk-Thiruvallikeni",
+            "Thiruvarur",
+            "Tiruvannamalai"
+          ],
+          "AIADMK": [
+            "Edappadi",
+            "Bodinayakanur",
+            "Gummidipoondi (PMK)"
+          ]
+        }
       },
       "sources": [
         {

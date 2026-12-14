@@ -45,7 +45,26 @@
       "details": {
         "chiefMinister": "Omar Abdullah",
         "party": "JKNC",
-        "legislature": "90-seat Legislative Assembly"
+        "legislature": "90-seat Legislative Assembly",
+        "constituenciesByParty": {
+          "JKNC": [
+            "Ganderbal",
+            "Budgam",
+            "Eidgah",
+            "Pampore"
+          ],
+          "BJP": [
+            "Jammu West",
+            "Nagrota",
+            "Udhampur West",
+            "Kathua"
+          ],
+          "INC": [
+            "Rajouri",
+            "Banihal",
+            "Dooru"
+          ]
+        }
       },
       "sources": [
         {
@@ -86,7 +105,21 @@
       "details": {
         "chiefMinister": "Sukhvinder Singh Sukhu",
         "party": "INC",
-        "legislature": "68-seat Vidhan Sabha"
+        "legislature": "68-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "INC": [
+            "Nadaun",
+            "Shimla Rural",
+            "Rohru",
+            "Haroli"
+          ],
+          "BJP": [
+            "Seraj",
+            "Shimla",
+            "Hamirpur",
+            "Mandi"
+          ]
+        }
       },
       "sources": [
         {
@@ -109,7 +142,24 @@
       "details": {
         "chiefMinister": "Bhagwant Mann",
         "party": "AAP",
-        "legislature": "117-seat Vidhan Sabha"
+        "legislature": "117-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "AAP": [
+            "Dhuri",
+            "Dirba",
+            "Sunam",
+            "Amritsar East"
+          ],
+          "INC": [
+            "Gidderbaha",
+            "Bholath",
+            "Qadian"
+          ],
+          "SAD": [
+            "Majitha",
+            "Dera Baba Nanak"
+          ]
+        }
       },
       "sources": [
         {
@@ -150,7 +200,20 @@
       "details": {
         "chiefMinister": "Pushkar Singh Dhami",
         "party": "Dhami II",
-        "legislature": "70-seat Vidhan Sabha"
+        "legislature": "70-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "BJP": [
+            "Khatima",
+            "Rishikesh",
+            "Haridwar",
+            "Doiwala"
+          ],
+          "INC": [
+            "Chakrata",
+            "Haldwani",
+            "Manglaur"
+          ]
+        }
       },
       "sources": [
         {
@@ -173,7 +236,20 @@
       "details": {
         "chiefMinister": "Nayab Singh Saini",
         "party": "Saini II",
-        "legislature": "90-seat Vidhan Sabha"
+        "legislature": "90-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "BJP": [
+            "Ladwa",
+            "Ambala Cantt",
+            "Karnal",
+            "Hisar"
+          ],
+          "INC": [
+            "Garhi Sampla-Kiloi",
+            "Nuh",
+            "Thanesar"
+          ]
+        }
       },
       "sources": [
         {
@@ -196,7 +272,21 @@
       "details": {
         "chiefMinister": "Rekha Gupta",
         "party": "Gupta",
-        "legislature": "70-seat Delhi Vidhan Sabha"
+        "legislature": "70-seat Delhi Vidhan Sabha",
+        "constituenciesByParty": {
+          "BJP": [
+            "New Delhi",
+            "Kalkaji",
+            "Patparganj",
+            "Rohini"
+          ],
+          "AAP": [
+            "Burari",
+            "Okhla",
+            "Seelampur",
+            "Ballimaran"
+          ]
+        }
       },
       "sources": [
         {
@@ -219,7 +309,20 @@
       "details": {
         "chiefMinister": "Bhajan Lal Sharma",
         "party": "BJP",
-        "legislature": "200-seat Vidhan Sabha"
+        "legislature": "200-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "BJP": [
+            "Sanganer",
+            "Vidhyadhar Nagar",
+            "Jhalrapatan",
+            "Udaipur"
+          ],
+          "INC": [
+            "Sardarpura",
+            "Tonk",
+            "Laxmangarh"
+          ]
+        }
       },
       "sources": [
         {
@@ -242,7 +345,21 @@
       "details": {
         "chiefMinister": "Yogi Adityanath",
         "party": "NDA",
-        "legislature": "403-seat Vidhan Sabha"
+        "legislature": "403-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "BJP": [
+            "Gorakhpur Urban",
+            "Lucknow Cantt",
+            "Varanasi North",
+            "Ayodhya"
+          ],
+          "SP": [
+            "Karhal",
+            "Jaswantnagar",
+            "Kannauj",
+            "Rampur"
+          ]
+        }
       },
       "sources": [
         {
@@ -265,7 +382,24 @@
       "details": {
         "chiefMinister": "Samrat Choudhary",
         "party": "NDA",
-        "legislature": "243-seat Vidhan Sabha"
+        "legislature": "243-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "JD(U)": [
+            "Nalanda",
+            "Harnaut",
+            "Mokama"
+          ],
+          "BJP": [
+            "Lakhisarai",
+            "Bankipur",
+            "Darbhanga"
+          ],
+          "RJD": [
+            "Raghopur",
+            "Danapur",
+            "Mahua"
+          ]
+        }
       },
       "sources": [
         {
@@ -288,7 +422,15 @@
       "details": {
         "chiefMinister": "Prem Singh Tamang",
         "party": "SKM",
-        "legislature": "32-seat Vidhan Sabha"
+        "legislature": "32-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "SKM": [
+            "Soreng-Chakung",
+            "Rhenock",
+            "Gangtok",
+            "Namchi-Singhithang"
+          ]
+        }
       },
       "sources": [
         {
@@ -311,7 +453,19 @@
       "details": {
         "chiefMinister": "Pema Khandu",
         "party": "BJP",
-        "legislature": "60-seat Vidhan Sabha"
+        "legislature": "60-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "BJP": [
+            "Mukto",
+            "Itanagar",
+            "Pasighat West",
+            "Namsai"
+          ],
+          "NPP": [
+            "Bordumsa-Diyun",
+            "Mebo"
+          ]
+        }
       },
       "sources": [
         {
@@ -334,7 +488,18 @@
       "details": {
         "chiefMinister": "Neiphiu Rio",
         "party": "NPF",
-        "legislature": "60-seat Vidhan Sabha"
+        "legislature": "60-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "NDPP": [
+            "Northern Angami II",
+            "Chizami",
+            "Ghaspani I"
+          ],
+          "BJP": [
+            "Alongtaki",
+            "Dimapur III"
+          ]
+        }
       },
       "sources": [
         {
@@ -357,7 +522,22 @@
       "details": {
         "chiefMinister": "Yumnam Khemchand Singh",
         "party": "NEDA",
-        "legislature": "60-seat Vidhan Sabha"
+        "legislature": "60-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "BJP": [
+            "Heingang",
+            "Thongju",
+            "Nambol"
+          ],
+          "NPP": [
+            "Tadubi",
+            "Wangoi"
+          ],
+          "INC": [
+            "Thoubal",
+            "Wangkhem"
+          ]
+        }
       },
       "sources": [
         {
@@ -380,7 +560,18 @@
       "details": {
         "chiefMinister": "Lalduhoma",
         "party": "ZPM",
-        "legislature": "40-seat Vidhan Sabha"
+        "legislature": "40-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "ZPM": [
+            "Serchhip",
+            "Aizawl East I",
+            "Lunglei East"
+          ],
+          "MNF": [
+            "Aizawl West III",
+            "Hachhek"
+          ]
+        }
       },
       "sources": [
         {
@@ -403,7 +594,22 @@
       "details": {
         "chiefMinister": "Manik Saha",
         "party": "BJP",
-        "legislature": "60-seat Vidhan Sabha"
+        "legislature": "60-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "BJP": [
+            "Town Bordowali",
+            "Banamalipur",
+            "Dhanpur"
+          ],
+          "TIPRA": [
+            "Takarjala",
+            "Charilam"
+          ],
+          "CPI(M)": [
+            "Sabroom",
+            "Kailashahar"
+          ]
+        }
       },
       "sources": [
         {
@@ -426,7 +632,22 @@
       "details": {
         "chiefMinister": "Conrad Sangma",
         "party": "NPP",
-        "legislature": "60-seat Vidhan Sabha"
+        "legislature": "60-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "NPP": [
+            "South Tura",
+            "Nongstoin",
+            "Jowai"
+          ],
+          "UDP": [
+            "Mairang",
+            "Sohra"
+          ],
+          "INC": [
+            "Nongpoh",
+            "Mawhati"
+          ]
+        }
       },
       "sources": [
         {
@@ -449,7 +670,20 @@
       "details": {
         "chiefMinister": "Himanta Biswa Sarma",
         "party": "Sarma II",
-        "legislature": "126-seat Vidhan Sabha"
+        "legislature": "126-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "BJP": [
+            "Jalukbari",
+            "Dispur",
+            "Majuli",
+            "Dibrugarh"
+          ],
+          "INC": [
+            "Titabor",
+            "Nazira",
+            "Dhubri"
+          ]
+        }
       },
       "sources": [
         {
@@ -472,7 +706,20 @@
       "details": {
         "chiefMinister": "Suvendu Adhikari",
         "party": "Adhikari",
-        "legislature": "294-seat Vidhan Sabha"
+        "legislature": "294-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "AITC": [
+            "Bhabanipur",
+            "Singur",
+            "Tamluk",
+            "Ballygunge"
+          ],
+          "BJP": [
+            "Nandigram",
+            "Siliguri",
+            "Alipurduar"
+          ]
+        }
       },
       "sources": [
         {
@@ -495,7 +742,20 @@
       "details": {
         "chiefMinister": "Hemant Soren",
         "party": "JMM",
-        "legislature": "81-seat Vidhan Sabha"
+        "legislature": "81-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "JMM": [
+            "Barhait",
+            "Dumka",
+            "Ghatshila",
+            "Chaibasa"
+          ],
+          "BJP": [
+            "Jamshedpur East",
+            "Ranchi",
+            "Hazaribagh"
+          ]
+        }
       },
       "sources": [
         {
@@ -518,7 +778,20 @@
       "details": {
         "chiefMinister": "Mohan Charan Majhi",
         "party": "BJP",
-        "legislature": "147-seat Vidhan Sabha"
+        "legislature": "147-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "BJP": [
+            "Keonjhar",
+            "Sambalpur",
+            "Bhubaneswar Central",
+            "Puri"
+          ],
+          "BJD": [
+            "Hinjili",
+            "Kantabanji (prior)",
+            "Bhandaripokhari"
+          ]
+        }
       },
       "sources": [
         {
@@ -541,7 +814,20 @@
       "details": {
         "chiefMinister": "Vishnu Deo Sai",
         "party": "Sai",
-        "legislature": "90-seat Vidhan Sabha"
+        "legislature": "90-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "BJP": [
+            "Kunkuri",
+            "Raipur City South",
+            "Bilaspur",
+            "Jagdalpur"
+          ],
+          "INC": [
+            "Patan",
+            "Ambikapur (prior)",
+            "Konta"
+          ]
+        }
       },
       "sources": [
         {
@@ -564,7 +850,20 @@
       "details": {
         "chiefMinister": "Mohan Yadav",
         "party": "BJP",
-        "legislature": "230-seat Vidhan Sabha"
+        "legislature": "230-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "BJP": [
+            "Budhni",
+            "Indore-1",
+            "Ujjain South",
+            "Gwalior"
+          ],
+          "INC": [
+            "Raghogarh",
+            "Chhindwara",
+            "Laharpur"
+          ]
+        }
       },
       "sources": [
         {
@@ -587,7 +886,20 @@
       "details": {
         "chiefMinister": "Bhupendrabhai Patel",
         "party": "Patel II",
-        "legislature": "182-seat Vidhan Sabha"
+        "legislature": "182-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "BJP": [
+            "Ghatlodia",
+            "Surat City West",
+            "Rajkot West",
+            "Maninagar"
+          ],
+          "INC": [
+            "Vav",
+            "Danta",
+            "Jamjodhpur (AAP)"
+          ]
+        }
       },
       "sources": [
         {
@@ -646,7 +958,23 @@
       "details": {
         "chiefMinister": "Devendra Fadnavis",
         "party": "MY",
-        "legislature": "288-seat Vidhan Sabha"
+        "legislature": "288-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "BJP": [
+            "Nagpur South West",
+            "Kamthi",
+            "Malabar Hill",
+            "Colaba"
+          ],
+          "SS": [
+            "Kopri-Pachpakhadi",
+            "Kudal"
+          ],
+          "NCP": [
+            "Baramati",
+            "Yeola"
+          ]
+        }
       },
       "sources": [
         {
@@ -669,7 +997,23 @@
       "details": {
         "chiefMinister": "N. Chandrababu Naidu",
         "party": "TDP",
-        "legislature": "175-seat AP & 119-seat Telangana Vidhan Sabhas"
+        "legislature": "175-seat AP & 119-seat Telangana Vidhan Sabhas",
+        "constituenciesByParty": {
+          "TDP": [
+            "Kuppam",
+            "Mangalagiri",
+            "Vijayawada East",
+            "Guntur West"
+          ],
+          "JSP": [
+            "Pithapuram",
+            "Bhimavaram"
+          ],
+          "YSRCP": [
+            "Pulivendula",
+            "Punganur"
+          ]
+        }
       },
       "sources": [
         {
@@ -692,7 +1036,24 @@
       "details": {
         "chiefMinister": "D. K. Shivakumar",
         "party": "INC",
-        "legislature": "224-seat Vidhan Sabha"
+        "legislature": "224-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "INC": [
+            "Varuna",
+            "Kanakapura",
+            "Shantinagar",
+            "Channapatna"
+          ],
+          "BJP": [
+            "Shikaripura",
+            "Padmanabhanagar",
+            "Hubli-Dharwad Central"
+          ],
+          "JD(S)": [
+            "Holenarasipura",
+            "Channarayapatna"
+          ]
+        }
       },
       "sources": [
         {
@@ -715,7 +1076,20 @@
       "details": {
         "chiefMinister": "Pramod Sawant",
         "party": "Sawant II",
-        "legislature": "40-seat Vidhan Sabha"
+        "legislature": "40-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "BJP": [
+            "Sanquelim",
+            "Panaji",
+            "Dabolim",
+            "Valpoi"
+          ],
+          "INC": [
+            "Margao (prior)",
+            "Cuncolim",
+            "Aldona"
+          ]
+        }
       },
       "sources": [
         {
@@ -756,7 +1130,20 @@
       "details": {
         "chiefMinister": "V. D. Satheesan",
         "party": "UDF",
-        "legislature": "140-seat Vidhan Sabha"
+        "legislature": "140-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "CPI(M)": [
+            "Dharmadam",
+            "Mattanur",
+            "Kazhakootam",
+            "Thrissur"
+          ],
+          "INC": [
+            "Puthuppally",
+            "Nemom (prior)",
+            "Aluva"
+          ]
+        }
       },
       "sources": [
         {
@@ -779,7 +1166,20 @@
       "details": {
         "chiefMinister": "C. Joseph Vijay",
         "party": "TVK",
-        "legislature": "234-seat Vidhan Sabha"
+        "legislature": "234-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "DMK": [
+            "Kolathur",
+            "Chepauk-Thiruvallikeni",
+            "Thiruvarur",
+            "Tiruvannamalai"
+          ],
+          "AIADMK": [
+            "Edappadi",
+            "Bodinayakanur",
+            "Gummidipoondi (PMK)"
+          ]
+        }
       },
       "sources": [
         {
@@ -802,7 +1202,18 @@
       "details": {
         "chiefMinister": "N. Rangaswamy",
         "party": "AINRC",
-        "legislature": "30-seat Puducherry Vidhan Sabha"
+        "legislature": "30-seat Puducherry Vidhan Sabha",
+        "constituenciesByParty": {
+          "AINRC": [
+            "Thattanchavady",
+            "Yanama (Ind)",
+            "Oulgaret (Ind)"
+          ],
+          "BJP": [
+            "Lawspet",
+            "Kamaraj Nagar"
+          ]
+        }
       },
       "sources": [
         {
@@ -846,7 +1257,26 @@
       "details": {
         "chiefMinister": "Omar Abdullah",
         "party": "JKNC",
-        "assembly": "90-seat Legislative Assembly"
+        "assembly": "90-seat Legislative Assembly",
+        "constituenciesByParty": {
+          "JKNC": [
+            "Ganderbal",
+            "Budgam",
+            "Eidgah",
+            "Pampore"
+          ],
+          "BJP": [
+            "Jammu West",
+            "Nagrota",
+            "Udhampur West",
+            "Kathua"
+          ],
+          "INC": [
+            "Rajouri",
+            "Banihal",
+            "Dooru"
+          ]
+        }
       },
       "sources": [
         {
@@ -870,7 +1300,21 @@
       "details": {
         "chiefMinister": "Sukhvinder Singh Sukhu",
         "party": "INC",
-        "assembly": "68-seat Vidhan Sabha"
+        "assembly": "68-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "INC": [
+            "Nadaun",
+            "Shimla Rural",
+            "Rohru",
+            "Haroli"
+          ],
+          "BJP": [
+            "Seraj",
+            "Shimla",
+            "Hamirpur",
+            "Mandi"
+          ]
+        }
       },
       "sources": [
         {
@@ -894,7 +1338,24 @@
       "details": {
         "chiefMinister": "Bhagwant Mann",
         "party": "AAP",
-        "assembly": "117-seat Vidhan Sabha"
+        "assembly": "117-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "AAP": [
+            "Dhuri",
+            "Dirba",
+            "Sunam",
+            "Amritsar East"
+          ],
+          "INC": [
+            "Gidderbaha",
+            "Bholath",
+            "Qadian"
+          ],
+          "SAD": [
+            "Majitha",
+            "Dera Baba Nanak"
+          ]
+        }
       },
       "sources": [
         {
@@ -918,7 +1379,20 @@
       "details": {
         "chiefMinister": "Pushkar Singh Dhami",
         "party": "Dhami II",
-        "assembly": "70-seat Vidhan Sabha"
+        "assembly": "70-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "BJP": [
+            "Khatima",
+            "Rishikesh",
+            "Haridwar",
+            "Doiwala"
+          ],
+          "INC": [
+            "Chakrata",
+            "Haldwani",
+            "Manglaur"
+          ]
+        }
       },
       "sources": [
         {
@@ -942,7 +1416,21 @@
       "details": {
         "chiefMinister": "Rekha Gupta",
         "party": "Gupta",
-        "assembly": "70-seat Delhi Vidhan Sabha"
+        "assembly": "70-seat Delhi Vidhan Sabha",
+        "constituenciesByParty": {
+          "BJP": [
+            "New Delhi",
+            "Kalkaji",
+            "Patparganj",
+            "Rohini"
+          ],
+          "AAP": [
+            "Burari",
+            "Okhla",
+            "Seelampur",
+            "Ballimaran"
+          ]
+        }
       },
       "sources": [
         {
@@ -966,7 +1454,20 @@
       "details": {
         "chiefMinister": "Bhajan Lal Sharma",
         "party": "BJP",
-        "assembly": "200-seat Vidhan Sabha"
+        "assembly": "200-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "BJP": [
+            "Sanganer",
+            "Vidhyadhar Nagar",
+            "Jhalrapatan",
+            "Udaipur"
+          ],
+          "INC": [
+            "Sardarpura",
+            "Tonk",
+            "Laxmangarh"
+          ]
+        }
       },
       "sources": [
         {
@@ -990,7 +1491,21 @@
       "details": {
         "chiefMinister": "Yogi Adityanath",
         "party": "NDA",
-        "assembly": "403-seat Vidhan Sabha"
+        "assembly": "403-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "BJP": [
+            "Gorakhpur Urban",
+            "Lucknow Cantt",
+            "Varanasi North",
+            "Ayodhya"
+          ],
+          "SP": [
+            "Karhal",
+            "Jaswantnagar",
+            "Kannauj",
+            "Rampur"
+          ]
+        }
       },
       "sources": [
         {
@@ -1014,7 +1529,24 @@
       "details": {
         "chiefMinister": "Samrat Choudhary",
         "party": "NDA",
-        "assembly": "243-seat Vidhan Sabha"
+        "assembly": "243-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "JD(U)": [
+            "Nalanda",
+            "Harnaut",
+            "Mokama"
+          ],
+          "BJP": [
+            "Lakhisarai",
+            "Bankipur",
+            "Darbhanga"
+          ],
+          "RJD": [
+            "Raghopur",
+            "Danapur",
+            "Mahua"
+          ]
+        }
       },
       "sources": [
         {
@@ -1038,7 +1570,22 @@
       "details": {
         "chiefMinister": "Yumnam Khemchand Singh",
         "party": "NEDA",
-        "assembly": "60-seat Vidhan Sabha"
+        "assembly": "60-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "BJP": [
+            "Heingang",
+            "Thongju",
+            "Nambol"
+          ],
+          "NPP": [
+            "Tadubi",
+            "Wangoi"
+          ],
+          "INC": [
+            "Thoubal",
+            "Wangkhem"
+          ]
+        }
       },
       "sources": [
         {
@@ -1062,7 +1609,22 @@
       "details": {
         "chiefMinister": "Conrad Sangma",
         "party": "NPP",
-        "assembly": "60-seat Vidhan Sabha"
+        "assembly": "60-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "NPP": [
+            "South Tura",
+            "Nongstoin",
+            "Jowai"
+          ],
+          "UDP": [
+            "Mairang",
+            "Sohra"
+          ],
+          "INC": [
+            "Nongpoh",
+            "Mawhati"
+          ]
+        }
       },
       "sources": [
         {
@@ -1086,7 +1648,20 @@
       "details": {
         "chiefMinister": "Himanta Biswa Sarma",
         "party": "Sarma II",
-        "assembly": "126-seat Vidhan Sabha"
+        "assembly": "126-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "BJP": [
+            "Jalukbari",
+            "Dispur",
+            "Majuli",
+            "Dibrugarh"
+          ],
+          "INC": [
+            "Titabor",
+            "Nazira",
+            "Dhubri"
+          ]
+        }
       },
       "sources": [
         {
@@ -1110,7 +1685,20 @@
       "details": {
         "chiefMinister": "Suvendu Adhikari",
         "party": "Adhikari",
-        "assembly": "294-seat Vidhan Sabha"
+        "assembly": "294-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "AITC": [
+            "Bhabanipur",
+            "Singur",
+            "Tamluk",
+            "Ballygunge"
+          ],
+          "BJP": [
+            "Nandigram",
+            "Siliguri",
+            "Alipurduar"
+          ]
+        }
       },
       "sources": [
         {
@@ -1134,7 +1722,20 @@
       "details": {
         "chiefMinister": "Hemant Soren",
         "party": "JMM",
-        "assembly": "81-seat Vidhan Sabha"
+        "assembly": "81-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "JMM": [
+            "Barhait",
+            "Dumka",
+            "Ghatshila",
+            "Chaibasa"
+          ],
+          "BJP": [
+            "Jamshedpur East",
+            "Ranchi",
+            "Hazaribagh"
+          ]
+        }
       },
       "sources": [
         {
@@ -1158,7 +1759,20 @@
       "details": {
         "chiefMinister": "Mohan Charan Majhi",
         "party": "BJP",
-        "assembly": "147-seat Vidhan Sabha"
+        "assembly": "147-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "BJP": [
+            "Keonjhar",
+            "Sambalpur",
+            "Bhubaneswar Central",
+            "Puri"
+          ],
+          "BJD": [
+            "Hinjili",
+            "Kantabanji (prior)",
+            "Bhandaripokhari"
+          ]
+        }
       },
       "sources": [
         {
@@ -1182,7 +1796,20 @@
       "details": {
         "chiefMinister": "Vishnu Deo Sai",
         "party": "Sai",
-        "assembly": "90-seat Vidhan Sabha"
+        "assembly": "90-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "BJP": [
+            "Kunkuri",
+            "Raipur City South",
+            "Bilaspur",
+            "Jagdalpur"
+          ],
+          "INC": [
+            "Patan",
+            "Ambikapur (prior)",
+            "Konta"
+          ]
+        }
       },
       "sources": [
         {
@@ -1206,7 +1833,20 @@
       "details": {
         "chiefMinister": "Mohan Yadav",
         "party": "BJP",
-        "assembly": "230-seat Vidhan Sabha"
+        "assembly": "230-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "BJP": [
+            "Budhni",
+            "Indore-1",
+            "Ujjain South",
+            "Gwalior"
+          ],
+          "INC": [
+            "Raghogarh",
+            "Chhindwara",
+            "Laharpur"
+          ]
+        }
       },
       "sources": [
         {
@@ -1230,7 +1870,20 @@
       "details": {
         "chiefMinister": "Bhupendrabhai Patel",
         "party": "Patel II",
-        "assembly": "182-seat Vidhan Sabha"
+        "assembly": "182-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "BJP": [
+            "Ghatlodia",
+            "Surat City West",
+            "Rajkot West",
+            "Maninagar"
+          ],
+          "INC": [
+            "Vav",
+            "Danta",
+            "Jamjodhpur (AAP)"
+          ]
+        }
       },
       "sources": [
         {
@@ -1254,7 +1907,23 @@
       "details": {
         "chiefMinister": "Devendra Fadnavis",
         "party": "MY",
-        "assembly": "288-seat Vidhan Sabha"
+        "assembly": "288-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "BJP": [
+            "Nagpur South West",
+            "Kamthi",
+            "Malabar Hill",
+            "Colaba"
+          ],
+          "SS": [
+            "Kopri-Pachpakhadi",
+            "Kudal"
+          ],
+          "NCP": [
+            "Baramati",
+            "Yeola"
+          ]
+        }
       },
       "sources": [
         {
@@ -1278,7 +1947,23 @@
       "details": {
         "chiefMinister": "N. Chandrababu Naidu",
         "party": "TDP",
-        "assembly": "175-seat AP & 119-seat Telangana Vidhan Sabhas"
+        "assembly": "175-seat AP & 119-seat Telangana Vidhan Sabhas",
+        "constituenciesByParty": {
+          "TDP": [
+            "Kuppam",
+            "Mangalagiri",
+            "Vijayawada East",
+            "Guntur West"
+          ],
+          "JSP": [
+            "Pithapuram",
+            "Bhimavaram"
+          ],
+          "YSRCP": [
+            "Pulivendula",
+            "Punganur"
+          ]
+        }
       },
       "sources": [
         {
@@ -1302,7 +1987,24 @@
       "details": {
         "chiefMinister": "D. K. Shivakumar",
         "party": "INC",
-        "assembly": "224-seat Vidhan Sabha"
+        "assembly": "224-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "INC": [
+            "Varuna",
+            "Kanakapura",
+            "Shantinagar",
+            "Channapatna"
+          ],
+          "BJP": [
+            "Shikaripura",
+            "Padmanabhanagar",
+            "Hubli-Dharwad Central"
+          ],
+          "JD(S)": [
+            "Holenarasipura",
+            "Channarayapatna"
+          ]
+        }
       },
       "sources": [
         {
@@ -1326,7 +2028,20 @@
       "details": {
         "chiefMinister": "Pramod Sawant",
         "party": "Sawant II",
-        "assembly": "40-seat Vidhan Sabha"
+        "assembly": "40-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "BJP": [
+            "Sanquelim",
+            "Panaji",
+            "Dabolim",
+            "Valpoi"
+          ],
+          "INC": [
+            "Margao (prior)",
+            "Cuncolim",
+            "Aldona"
+          ]
+        }
       },
       "sources": [
         {
@@ -1350,7 +2065,20 @@
       "details": {
         "chiefMinister": "V. D. Satheesan",
         "party": "UDF",
-        "assembly": "140-seat Vidhan Sabha"
+        "assembly": "140-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "CPI(M)": [
+            "Dharmadam",
+            "Mattanur",
+            "Kazhakootam",
+            "Thrissur"
+          ],
+          "INC": [
+            "Puthuppally",
+            "Nemom (prior)",
+            "Aluva"
+          ]
+        }
       },
       "sources": [
         {
@@ -1374,7 +2102,20 @@
       "details": {
         "chiefMinister": "C. Joseph Vijay",
         "party": "TVK",
-        "assembly": "234-seat Vidhan Sabha"
+        "assembly": "234-seat Vidhan Sabha",
+        "constituenciesByParty": {
+          "DMK": [
+            "Kolathur",
+            "Chepauk-Thiruvallikeni",
+            "Thiruvarur",
+            "Tiruvannamalai"
+          ],
+          "AIADMK": [
+            "Edappadi",
+            "Bodinayakanur",
+            "Gummidipoondi (PMK)"
+          ]
+        }
       },
       "sources": [
         {
