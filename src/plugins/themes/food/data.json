@@ -1884,7 +1884,7 @@
       ],
       "keywords": [
         "War Memorial",
-        "Japfü Hills",
+        "Japf\u00fc Hills",
         "Naga cuisine",
         "Hornbill Festival",
         "diverse ethnicities"
@@ -2062,12 +2062,12 @@
           "mediaId": "food-makhana",
           "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Junicho-Gata_lagoon_Euryale_feroxe_habitat_07.jpg/330px-Junicho-Gata_lagoon_Euryale_feroxe_habitat_07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Junicho-Gata_lagoon_Euryale_feroxe_habitat_07.jpg",
-          "creator": "さかおり",
+          "creator": "\u3055\u304b\u304a\u308a",
           "caption": "Euryale ferox",
           "license": {
             "licenseCode": "CC-BY-SA-4.0",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "attribution": "さかおり via Wikimedia Commons",
+            "attribution": "\u3055\u304b\u304a\u308a via Wikimedia Commons",
             "shareAlikeRequired": true
           }
         }

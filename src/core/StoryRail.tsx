@@ -3,6 +3,7 @@ import { BRAND } from "../config/brand";
 import { resolveAudioUrl } from "./audioUrl";
 import {
   CENTRE_ELECTIONS_CHRONICLES,
+  COMPANION_LEDGERS,
   DOMAIN_STORIES,
   POLITIES_CHRONICLES,
   STATE_ELECTIONS_CHRONICLES,
@@ -606,7 +607,7 @@ export function StoryRail({
             <button
               type="button"
               onClick={onClearStateScope}
-              className="min-h-8 rounded px-2 text-[11px] font-semibold text-accent hover:bg-surface"
+              className="min-h-11 rounded px-2 text-xs font-semibold text-accent hover:bg-surface"
             >
               Show All India ✕
             </button>
@@ -628,6 +629,24 @@ export function StoryRail({
           <span className="font-mono text-lg font-bold text-accent">{domainStory.calloutStat}</span>
           <span className="text-[11px] text-muted">{domainStory.calloutLabel}</span>
         </div>
+      )}
+
+      {(COMPANION_LEDGERS[activeManifest.id] ?? COMPANION_LEDGERS[activeManifest.domain]) && (
+        <details className="rounded-xl border border-[var(--border-subtle)] bg-elevated/80 p-3 text-xs">
+          <summary className="cursor-pointer font-semibold text-accent">
+            {(COMPANION_LEDGERS[activeManifest.id] ?? COMPANION_LEDGERS[activeManifest.domain]).title}
+          </summary>
+          <ul className="mt-2 space-y-1.5">
+            {(COMPANION_LEDGERS[activeManifest.id] ?? COMPANION_LEDGERS[activeManifest.domain]).items.map((item) => (
+              <li key={item.name} className="border-t border-[var(--border-subtle)] pt-1.5">
+                <p className="font-semibold text-primary">
+                  {item.name} <span className="font-mono text-xs text-muted">· {item.scope}</span>
+                </p>
+                <p className="text-secondary">{item.note}</p>
+              </li>
+            ))}
+          </ul>
+        </details>
       )}
 
       {activeConstituenciesByParty && (

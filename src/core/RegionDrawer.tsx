@@ -4,6 +4,7 @@ import {
   getCulturalRecord,
   getTemporalSlices,
   isTemporalDataset,
+  loadPluginDatasetIsolated,
   type LoadedDataset
 } from "../plugins/loader";
 
@@ -37,6 +38,9 @@ export function RegionDrawer({
   onSelectPlugin
 }: RegionDrawerProps) {
   const [copied, setCopied] = useState(false);
+  const [polityTimeline, setPolityTimeline] = useState<
+    Array<{ pluginId: string; year: number; entity: string }>
+  >([]);
   const [savedIds, setSavedIds] = useState<string[]>(() => {
     try {
       const raw = localStorage.getItem("kshetraka-saved-regions");
@@ -52,6 +56,43 @@ export function RegionDrawer({
       closeBtnRef.current?.focus();
     }
   }, [region?.regionId]);
+
+  useEffect(() => {
+    if (!region || activeManifest?.domain !== "polities") {
+      setPolityTimeline([]);
+      return;
+    }
+    let cancelled = false;
+    const milestones = allPlugins
+      .filter((p) => p.domain === "polities" && p.year)
+      .sort((a, b) => (a.year ?? 0) - (b.year ?? 0));
+
+    Promise.allSettled(
+      milestones.map(async (p) => {
+        const ds = await loadPluginDatasetIsolated(p.id, p.dataUrl);
+        if (!ds || !isTemporalDataset(ds)) return null;
+        const slices = getTemporalSlices(ds, region.regionId, region.stateCode);
+        const top = slices?.[0];
+        return top ? { pluginId: p.id, year: p.year!, entity: top.rulingEntity } : null;
+      })
+    ).then((results) => {
+      if (cancelled) return;
+      const items: Array<{ pluginId: string; year: number; entity: string }> = [];
+      for (const r of results) {
+        if (r.status === "fulfilled" && r.value) {
+          const prev = items[items.length - 1];
+          if (!prev || prev.entity !== r.value.entity || r.value.year === 2026) {
+            items.push(r.value);
+          }
+        }
+      }
+      setPolityTimeline(items);
+    });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [region?.regionId, region?.stateCode, activeManifest?.domain, allPlugins]);
 
   const toggleSaved = (regionId: string) => {
     setSavedIds((prev) => {
@@ -236,6 +277,38 @@ export function RegionDrawer({
 
         {dataset && isTemporalDataset(dataset) && temporalSlices && (
           <TemporalPolityCard dataset={dataset} slices={temporalSlices} />
+        )}
+
+        {activeManifest?.domain === "polities" && polityTimeline.length > 0 && (
+          <section
+            aria-label="District Constitutional Timeline"
+            className="space-y-2 rounded-lg border border-[var(--border-subtle)] bg-elevated p-3"
+          >
+            <p className="font-mono text-xs font-semibold uppercase tracking-wider text-accent">
+              Constitutional Timeline (1947 → 2026)
+            </p>
+            <ol className="space-y-1.5 text-xs">
+              {polityTimeline.map((item) => {
+                const isCurrent = activeManifest.id === item.pluginId;
+                return (
+                  <li key={item.pluginId} className="flex items-start justify-between gap-2">
+                    <button
+                      type="button"
+                      onClick={() => onSelectPlugin(item.pluginId)}
+                      className={`min-h-11 shrink-0 rounded px-2 font-mono text-xs font-semibold transition ${
+                        isCurrent
+                          ? "bg-[var(--accent-primary)] text-[var(--text-inverse)]"
+                          : "bg-surface text-accent hover:bg-subtle"
+                      }`}
+                    >
+                      {item.year}
+                    </button>
+                    <span className="flex-1 pt-2.5 text-right text-secondary">{item.entity}</span>
+                  </li>
+                );
+              })}
+            </ol>
+          </section>
         )}
 
         {dataset && !isTemporalDataset(dataset) && culturalRecord && (

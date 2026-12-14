@@ -1,0 +1,336 @@
+{
+  "year": 1992,
+  "totalElectedSeats": 233,
+  "states": {
+    "IN-01": {
+      "stateCode": "IN-01",
+      "electionYear": 1992,
+      "totalStateSeats": 4,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 4
+      },
+      "members": []
+    },
+    "IN-02": {
+      "stateCode": "IN-02",
+      "electionYear": 1992,
+      "totalStateSeats": 3,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 3
+      },
+      "members": []
+    },
+    "IN-03": {
+      "stateCode": "IN-03",
+      "electionYear": 1992,
+      "totalStateSeats": 7,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 7
+      },
+      "members": []
+    },
+    "IN-05": {
+      "stateCode": "IN-05",
+      "electionYear": 1992,
+      "totalStateSeats": 3,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 3
+      },
+      "members": []
+    },
+    "IN-06": {
+      "stateCode": "IN-06",
+      "electionYear": 1992,
+      "totalStateSeats": 5,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 5
+      },
+      "members": []
+    },
+    "IN-07": {
+      "stateCode": "IN-07",
+      "electionYear": 1992,
+      "totalStateSeats": 3,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 3
+      },
+      "members": []
+    },
+    "IN-08": {
+      "stateCode": "IN-08",
+      "electionYear": 1992,
+      "totalStateSeats": 10,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 10
+      },
+      "members": []
+    },
+    "IN-09": {
+      "stateCode": "IN-09",
+      "electionYear": 1992,
+      "totalStateSeats": 31,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 31
+      },
+      "members": []
+    },
+    "IN-10": {
+      "stateCode": "IN-10",
+      "electionYear": 1992,
+      "totalStateSeats": 16,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 16
+      },
+      "members": []
+    },
+    "IN-11": {
+      "stateCode": "IN-11",
+      "electionYear": 1992,
+      "totalStateSeats": 1,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 1
+      },
+      "members": []
+    },
+    "IN-12": {
+      "stateCode": "IN-12",
+      "electionYear": 1992,
+      "totalStateSeats": 1,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 1
+      },
+      "members": []
+    },
+    "IN-13": {
+      "stateCode": "IN-13",
+      "electionYear": 1992,
+      "totalStateSeats": 1,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 1
+      },
+      "members": []
+    },
+    "IN-14": {
+      "stateCode": "IN-14",
+      "electionYear": 1992,
+      "totalStateSeats": 1,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 1
+      },
+      "members": []
+    },
+    "IN-15": {
+      "stateCode": "IN-15",
+      "electionYear": 1992,
+      "totalStateSeats": 1,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 1
+      },
+      "members": []
+    },
+    "IN-16": {
+      "stateCode": "IN-16",
+      "electionYear": 1992,
+      "totalStateSeats": 1,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 1
+      },
+      "members": []
+    },
+    "IN-17": {
+      "stateCode": "IN-17",
+      "electionYear": 1992,
+      "totalStateSeats": 1,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 1
+      },
+      "members": []
+    },
+    "IN-18": {
+      "stateCode": "IN-18",
+      "electionYear": 1992,
+      "totalStateSeats": 7,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 7
+      },
+      "members": []
+    },
+    "IN-19": {
+      "stateCode": "IN-19",
+      "electionYear": 1992,
+      "totalStateSeats": 16,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 16
+      },
+      "members": []
+    },
+    "IN-20": {
+      "stateCode": "IN-20",
+      "electionYear": 1992,
+      "totalStateSeats": 6,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 6
+      },
+      "members": []
+    },
+    "IN-21": {
+      "stateCode": "IN-21",
+      "electionYear": 1992,
+      "totalStateSeats": 10,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 10
+      },
+      "members": []
+    },
+    "IN-22": {
+      "stateCode": "IN-22",
+      "electionYear": 1992,
+      "totalStateSeats": 5,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 5
+      },
+      "members": []
+    },
+    "IN-23": {
+      "stateCode": "IN-23",
+      "electionYear": 1992,
+      "totalStateSeats": 11,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 11
+      },
+      "members": []
+    },
+    "IN-24": {
+      "stateCode": "IN-24",
+      "electionYear": 1992,
+      "totalStateSeats": 11,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 11
+      },
+      "members": []
+    },
+    "IN-27": {
+      "stateCode": "IN-27",
+      "electionYear": 1992,
+      "totalStateSeats": 19,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 19
+      },
+      "members": []
+    },
+    "IN-28": {
+      "stateCode": "IN-28",
+      "electionYear": 1992,
+      "totalStateSeats": 18,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 18
+      },
+      "members": []
+    },
+    "IN-29": {
+      "stateCode": "IN-29",
+      "electionYear": 1992,
+      "totalStateSeats": 12,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 12
+      },
+      "members": []
+    },
+    "IN-30": {
+      "stateCode": "IN-30",
+      "electionYear": 1992,
+      "totalStateSeats": 1,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 1
+      },
+      "members": []
+    },
+    "IN-32": {
+      "stateCode": "IN-32",
+      "electionYear": 1992,
+      "totalStateSeats": 9,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 9
+      },
+      "members": []
+    },
+    "IN-33": {
+      "stateCode": "IN-33",
+      "electionYear": 1992,
+      "totalStateSeats": 18,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 18
+      },
+      "members": []
+    },
+    "IN-34": {
+      "stateCode": "IN-34",
+      "electionYear": 1992,
+      "totalStateSeats": 1,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 1
+      },
+      "members": []
+    }
+  }
+}

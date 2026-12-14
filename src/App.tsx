@@ -1,10 +1,12 @@
 import { useEffect, useMemo, useState } from "react";
 import type { Topology } from "topojson-specification";
 import { AttributionBar } from "./core/AttributionBar";
+import { preloadDomainAudio } from "./core/audioUrl";
 import { DynamicLegend } from "./core/DynamicLegend";
+import { ElectionsPanel } from "./core/ElectionsPanel";
 import { AtlasBrowser } from "./core/AtlasBrowser";
 import { MapCanvas } from "./core/MapCanvas";
-import type { ThemeMode } from "./core/palettes";
+import { resolvePaletteHex, type ThemeMode } from "./core/palettes";
 import { RegionDrawer } from "./core/RegionDrawer";
 import { StoryRail } from "./core/StoryRail";
 import { TimelineScrubber } from "./core/TimelineScrubber";
@@ -79,6 +81,24 @@ export function App() {
     () => window.location.pathname.replace(/\/$/, "") === "/quiz"
   );
   const [mobileMenuOpen, setMobileMenuOpen] = useState<boolean>(false);
+  const [electionOverlay, setElectionOverlay] = useState<{
+    topology: Topology | null;
+    fills: Record<string, string> | null;
+    meta: Record<string, { name: string; stateName: string; stateCode?: string }> | null;
+  }>({ topology: null, fills: null, meta: null });
+  const [domainGeo, setDomainGeo] = useState<{
+    pluginId: string | null;
+    topology: Topology | null;
+    meta: Record<string, { name: string; stateName: string; categoryId: string; summary: string }> | null;
+  }>({ pluginId: null, topology: null, meta: null });
+  const [polityGeo, setPolityGeo] = useState<{
+    pluginId: string | null;
+    topology: Topology | null;
+    meta: Record<
+      string,
+      { name: string; stateName: string; polityId: string; category: string; paletteToken: string; sampleRegionId: string }
+    > | null;
+  }>({ pluginId: null, topology: null, meta: null });
   const [inMapView, setInMapView] = useState<boolean>(detectInitialMapView);
   const [initialStoryOpen, setInitialStoryOpen] = useState<boolean>(() => {
     const params = new URLSearchParams(window.location.search);
@@ -260,10 +280,156 @@ export function App() {
     });
   };
 
-  const selectedRegion =
-    selectedRegionId && regionsIndex
-      ? regionsIndex.regions[selectedRegionId] ?? null
-      : null;
+  const DOMAIN_GEO_URLS: Record<string, string> = {
+    rivers: "/geo/india-basins.topo.json",
+    "soils-of-india": "/geo/india-soils.topo.json",
+    "stones-and-rocks": "/geo/india-geology.topo.json",
+    "vegetation-and-forests": "/geo/india-biomes.topo.json"
+  };
+
+  const activeDomainGeoUrl = activeManifest ? DOMAIN_GEO_URLS[activeManifest.id] : undefined;
+
+  useEffect(() => {
+    if (!activeDomainGeoUrl || !activeManifest) {
+      setDomainGeo({ pluginId: null, topology: null, meta: null });
+      return;
+    }
+    let cancelled = false;
+    Promise.all([
+      fetch(activeDomainGeoUrl).then((r) => (r.ok ? (r.json() as Promise<Topology>) : null)),
+      fetch("/geo/domain-geo-index.json").then((r) =>
+        r.ok
+          ? (r.json() as Promise<
+              Record<string, Record<string, { name: string; stateName: string; categoryId: string; summary: string }>>
+            >)
+          : null
+      )
+    ])
+      .then(([topo, idx]) => {
+        if (cancelled) return;
+        setDomainGeo({
+          pluginId: activeManifest.id,
+          topology: topo,
+          meta: idx ? idx[activeManifest.id] ?? null : null
+        });
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, [activeDomainGeoUrl, activeManifest?.id]);
+
+  const domainOverlay = useMemo(() => {
+    if (!domainGeo.topology || !domainGeo.meta || domainGeo.pluginId !== activeManifest?.id) {
+      return null;
+    }
+    const colorByCat = new Map(legendItems.map((it) => [it.id, it.color]));
+    const fills: Record<string, string> = {};
+    for (const [zid, info] of Object.entries(domainGeo.meta)) {
+      const baseColor = colorByCat.get(info.categoryId) ?? "#6B8E9B";
+      fills[zid] =
+        activeFilterIds.size > 0 && !activeFilterIds.has(info.categoryId)
+          ? "rgba(120,110,96,0.2)"
+          : baseColor;
+    }
+    return { topology: domainGeo.topology, fills, meta: domainGeo.meta };
+  }, [domainGeo, activeManifest?.id, legendItems, activeFilterIds]);
+
+  const HISTORIC_POLITY_YEARS = new Set([1947, 1950, 1953, 1954, 1956, 1960, 1962, 1963, 1966, 1971, 1972]);
+  const isHistoricPolity =
+    activeManifest?.domain === "polities" &&
+    Boolean(activeManifest.year && HISTORIC_POLITY_YEARS.has(activeManifest.year));
+
+  useEffect(() => {
+    if (!isHistoricPolity || !activeManifest) {
+      setPolityGeo({ pluginId: null, topology: null, meta: null });
+      return;
+    }
+    let cancelled = false;
+    Promise.all([
+      fetch(`/geo/polities/${activeManifest.id}.topo.json`).then((r) =>
+        r.ok ? (r.json() as Promise<Topology>) : null
+      ),
+      fetch("/geo/polities-geo-index.json").then((r) =>
+        r.ok
+          ? (r.json() as Promise<
+              Record<
+                string,
+                Record<
+                  string,
+                  {
+                    name: string;
+                    stateName: string;
+                    polityId: string;
+                    category: string;
+                    paletteToken: string;
+                    sampleRegionId: string;
+                  }
+                >
+              >
+            >)
+          : null
+      )
+    ])
+      .then(([topo, idx]) => {
+        if (cancelled) return;
+        setPolityGeo({
+          pluginId: activeManifest.id,
+          topology: topo,
+          meta: idx ? idx[activeManifest.id] ?? null : null
+        });
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, [isHistoricPolity, activeManifest?.id]);
+
+  const polityOverlay = useMemo(() => {
+    if (!polityGeo.topology || !polityGeo.meta || polityGeo.pluginId !== activeManifest?.id) {
+      return null;
+    }
+    const fills: Record<string, string> = {};
+    for (const [zid, info] of Object.entries(polityGeo.meta)) {
+      const baseColor = resolvePaletteHex(info.paletteToken, theme);
+      fills[zid] =
+        activeFilterIds.size > 0 && !activeFilterIds.has(info.polityId) && !activeFilterIds.has(info.category)
+          ? "rgba(120,110,96,0.2)"
+          : baseColor;
+    }
+    return { topology: polityGeo.topology, fills, meta: polityGeo.meta };
+  }, [polityGeo, activeManifest?.id, theme, activeFilterIds]);
+
+  const selectedRegion = useMemo(() => {
+    if (!selectedRegionId || !regionsIndex) return null;
+    if (regionsIndex.regions[selectedRegionId]) return regionsIndex.regions[selectedRegionId];
+    if (selectedRegionId.startsWith("POLITY-") && polityGeo.meta?.[selectedRegionId]) {
+      const p = polityGeo.meta[selectedRegionId];
+      if (p.sampleRegionId && regionsIndex.regions[p.sampleRegionId]) {
+        return regionsIndex.regions[p.sampleRegionId];
+      }
+    }
+    if (selectedRegionId.startsWith("ZONE-") && domainGeo.meta?.[selectedRegionId]) {
+      const z = domainGeo.meta[selectedRegionId];
+      // Map clicked scientific zone to a representative district in that category
+      if (dataset && "records" in dataset && dataset.records) {
+        const matchRid = Object.entries(dataset.records).find(
+          ([, rec]) => !Array.isArray(rec) && rec.primaryCategoryId === z.categoryId
+        )?.[0];
+        if (matchRid && regionsIndex.regions[matchRid]) return regionsIndex.regions[matchRid];
+      }
+      return {
+        regionId: selectedRegionId,
+        name: z.name,
+        stateCode: "IN-07",
+        stateName: z.stateName,
+        centroid: [78.96, 20.59] as [number, number],
+        areaSqKm: 0,
+        aliases: []
+      };
+    }
+    return null;
+  }, [selectedRegionId, regionsIndex, domainGeo.meta, dataset]);
 
   const pluginsList = catalog?.plugins ?? [];
   const timeSeriesPlugins = pluginsList.filter((p) => p.temporalMode === "time-series");
@@ -293,6 +459,21 @@ export function App() {
     }
     window.history.pushState({}, "", url.toString());
   };
+
+  const isElectionDomain =
+    activeManifest?.domain === "centre-elections" || activeManifest?.domain === "state-elections";
+
+  useEffect(() => {
+    if (activeManifest?.domain) {
+      preloadDomainAudio(activeManifest.domain);
+    }
+  }, [activeManifest?.domain]);
+
+  useEffect(() => {
+    if (!isElectionDomain) {
+      setElectionOverlay({ topology: null, fills: null, meta: null });
+    }
+  }, [isElectionDomain]);
 
   if (!inMapView) {
     return (
@@ -334,7 +515,22 @@ export function App() {
           activeFilterIds={activeFilterIds}
           showStateBorders={showStateBorders}
           showDistrictBorders={showDistrictBorders}
-          hasOpenDrawer={Boolean(selectedRegion)}
+          hasOpenDrawer={!isElectionDomain && Boolean(selectedRegion)}
+          electionTopology={
+            isElectionDomain
+              ? electionOverlay.topology
+              : polityOverlay?.topology ?? domainOverlay?.topology ?? null
+          }
+          electionFills={
+            isElectionDomain
+              ? electionOverlay.fills
+              : polityOverlay?.fills ?? domainOverlay?.fills ?? null
+          }
+          electionMeta={
+            isElectionDomain
+              ? electionOverlay.meta
+              : polityOverlay?.meta ?? domainOverlay?.meta ?? null
+          }
           onSelectRegion={handleSelectRegion}
           onCanvasReady={setMapCanvasEl}
         />
@@ -526,48 +722,63 @@ export function App() {
       )}
 
       <div
-        className={`pointer-events-none fixed top-20 left-3 z-20 flex w-[min(92vw,340px)] flex-col justify-between gap-2 md:bottom-14 md:left-4 ${
-          activeManifest?.temporalMode === "time-series" ? "bottom-32" : "bottom-12"
+        className={`pointer-events-none fixed top-20 left-3 z-20 flex w-[min(80vw,360px)] flex-col justify-between gap-2 md:bottom-14 md:left-4 ${
+          activeManifest?.temporalMode === "time-series" && !isElectionDomain ? "bottom-32" : "bottom-12"
         }`}
       >
-        <StoryRail
-          activeManifest={activeManifest}
-          dataset={dataset}
-          regionsIndex={regionsIndex}
-          timeSeriesPlugins={timeSeriesPlugins}
-          initialOpenStory={initialStoryOpen}
-          stateScope={stateScope}
-          onClearStateScope={() => handleSelectStateScope(null)}
-          mapCanvas={mapCanvasEl}
-          onSelectPlugin={(id) => handleSelectPlugin(id)}
-          onFocusRegion={(rid) => {
-            setFlyToRegionId(rid);
-          }}
-          onInspectRegion={(rid) => {
-            handleSelectRegion(rid);
-            setFlyToRegionId(rid);
-          }}
-        />
-        <DynamicLegend
-          items={legendItems}
-          activeFilterIds={activeFilterIds}
-          onToggleFilter={toggleFilter}
-          onClearFilters={() => setActiveFilterIds(new Set())}
-        />
-      </div>
-
-      <div className="pointer-events-none fixed right-0 bottom-12 left-0 z-30 flex flex-col items-center gap-1.5">
-        <TimelineScrubber
-          activeManifest={activeManifest}
-          availableTimeSeries={timeSeriesPlugins}
-          onSelectYearPlugin={(id) => handleSelectPlugin(id)}
-        />
-        {activeManifest?.temporalMode === "time-series" && activeManifest.domain === "polities" && (
-          <p className="rounded bg-surface/90 px-2.5 py-0.5 text-[11px] text-muted shadow">
-            Historical depiction for archival reference only; not a modern Survey of India boundary.
-          </p>
+        {isElectionDomain && activeManifest ? (
+          <ElectionsPanel
+            initialMode={activeManifest.domain === "state-elections" ? "vidhan-sabha" : "lok-sabha"}
+            initialYear={activeManifest.year}
+            selectedRegionId={selectedRegionId}
+            regionsIndex={regionsIndex}
+            onSelectRegion={handleSelectRegion}
+            onMapOverlayChange={setElectionOverlay}
+          />
+        ) : (
+          <>
+            <StoryRail
+              activeManifest={activeManifest}
+              dataset={dataset}
+              regionsIndex={regionsIndex}
+              timeSeriesPlugins={timeSeriesPlugins}
+              initialOpenStory={initialStoryOpen}
+              stateScope={stateScope}
+              onClearStateScope={() => handleSelectStateScope(null)}
+              mapCanvas={mapCanvasEl}
+              onSelectPlugin={(id) => handleSelectPlugin(id)}
+              onFocusRegion={(rid) => {
+                setFlyToRegionId(rid);
+              }}
+              onInspectRegion={(rid) => {
+                handleSelectRegion(rid);
+                setFlyToRegionId(rid);
+              }}
+            />
+            <DynamicLegend
+              items={legendItems}
+              activeFilterIds={activeFilterIds}
+              onToggleFilter={toggleFilter}
+              onClearFilters={() => setActiveFilterIds(new Set())}
+            />
+          </>
         )}
       </div>
+
+      {!isElectionDomain && (
+        <div className="pointer-events-none fixed right-0 bottom-12 left-0 z-30 flex flex-col items-center gap-1.5">
+          <TimelineScrubber
+            activeManifest={activeManifest}
+            availableTimeSeries={timeSeriesPlugins}
+            onSelectYearPlugin={(id) => handleSelectPlugin(id)}
+          />
+          {activeManifest?.temporalMode === "time-series" && activeManifest.domain === "polities" && (
+            <p className="rounded bg-surface/90 px-2.5 py-0.5 text-[11px] text-muted shadow">
+              Historical depiction for archival reference only; not a modern Survey of India boundary.
+            </p>
+          )}
+        </div>
+      )}
 
       <div className="pointer-events-none fixed right-3 bottom-2 left-3 z-10 flex justify-end md:right-4 md:bottom-3">
         <AttributionBar activeManifest={activeManifest} />
@@ -582,15 +793,17 @@ export function App() {
         </div>
       )}
 
-      <RegionDrawer
-        region={selectedRegion}
-        activeManifest={activeManifest}
-        dataset={dataset}
-        allPlugins={pluginsList}
-        sourcesRegistry={sourcesJson.works as Record<string, SourceWork>}
-        onClose={() => handleSelectRegion(null)}
-        onSelectPlugin={(id) => handleSelectPlugin(id)}
-      />
+      {!isElectionDomain && (
+        <RegionDrawer
+          region={selectedRegion}
+          activeManifest={activeManifest}
+          dataset={dataset}
+          allPlugins={pluginsList}
+          sourcesRegistry={sourcesJson.works as Record<string, SourceWork>}
+          onClose={() => handleSelectRegion(null)}
+          onSelectPlugin={(id) => handleSelectPlugin(id)}
+        />
+      )}
 
       {infoRoute && <InfoPages route={infoRoute} onClose={() => setInfoRoute(null)} />}
     </div>
