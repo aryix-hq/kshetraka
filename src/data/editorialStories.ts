@@ -556,11 +556,15 @@ export const POLITIES_CHRONICLES: Record<number, YearChronicle> = {
   },
   1950: {
     year: 1950,
-    headline: "Republic of India Constitution (First Schedule)",
-    summary: "The Constitution of India classifies the union into Part A (9), Part B (8), Part C (10) states, and Part D (Andaman & Nicobar).",
-    keyChanges: ["9 Part A former Governor's provinces", "8 Part B princely unions", "10 Part C centrally administered states"],
+    headline: "Republic of India Constitution (First Schedule, 1950)",
+    summary: "On January 26, 1950, the First Schedule organized the Republic into 9 Part A states (former provinces), 8 Part B states (princely unions), 10 Part C states (Chief Commissioners' provinces), and 1 Part D territory (Andaman & Nicobar).",
+    keyChanges: [
+      "Part A (9): Assam, Bihar, Bombay, Madhya Pradesh, Madras, Orissa, Punjab, Uttar Pradesh, West Bengal",
+      "Part B (8): Hyderabad, Jammu & Kashmir, Madhya Bharat, Mysore, PEPSU, Rajasthan, Saurashtra, Travancore-Cochin",
+      "Part C (10) & Part D (1): Ajmer, Bhopal, Bilaspur, Coorg, Delhi, Himachal Pradesh, Kutch, Manipur, Tripura, Vindhya Pradesh; Part D: Andaman & Nicobar"
+    ],
     focusRegionId: "IN-07-094",
-    narrationText: "January 1950. The Constitution of India establishes the Republic, organizing territories into Part A, Part B, Part C, and Part D states."
+    narrationText: "January 26, 1950. The Constitution of India establishes the Republic, organizing the union under the First Schedule into nine Part A states, eight Part B princely unions, ten Part C centrally administered states, and Andaman and Nicobar Islands as a Part D territory."
   },
   1953: {
     year: 1953,

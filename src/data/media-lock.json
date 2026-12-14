@@ -10,9 +10,9 @@
       "contentType": "audio/mp4"
     },
     "polities-1950.m4a": {
-      "key": "audio/stories/polities-1950.b189083ac948.m4a",
-      "sha256": "b189083ac948",
-      "bytes": 71387,
+      "key": "audio/stories/polities-1950.cd1e86fdc425.m4a",
+      "sha256": "cd1e86fdc425",
+      "bytes": 125391,
       "contentType": "audio/mp4"
     },
     "polities-1953.m4a": {
@@ -5676,15 +5676,15 @@
   },
   "bundles": {
     "plugins-catalog.json": {
-      "key": "datasets/catalog/plugins-catalog.b1d6290ef31b.json",
-      "sha256": "b1d6290ef31b",
-      "bytes": 54401,
+      "key": "datasets/catalog/plugins-catalog.2b40c6c31136.json",
+      "sha256": "2b40c6c31136",
+      "bytes": 54402,
       "contentType": "application/json"
     },
     "atlas-index.json": {
-      "key": "datasets/search/atlas-index.d4b1a627b8ad.json",
-      "sha256": "d4b1a627b8ad",
-      "bytes": 29660,
+      "key": "datasets/search/atlas-index.e6be05ecc231.json",
+      "sha256": "e6be05ecc231",
+      "bytes": 29661,
       "contentType": "application/json"
     }
   }
