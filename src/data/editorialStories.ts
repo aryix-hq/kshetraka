@@ -288,6 +288,171 @@ export const DOMAIN_STORIES: Record<string, DomainStory> = {
         narrationText: "The Majhgawan pipe in Panna is India's only active primary diamond-bearing pipe."
       }
     ]
+  },
+  "soils-of-india": {
+    domain: "soils-of-india",
+    thesis:
+      "ICAR NBSS&LUP maps six dominant Indian soil orders: Indo-Gangetic alluvium, self-ploughing Deccan Black Regur, crystalline red-yellow loams, monsoon-leached laterites, Thar arid sands, and Himalayan montane loams.",
+    calloutStat: "6",
+    calloutLabel: "Major Soil Orders",
+    tourStops: [
+      {
+        regionId: "IN-03-035",
+        title: "Indo-Gangetic Alluvium, Amritsar",
+        story: "Deep calcareous Khadar and Bhangar alluvial loams deposited by Himalayan rivers power India's northern grain belt.",
+        narrationText: "Deep calcareous alluvial loams in Amritsar power India's northern grain belt."
+      },
+      {
+        regionId: "IN-27-513",
+        title: "Deccan Black Regur, Nagpur",
+        story: "Moisture-retentive Deccan Black Regur Vertisols swell in monsoon rain and crack in summer, supporting cotton and citrus.",
+        narrationText: "Moisture-retentive Deccan Black Regur soils in Nagpur support cotton and citrus."
+      },
+      {
+        regionId: "IN-08-114",
+        title: "Thar Arid Sands, Jaisalmer",
+        story: "Wind-blown calcareous sandy Aridisols of the Thar Desert require drought-adapted millets and canal irrigation.",
+        narrationText: "Wind-blown calcareous sandy soils of Jaisalmer characterise the Thar Desert."
+      },
+      {
+        regionId: "IN-32-595",
+        title: "Monsoon Laterite, Ernakulam",
+        story: "Intense tropical monsoon leaching concentrates iron and aluminium oxides into porous Kerala laterite soils.",
+        narrationText: "Intense monsoon leaching forms Kerala's iron-rich laterite soils in Ernakulam."
+      }
+    ]
+  },
+  "industries-of-india": {
+    domain: "industries-of-india",
+    thesis:
+      "India's industrial geography bridges resource-anchored Chota Nagpur steel belts, western petrochemical-textile corridors, and southern automotive, electronics, and software hubs.",
+    calloutStat: "6",
+    calloutLabel: "Core Industrial Sectors",
+    tourStops: [
+      {
+        regionId: "IN-29-572",
+        title: "Bengaluru IT & Aerospace Hub",
+        story: "Bengaluru anchors India's software exports, semiconductor design, biotech, and aerospace manufacturing.",
+        narrationText: "Bengaluru anchors India's software, semiconductor design, biotech, and aerospace industries."
+      },
+      {
+        regionId: "IN-33-603",
+        title: "Chennai–Sriperumbudur Auto Corridor",
+        story: "Chennai's industrial belt is South Asia's largest automotive, EV, and electronics assembly corridor.",
+        narrationText: "Chennai's Sriperumbudur corridor is South Asia's largest automotive and electronics hub."
+      },
+      {
+        regionId: "IN-24-492",
+        title: "Surat Diamond & Textile Belt",
+        story: "Surat processes over ninety percent of the world's rough diamonds alongside a massive synthetic textile cluster.",
+        narrationText: "Surat processes over ninety percent of the world's rough diamonds alongside synthetic textiles."
+      },
+      {
+        regionId: "IN-20-357",
+        title: "Jamshedpur Steel City",
+        story: "East Singhbhum's Jamshedpur is India's first planned integrated steel city, founded near Chota Nagpur iron and coal.",
+        narrationText: "Jamshedpur is India's first planned integrated steel city in the Chota Nagpur mineral belt."
+      }
+    ]
+  },
+  "wildlife-and-fauna": {
+    domain: "wildlife-and-fauna",
+    thesis:
+      "From Ladakh's Snow Leopards and Assam's One-Horned Rhinoceroses to Gir's Asiatic Lions and Western Ghats endemics, India's protected network spans four global biodiversity hotspots.",
+    calloutStat: "106",
+    calloutLabel: "National Parks",
+    tourStops: [
+      {
+        regionId: "IN-18-313",
+        title: "Kaziranga One-Horned Rhino",
+        story: "Kaziranga's Brahmaputra floodplains safeguard two-thirds of the world's Greater One-Horned Rhinoceroses.",
+        narrationText: "Kaziranga safeguards two-thirds of the world's Greater One-Horned Rhinoceroses."
+      },
+      {
+        regionId: "IN-24-479",
+        title: "Gir Asiatic Lion Sanctuary",
+        story: "Junagadh's Gir Forest is the sole remaining wild habitat of the endangered Asiatic Lion.",
+        narrationText: "Gir Forest in Junagadh is the sole remaining wild habitat of the Asiatic Lion."
+      },
+      {
+        regionId: "IN-05-066",
+        title: "Jim Corbett Tiger Reserve",
+        story: "Established in 1936 in Nainital's Himalayan foothills, Corbett is India's oldest national park and Project Tiger cradle.",
+        narrationText: "Jim Corbett National Park in Nainital is India's oldest national park."
+      },
+      {
+        regionId: "IN-32-593",
+        title: "Silent Valley Lion-Tailed Macaque",
+        story: "Palakkad's undisturbed Silent Valley rainforest shelters the endangered Lion-tailed Macaque.",
+        narrationText: "Silent Valley in Palakkad shelters the endangered Lion-tailed Macaque."
+      }
+    ]
+  },
+  "birds-of-india": {
+    domain: "birds-of-india",
+    thesis:
+      "Lying along the Central Asian Flyway, India hosts over 1,300 bird species across Ramsar wetlands, brackish coastal lagoons, Thar grasslands, and Himalayan hornbill forests.",
+    calloutStat: "1,300+",
+    calloutLabel: "Avian Species",
+    tourStops: [
+      {
+        regionId: "IN-08-105",
+        title: "Keoladeo Wetland, Bharatpur",
+        story: "Keoladeo National Park is a UNESCO World Heritage marshland hosting over 370 resident and migratory bird species.",
+        narrationText: "Keoladeo National Park in Bharatpur hosts over three hundred seventy bird species."
+      },
+      {
+        regionId: "IN-21-386",
+        title: "Chilika Lagoon Flamingos",
+        story: "Asia's largest brackish lagoon welcomes over a million wintering waterfowl and Greater Flamingos each season.",
+        narrationText: "Chilika Lagoon welcomes over a million wintering waterfowl and Greater Flamingos."
+      },
+      {
+        regionId: "IN-24-468",
+        title: "Kachchh Flamingo City",
+        story: "The seasonal salt marshes of the Great Rann of Kachchh host India's largest Flamingo breeding colony.",
+        narrationText: "The Great Rann of Kachchh hosts India's largest Flamingo breeding colony."
+      },
+      {
+        regionId: "IN-08-114",
+        title: "Thar Great Indian Bustard",
+        story: "Desert National Park in Jaisalmer is the primary sanctuary for the critically endangered Great Indian Bustard.",
+        narrationText: "Desert National Park in Jaisalmer protects the critically endangered Great Indian Bustard."
+      }
+    ]
+  },
+  "vegetation-and-forests": {
+    domain: "vegetation-and-forests",
+    thesis:
+      "Rainfall, altitude, and coastal tides divide India's natural vegetation into five major biomes: tropical evergreen rainforests, monsoon deciduous teak-sal belts, thorn scrub, montane shola-conifers, and delta mangroves.",
+    calloutStat: "5",
+    calloutLabel: "Major Forest Biomes",
+    tourStops: [
+      {
+        regionId: "IN-32-593",
+        title: "Silent Valley Tropical Evergreen",
+        story: "Receiving over 4,000 mm of monsoon rain, Silent Valley preserves towering Dipterocarp evergreen rainforests.",
+        narrationText: "Silent Valley in Kerala preserves towering tropical wet evergreen rainforests."
+      },
+      {
+        regionId: "IN-33-611",
+        title: "Nilgiri Shola-Grassland Mosaic",
+        story: "Above 1,800 metres in the Nilgiris, stunted evergreen Shola pockets alternate with rolling montane grasslands.",
+        narrationText: "In the Nilgiris, stunted evergreen Shola forests alternate with rolling montane grasslands."
+      },
+      {
+        regionId: "IN-05-057",
+        title: "Valley of Flowers Alpine Meadows",
+        story: "Chamoli's Valley of Flowers transitions from Himalayan birch-rhododendron forests to seasonal alpine meadows.",
+        narrationText: "Chamoli's Valley of Flowers transitions from birch forests to seasonal alpine meadows."
+      },
+      {
+        regionId: "IN-28-545",
+        title: "Coringa Mangrove Estuary",
+        story: "At the Godavari delta in East Godavari, Coringa forms India's second-largest tidal mangrove ecosystem.",
+        narrationText: "Coringa in East Godavari forms India's second-largest tidal mangrove ecosystem."
+      }
+    ]
   }
 };
 

@@ -1718,19 +1718,151 @@
       "sha256": "0d5c82ad9ee4",
       "bytes": 57772,
       "contentType": "audio/mp4"
+    },
+    "stop-birds-of-india-IN-08-105.m4a": {
+      "key": "audio/stories/stop-birds-of-india-IN-08-105.8fd70391cabf.m4a",
+      "sha256": "8fd70391cabf",
+      "bytes": 37305,
+      "contentType": "audio/mp4"
+    },
+    "stop-birds-of-india-IN-08-114.m4a": {
+      "key": "audio/stories/stop-birds-of-india-IN-08-114.1fde91a28807.m4a",
+      "sha256": "1fde91a28807",
+      "bytes": 38847,
+      "contentType": "audio/mp4"
+    },
+    "stop-birds-of-india-IN-21-386.m4a": {
+      "key": "audio/stories/stop-birds-of-india-IN-21-386.f0c96191be2c.m4a",
+      "sha256": "f0c96191be2c",
+      "bytes": 35435,
+      "contentType": "audio/mp4"
+    },
+    "stop-birds-of-india-IN-24-468.m4a": {
+      "key": "audio/stories/stop-birds-of-india-IN-24-468.4ea62f2c9716.m4a",
+      "sha256": "4ea62f2c9716",
+      "bytes": 31285,
+      "contentType": "audio/mp4"
+    },
+    "stop-industries-of-india-IN-20-357.m4a": {
+      "key": "audio/stories/stop-industries-of-india-IN-20-357.7759fe53bfdb.m4a",
+      "sha256": "7759fe53bfdb",
+      "bytes": 41244,
+      "contentType": "audio/mp4"
+    },
+    "stop-industries-of-india-IN-24-492.m4a": {
+      "key": "audio/stories/stop-industries-of-india-IN-24-492.c8f37fe90c5e.m4a",
+      "sha256": "c8f37fe90c5e",
+      "bytes": 42549,
+      "contentType": "audio/mp4"
+    },
+    "stop-industries-of-india-IN-29-572.m4a": {
+      "key": "audio/stories/stop-industries-of-india-IN-29-572.d222e757d33e.m4a",
+      "sha256": "d222e757d33e",
+      "bytes": 43701,
+      "contentType": "audio/mp4"
+    },
+    "stop-industries-of-india-IN-33-603.m4a": {
+      "key": "audio/stories/stop-industries-of-india-IN-33-603.ae88d17dfb3f.m4a",
+      "sha256": "ae88d17dfb3f",
+      "bytes": 39313,
+      "contentType": "audio/mp4"
+    },
+    "stop-industries-of-india-IN-33-610.m4a": {
+      "key": "audio/stories/stop-industries-of-india-IN-33-610.728868966345.m4a",
+      "sha256": "728868966345",
+      "bytes": 43688,
+      "contentType": "audio/mp4"
+    },
+    "stop-soils-of-india-IN-03-035.m4a": {
+      "key": "audio/stories/stop-soils-of-india-IN-03-035.3c87df5f6755.m4a",
+      "sha256": "3c87df5f6755",
+      "bytes": 34982,
+      "contentType": "audio/mp4"
+    },
+    "stop-soils-of-india-IN-08-114.m4a": {
+      "key": "audio/stories/stop-soils-of-india-IN-08-114.8108bf581e1a.m4a",
+      "sha256": "8108bf581e1a",
+      "bytes": 34126,
+      "contentType": "audio/mp4"
+    },
+    "stop-soils-of-india-IN-27-513.m4a": {
+      "key": "audio/stories/stop-soils-of-india-IN-27-513.1e473ed8ed96.m4a",
+      "sha256": "1e473ed8ed96",
+      "bytes": 35313,
+      "contentType": "audio/mp4"
+    },
+    "stop-soils-of-india-IN-32-595.m4a": {
+      "key": "audio/stories/stop-soils-of-india-IN-32-595.03d261f751e2.m4a",
+      "sha256": "03d261f751e2",
+      "bytes": 38417,
+      "contentType": "audio/mp4"
+    },
+    "stop-vegetation-and-forests-IN-05-057.m4a": {
+      "key": "audio/stories/stop-vegetation-and-forests-IN-05-057.f132dcff9cee.m4a",
+      "sha256": "f132dcff9cee",
+      "bytes": 53175,
+      "contentType": "audio/mp4"
+    },
+    "stop-vegetation-and-forests-IN-28-545.m4a": {
+      "key": "audio/stories/stop-vegetation-and-forests-IN-28-545.ddcf23bc7557.m4a",
+      "sha256": "ddcf23bc7557",
+      "bytes": 55800,
+      "contentType": "audio/mp4"
+    },
+    "stop-vegetation-and-forests-IN-32-593.m4a": {
+      "key": "audio/stories/stop-vegetation-and-forests-IN-32-593.bf78bffc0686.m4a",
+      "sha256": "bf78bffc0686",
+      "bytes": 51319,
+      "contentType": "audio/mp4"
+    },
+    "stop-vegetation-and-forests-IN-33-611.m4a": {
+      "key": "audio/stories/stop-vegetation-and-forests-IN-33-611.98ae7da8d4bb.m4a",
+      "sha256": "98ae7da8d4bb",
+      "bytes": 47972,
+      "contentType": "audio/mp4"
+    },
+    "stop-wildlife-and-fauna-IN-05-066.m4a": {
+      "key": "audio/stories/stop-wildlife-and-fauna-IN-05-066.038fe64d506f.m4a",
+      "sha256": "038fe64d506f",
+      "bytes": 32176,
+      "contentType": "audio/mp4"
+    },
+    "stop-wildlife-and-fauna-IN-08-108.m4a": {
+      "key": "audio/stories/stop-wildlife-and-fauna-IN-08-108.4a234f2c664c.m4a",
+      "sha256": "4a234f2c664c",
+      "bytes": 47539,
+      "contentType": "audio/mp4"
+    },
+    "stop-wildlife-and-fauna-IN-18-313.m4a": {
+      "key": "audio/stories/stop-wildlife-and-fauna-IN-18-313.312bc8f33ed0.m4a",
+      "sha256": "312bc8f33ed0",
+      "bytes": 36035,
+      "contentType": "audio/mp4"
+    },
+    "stop-wildlife-and-fauna-IN-24-479.m4a": {
+      "key": "audio/stories/stop-wildlife-and-fauna-IN-24-479.a595dab0584e.m4a",
+      "sha256": "a595dab0584e",
+      "bytes": 37525,
+      "contentType": "audio/mp4"
+    },
+    "stop-wildlife-and-fauna-IN-32-593.m4a": {
+      "key": "audio/stories/stop-wildlife-and-fauna-IN-32-593.b245aec3c899.m4a",
+      "sha256": "b245aec3c899",
+      "bytes": 31752,
+      "contentType": "audio/mp4"
     }
   },
   "bundles": {
     "plugins-catalog.json": {
-      "key": "datasets/catalog/plugins-catalog.af7836d18d02.json",
-      "sha256": "af7836d18d02",
-      "bytes": 19051,
+      "key": "datasets/catalog/plugins-catalog.c5e2a5b630c9.json",
+      "sha256": "c5e2a5b630c9",
+      "bytes": 23010,
       "contentType": "application/json"
     },
     "atlas-index.json": {
-      "key": "datasets/search/atlas-index.f6cb51cb7d8e.json",
-      "sha256": "f6cb51cb7d8e",
-      "bytes": 10246,
+      "key": "datasets/search/atlas-index.009e0d809ebe.json",
+      "sha256": "009e0d809ebe",
+      "bytes": 12534,
       "contentType": "application/json"
     }
   }

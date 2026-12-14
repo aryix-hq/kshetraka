@@ -16,7 +16,12 @@ const DOMAIN_SYNONYMS: Record<string, string[]> = {
   crops: ["crop", "crops", "agriculture", "farming", "spice", "spices", "tea", "coffee"],
   polities: ["polity", "polities", "state", "states", "history", "borders", "reorganisation"],
   "stones-and-rocks": ["stone", "stones", "rock", "rocks", "granite", "marble", "basalt", "sandstone", "geology", "gsi"],
-  "mines-and-minerals": ["mine", "mines", "mineral", "minerals", "coal", "iron", "bauxite", "copper", "gold", "lithium", "mica"]
+  "mines-and-minerals": ["mine", "mines", "mineral", "minerals", "coal", "iron", "bauxite", "copper", "gold", "lithium", "mica"],
+  "soils-of-india": ["soil", "soils", "alluvial", "regur", "black soil", "laterite", "arid soil", "icar"],
+  "industries-of-india": ["industry", "industries", "manufacturing", "factory", "factories", "steel", "it", "textiles", "corridor"],
+  "wildlife-and-fauna": ["animal", "animals", "wildlife", "tiger", "lion", "rhino", "snow leopard", "national park", "fauna"],
+  "birds-of-india": ["bird", "birds", "avian", "sanctuary", "bustard", "sarus", "hornbill", "flamingo"],
+  "vegetation-and-forests": ["vegetation", "forest", "forests", "evergreen", "deciduous", "mangrove", "alpine", "shola"]
 };
 
 function fold(s: string): string {
@@ -50,7 +55,18 @@ export function UnifiedSearch({ activeDomain, plugins = [], onSelectEntry }: Uni
     }
     const shardsToLoad = activeDomain
       ? [activeDomain]
-      : ["food", "landmarks", "art-forms", "stones-and-rocks", "mines-and-minerals"];
+      : [
+          "food",
+          "landmarks",
+          "art-forms",
+          "stones-and-rocks",
+          "mines-and-minerals",
+          "soils-of-india",
+          "industries-of-india",
+          "wildlife-and-fauna",
+          "birds-of-india",
+          "vegetation-and-forests"
+        ];
     for (const domain of shardsToLoad) {
       if (!loadedShardsRef.current.has(domain)) {
         loadedShardsRef.current.add(domain);
