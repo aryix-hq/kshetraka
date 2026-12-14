@@ -8,6 +8,10 @@ not_found_handling = "404-page"
 
 [previews]
 
+[[r2_buckets]]
+binding = "MEDIA_BUCKET"
+bucket_name = "kshetraka"
+
 # Phase 3: Uncomment & bind Cloudflare D1 database IDs once provisioned
 # [[d1_databases]]
 # binding = "DB"

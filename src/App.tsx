@@ -12,6 +12,7 @@ import { UnifiedSearch } from "./core/UnifiedSearch";
 import sourcesJson from "./data/sources.json";
 import { InfoPages, type InfoRoute } from "./pages/InfoPages";
 import { LandingPage } from "./pages/LandingPage";
+import { QuizPage } from "./pages/QuizPage";
 import {
   getDatasetLegendItems,
   loadPluginDataset,
@@ -74,6 +75,9 @@ export function App() {
   });
   const [activeFilterIds, setActiveFilterIds] = useState<Set<string>>(new Set());
   const [infoRoute, setInfoRoute] = useState<InfoRoute | null>(detectInitialInfoRoute);
+  const [quizOpen, setQuizOpen] = useState<boolean>(
+    () => window.location.pathname.replace(/\/$/, "") === "/quiz"
+  );
   const [inMapView, setInMapView] = useState<boolean>(detectInitialMapView);
   const [initialStoryOpen, setInitialStoryOpen] = useState<boolean>(() => {
     const params = new URLSearchParams(window.location.search);
@@ -298,8 +302,19 @@ export function App() {
           onToggleTheme={() => setTheme((t) => (t === "dark" ? "light" : "dark"))}
           onExplore={enterExplore}
           onOpenInfo={(r) => setInfoRoute(r)}
+          onOpenQuiz={() => setQuizOpen(true)}
         />
         {infoRoute && <InfoPages route={infoRoute} onClose={() => setInfoRoute(null)} />}
+        {quizOpen && (
+          <QuizPage
+            onClose={() => setQuizOpen(false)}
+            onExploreTopic={(pluginId, regionId) => {
+              setQuizOpen(false);
+              if (regionId) setSelectedRegionId(regionId);
+              enterExplore(pluginId, false);
+            }}
+          />
+        )}
       </>
     );
   }

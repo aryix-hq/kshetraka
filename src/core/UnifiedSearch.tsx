@@ -14,7 +14,9 @@ const DOMAIN_SYNONYMS: Record<string, string[]> = {
   rivers: ["river", "rivers", "basin", "basins", "water"],
   languages: ["language", "languages", "spoken", "dialect", "dialects", "script"],
   crops: ["crop", "crops", "agriculture", "farming", "spice", "spices", "tea", "coffee"],
-  polities: ["polity", "polities", "state", "states", "history", "borders", "reorganisation"]
+  polities: ["polity", "polities", "state", "states", "history", "borders", "reorganisation"],
+  "stones-and-rocks": ["stone", "stones", "rock", "rocks", "granite", "marble", "basalt", "sandstone", "geology", "gsi"],
+  "mines-and-minerals": ["mine", "mines", "mineral", "minerals", "coal", "iron", "bauxite", "copper", "gold", "lithium", "mica"]
 };
 
 function fold(s: string): string {

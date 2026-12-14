@@ -87,6 +87,13 @@ function main() {
       jsonLd: { "@context": "https://schema.org", "@type": "WebPage", name: "Correct Data — Kshetraka Atlas" }
     },
     {
+      file: "quiz.html",
+      canonicalPath: "/quiz",
+      title: "Daily India Atlas Quiz — Kshetraka Atlas",
+      description: "Test your knowledge of India's culture, history, rivers, and earth sciences in 5 daily questions.",
+      jsonLd: { "@context": "https://schema.org", "@type": "WebPage", name: "Daily Quiz — Kshetraka Atlas" }
+    },
+    {
       file: "404.html",
       canonicalPath: "/404",
       title: "Page Not Found — Kshetraka Atlas",

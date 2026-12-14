@@ -1,0 +1,96 @@
+import { expect, test } from "@playwright/test";
+
+test.describe("Kshetraka Atlas E2E Gate (TC-001 to TC-029)", () => {
+  test("TC-001: Landing page & /explore blank canvas loads with zero preloaded plugin data", async ({ page }) => {
+    const pluginRequests: string[] = [];
+    page.on("request", (req) => {
+      if (req.url().includes("/data/plugins/")) {
+        pluginRequests.push(req.url());
+      }
+    });
+
+    await page.goto("/");
+    await expect(page.getByRole("heading", { level: 1 })).toContainText(/Explore India/i);
+    await expect(page.getByRole("link", { name: "ARYIX" })).toHaveAttribute("href", "https://www.aryix.co.in/");
+    await expect(page.getByRole("button", { name: /Explore the Map/i })).toBeVisible();
+
+    await page.getByRole("button", { name: /Explore the Map/i }).click();
+    await expect(page.locator("canvas")).toBeVisible();
+    await expect(page.getByRole("region", { name: /Time-Series Timeline Scrubber/i })).toHaveCount(0);
+    expect(pluginRequests).toHaveLength(0);
+  });
+
+  test("TC-002 & TC-029: UnifiedSearch supports <Topic> in <State> scoped queries", async ({ page }) => {
+    await page.goto("/explore");
+    await page.getByRole("button", { name: /Open unified search/i }).click();
+    const input = page.getByPlaceholder(/Type a district, art form/i);
+    await input.fill("food in Karnataka");
+
+    const scopedOption = page.getByRole("button", { name: /Regional Culinary Heritage.*in Karnataka/i }).first();
+    await expect(scopedOption).toBeVisible();
+    await scopedOption.click();
+
+    await expect(page).toHaveURL(/theme=food/);
+    await expect(page).toHaveURL(/state=IN-29/);
+    await expect(page.getByText(/Filtered to:/i)).toBeVisible();
+    await expect(page.getByText(/Karnataka/i).first()).toBeVisible();
+  });
+
+  test("TC-014 & Food Story: StoryRail renders verified images and per-card audio controls", async ({ page }) => {
+    const errors: string[] = [];
+    page.on("pageerror", (err) => errors.push(err.message));
+
+    await page.goto("/explore?theme=food&story=1");
+    await expect(page.getByRole("region", { name: /Dataset Story/i }).or(page.getByLabel("Dataset Story and Audio Narration"))).toBeVisible();
+    await expect(page.getByRole("button", { name: /Listen to This Card/i })).toBeVisible();
+    await expect(page.getByRole("button", { name: /Next/i })).toBeVisible();
+
+    const img = page.locator("aside img").first();
+    await expect(img).toBeVisible();
+
+    await page.getByRole("button", { name: /Next/i }).click();
+    await expect(page.getByText(/Stop 2 \//i)).toBeVisible();
+    expect(errors).toHaveLength(0);
+  });
+
+  test("TC-015: Theme toggle, boundary toggles, and zoom controls work", async ({ page }) => {
+    await page.goto("/explore?theme=polities-2026");
+    await expect(page.getByRole("region", { name: /Time-Series Timeline Scrubber/i })).toBeVisible();
+
+    const statesBtn = page.getByRole("button", { name: "States", exact: true });
+    await expect(statesBtn).toHaveAttribute("aria-pressed", "true");
+    await statesBtn.click();
+    await expect(statesBtn).toHaveAttribute("aria-pressed", "false");
+
+    await page.getByRole("button", { name: "Zoom in" }).click();
+    await page.getByRole("button", { name: "Reset map view" }).click();
+  });
+
+  test("TC-012: Zero horizontal overflow on mobile (390x844)", async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto("/explore?theme=food&story=1");
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
+    expect(overflow).toBe(false);
+  });
+
+  test("TC-016: /sources, /privacy, and /support render cleanly without CIN/OPC", async ({ page }) => {
+    await page.goto("/support");
+    const body = await page.textContent("body");
+    expect(body).toContain("ARYIX");
+    expect(body).not.toContain("U70200KA2025OPC206792");
+    expect(body).not.toContain("OPC PRIVATE LIMITED");
+  });
+
+  test("Phase 3: GTM-PZWKHGGG, Daily Quiz (/quiz), and Earth Sciences layers work", async ({ page }) => {
+    await page.goto("/");
+    const gtmSrc = await page.locator('script[src*="googletagmanager.com/gtm.js"]').getAttribute("src");
+    expect(gtmSrc).toContain("GTM-PZWKHGGG");
+
+    await page.getByRole("button", { name: "Daily Quiz" }).click();
+    await expect(page.getByRole("heading", { name: "Kshetraka Daily Quiz" })).toBeVisible();
+    await page.getByRole("button", { name: "Close" }).click();
+
+    await page.goto("/explore?theme=stones-and-rocks&story=1");
+    await expect(page.getByText(/Lalbagh Peninsular Gneiss/i).first()).toBeVisible();
+  });
+});

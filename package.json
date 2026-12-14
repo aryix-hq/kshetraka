@@ -17,6 +17,8 @@
     "verify:geo": "tsx scripts/verify-geo.ts",
     "verify:completeness": "tsx scripts/verify-completeness.ts",
     "verify:bundle": "tsx scripts/verify-bundle.ts",
+    "qa:themes": "tsx scripts/qa-themes.ts",
+    "test:e2e": "playwright test",
     "verify:all": "npm run typecheck && npm run verify:schema && npm run verify:licenses && npm run verify:sources && npm run verify:geo && npm run verify:completeness && npm run build && npm run verify:bundle"
   },
   "dependencies": {
@@ -26,6 +28,7 @@
     "topojson-client": "^3.1.0"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.0",
     "@tailwindcss/vite": "^4.0.0",
     "@types/d3-geo": "^3.1.0",
     "@types/geojson": "^7946.0.16",

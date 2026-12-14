@@ -36,6 +36,21 @@ Every dataset added to `src/plugins/` must register its references in `src/data/
 
 ---
 
+## Phase 3 Execution Breakdown (Current Milestone)
+
+1. **Phase 3A — Automated Quality & R2 Media Foundation**:
+   - Playwright E2E suite (`tests/e2e/atlas.spec.ts`) covering `TC-001`, `TC-002`, `TC-012`, `TC-015`, `TC-016`, `TC-029`.
+   - Cloudflare R2 media mirroring script (`scripts/mirror-media-r2.mjs`) with `media-lock.json` provenance + `Content-Type` / `nosniff` verification.
+2. **Phase 3B — Earth Sciences (Wave 4)**:
+   - `stones-and-rocks` (GSI geological provinces: Deccan Traps, Dharwar Craton, Vindhyan Supergroup, Gondwana, Himalayan Metamorphics).
+   - `mines-and-minerals` (GSI / IBM mineral belts: Coal, Iron Ore, Bauxite, Gold, Diamond, Mica, Copper, Limestone).
+   - `physiography-and-soils` (NRSC / MoES physiographic divisions & soil orders).
+3. **Phase 3C — Wave 2/3 Parity & Neural Multilingual TTS**:
+   - Expand `art-forms`, `crops`, `rivers`, and `languages-2011` via `n8n` + `fetch-media.mjs`; upgrade `generate-tts.py` to `Kokoro-82M` + `AI4Bharat IndicTTS`; generalize `qa-themes.ts`; remove legacy `LayerSwitcher.tsx`.
+4. **Phase 3D — Daily Quiz (`/quiz` + D1) & Kshetraka MCP Server (`/api/mcp`)**.
+
+---
+
 ## Plugin Ideas & Backlog Catalog (Expandable Over Time)
 
 ### 1. Culture, Performing Arts & Craft (`evergreen`)

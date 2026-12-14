@@ -470,7 +470,7 @@
     },
     "IN-02-033": {
       "regionId": "IN-02-033",
-      "primaryCategoryId": "sweets-prasad",
+      "primaryCategoryId": "unesco",
       "summary": "The Kalka–Shimla Railway is a narrow-gauge railway in North India known for its scenic mountain views and historic significance.",
       "tags": [
         "railway",
@@ -507,7 +507,7 @@
     },
     "IN-01-010": {
       "regionId": "IN-01-010",
-      "primaryCategoryId": "sweets-prasad",
+      "primaryCategoryId": "fort",
       "summary": "Mughal garden in Srinagar, Jammu and Kashmir, built in 1619 by Jahangir.",
       "tags": [
         "Mughal garden",
@@ -605,7 +605,7 @@
     },
     "IN-23-425": {
       "regionId": "IN-23-425",
-      "primaryCategoryId": "sweets-prasad",
+      "primaryCategoryId": "unesco",
       "summary": "Khajuraho Group of Monuments, Hindu and Jain temples in Madhya Pradesh, India, known for Nagara-style architecture and erotic sculptures.",
       "tags": [
         "Hindu temples",
@@ -641,7 +641,7 @@
     },
     "IN-29-565": {
       "regionId": "IN-29-565",
-      "primaryCategoryId": "sweets-prasad",
+      "primaryCategoryId": "unesco",
       "summary": "UNESCO World Heritage Site in Karnataka, India, featuring ancient and medieval monuments.",
       "tags": [
         "UNESCO",
@@ -676,7 +676,7 @@
     },
     "IN-23-446": {
       "regionId": "IN-23-446",
-      "primaryCategoryId": "sweets-prasad",
+      "primaryCategoryId": "unesco",
       "summary": "Buddhist complex in Madhya Pradesh, India, famous for its Great Stupa.",
       "tags": [
         "Buddhist",
@@ -712,7 +712,7 @@
     },
     "IN-10-236": {
       "regionId": "IN-10-236",
-      "primaryCategoryId": "sweets-prasad",
+      "primaryCategoryId": "unesco",
       "summary": "Buddhist temple in Bodh Gaya, India, marking the Buddha's enlightenment site. UNESCO World Heritage Site.",
       "tags": [
         "Buddhist",
@@ -748,7 +748,7 @@
     },
     "IN-10-229": {
       "regionId": "IN-10-229",
-      "primaryCategoryId": "sweets-prasad",
+      "primaryCategoryId": "unesco",
       "summary": "Nalanda mahavihara, an ancient Buddhist university in eastern India, operated from 427 CE to 1400 CE and was a major center of learning during the Golden Age of India.",
       "tags": [
         "Buddhist",
@@ -784,7 +784,7 @@
     },
     "IN-24-470": {
       "regionId": "IN-24-470",
-      "primaryCategoryId": "sweets-prasad",
+      "primaryCategoryId": "unesco",
       "summary": "Rani ki Vav is a UNESCO World Heritage stepwell in Patan, Gujarat, India, with intricate sculptures depicting Hindu deities.",
       "tags": [
         "UNESCO",
@@ -821,7 +821,7 @@
     },
     "IN-08-114": {
       "regionId": "IN-08-114",
-      "primaryCategoryId": "sweets-prasad",
+      "primaryCategoryId": "fort",
       "summary": "Jaisalmer Fort, a UNESCO World Heritage site, is a living fort in Jaisalmer, Rajasthan, India, with a history dating back 860 years.",
       "tags": [
         "Fort",
@@ -857,7 +857,7 @@
     },
     "IN-18-313": {
       "regionId": "IN-18-313",
-      "primaryCategoryId": "sweets-prasad",
+      "primaryCategoryId": "unesco",
       "summary": "Kaziranga National Park in Assam, India, is a UNESCO World Heritage Site and Tiger Reserve known for its diverse wildlife.",
       "tags": [
         "National Park",
@@ -893,7 +893,7 @@
     },
     "IN-01-003": {
       "regionId": "IN-01-003",
-      "primaryCategoryId": "sweets-prasad",
+      "primaryCategoryId": "fort",
       "summary": "Former royal palace in Ladakh, India, built in 1600 by Sengge Namgyal.",
       "tags": [
         "Leh Palace",
@@ -929,7 +929,7 @@
     },
     "IN-33-604": {
       "regionId": "IN-33-604",
-      "primaryCategoryId": "sweets-prasad",
+      "primaryCategoryId": "unesco",
       "summary": "UNESCO World Heritage Site with 7th-8th century CE religious monuments in Mahabalipuram, Tamil Nadu.",
       "tags": [
         "UNESCO",
