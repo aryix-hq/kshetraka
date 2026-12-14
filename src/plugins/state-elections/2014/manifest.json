@@ -1,0 +1,34 @@
+{
+  "id": "state-elections-2014",
+  "domain": "state-elections",
+  "temporalMode": "time-series",
+  "name": "State Elections: 2014–2016 Vidhan Sabhas & Telangana",
+  "description": "2014-16 State Elections: TRS forms Telangana first Vidhan Sabha, AAP wins Delhi, and BJP-NDA expands across Maharashtra, Haryana, Jharkhand, and Assam.",
+  "year": 2014,
+  "snapshotDate": "2014-05-26",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "state elections",
+    "vidhan sabha",
+    "legislative assembly",
+    "2014"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "State Vidhan Sabhas (2014)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "State Legislative Assemblies",
+      "confidence": "high"
+    }
+  ]
+}

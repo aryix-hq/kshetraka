@@ -1,0 +1,745 @@
+{
+  "coverageMode": "complete",
+  "year": 1977,
+  "snapshotDate": "1977-03-24",
+  "categories": {
+    "inc-majority": {
+      "categoryId": "inc-majority",
+      "label": "Indian National Congress Majority",
+      "paletteToken": "indus-cerulean"
+    },
+    "inc-coalition": {
+      "categoryId": "inc-coalition",
+      "label": "Congress Minority / Coalition",
+      "paletteToken": "peacock-teal"
+    },
+    "janata-coalition": {
+      "categoryId": "janata-coalition",
+      "label": "Janata Party / National Front",
+      "paletteToken": "cardamom-sage"
+    },
+    "united-front": {
+      "categoryId": "united-front",
+      "label": "United Front Coalition",
+      "paletteToken": "deccan-slate"
+    },
+    "upa-coalition": {
+      "categoryId": "upa-coalition",
+      "label": "United Progressive Alliance (UPA)",
+      "paletteToken": "turmeric-gold"
+    },
+    "nda-coalition": {
+      "categoryId": "nda-coalition",
+      "label": "National Democratic Alliance (NDA)",
+      "paletteToken": "ochre-saffron"
+    }
+  },
+  "stateDefaults": {
+    "IN-01": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Jammu & Kashmir (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 4 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:4"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "4 seats from Jammu & Kashmir"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-99": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Ladakh (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 0 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:0"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "0 seats from Ladakh"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-02": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Himachal Pradesh (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 3 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:3"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "3 seats from Himachal Pradesh"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Punjab (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 7 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:7"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "7 seats from Punjab"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Chandigarh (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 0 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:0"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "0 seats from Chandigarh"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Uttarakhand (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 3 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:3"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "3 seats from Uttarakhand"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Haryana (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 5 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:5"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "5 seats from Haryana"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Delhi (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 3 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:3"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "3 seats from Delhi"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Rajasthan (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 10 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:10"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "10 seats from Rajasthan"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Uttar Pradesh (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 31 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:31"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "31 seats from Uttar Pradesh"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Bihar (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 16 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:16"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "16 seats from Bihar"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-11": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Sikkim (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 1 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:1"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "1 seats from Sikkim"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-12": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Arunachal Pradesh (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 1 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:1"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "1 seats from Arunachal Pradesh"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Nagaland (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 1 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:1"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "1 seats from Nagaland"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Manipur (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 1 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:1"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "1 seats from Manipur"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-15": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Mizoram (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 1 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:1"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "1 seats from Mizoram"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-16": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Tripura (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 1 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:1"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "1 seats from Tripura"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Meghalaya (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 1 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:1"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "1 seats from Meghalaya"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Assam (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 7 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:7"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "7 seats from Assam"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "West Bengal (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 16 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:16"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "16 seats from West Bengal"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Jharkhand (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 6 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:6"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "6 seats from Jharkhand"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Odisha (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 10 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:10"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "10 seats from Odisha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Chhattisgarh (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 5 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:5"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "5 seats from Chhattisgarh"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Madhya Pradesh (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 11 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:11"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "11 seats from Madhya Pradesh"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Gujarat (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 11 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:11"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "11 seats from Gujarat"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Daman & Diu (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 0 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:0"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "0 seats from Daman & Diu"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-26": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Dadra & Nagar Haveli (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 0 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:0"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "0 seats from Dadra & Nagar Haveli"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Maharashtra (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 19 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:19"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "19 seats from Maharashtra"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Andhra Pradesh & Telangana (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 18 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:18"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "18 seats from Andhra Pradesh & Telangana"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Karnataka (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 12 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:12"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "12 seats from Karnataka"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Goa (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 1 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:1"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "1 seats from Goa"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-31": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Lakshadweep (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 0 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:0"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "0 seats from Lakshadweep"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Kerala (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 9 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:9"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "9 seats from Kerala"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Tamil Nadu (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 18 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:18"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "18 seats from Tamil Nadu"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Puducherry (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 1 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:1"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "1 seats from Puducherry"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-35": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Andaman & Nicobar (1977 6th Lok Sabha): Union Govt led by Morarji Desai (Janata Party); 0 Rajya Sabha seats.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "RS:0"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha — PM Morarji Desai",
+        "rajyaSabha": "0 seats from Andaman & Nicobar"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    }
+  },
+  "records": {
+    "IN-07-094": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "New Delhi (1977): 6th Lok Sabha — Janata Party forms the Union Government with Morarji Desai as Prime Minister.",
+      "tags": [
+        "6th Lok Sabha",
+        "Morarji Desai",
+        "Janata Party"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha",
+        "primeMinister": "Morarji Desai",
+        "coalition": "Janata Party"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    }
+  }
+}

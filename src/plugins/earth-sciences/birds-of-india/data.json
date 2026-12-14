@@ -1,53 +1,1040 @@
 {
   "coverageMode": "complete",
   "categories": {
-    "wetland-flyway": { "categoryId": "wetland-flyway", "label": "Wetland Cranes, Storks & Migratory Flyways", "paletteToken": "indus-cerulean" },
-    "arid-grassland-birds": { "categoryId": "arid-grassland-birds", "label": "Bustards, Floricans & Grassland Birds", "paletteToken": "ochre-saffron" },
-    "himalayan-hornbill": { "categoryId": "himalayan-hornbill", "label": "Hornbills, Pheasants & Forest Birds", "paletteToken": "cardamom-sage" },
-    "coastal-lagoon": { "categoryId": "coastal-lagoon", "label": "Flamingos, Pelicans & Coastal Lagoons", "paletteToken": "coral-rust" }
+    "wetland-flyway": {
+      "categoryId": "wetland-flyway",
+      "label": "Wetland Cranes, Storks & Migratory Flyways",
+      "paletteToken": "indus-cerulean"
+    },
+    "arid-grassland-birds": {
+      "categoryId": "arid-grassland-birds",
+      "label": "Bustards, Floricans & Grassland Birds",
+      "paletteToken": "ochre-saffron"
+    },
+    "himalayan-hornbill": {
+      "categoryId": "himalayan-hornbill",
+      "label": "Hornbills, Pheasants & Forest Birds",
+      "paletteToken": "cardamom-sage"
+    },
+    "coastal-lagoon": {
+      "categoryId": "coastal-lagoon",
+      "label": "Flamingos, Pelicans & Coastal Lagoons",
+      "paletteToken": "coral-rust"
+    }
   },
   "stateDefaults": {
-    "IN-01": { "primaryCategoryId": "himalayan-hornbill", "summary": "Western Tragopan, Himalayan Monal, and Bar-headed Goose across Wular Lake.", "tags": ["Himalayan Monal", "Wular Lake"], "details": { "keyBirds": "Western Tragopan & Monal", "iba": "Wular & Hokersar" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-99": { "primaryCategoryId": "wetland-flyway", "summary": "Black-necked Crane breeding grounds in Tso Kar and Pangong high-altitude marshes.", "tags": ["Black-necked Crane", "Tso Kar"], "details": { "keyBirds": "Black-necked Crane", "iba": "Tso Kar & Changthang" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-02": { "primaryCategoryId": "himalayan-hornbill", "summary": "Western Tragopan (Jujurana), Cheer Pheasant, and Pong Dam migratory waterbirds.", "tags": ["Western Tragopan", "Pong Dam"], "details": { "keyBirds": "Western Tragopan & Bar-headed Goose", "iba": "Pong Dam & GHNP" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-03": { "primaryCategoryId": "wetland-flyway", "summary": "Harike Wetland Ramsar site hosting wintering Pochards, Pintails, and Sarus Cranes.", "tags": ["Harike Wetland", "Migratory Ducks"], "details": { "keyBirds": "Ferruginous Pochard & Pintail", "iba": "Harike & Ropar" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-04": { "primaryCategoryId": "wetland-flyway", "summary": "Sukhna Lake wintering waterfowl and Pied Kingfishers.", "tags": ["Sukhna Lake", "Waterfowl"], "details": { "keyBirds": "Ruddy Shelduck & Cormorants", "iba": "Sukhna Lake" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-05": { "primaryCategoryId": "himalayan-hornbill", "summary": "Over 600 bird species in Corbett-Pangot including Great Hornbill and Cheer Pheasant.", "tags": ["Great Hornbill", "Pangot"], "details": { "keyBirds": "Great Hornbill & Koklass Pheasant", "iba": "Corbett & Pangot" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-06": { "primaryCategoryId": "wetland-flyway", "summary": "Sultanpur and Bhindawas Ramsar wetlands hosting Painted Storks and Pelicans.", "tags": ["Sultanpur", "Painted Stork"], "details": { "keyBirds": "Painted Stork & Sarus Crane", "iba": "Sultanpur NP" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-07": { "primaryCategoryId": "wetland-flyway", "summary": "Okhla and Najafgarh Yamuna floodplains supporting over 300 resident and migratory birds.", "tags": ["Yamuna Flyway", "Okhla"], "details": { "keyBirds": "Black-necked Stork & Skimmer", "iba": "Okhla Bird Sanctuary" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-08": { "primaryCategoryId": "arid-grassland-birds", "summary": "Critically endangered Great Indian Bustard in Thar, Demoiselle Cranes at Khichan, and Keoladeo.", "tags": ["Great Indian Bustard", "Demoiselle Crane", "Keoladeo"], "details": { "keyBirds": "Great Indian Bustard & Sarus", "iba": "Keoladeo & Desert NP" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-09": { "primaryCategoryId": "wetland-flyway", "summary": "World's largest Sarus Crane population, Indian Skimmer on Chambal, and Nawabganj waterfowl.", "tags": ["Sarus Crane", "Indian Skimmer"], "details": { "keyBirds": "Sarus Crane & Indian Skimmer", "iba": "Saman & Chambal" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-10": { "primaryCategoryId": "wetland-flyway", "summary": "Kanwar Lake (Kabar Tal) Ramsar oxbow wetland and Greater Adjutant Storks near Bhagalpur.", "tags": ["Greater Adjutant", "Kanwar Lake"], "details": { "keyBirds": "Greater Adjutant Stork", "iba": "Kabar Tal & Nagi-Nakti" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-11": { "primaryCategoryId": "himalayan-hornbill", "summary": "Blood Pheasant (state bird), Fire-tailed Myzornis, and Satyr Tragopan.", "tags": ["Blood Pheasant", "Satyr Tragopan"], "details": { "keyBirds": "Blood Pheasant & Tragopan", "iba": "Khangchendzonga" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-12": { "primaryCategoryId": "himalayan-hornbill", "summary": "Great Hornbill, Rufous-necked Hornbill, and Bugun Liocichla in Eaglenest & Pakke.", "tags": ["Great Hornbill", "Bugun Liocichla"], "details": { "keyBirds": "Great Hornbill & Bugun Liocichla", "iba": "Eaglenest & Pakke" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-13": { "primaryCategoryId": "himalayan-hornbill", "summary": "Blyth's Tragopan (state bird) and Amur Falcon roosting stopover at Doyang.", "tags": ["Amur Falcon", "Blyth's Tragopan"], "details": { "keyBirds": "Amur Falcon & Blyth's Tragopan", "iba": "Doyang & Fakim" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-14": { "primaryCategoryId": "himalayan-hornbill", "summary": "Mrs. Hume's Pheasant (Nongin) and Loktak Lake migratory waterfowl.", "tags": ["Nongin Pheasant", "Loktak"], "details": { "keyBirds": "Mrs. Hume's Pheasant", "iba": "Loktak & Shiroi" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-15": { "primaryCategoryId": "himalayan-hornbill", "summary": "Mrs. Hume's Pheasant, Great Hornbill, and Dark-rumped Swift in Blue Mountain.", "tags": ["Hornbill", "Pheasant"], "details": { "keyBirds": "Mrs. Hume's Pheasant", "iba": "Phawngpui" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-16": { "primaryCategoryId": "wetland-flyway", "summary": "Rudrasagar Lake waterfowl, Green Imperial Pigeon, and Fairy Bluebird.", "tags": ["Rudrasagar", "Imperial Pigeon"], "details": { "keyBirds": "Green Imperial Pigeon", "iba": "Rudrasagar & Gumti" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-17": { "primaryCategoryId": "himalayan-hornbill", "summary": "Hill Myna, Rufous-necked Hornbill, and Khasi Hills forest songbirds.", "tags": ["Hill Myna", "Hornbill"], "details": { "keyBirds": "Hill Myna & Hornbill", "iba": "Nokrek" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-18": { "primaryCategoryId": "wetland-flyway", "summary": "White-winged Wood Duck, Bengal Florican, and Greater Adjutant Stork at Deepor Beel.", "tags": ["White-winged Duck", "Bengal Florican"], "details": { "keyBirds": "White-winged Wood Duck", "iba": "Deepor Beel & Manas" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-19": { "primaryCategoryId": "coastal-lagoon", "summary": "Sundarbans Masked Finfoot & Kingfishers alongside Darjeeling Satyr Tragopan.", "tags": ["Masked Finfoot", "Kingfishers"], "details": { "keyBirds": "Masked Finfoot & Goliath Heron", "iba": "Sundarbans & Neora" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-20": { "primaryCategoryId": "wetland-flyway", "summary": "Udhwa Lake Bird Sanctuary and Chota Nagpur dry-deciduous woodpeckers & rollers.", "tags": ["Udhwa Lake", "Indian Roller"], "details": { "keyBirds": "Indian Roller & Waterfowl", "iba": "Udhwa Lake" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-21": { "primaryCategoryId": "coastal-lagoon", "summary": "Chilika Lake (Asia's largest brackish lagoon) hosting Flamingos, Irrawaddy gulls, and over 1M migratory birds.", "tags": ["Chilika Lagoon", "Flamingos"], "details": { "keyBirds": "Greater Flamingo & Osprey", "iba": "Chilika (Nalabana)" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-22": { "primaryCategoryId": "himalayan-hornbill", "summary": "Hill Myna (Bastar state bird) and Indian Vulture cliffs.", "tags": ["Bastar Hill Myna", "Vultures"], "details": { "keyBirds": "Bastar Hill Myna", "iba": "Kanger Valley" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-23": { "primaryCategoryId": "arid-grassland-birds", "summary": "Lesser Florican in Sailana, Indian Skimmer on Son-Chambal, and Bhoj Wetland Sarus.", "tags": ["Lesser Florican", "Bhoj Wetland"], "details": { "keyBirds": "Lesser Florican & Skimmer", "iba": "Sailana & Bhoj" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-24": { "primaryCategoryId": "coastal-lagoon", "summary": "Flamingo City in Great Rann of Kachchh, Lesser Florican in Velavadar, and Nalsarovar waterfowl.", "tags": ["Flamingo City", "Nalsarovar"], "details": { "keyBirds": "Greater & Lesser Flamingo", "iba": "Rann of Kachchh & Nalsarovar" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-25": { "primaryCategoryId": "coastal-lagoon", "summary": "Coastal waders, Plovers, and Little Terns.", "tags": ["Coastal Waders"], "details": { "keyBirds": "Plovers & Terns", "iba": "Daman Coast" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-26": { "primaryCategoryId": "himalayan-hornbill", "summary": "Malabar Whistling Thrush and Sahyadri forest sunbirds.", "tags": ["Whistling Thrush"], "details": { "keyBirds": "Malabar Whistling Thrush", "iba": "Dadra Forests" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-27": { "primaryCategoryId": "coastal-lagoon", "summary": "Thane Creek Flamingos, Great Indian Bustard at Nannaj, and Forest Owlet in Melghat.", "tags": ["Thane Flamingos", "Forest Owlet"], "details": { "keyBirds": "Lesser Flamingo & Forest Owlet", "iba": "Thane Creek & Melghat" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-28": { "primaryCategoryId": "coastal-lagoon", "summary": "Pulicat Lake Flamingos, Kolleru Pelicans, and critically endangered Jerdon's Courser.", "tags": ["Pulicat Flamingos", "Kolleru Pelicans", "Jerdon's Courser"], "details": { "keyBirds": "Spot-billed Pelican & Flamingo", "iba": "Pulicat & Kolleru" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-29": { "primaryCategoryId": "himalayan-hornbill", "summary": "Ranganathittu River Terns & Painted Storks, Kokkare Bellur Pelicans, and Great Hornbill.", "tags": ["Ranganathittu", "Kokkare Bellur", "Hornbill"], "details": { "keyBirds": "Spot-billed Pelican & River Tern", "iba": "Ranganathittu" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-30": { "primaryCategoryId": "coastal-lagoon", "summary": "Salim Ali Bird Sanctuary (Chorao mangroves) and Western Ghats Ruby-throated Bulbul.", "tags": ["Salim Ali Sanctuary", "Bulbul"], "details": { "keyBirds": "Flame-throated Bulbul & Kingfishers", "iba": "Chorao Island" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-31": { "primaryCategoryId": "coastal-lagoon", "summary": "Pelagic Sooty Terns and Brown Noddies nesting on Pitti Island.", "tags": ["Sooty Tern", "Pitti Island"], "details": { "keyBirds": "Sooty Tern & Brown Noddy", "iba": "Pitti Island" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-32": { "primaryCategoryId": "himalayan-hornbill", "summary": "Great Hornbill (state bird) in Vazhachal, Thattekad endemics, and Kumarakom Herons.", "tags": ["Great Hornbill", "Thattekad"], "details": { "keyBirds": "Great Hornbill & Malabar Trogon", "iba": "Thattekad & Vembanad" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-33": { "primaryCategoryId": "coastal-lagoon", "summary": "Point Calimere & Vedanthangal waterbirds, Nilgiri Laughingthrush, and Gulf of Mannar Flamingos.", "tags": ["Vedanthangal", "Point Calimere"], "details": { "keyBirds": "Greater Flamingo & Painted Stork", "iba": "Point Calimere & Vedanthangal" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-34": { "primaryCategoryId": "wetland-flyway", "summary": "Oussudu Lake wintering waterfowl, Painted Storks, and Spoonbills.", "tags": ["Oussudu Lake", "Spoonbill"], "details": { "keyBirds": "Eurasian Spoonbill & Storks", "iba": "Oussudu" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-35": { "primaryCategoryId": "himalayan-hornbill", "summary": "Endemic Narcondam Hornbill, Nicobar Megapode, and Andaman Teal.", "tags": ["Narcondam Hornbill", "Nicobar Megapode"], "details": { "keyBirds": "Narcondam Hornbill & Megapode", "iba": "Narcondam & Great Nicobar" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] }
+    "IN-01": {
+      "primaryCategoryId": "himalayan-hornbill",
+      "summary": "Western Tragopan, Himalayan Monal, and Bar-headed Goose across Wular Lake.",
+      "tags": [
+        "Himalayan Monal",
+        "Wular Lake"
+      ],
+      "details": {
+        "keyBirds": "Western Tragopan & Monal",
+        "iba": "Wular & Hokersar"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-99": {
+      "primaryCategoryId": "wetland-flyway",
+      "summary": "Black-necked Crane breeding grounds in Tso Kar and Pangong high-altitude marshes.",
+      "tags": [
+        "Black-necked Crane",
+        "Tso Kar"
+      ],
+      "details": {
+        "keyBirds": "Black-necked Crane",
+        "iba": "Tso Kar & Changthang"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-02": {
+      "primaryCategoryId": "himalayan-hornbill",
+      "summary": "Western Tragopan (Jujurana), Cheer Pheasant, and Pong Dam migratory waterbirds.",
+      "tags": [
+        "Western Tragopan",
+        "Pong Dam"
+      ],
+      "details": {
+        "keyBirds": "Western Tragopan & Bar-headed Goose",
+        "iba": "Pong Dam & GHNP"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03": {
+      "primaryCategoryId": "wetland-flyway",
+      "summary": "Harike Wetland Ramsar site hosting wintering Pochards, Pintails, and Sarus Cranes.",
+      "tags": [
+        "Harike Wetland",
+        "Migratory Ducks"
+      ],
+      "details": {
+        "keyBirds": "Ferruginous Pochard & Pintail",
+        "iba": "Harike & Ropar"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04": {
+      "primaryCategoryId": "wetland-flyway",
+      "summary": "Sukhna Lake wintering waterfowl and Pied Kingfishers.",
+      "tags": [
+        "Sukhna Lake",
+        "Waterfowl"
+      ],
+      "details": {
+        "keyBirds": "Ruddy Shelduck & Cormorants",
+        "iba": "Sukhna Lake"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05": {
+      "primaryCategoryId": "himalayan-hornbill",
+      "summary": "Over 600 bird species in Corbett-Pangot including Great Hornbill and Cheer Pheasant.",
+      "tags": [
+        "Great Hornbill",
+        "Pangot"
+      ],
+      "details": {
+        "keyBirds": "Great Hornbill & Koklass Pheasant",
+        "iba": "Corbett & Pangot"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06": {
+      "primaryCategoryId": "wetland-flyway",
+      "summary": "Sultanpur and Bhindawas Ramsar wetlands hosting Painted Storks and Pelicans.",
+      "tags": [
+        "Sultanpur",
+        "Painted Stork"
+      ],
+      "details": {
+        "keyBirds": "Painted Stork & Sarus Crane",
+        "iba": "Sultanpur NP"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07": {
+      "primaryCategoryId": "wetland-flyway",
+      "summary": "Okhla and Najafgarh Yamuna floodplains supporting over 300 resident and migratory birds.",
+      "tags": [
+        "Yamuna Flyway",
+        "Okhla"
+      ],
+      "details": {
+        "keyBirds": "Black-necked Stork & Skimmer",
+        "iba": "Okhla Bird Sanctuary"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08": {
+      "primaryCategoryId": "arid-grassland-birds",
+      "summary": "Critically endangered Great Indian Bustard in Thar, Demoiselle Cranes at Khichan, and Keoladeo.",
+      "tags": [
+        "Great Indian Bustard",
+        "Demoiselle Crane",
+        "Keoladeo"
+      ],
+      "details": {
+        "keyBirds": "Great Indian Bustard & Sarus",
+        "iba": "Keoladeo & Desert NP"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09": {
+      "primaryCategoryId": "wetland-flyway",
+      "summary": "World's largest Sarus Crane population, Indian Skimmer on Chambal, and Nawabganj waterfowl.",
+      "tags": [
+        "Sarus Crane",
+        "Indian Skimmer"
+      ],
+      "details": {
+        "keyBirds": "Sarus Crane & Indian Skimmer",
+        "iba": "Saman & Chambal"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10": {
+      "primaryCategoryId": "wetland-flyway",
+      "summary": "Kanwar Lake (Kabar Tal) Ramsar oxbow wetland and Greater Adjutant Storks near Bhagalpur.",
+      "tags": [
+        "Greater Adjutant",
+        "Kanwar Lake"
+      ],
+      "details": {
+        "keyBirds": "Greater Adjutant Stork",
+        "iba": "Kabar Tal & Nagi-Nakti"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-11": {
+      "primaryCategoryId": "himalayan-hornbill",
+      "summary": "Blood Pheasant (state bird), Fire-tailed Myzornis, and Satyr Tragopan.",
+      "tags": [
+        "Blood Pheasant",
+        "Satyr Tragopan"
+      ],
+      "details": {
+        "keyBirds": "Blood Pheasant & Tragopan",
+        "iba": "Khangchendzonga"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-12": {
+      "primaryCategoryId": "himalayan-hornbill",
+      "summary": "Great Hornbill, Rufous-necked Hornbill, and Bugun Liocichla in Eaglenest & Pakke.",
+      "tags": [
+        "Great Hornbill",
+        "Bugun Liocichla"
+      ],
+      "details": {
+        "keyBirds": "Great Hornbill & Bugun Liocichla",
+        "iba": "Eaglenest & Pakke"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13": {
+      "primaryCategoryId": "himalayan-hornbill",
+      "summary": "Blyth's Tragopan (state bird) and Amur Falcon roosting stopover at Doyang.",
+      "tags": [
+        "Amur Falcon",
+        "Blyth's Tragopan"
+      ],
+      "details": {
+        "keyBirds": "Amur Falcon & Blyth's Tragopan",
+        "iba": "Doyang & Fakim"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14": {
+      "primaryCategoryId": "himalayan-hornbill",
+      "summary": "Mrs. Hume's Pheasant (Nongin) and Loktak Lake migratory waterfowl.",
+      "tags": [
+        "Nongin Pheasant",
+        "Loktak"
+      ],
+      "details": {
+        "keyBirds": "Mrs. Hume's Pheasant",
+        "iba": "Loktak & Shiroi"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-15": {
+      "primaryCategoryId": "himalayan-hornbill",
+      "summary": "Mrs. Hume's Pheasant, Great Hornbill, and Dark-rumped Swift in Blue Mountain.",
+      "tags": [
+        "Hornbill",
+        "Pheasant"
+      ],
+      "details": {
+        "keyBirds": "Mrs. Hume's Pheasant",
+        "iba": "Phawngpui"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-16": {
+      "primaryCategoryId": "wetland-flyway",
+      "summary": "Rudrasagar Lake waterfowl, Green Imperial Pigeon, and Fairy Bluebird.",
+      "tags": [
+        "Rudrasagar",
+        "Imperial Pigeon"
+      ],
+      "details": {
+        "keyBirds": "Green Imperial Pigeon",
+        "iba": "Rudrasagar & Gumti"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17": {
+      "primaryCategoryId": "himalayan-hornbill",
+      "summary": "Hill Myna, Rufous-necked Hornbill, and Khasi Hills forest songbirds.",
+      "tags": [
+        "Hill Myna",
+        "Hornbill"
+      ],
+      "details": {
+        "keyBirds": "Hill Myna & Hornbill",
+        "iba": "Nokrek"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18": {
+      "primaryCategoryId": "wetland-flyway",
+      "summary": "White-winged Wood Duck, Bengal Florican, and Greater Adjutant Stork at Deepor Beel.",
+      "tags": [
+        "White-winged Duck",
+        "Bengal Florican"
+      ],
+      "details": {
+        "keyBirds": "White-winged Wood Duck",
+        "iba": "Deepor Beel & Manas"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19": {
+      "primaryCategoryId": "coastal-lagoon",
+      "summary": "Sundarbans Masked Finfoot & Kingfishers alongside Darjeeling Satyr Tragopan.",
+      "tags": [
+        "Masked Finfoot",
+        "Kingfishers"
+      ],
+      "details": {
+        "keyBirds": "Masked Finfoot & Goliath Heron",
+        "iba": "Sundarbans & Neora"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20": {
+      "primaryCategoryId": "wetland-flyway",
+      "summary": "Udhwa Lake Bird Sanctuary and Chota Nagpur dry-deciduous woodpeckers & rollers.",
+      "tags": [
+        "Udhwa Lake",
+        "Indian Roller"
+      ],
+      "details": {
+        "keyBirds": "Indian Roller & Waterfowl",
+        "iba": "Udhwa Lake"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21": {
+      "primaryCategoryId": "coastal-lagoon",
+      "summary": "Chilika Lake (Asia's largest brackish lagoon) hosting Flamingos, Irrawaddy gulls, and over 1M migratory birds.",
+      "tags": [
+        "Chilika Lagoon",
+        "Flamingos"
+      ],
+      "details": {
+        "keyBirds": "Greater Flamingo & Osprey",
+        "iba": "Chilika (Nalabana)"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22": {
+      "primaryCategoryId": "himalayan-hornbill",
+      "summary": "Hill Myna (Bastar state bird) and Indian Vulture cliffs.",
+      "tags": [
+        "Bastar Hill Myna",
+        "Vultures"
+      ],
+      "details": {
+        "keyBirds": "Bastar Hill Myna",
+        "iba": "Kanger Valley"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23": {
+      "primaryCategoryId": "arid-grassland-birds",
+      "summary": "Lesser Florican in Sailana, Indian Skimmer on Son-Chambal, and Bhoj Wetland Sarus.",
+      "tags": [
+        "Lesser Florican",
+        "Bhoj Wetland"
+      ],
+      "details": {
+        "keyBirds": "Lesser Florican & Skimmer",
+        "iba": "Sailana & Bhoj"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24": {
+      "primaryCategoryId": "coastal-lagoon",
+      "summary": "Flamingo City in Great Rann of Kachchh, Lesser Florican in Velavadar, and Nalsarovar waterfowl.",
+      "tags": [
+        "Flamingo City",
+        "Nalsarovar"
+      ],
+      "details": {
+        "keyBirds": "Greater & Lesser Flamingo",
+        "iba": "Rann of Kachchh & Nalsarovar"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25": {
+      "primaryCategoryId": "coastal-lagoon",
+      "summary": "Coastal waders, Plovers, and Little Terns.",
+      "tags": [
+        "Coastal Waders"
+      ],
+      "details": {
+        "keyBirds": "Plovers & Terns",
+        "iba": "Daman Coast"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-26": {
+      "primaryCategoryId": "himalayan-hornbill",
+      "summary": "Malabar Whistling Thrush and Sahyadri forest sunbirds.",
+      "tags": [
+        "Whistling Thrush"
+      ],
+      "details": {
+        "keyBirds": "Malabar Whistling Thrush",
+        "iba": "Dadra Forests"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27": {
+      "primaryCategoryId": "coastal-lagoon",
+      "summary": "Thane Creek Flamingos, Great Indian Bustard at Nannaj, and Forest Owlet in Melghat.",
+      "tags": [
+        "Thane Flamingos",
+        "Forest Owlet"
+      ],
+      "details": {
+        "keyBirds": "Lesser Flamingo & Forest Owlet",
+        "iba": "Thane Creek & Melghat"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28": {
+      "primaryCategoryId": "coastal-lagoon",
+      "summary": "Pulicat Lake Flamingos, Kolleru Pelicans, and critically endangered Jerdon's Courser.",
+      "tags": [
+        "Pulicat Flamingos",
+        "Kolleru Pelicans",
+        "Jerdon's Courser"
+      ],
+      "details": {
+        "keyBirds": "Spot-billed Pelican & Flamingo",
+        "iba": "Pulicat & Kolleru"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29": {
+      "primaryCategoryId": "himalayan-hornbill",
+      "summary": "Ranganathittu River Terns & Painted Storks, Kokkare Bellur Pelicans, and Great Hornbill.",
+      "tags": [
+        "Ranganathittu",
+        "Kokkare Bellur",
+        "Hornbill"
+      ],
+      "details": {
+        "keyBirds": "Spot-billed Pelican & River Tern",
+        "iba": "Ranganathittu"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30": {
+      "primaryCategoryId": "coastal-lagoon",
+      "summary": "Salim Ali Bird Sanctuary (Chorao mangroves) and Western Ghats Ruby-throated Bulbul.",
+      "tags": [
+        "Salim Ali Sanctuary",
+        "Bulbul"
+      ],
+      "details": {
+        "keyBirds": "Flame-throated Bulbul & Kingfishers",
+        "iba": "Chorao Island"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-31": {
+      "primaryCategoryId": "coastal-lagoon",
+      "summary": "Pelagic Sooty Terns and Brown Noddies nesting on Pitti Island.",
+      "tags": [
+        "Sooty Tern",
+        "Pitti Island"
+      ],
+      "details": {
+        "keyBirds": "Sooty Tern & Brown Noddy",
+        "iba": "Pitti Island"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32": {
+      "primaryCategoryId": "himalayan-hornbill",
+      "summary": "Great Hornbill (state bird) in Vazhachal, Thattekad endemics, and Kumarakom Herons.",
+      "tags": [
+        "Great Hornbill",
+        "Thattekad"
+      ],
+      "details": {
+        "keyBirds": "Great Hornbill & Malabar Trogon",
+        "iba": "Thattekad & Vembanad"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33": {
+      "primaryCategoryId": "coastal-lagoon",
+      "summary": "Point Calimere & Vedanthangal waterbirds, Nilgiri Laughingthrush, and Gulf of Mannar Flamingos.",
+      "tags": [
+        "Vedanthangal",
+        "Point Calimere"
+      ],
+      "details": {
+        "keyBirds": "Greater Flamingo & Painted Stork",
+        "iba": "Point Calimere & Vedanthangal"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34": {
+      "primaryCategoryId": "wetland-flyway",
+      "summary": "Oussudu Lake wintering waterfowl, Painted Storks, and Spoonbills.",
+      "tags": [
+        "Oussudu Lake",
+        "Spoonbill"
+      ],
+      "details": {
+        "keyBirds": "Eurasian Spoonbill & Storks",
+        "iba": "Oussudu"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-35": {
+      "primaryCategoryId": "himalayan-hornbill",
+      "summary": "Endemic Narcondam Hornbill, Nicobar Megapode, and Andaman Teal.",
+      "tags": [
+        "Narcondam Hornbill",
+        "Nicobar Megapode"
+      ],
+      "details": {
+        "keyBirds": "Narcondam Hornbill & Megapode",
+        "iba": "Narcondam & Great Nicobar"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    }
   },
   "records": {
-    "IN-08-105": { "primaryCategoryId": "wetland-flyway", "summary": "Keoladeo National Park (Bharatpur) is a UNESCO World Heritage wetland hosting over 370 resident and migratory bird species.", "tags": ["Keoladeo", "UNESCO", "Wetland Birds"], "details": { "sanctuary": "Keoladeo National Park", "speciesCount": "370+ Avian Species" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-21-386": { "primaryCategoryId": "coastal-lagoon", "summary": "Chilika Lake (Nalabana Bird Sanctuary) is India's largest wintering ground for Greater Flamingos and migratory waterfowl.", "tags": ["Chilika", "Flamingos", "Ramsar"], "details": { "sanctuary": "Nalabana (Chilika)", "speciesCount": "1M+ Wintering Waterbirds" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-24-468": { "primaryCategoryId": "coastal-lagoon", "summary": "Great Rann of Kachchh hosts India's largest Flamingo City breeding colony alongside Houbara Bustard in Banni.", "tags": ["Flamingo City", "Kachchh"], "details": { "sanctuary": "Flamingo City & Banni", "flagship": "Greater & Lesser Flamingos" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] },
-    "IN-08-114": { "primaryCategoryId": "arid-grassland-birds", "summary": "Desert National Park (Jaisalmer) is the primary stronghold of the critically endangered Great Indian Bustard (Godawan).", "tags": ["Great Indian Bustard", "Thar"], "details": { "sanctuary": "Desert National Park", "flagship": "Great Indian Bustard" }, "sources": [{ "sourceId": "moefcc-wii", "confidence": "high" }] }
+    "IN-08-105": {
+      "primaryCategoryId": "wetland-flyway",
+      "summary": "Keoladeo National Park (Bharatpur) is a UNESCO World Heritage wetland hosting over 370 resident and migratory bird species.",
+      "tags": [
+        "Keoladeo",
+        "UNESCO",
+        "Wetland Birds"
+      ],
+      "details": {
+        "sanctuary": "Keoladeo National Park",
+        "speciesCount": "370+ Avian Species"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-386": {
+      "primaryCategoryId": "coastal-lagoon",
+      "summary": "Chilika Lake (Nalabana Bird Sanctuary) is India's largest wintering ground for Greater Flamingos and migratory waterfowl.",
+      "tags": [
+        "Chilika",
+        "Flamingos",
+        "Ramsar"
+      ],
+      "details": {
+        "sanctuary": "Nalabana (Chilika)",
+        "speciesCount": "1M+ Wintering Waterbirds"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-468": {
+      "primaryCategoryId": "coastal-lagoon",
+      "summary": "Great Rann of Kachchh hosts India's largest Flamingo City breeding colony alongside Houbara Bustard in Banni.",
+      "tags": [
+        "Flamingo City",
+        "Kachchh"
+      ],
+      "details": {
+        "sanctuary": "Flamingo City & Banni",
+        "flagship": "Greater & Lesser Flamingos"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-114": {
+      "primaryCategoryId": "arid-grassland-birds",
+      "summary": "Desert National Park (Jaisalmer) is the primary stronghold of the critically endangered Great Indian Bustard (Godawan).",
+      "tags": [
+        "Great Indian Bustard",
+        "Thar"
+      ],
+      "details": {
+        "sanctuary": "Desert National Park",
+        "flagship": "Great Indian Bustard"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-01-003": {
+      "primaryCategoryId": "wetland-flyway",
+      "summary": "Leh Tso Kar and Changthang marshes are India premier breeding ground for Black-necked Cranes.",
+      "tags": [
+        "Black-necked Crane",
+        "Tso Kar"
+      ],
+      "details": {
+        "sanctuary": "Changthang",
+        "flagship": "Black-necked Crane"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-02-024": {
+      "primaryCategoryId": "wetland-flyway",
+      "summary": "Kangra Pong Dam Lake (Maharana Pratap Sagar) hosts over 100,000 wintering Bar-headed Geese.",
+      "tags": [
+        "Bar-headed Goose",
+        "Pong Dam"
+      ],
+      "details": {
+        "sanctuary": "Pong Dam Ramsar",
+        "flagship": "Bar-headed Goose"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05-066": {
+      "primaryCategoryId": "himalayan-hornbill",
+      "summary": "Nainital–Pangot–Corbett foothills host over 600 avian species including Great Hornbill and Cheer Pheasant.",
+      "tags": [
+        "Pangot",
+        "Great Hornbill"
+      ],
+      "details": {
+        "sanctuary": "Pangot & Corbett",
+        "speciesCount": "600+ Bird Species"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06-086": {
+      "primaryCategoryId": "wetland-flyway",
+      "summary": "Gurugram Sultanpur National Park Ramsar wetland welcomes wintering Painted Storks, Pelicans, and Cranes.",
+      "tags": [
+        "Sultanpur",
+        "Painted Stork"
+      ],
+      "details": {
+        "sanctuary": "Sultanpur NP",
+        "flagship": "Painted Stork"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07-094": {
+      "primaryCategoryId": "wetland-flyway",
+      "summary": "Delhi Yamuna floodplains and Okhla Bird Sanctuary support 300+ resident and migratory birds.",
+      "tags": [
+        "Okhla Sanctuary",
+        "Yamuna"
+      ],
+      "details": {
+        "sanctuary": "Okhla Bird Sanctuary",
+        "speciesCount": "300+ Species"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-146": {
+      "primaryCategoryId": "wetland-flyway",
+      "summary": "Agra Keetham (Soor Sarovar) and Chambal host Sarus Cranes and endangered Indian Skimmers.",
+      "tags": [
+        "Sarus Crane",
+        "Indian Skimmer"
+      ],
+      "details": {
+        "sanctuary": "Soor Sarovar & Chambal",
+        "flagship": "Indian Skimmer"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13-270": {
+      "primaryCategoryId": "himalayan-hornbill",
+      "summary": "Nagaland hosts Blyth Tragopan and massive annual Amur Falcon migratory roosts.",
+      "tags": [
+        "Amur Falcon",
+        "Blyth Tragopan"
+      ],
+      "details": {
+        "sanctuary": "Doyang & Kohima",
+        "flagship": "Amur Falcon"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18-313": {
+      "primaryCategoryId": "wetland-flyway",
+      "summary": "Kaziranga wetlands shelter Bengal Florican, White-winged Wood Duck, and Greater Adjutant Storks.",
+      "tags": [
+        "Bengal Florican",
+        "Adjutant Stork"
+      ],
+      "details": {
+        "sanctuary": "Kaziranga",
+        "flagship": "Bengal Florican"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-327": {
+      "primaryCategoryId": "himalayan-hornbill",
+      "summary": "Darjeeling Singalila & Senchal forests harbour Satyr Tragopan, Kalij Pheasant, and Sunbirds.",
+      "tags": [
+        "Satyr Tragopan",
+        "Singalila"
+      ],
+      "details": {
+        "sanctuary": "Singalila",
+        "flagship": "Satyr Tragopan"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-444": {
+      "primaryCategoryId": "wetland-flyway",
+      "summary": "Bhopal Bhoj Wetland Ramsar site supports resident Sarus Cranes and wintering ducks.",
+      "tags": [
+        "Bhoj Wetland",
+        "Sarus Crane"
+      ],
+      "details": {
+        "sanctuary": "Bhoj Wetland",
+        "flagship": "Sarus Crane"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-519": {
+      "primaryCategoryId": "coastal-lagoon",
+      "summary": "Mumbai–Thane Creek Flamingo Sanctuary hosts tens of thousands of wintering Lesser Flamingos.",
+      "tags": [
+        "Thane Creek",
+        "Lesser Flamingo"
+      ],
+      "details": {
+        "sanctuary": "Thane Creek",
+        "flagship": "Lesser Flamingo"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-545": {
+      "primaryCategoryId": "coastal-lagoon",
+      "summary": "East Godavari Coringa mangroves shelter Indian Skimmers, Painted Storks, and coastal kingfishers.",
+      "tags": [
+        "Coringa",
+        "Indian Skimmer"
+      ],
+      "details": {
+        "sanctuary": "Coringa",
+        "flagship": "Indian Skimmer"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-577": {
+      "primaryCategoryId": "himalayan-hornbill",
+      "summary": "Mysuru–Mandya Ranganathittu Bird Sanctuary hosts nesting River Terns, Spoonbills, and Pelicans.",
+      "tags": [
+        "Ranganathittu",
+        "River Tern"
+      ],
+      "details": {
+        "sanctuary": "Ranganathittu",
+        "flagship": "Spot-billed Pelican"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30-585": {
+      "primaryCategoryId": "coastal-lagoon",
+      "summary": "North Goa Salim Ali Bird Sanctuary (Chorao) protects estuarine kingfishers and mangrove herons.",
+      "tags": [
+        "Salim Ali",
+        "Chorao"
+      ],
+      "details": {
+        "sanctuary": "Salim Ali Sanctuary",
+        "flagship": "Kingfishers & Herons"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-595": {
+      "primaryCategoryId": "himalayan-hornbill",
+      "summary": "Ernakulam Thattekad Bird Sanctuary (Salim Ali) shelters Malabar Trogon, Frogmouth, and Hornbills.",
+      "tags": [
+        "Thattekad",
+        "Malabar Trogon"
+      ],
+      "details": {
+        "sanctuary": "Thattekad",
+        "flagship": "Malabar Trogon"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-603": {
+      "primaryCategoryId": "coastal-lagoon",
+      "summary": "Chennai Pallikaranai marsh and nearby Vedanthangal host thousands of Spot-billed Pelicans and Storks.",
+      "tags": [
+        "Vedanthangal",
+        "Pallikaranai"
+      ],
+      "details": {
+        "sanctuary": "Vedanthangal",
+        "flagship": "Spot-billed Pelican"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    }
   }
 }

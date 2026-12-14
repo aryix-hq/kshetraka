@@ -2,9 +2,10 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { BRAND } from "../config/brand";
 import { resolveAudioUrl } from "./audioUrl";
 import {
+  CENTRE_ELECTIONS_CHRONICLES,
   DOMAIN_STORIES,
-  ELECTIONS_CHRONICLES,
   POLITIES_CHRONICLES,
+  STATE_ELECTIONS_CHRONICLES,
   type TourStop
 } from "../data/editorialStories";
 import { isTemporalDataset, type LoadedDataset } from "../plugins/loader";
@@ -74,9 +75,11 @@ export function StoryRail({
   const chronicle =
     activeManifest?.domain === "polities" && activeManifest.year
       ? POLITIES_CHRONICLES[activeManifest.year]
-      : activeManifest?.domain === "elections" && activeManifest.year
-        ? ELECTIONS_CHRONICLES[activeManifest.year]
-        : undefined;
+      : activeManifest?.domain === "centre-elections" && activeManifest.year
+        ? CENTRE_ELECTIONS_CHRONICLES[activeManifest.year]
+        : activeManifest?.domain === "state-elections" && activeManifest.year
+          ? STATE_ELECTIONS_CHRONICLES[activeManifest.year]
+          : undefined;
 
   // Open StoryRail and reset stop index when a state scope is applied
   useEffect(() => {

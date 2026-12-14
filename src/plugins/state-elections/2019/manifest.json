@@ -1,0 +1,34 @@
+{
+  "id": "state-elections-2019",
+  "domain": "state-elections",
+  "temporalMode": "time-series",
+  "name": "State Elections: 2019–2021 Vidhan Sabhas",
+  "description": "2019-21 State Elections: Diverse federal mandates see YSRCP in AP, DMK in TN, LDF in Kerala, TMC in WB, JMM in Jharkhand, and NDA/BJP across UP, Bihar, and Northeast.",
+  "year": 2019,
+  "snapshotDate": "2019-05-30",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "state elections",
+    "vidhan sabha",
+    "legislative assembly",
+    "2019"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "State Vidhan Sabhas (2019)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "State Legislative Assemblies",
+      "confidence": "high"
+    }
+  ]
+}

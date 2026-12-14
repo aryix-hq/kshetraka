@@ -1,0 +1,36 @@
+{
+  "id": "centre-elections-1952",
+  "domain": "centre-elections",
+  "temporalMode": "time-series",
+  "name": "Centre Elections: 1st Lok Sabha (1952)",
+  "description": "1st Lok Sabha (1951-52): Indian National Congress wins 364/489 seats; Jawaharlal Nehru forms India first elected Union Government and inaugural Rajya Sabha.",
+  "year": 1952,
+  "snapshotDate": "1952-04-17",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "centre elections",
+    "lok sabha",
+    "rajya sabha",
+    "parliament",
+    "1952",
+    "jawaharlal nehru"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "1st Lok Sabha (1952)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "General Election 1952",
+      "confidence": "high"
+    }
+  ]
+}

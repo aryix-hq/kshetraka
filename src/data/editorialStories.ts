@@ -454,24 +454,57 @@ export const DOMAIN_STORIES: Record<string, DomainStory> = {
       }
     ]
   },
-  elections: {
-    domain: "elections",
+  "centre-elections": {
+    domain: "centre-elections",
     thesis:
-      "From the 1951–52 inaugural universal-adult-franchise ballot to 2024's 18th Lok Sabha, scrub India's Lok Sabha general elections, Rajya Sabha state representation, and Vidhan Sabha federal milestones.",
+      "Scrub all 18 Lok Sabha General Elections (1952–2024), Union Governments formed, Prime Ministers, and Rajya Sabha state representation.",
     calloutStat: "18",
-    calloutLabel: "General Elections (1952–2024)",
+    calloutLabel: "Lok Sabha Elections (1952–2024)",
     tourStops: [
       {
         regionId: "IN-07-094",
         title: "Parliament of India, New Delhi",
-        story: "Seat of the 543-member Lok Sabha and 245-member Rajya Sabha, anchoring India's parliamentary democracy since 1952.",
-        narrationText: "New Delhi houses the Lok Sabha and Rajya Sabha, anchoring India's parliamentary democracy since 1952."
+        story: "Seat of the 543-member Lok Sabha and 245-member Rajya Sabha, anchoring India's Union Parliament since 1952.",
+        narrationText: "New Delhi houses the Lok Sabha and Rajya Sabha, anchoring India's Union Parliament since 1952."
+      }
+    ]
+  },
+  "state-elections": {
+    domain: "state-elections",
+    thesis:
+      "Track India's State Vidhan Sabha (Legislative Assembly) eras from 1952 inaugural Congress assemblies and 1957 Kerala CPI to 1967 SVD coalitions and today's multi-party federal landscape.",
+    calloutStat: "31",
+    calloutLabel: "State & UT Legislatures",
+    tourStops: [
+      {
+        regionId: "IN-32-601",
+        title: "Kerala Vidhan Sabha, Thiruvananthapuram",
+        story: "In 1957, Kerala's Vidhan Sabha elected the world's first democratically elected Communist state government.",
+        narrationText: "In 1957, Kerala's Vidhan Sabha elected the world's first democratically elected Communist state government."
+      },
+      {
+        regionId: "IN-33-603",
+        title: "Tamil Nadu Vidhan Sabha, Chennai",
+        story: "Since 1967, Tamil Nadu's 234-seat Vidhan Sabha has been shaped by Dravidian parties DMK and AIADMK.",
+        narrationText: "Since 1967, Tamil Nadu's Vidhan Sabha has been shaped by Dravidian parties."
+      },
+      {
+        regionId: "IN-19-342",
+        title: "West Bengal Vidhan Sabha, Kolkata",
+        story: "West Bengal's 294-seat assembly saw 34 years of Left Front governance (1977–2011) followed by Trinamool Congress mandates.",
+        narrationText: "West Bengal's assembly saw thirty-four years of Left Front governance followed by Trinamool Congress mandates."
+      },
+      {
+        regionId: "IN-09-157",
+        title: "Uttar Pradesh Vidhan Sabha, Lucknow",
+        story: "India's largest bicameral state legislature comprises a 403-seat Vidhan Sabha and 100-seat Vidhan Parishad.",
+        narrationText: "Uttar Pradesh has India's largest state legislature with four hundred three Vidhan Sabha seats."
       }
     ]
   }
 };
 
-export const ELECTIONS_CHRONICLES: Record<number, YearChronicle> = {
+export const CENTRE_ELECTIONS_CHRONICLES: Record<number, YearChronicle> = {
   1952: { year: 1952, headline: "1st Lok Sabha — Jawaharlal Nehru", summary: "Indian National Congress wins 364/489 seats in India's inaugural general election alongside State Vidhan Sabhas.", keyChanges: ["First universal adult franchise election", "PM Jawaharlal Nehru", "Inaugural Rajya Sabha constituted"], focusRegionId: "IN-07-094", narrationText: "1952. Indian National Congress wins the first Lok Sabha election under Prime Minister Jawaharlal Nehru." },
   1957: { year: 1957, headline: "2nd Lok Sabha — Jawaharlal Nehru", summary: "Congress wins 371/494 seats at the Centre while Kerala Vidhan Sabha elects the world's first Communist state government.", keyChanges: ["PM Jawaharlal Nehru re-elected", "CPI forms Kerala Vidhan Sabha government"], focusRegionId: "IN-07-094", narrationText: "1957. Congress retains the second Lok Sabha, while Kerala elects a Communist state government." },
   1962: { year: 1962, headline: "3rd Lok Sabha — Jawaharlal Nehru", summary: "Congress wins 361/494 seats; Nehru leads the third Lok Sabha, succeeded later in the term by Lal Bahadur Shastri and Indira Gandhi.", keyChanges: ["3rd Lok Sabha formed", "PM Jawaharlal Nehru (later Shastri & Indira Gandhi)"], focusRegionId: "IN-07-094", narrationText: "1962. Congress wins the third Lok Sabha election under Prime Minister Jawaharlal Nehru." },
@@ -490,6 +523,19 @@ export const ELECTIONS_CHRONICLES: Record<number, YearChronicle> = {
   2014: { year: 2014, headline: "16th Lok Sabha — Narendra Modi", summary: "BJP wins 282/543 seats (NDA 336), India's first single-party majority since 1984; Narendra Modi becomes PM.", keyChanges: ["BJP single-party majority (282)", "PM Narendra Modi"], focusRegionId: "IN-07-094", narrationText: "2014. Narendra Modi becomes Prime Minister as the BJP wins a single-party majority." },
   2019: { year: 2019, headline: "17th Lok Sabha — Narendra Modi", summary: "BJP expands to 303/543 seats (NDA 353), returning Narendra Modi as Prime Minister.", keyChanges: ["BJP wins 303 seats", "PM Narendra Modi"], focusRegionId: "IN-07-094", narrationText: "2019. Narendra Modi returns as Prime Minister with 303 BJP seats in the seventeenth Lok Sabha." },
   2024: { year: 2024, headline: "18th Lok Sabha — Narendra Modi (NDA)", summary: "NDA wins 293/543 seats (BJP 240, INDIA bloc 234); Narendra Modi forms a coalition Union Government.", keyChanges: ["NDA 293 vs INDIA bloc 234", "PM Narendra Modi coalition term"], focusRegionId: "IN-07-094", narrationText: "2024. The NDA wins 293 seats in the eighteenth Lok Sabha under Prime Minister Narendra Modi." }
+};
+
+export const STATE_ELECTIONS_CHRONICLES: Record<number, YearChronicle> = {
+  1952: { year: 1952, headline: "Inaugural State Vidhan Sabhas (1952)", summary: "Indian National Congress sweeps inaugural Part A and Part B State Legislative Assemblies across India.", keyChanges: ["First State Vidhan Sabhas", "Congress majorities in states"], focusRegionId: "IN-09-157", narrationText: "1952. Inaugural State Vidhan Sabhas are elected across India under universal adult franchise." },
+  1957: { year: 1957, headline: "Kerala CPI Milestone (1957)", summary: "While Congress holds most states, Kerala elects the world's first Communist state government under E. M. S. Namboodiripad.", keyChanges: ["Kerala CPI government", "First non-Congress state ministry"], focusRegionId: "IN-32-601", narrationText: "1957. Kerala's Vidhan Sabha elects the world's first democratically elected Communist state government." },
+  1967: { year: 1967, headline: "Non-Congress SVD & DMK Wave (1967)", summary: "DMK sweeps Madras State and Samyukta Vidhayak Dal coalitions win UP, Bihar, Punjab, West Bengal, and Odisha.", keyChanges: ["DMK wins Tamil Nadu", "SVD coalitions across northern states"], focusRegionId: "IN-33-603", narrationText: "1967. Non-Congress coalitions and the DMK in Tamil Nadu transform India's state assembly politics." },
+  1977: { year: 1977, headline: "Janata & Left Front State Era (1977)", summary: "Janata Party sweeps northern Vidhan Sabhas while CPI(M)-led Left Front begins a 34-year tenure in West Bengal.", keyChanges: ["Left Front begins 34-year WB rule", "AIADMK wins Tamil Nadu"], focusRegionId: "IN-19-342", narrationText: "1977. Janata Party wins northern state assemblies while the Left Front takes office in West Bengal." },
+  1989: { year: 1989, headline: "Regional Pluralism in States (1989–91)", summary: "Regional forces—TDP, AGP, DMK, Shiv Sena, SP, BSP, and Janata Dal—anchor State Vidhan Sabhas.", keyChanges: ["Rise of regional state parties", "Competitive multi-party assemblies"], focusRegionId: "IN-28-536", narrationText: "1989 to 1991. Regional parties become decisive forces across State Vidhan Sabhas." },
+  1999: { year: 1999, headline: "New State Assemblies (1999–2000)", summary: "Chhattisgarh, Uttarakhand, and Jharkhand constitute new State Vidhan Sabhas in November 2000.", keyChanges: ["3 new state assemblies", "Coalition-era state governance"], focusRegionId: "IN-22-410", narrationText: "1999 to 2000. New State Vidhan Sabhas are formed for Chhattisgarh, Uttarakhand, and Jharkhand." },
+  2009: { year: 2009, headline: "2009–2011 State Assembly Shifts", summary: "Trinamool Congress ends 34 years of Left Front rule in West Bengal (2011) alongside strong state mandates for BJD, AIADMK, and NDA.", keyChanges: ["TMC wins West Bengal (2011)", "BJD & AIADMK mandates"], focusRegionId: "IN-19-342", narrationText: "2009 to 2011. Trinamool Congress ends thirty-four years of Left Front rule in West Bengal." },
+  2014: { year: 2014, headline: "Telangana & NDA State Expansion (2014–16)", summary: "Telangana forms its inaugural Vidhan Sabha under TRS, AAP wins Delhi, and BJP-NDA expands across major states.", keyChanges: ["Telangana 1st Vidhan Sabha", "NDA wins MH, HR, JH, AS"], focusRegionId: "IN-28-536", narrationText: "2014 to 2016. Telangana forms its first Vidhan Sabha while BJP-NDA expands across several states." },
+  2019: { year: 2019, headline: "2019–2021 Diverse Federal Mandates", summary: "State Vidhan Sabhas return YSRCP in AP, DMK in TN, LDF in Kerala, TMC in WB, JMM in Jharkhand, and NDA in UP & Bihar.", keyChanges: ["Distinct state vs Centre verdicts", "Strong regional leadership"], focusRegionId: "IN-33-603", narrationText: "2019 to 2021. Voters deliver distinct state-level mandates across India's Vidhan Sabhas." },
+  2024: { year: 2024, headline: "2024 Federal Vidhan Sabha Map", summary: "NDA wins Andhra Pradesh, Odisha, Haryana, and Maharashtra; INDIA bloc wins Jharkhand and Jammu & Kashmir.", keyChanges: ["NDA wins AP, OD, HR, MH", "INDIA bloc wins JH & J&K"], focusRegionId: "IN-21-386", narrationText: "2024. State Vidhan Sabhas reflect India's vibrant multi-party federal landscape." }
 };
 
 export const POLITIES_CHRONICLES: Record<number, YearChronicle> = {

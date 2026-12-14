@@ -1,0 +1,36 @@
+{
+  "id": "centre-elections-2019",
+  "domain": "centre-elections",
+  "temporalMode": "time-series",
+  "name": "Centre Elections: 17th Lok Sabha (2019)",
+  "description": "17th Lok Sabha (2019): BJP expands to 303/543 seats (NDA 353), returning Narendra Modi as Prime Minister.",
+  "year": 2019,
+  "snapshotDate": "2019-05-30",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "centre elections",
+    "lok sabha",
+    "rajya sabha",
+    "parliament",
+    "2019",
+    "narendra modi"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "17th Lok Sabha (2019)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "General Election 2019",
+      "confidence": "high"
+    }
+  ]
+}

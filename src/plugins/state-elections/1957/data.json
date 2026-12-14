@@ -1,0 +1,761 @@
+{
+  "coverageMode": "complete",
+  "year": 1957,
+  "snapshotDate": "1957-04-05",
+  "categories": {
+    "congress-states": {
+      "categoryId": "congress-states",
+      "label": "Congress-Led State Era",
+      "paletteToken": "indus-cerulean"
+    },
+    "left-regional": {
+      "categoryId": "left-regional",
+      "label": "Left / Communist State Milestone",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "janata-regional": {
+      "categoryId": "janata-regional",
+      "label": "Janata & Left Front Era",
+      "paletteToken": "cardamom-sage"
+    },
+    "regional-coalition": {
+      "categoryId": "regional-coalition",
+      "label": "Regional & SVD Coalitions",
+      "paletteToken": "peacock-teal"
+    },
+    "bjp-nda-states": {
+      "categoryId": "bjp-nda-states",
+      "label": "NDA & Regional Bipolar Era",
+      "paletteToken": "ochre-saffron"
+    },
+    "federal-mix": {
+      "categoryId": "federal-mix",
+      "label": "2024 Federal Multi-Party Landscape",
+      "paletteToken": "turmeric-gold"
+    }
+  },
+  "stateDefaults": {
+    "IN-01": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Jammu & Kashmir Vidhan Sabha (1957 era): 90-seat Legislative Assembly electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Jammu & Kashmir"
+      ],
+      "details": {
+        "legislature": "90-seat Legislative Assembly",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-99": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Ladakh Vidhan Sabha (1957 era): Hill Development Councils electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Ladakh"
+      ],
+      "details": {
+        "legislature": "Hill Development Councils",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-02": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Himachal Pradesh Vidhan Sabha (1957 era): 68-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Himachal Pradesh"
+      ],
+      "details": {
+        "legislature": "68-seat Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Punjab Vidhan Sabha (1957 era): 117-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Punjab"
+      ],
+      "details": {
+        "legislature": "117-seat Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Chandigarh Vidhan Sabha (1957 era): Union Territory electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Chandigarh"
+      ],
+      "details": {
+        "legislature": "Union Territory",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Uttarakhand Vidhan Sabha (1957 era): 70-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Uttarakhand"
+      ],
+      "details": {
+        "legislature": "70-seat Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Haryana Vidhan Sabha (1957 era): 90-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Haryana"
+      ],
+      "details": {
+        "legislature": "90-seat Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Delhi Vidhan Sabha (1957 era): 70-seat Delhi Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Delhi"
+      ],
+      "details": {
+        "legislature": "70-seat Delhi Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Rajasthan Vidhan Sabha (1957 era): 200-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Rajasthan"
+      ],
+      "details": {
+        "legislature": "200-seat Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Uttar Pradesh Vidhan Sabha (1957 era): 403-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Uttar Pradesh"
+      ],
+      "details": {
+        "legislature": "403-seat Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Bihar Vidhan Sabha (1957 era): 243-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Bihar"
+      ],
+      "details": {
+        "legislature": "243-seat Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-11": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Sikkim Vidhan Sabha (1957 era): 32-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Sikkim"
+      ],
+      "details": {
+        "legislature": "32-seat Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-12": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Arunachal Pradesh Vidhan Sabha (1957 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Arunachal Pradesh"
+      ],
+      "details": {
+        "legislature": "60-seat Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Nagaland Vidhan Sabha (1957 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Nagaland"
+      ],
+      "details": {
+        "legislature": "60-seat Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Manipur Vidhan Sabha (1957 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Manipur"
+      ],
+      "details": {
+        "legislature": "60-seat Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-15": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Mizoram Vidhan Sabha (1957 era): 40-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Mizoram"
+      ],
+      "details": {
+        "legislature": "40-seat Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-16": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Tripura Vidhan Sabha (1957 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Tripura"
+      ],
+      "details": {
+        "legislature": "60-seat Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Meghalaya Vidhan Sabha (1957 era): 60-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Meghalaya"
+      ],
+      "details": {
+        "legislature": "60-seat Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Assam Vidhan Sabha (1957 era): 126-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Assam"
+      ],
+      "details": {
+        "legislature": "126-seat Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19": {
+      "primaryCategoryId": "left-regional",
+      "summary": "West Bengal Vidhan Sabha (1957 era): 294-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "West Bengal"
+      ],
+      "details": {
+        "legislature": "294-seat Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Jharkhand Vidhan Sabha (1957 era): 81-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Jharkhand"
+      ],
+      "details": {
+        "legislature": "81-seat Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Odisha Vidhan Sabha (1957 era): 147-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Odisha"
+      ],
+      "details": {
+        "legislature": "147-seat Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Chhattisgarh Vidhan Sabha (1957 era): 90-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Chhattisgarh"
+      ],
+      "details": {
+        "legislature": "90-seat Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Madhya Pradesh Vidhan Sabha (1957 era): 230-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Madhya Pradesh"
+      ],
+      "details": {
+        "legislature": "230-seat Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Gujarat Vidhan Sabha (1957 era): 182-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Gujarat"
+      ],
+      "details": {
+        "legislature": "182-seat Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Daman & Diu Vidhan Sabha (1957 era): Union Territory electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Daman & Diu"
+      ],
+      "details": {
+        "legislature": "Union Territory",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-26": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Dadra & Nagar Haveli Vidhan Sabha (1957 era): Union Territory electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Dadra & Nagar Haveli"
+      ],
+      "details": {
+        "legislature": "Union Territory",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Maharashtra Vidhan Sabha (1957 era): 288-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Maharashtra"
+      ],
+      "details": {
+        "legislature": "288-seat Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Andhra Pradesh & Telangana Vidhan Sabha (1957 era): 175-seat AP & 119-seat Telangana Vidhan Sabhas electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Andhra Pradesh & Telangana"
+      ],
+      "details": {
+        "legislature": "175-seat AP & 119-seat Telangana Vidhan Sabhas",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Karnataka Vidhan Sabha (1957 era): 224-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Karnataka"
+      ],
+      "details": {
+        "legislature": "224-seat Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Goa Vidhan Sabha (1957 era): 40-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Goa"
+      ],
+      "details": {
+        "legislature": "40-seat Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-31": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Lakshadweep Vidhan Sabha (1957 era): Union Territory electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Lakshadweep"
+      ],
+      "details": {
+        "legislature": "Union Territory",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Kerala Vidhan Sabha (1957 era): 140-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Kerala"
+      ],
+      "details": {
+        "legislature": "140-seat Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Tamil Nadu Vidhan Sabha (1957 era): 234-seat Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Tamil Nadu"
+      ],
+      "details": {
+        "legislature": "234-seat Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Puducherry Vidhan Sabha (1957 era): 30-seat Puducherry Vidhan Sabha electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Puducherry"
+      ],
+      "details": {
+        "legislature": "30-seat Puducherry Vidhan Sabha",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-35": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Andaman & Nicobar Vidhan Sabha (1957 era): Union Territory electing state representatives under ECI oversight.",
+      "tags": [
+        "Vidhan Sabha 1957",
+        "Andaman & Nicobar"
+      ],
+      "details": {
+        "legislature": "Union Territory",
+        "era": "1957 Vidhan Sabhas — Kerala CPI Milestone"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    }
+  },
+  "records": {
+    "IN-32-601": {
+      "primaryCategoryId": "left-regional",
+      "summary": "Thiruvananthapuram (Kerala Vidhan Sabha, 1957): 140-seat assembly noted for the historic 1957 CPI mandate and alternating LDF/UDF alliances.",
+      "tags": [
+        "Kerala Vidhan Sabha",
+        "1957"
+      ],
+      "details": {
+        "seats": "140 Seats",
+        "pattern": "LDF / UDF"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-603": {
+      "primaryCategoryId": "congress-states",
+      "summary": "Chennai (Tamil Nadu Vidhan Sabha, 1957): 234-seat assembly led by Dravidian parties DMK and AIADMK since 1967.",
+      "tags": [
+        "Tamil Nadu Vidhan Sabha",
+        "1957"
+      ],
+      "details": {
+        "seats": "234 Seats",
+        "pattern": "DMK / AIADMK"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-342": {
+      "primaryCategoryId": "congress-states",
+      "summary": "Kolkata (West Bengal Vidhan Sabha, 1957): 294-seat assembly marked by 34-year Left Front rule (1977–2011) and TMC mandates since 2011.",
+      "tags": [
+        "West Bengal Vidhan Sabha",
+        "1957"
+      ],
+      "details": {
+        "seats": "294 Seats",
+        "pattern": "Left Front / TMC"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-157": {
+      "primaryCategoryId": "regional-coalition",
+      "summary": "Lucknow (Uttar Pradesh Vidhan Sabha, 1957): India largest 403-seat state legislature alongside a 100-seat Vidhan Parishad.",
+      "tags": [
+        "UP Vidhan Sabha",
+        "1957"
+      ],
+      "details": {
+        "seats": "403 Seats",
+        "council": "100-seat Vidhan Parishad"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    }
+  }
+}

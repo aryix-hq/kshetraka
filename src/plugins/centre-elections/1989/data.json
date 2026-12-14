@@ -1,0 +1,745 @@
+{
+  "coverageMode": "complete",
+  "year": 1989,
+  "snapshotDate": "1989-12-02",
+  "categories": {
+    "inc-majority": {
+      "categoryId": "inc-majority",
+      "label": "Indian National Congress Majority",
+      "paletteToken": "indus-cerulean"
+    },
+    "inc-coalition": {
+      "categoryId": "inc-coalition",
+      "label": "Congress Minority / Coalition",
+      "paletteToken": "peacock-teal"
+    },
+    "janata-coalition": {
+      "categoryId": "janata-coalition",
+      "label": "Janata Party / National Front",
+      "paletteToken": "cardamom-sage"
+    },
+    "united-front": {
+      "categoryId": "united-front",
+      "label": "United Front Coalition",
+      "paletteToken": "deccan-slate"
+    },
+    "upa-coalition": {
+      "categoryId": "upa-coalition",
+      "label": "United Progressive Alliance (UPA)",
+      "paletteToken": "turmeric-gold"
+    },
+    "nda-coalition": {
+      "categoryId": "nda-coalition",
+      "label": "National Democratic Alliance (NDA)",
+      "paletteToken": "ochre-saffron"
+    }
+  },
+  "stateDefaults": {
+    "IN-01": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Jammu & Kashmir (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 4 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:4"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "4 seats from Jammu & Kashmir"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-99": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Ladakh (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 0 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:0"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "0 seats from Ladakh"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-02": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Himachal Pradesh (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 3 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:3"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "3 seats from Himachal Pradesh"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Punjab (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 7 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:7"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "7 seats from Punjab"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Chandigarh (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 0 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:0"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "0 seats from Chandigarh"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Uttarakhand (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 3 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:3"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "3 seats from Uttarakhand"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Haryana (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 5 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:5"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "5 seats from Haryana"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Delhi (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 3 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:3"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "3 seats from Delhi"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Rajasthan (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 10 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:10"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "10 seats from Rajasthan"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Uttar Pradesh (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 31 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:31"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "31 seats from Uttar Pradesh"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Bihar (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 16 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:16"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "16 seats from Bihar"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-11": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Sikkim (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 1 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:1"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "1 seats from Sikkim"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-12": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Arunachal Pradesh (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 1 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:1"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "1 seats from Arunachal Pradesh"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Nagaland (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 1 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:1"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "1 seats from Nagaland"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Manipur (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 1 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:1"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "1 seats from Manipur"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-15": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Mizoram (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 1 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:1"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "1 seats from Mizoram"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-16": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Tripura (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 1 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:1"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "1 seats from Tripura"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Meghalaya (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 1 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:1"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "1 seats from Meghalaya"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Assam (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 7 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:7"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "7 seats from Assam"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "West Bengal (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 16 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:16"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "16 seats from West Bengal"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Jharkhand (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 6 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:6"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "6 seats from Jharkhand"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Odisha (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 10 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:10"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "10 seats from Odisha"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Chhattisgarh (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 5 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:5"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "5 seats from Chhattisgarh"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Madhya Pradesh (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 11 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:11"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "11 seats from Madhya Pradesh"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Gujarat (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 11 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:11"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "11 seats from Gujarat"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Daman & Diu (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 0 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:0"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "0 seats from Daman & Diu"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-26": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Dadra & Nagar Haveli (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 0 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:0"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "0 seats from Dadra & Nagar Haveli"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Maharashtra (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 19 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:19"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "19 seats from Maharashtra"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Andhra Pradesh & Telangana (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 18 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:18"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "18 seats from Andhra Pradesh & Telangana"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Karnataka (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 12 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:12"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "12 seats from Karnataka"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Goa (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 1 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:1"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "1 seats from Goa"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-31": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Lakshadweep (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 0 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:0"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "0 seats from Lakshadweep"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Kerala (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 9 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:9"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "9 seats from Kerala"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Tamil Nadu (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 18 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:18"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "18 seats from Tamil Nadu"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Puducherry (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 1 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:1"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "1 seats from Puducherry"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-35": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "Andaman & Nicobar (1989 9th Lok Sabha): Union Govt led by V. P. Singh (National Front (Janata Dal)); 0 Rajya Sabha seats.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "RS:0"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha — PM V. P. Singh",
+        "rajyaSabha": "0 seats from Andaman & Nicobar"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    }
+  },
+  "records": {
+    "IN-07-094": {
+      "primaryCategoryId": "janata-coalition",
+      "summary": "New Delhi (1989): 9th Lok Sabha — National Front (Janata Dal) forms the Union Government with V. P. Singh as Prime Minister.",
+      "tags": [
+        "9th Lok Sabha",
+        "V. P. Singh",
+        "National Front (Janata Dal)"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha",
+        "primeMinister": "V. P. Singh",
+        "coalition": "National Front (Janata Dal)"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "centre-elections-1962",
+  "domain": "centre-elections",
+  "temporalMode": "time-series",
+  "name": "Centre Elections: 3rd Lok Sabha (1962)",
+  "description": "3rd Lok Sabha (1962): Congress wins 361/494 seats; Jawaharlal Nehru continues as Prime Minister, succeeded later in the term by Lal Bahadur Shastri and Indira Gandhi.",
+  "year": 1962,
+  "snapshotDate": "1962-04-02",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "centre elections",
+    "lok sabha",
+    "rajya sabha",
+    "parliament",
+    "1962",
+    "jawaharlal nehru"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "3rd Lok Sabha (1962)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "General Election 1962",
+      "confidence": "high"
+    }
+  ]
+}

@@ -22,7 +22,8 @@ const DOMAIN_SYNONYMS: Record<string, string[]> = {
   "wildlife-and-fauna": ["animal", "animals", "wildlife", "tiger", "lion", "rhino", "snow leopard", "national park", "fauna"],
   "birds-of-india": ["bird", "birds", "avian", "sanctuary", "bustard", "sarus", "hornbill", "flamingo"],
   "vegetation-and-forests": ["vegetation", "forest", "forests", "evergreen", "deciduous", "mangrove", "alpine", "shola"],
-  elections: ["election", "elections", "lok sabha", "rajya sabha", "vidhan sabha", "parliament", "eci", "vote"]
+  "centre-elections": ["centre election", "centre elections", "lok sabha", "rajya sabha", "parliament", "prime minister", "eci"],
+  "state-elections": ["state election", "state elections", "vidhan sabha", "assembly", "chief minister", "mla"]
 };
 
 function fold(s: string): string {
@@ -67,7 +68,8 @@ export function UnifiedSearch({ activeDomain, plugins = [], onSelectEntry }: Uni
           "wildlife-and-fauna",
           "birds-of-india",
           "vegetation-and-forests",
-          "elections"
+          "centre-elections",
+          "state-elections"
         ];
     for (const domain of shardsToLoad) {
       if (!loadedShardsRef.current.has(domain)) {

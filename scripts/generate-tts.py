@@ -56,8 +56,12 @@ def extract_narrations() -> dict[str, str]:
 
     items: dict[str, str] = {}
 
-    # 1. Chronicles: POLITIES_CHRONICLES and ELECTIONS_CHRONICLES
-    for const_name, prefix in (("POLITIES_CHRONICLES", "polities"), ("ELECTIONS_CHRONICLES", "elections")):
+    # 1. Chronicles: POLITIES_CHRONICLES, CENTRE_ELECTIONS_CHRONICLES, STATE_ELECTIONS_CHRONICLES
+    for const_name, prefix in (
+        ("POLITIES_CHRONICLES", "polities"),
+        ("CENTRE_ELECTIONS_CHRONICLES", "centre-elections"),
+        ("STATE_ELECTIONS_CHRONICLES", "state-elections"),
+    ):
         block_m = re.search(
             rf"export const {const_name}[^=]*=\s*\{{(.*?)\n\}};",
             src,
@@ -103,7 +107,7 @@ def extract_narrations() -> dict[str, str]:
                 if isinstance(rec, dict) and rec.get("summary") and key not in items:
                     items[key] = rec["summary"]
             for sc, srec in (djson.get("stateDefaults") or {}).items():
-                if domain == "elections":
+                if domain in ("centre-elections", "state-elections"):
                     continue
                 skey = f"state-{domain}-{sc}"
                 if isinstance(srec, dict) and srec.get("summary") and skey not in items:

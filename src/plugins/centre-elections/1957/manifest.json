@@ -1,0 +1,36 @@
+{
+  "id": "centre-elections-1957",
+  "domain": "centre-elections",
+  "temporalMode": "time-series",
+  "name": "Centre Elections: 2nd Lok Sabha (1957)",
+  "description": "2nd Lok Sabha (1957): Congress wins 371/494 seats under Prime Minister Jawaharlal Nehru.",
+  "year": 1957,
+  "snapshotDate": "1957-04-05",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "centre elections",
+    "lok sabha",
+    "rajya sabha",
+    "parliament",
+    "1957",
+    "jawaharlal nehru"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "2nd Lok Sabha (1957)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "General Election 1957",
+      "confidence": "high"
+    }
+  ]
+}

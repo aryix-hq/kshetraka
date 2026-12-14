@@ -1,0 +1,36 @@
+{
+  "id": "centre-elections-2009",
+  "domain": "centre-elections",
+  "temporalMode": "time-series",
+  "name": "Centre Elections: 15th Lok Sabha (2009)",
+  "description": "15th Lok Sabha (2009): UPA wins 262/543 seats, returning Manmohan Singh as Prime Minister.",
+  "year": 2009,
+  "snapshotDate": "2009-05-22",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "centre elections",
+    "lok sabha",
+    "rajya sabha",
+    "parliament",
+    "2009",
+    "manmohan singh"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "15th Lok Sabha (2009)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "General Election 2009",
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "centre-elections-2014",
+  "domain": "centre-elections",
+  "temporalMode": "time-series",
+  "name": "Centre Elections: 16th Lok Sabha (2014)",
+  "description": "16th Lok Sabha (2014): BJP wins an outright single-party majority (282/543; NDA 336) under Prime Minister Narendra Modi.",
+  "year": 2014,
+  "snapshotDate": "2014-05-26",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "centre elections",
+    "lok sabha",
+    "rajya sabha",
+    "parliament",
+    "2014",
+    "narendra modi"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "16th Lok Sabha (2014)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "General Election 2014",
+      "confidence": "high"
+    }
+  ]
+}

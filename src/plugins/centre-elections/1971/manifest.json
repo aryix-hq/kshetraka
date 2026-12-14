@@ -1,0 +1,36 @@
+{
+  "id": "centre-elections-1971",
+  "domain": "centre-elections",
+  "temporalMode": "time-series",
+  "name": "Centre Elections: 5th Lok Sabha (1971)",
+  "description": "5th Lok Sabha (1971): Indira Gandhi INC(R) wins a two-thirds majority (352/518) in the Lok Sabha.",
+  "year": 1971,
+  "snapshotDate": "1971-03-15",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "centre elections",
+    "lok sabha",
+    "rajya sabha",
+    "parliament",
+    "1971",
+    "indira gandhi"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Wikipedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "5th Lok Sabha (1971)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "General Election 1971",
+      "confidence": "high"
+    }
+  ]
+}
