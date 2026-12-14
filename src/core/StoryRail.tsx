@@ -1,11 +1,10 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { BRAND } from "../config/brand";
-import audioManifestJson from "../data/audioManifest.json";
+import { resolveAudioUrl } from "./audioUrl";
 import { DOMAIN_STORIES, POLITIES_CHRONICLES, type TourStop } from "../data/editorialStories";
 import { isTemporalDataset, type LoadedDataset } from "../plugins/loader";
 import type { PluginManifest, RegionsIndexFile } from "../types/plugin";
 
-const AUDIO_MANIFEST = audioManifestJson as Record<string, string>;
 
 interface StoryRailProps {
   activeManifest: PluginManifest | null;
@@ -180,7 +179,7 @@ export function StoryRail({
     stopSpeech();
     const myGen = genIdRef.current;
 
-    const pregenUrl = audioMode === "studio" && audioKey ? AUDIO_MANIFEST[audioKey] : undefined;
+    const pregenUrl = audioMode === "studio" ? resolveAudioUrl(audioKey) : undefined;
     if (pregenUrl) {
       const el = audioElRef.current ?? new Audio();
       audioElRef.current = el;
