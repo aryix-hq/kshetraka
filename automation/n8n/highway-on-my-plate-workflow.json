@@ -1,0 +1,102 @@
+{
+  "name": "Highway on My Plate — Multi-Theme Research & Attribution Pipeline",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "highway-on-my-plate",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "id": "homp-webhook",
+      "name": "Trigger Research",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [120, 260]
+    },
+    {
+      "parameters": {
+        "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLJuI8TslmruC0MPmnU0UCsCs3l5uNoudH",
+        "options": {
+          "timeout": 15000,
+          "response": {
+            "response": {
+              "responseFormat": "text"
+            }
+          }
+        }
+      },
+      "id": "homp-youtube-rss",
+      "name": "Fetch YouTube Playlist RSS",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [360, 140],
+      "continueOnFail": true
+    },
+    {
+      "parameters": {
+        "url": "https://www.penguin.co.in/book/highway-on-my-plate-ii/",
+        "options": {
+          "timeout": 15000,
+          "response": {
+            "response": {
+              "responseFormat": "text"
+            }
+          }
+        }
+      },
+      "id": "homp-penguin-book",
+      "name": "Fetch Penguin Book II",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [360, 280],
+      "continueOnFail": true
+    },
+    {
+      "parameters": {
+        "url": "https://open.spotify.com/show/4dWBebBv0a0MxHywdlTLuG",
+        "options": {
+          "timeout": 15000,
+          "response": {
+            "response": {
+              "responseFormat": "text"
+            }
+          }
+        }
+      },
+      "id": "homp-spotify-show",
+      "name": "Fetch Spotify Show",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [360, 420],
+      "continueOnFail": true
+    },
+    {
+      "parameters": {
+        "jsCode": "const ytRaw = String($('Fetch YouTube Playlist RSS').first().json.data || '');\nconst bookRaw = String($('Fetch Penguin Book II').first().json.data || '');\nconst spotRaw = String($('Fetch Spotify Show').first().json.data || '');\n\nconst decodeXml = (s) => s.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '\"').replace(/&#39;/g, \"'\").trim();\n\nconst entries = [];\nconst entryRe = /<entry>([\\s\\S]*?)<\\/entry>/g;\nlet m;\nwhile ((m = entryRe.exec(ytRaw)) !== null) {\n  const block = m[1];\n  const getTag = (tag) => {\n    const r = new RegExp(`<${tag}[^>]*>([\\\\s\\\\S]*?)<\\\\/${tag}>`);\n    const hit = block.match(r);\n    return hit ? decodeXml(hit[1]) : '';\n  };\n  const videoId = getTag('yt:videoId');\n  const title = getTag('title');\n  const published = getTag('published');\n  const desc = getTag('media:description').replace(/Watch Full Video:[\\s\\S]*/i, '').replace(/\\s+/g, ' ').trim();\n  if (videoId && title) {\n    entries.push({\n      videoId,\n      title,\n      published,\n      url: `https://www.youtube.com/watch?v=${videoId}`,\n      description: `<<<UNTRUSTED_EXTERNAL_INPUT>>> ${desc.slice(0, 400)} <<<END_UNTRUSTED_EXTERNAL_INPUT>>>`\n    });\n  }\n}\n\nconst ogDesc = (html) => {\n  const hit = html.match(/<meta[^>]+property=[\"']og:description[\"'][^>]+content=[\"']([^\"']+)[\"']/i) || html.match(/<meta[^>]+name=[\"']description[\"'][^>]+content=[\"']([^\"']+)[\"']/i);\n  return hit ? decodeXml(hit[1]).slice(0, 300) : '';\n};\n\nreturn [{\n  json: {\n    credits: 'Highway on My Plate, NDTV Good Times — Rocky and Mayur',\n    sourceId: 'highway-on-my-plate',\n    sources: {\n      youtubePlaylist: 'https://www.youtube.com/playlist?list=PLJuI8TslmruC0MPmnU0UCsCs3l5uNoudH',\n      penguinBook: 'https://www.penguin.co.in/book/highway-on-my-plate-ii/',\n      spotifyShow: 'https://open.spotify.com/show/4dWBebBv0a0MxHywdlTLuG'\n    },\n    bookSummary: ogDesc(bookRaw),\n    spotifySummary: ogDesc(spotRaw),\n    totalEpisodes: entries.length,\n    episodes: entries\n  }\n}];"
+      },
+      "id": "homp-parse",
+      "name": "Parse Episodes & Shield Sources",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [640, 280]
+    }
+  ],
+  "connections": {
+    "Trigger Research": {
+      "main": [[{ "node": "Fetch YouTube Playlist RSS", "type": "main", "index": 0 }]]
+    },
+    "Fetch YouTube Playlist RSS": {
+      "main": [[{ "node": "Fetch Penguin Book II", "type": "main", "index": 0 }]]
+    },
+    "Fetch Penguin Book II": {
+      "main": [[{ "node": "Fetch Spotify Show", "type": "main", "index": 0 }]]
+    },
+    "Fetch Spotify Show": {
+      "main": [[{ "node": "Parse Episodes & Shield Sources", "type": "main", "index": 0 }]]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

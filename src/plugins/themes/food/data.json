@@ -768,11 +768,16 @@
       ],
       "details": {
         "dish": "Neer Dosa & Ghee Roast",
-        "origin": "Dakshina Kannada"
+        "origin": "Dakshina Kannada",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ],
@@ -1738,11 +1743,16 @@
       ],
       "details": {
         "dish": "Masala Dosa",
-        "origin": "Udupi, Karnataka"
+        "origin": "Udupi, Karnataka",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
       },
       "sources": [
         {
           "sourceId": "majumdar-hcip",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ]
@@ -2445,6 +2455,226 @@
         },
         {
           "sourceId": "vikaspedia-odop",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-601": {
+      "primaryCategoryId": "coastal-spice",
+      "summary": "Thiruvananthapuram blends Malabar coastal seafood, crisp appam-stew, and surf-coast eateries.",
+      "tags": [
+        "Appam",
+        "Kerala Seafood",
+        "Thiruvananthapuram"
+      ],
+      "details": {
+        "dish": "Appam & Coastal Fish Curry",
+        "origin": "Thiruvananthapuram",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-545": {
+      "primaryCategoryId": "coastal-spice",
+      "summary": "Amalapuram in East Godavari is famed for Konaseema biryani, spicy coastal curries, and Pootharekulu sweets.",
+      "tags": [
+        "Konaseema Biryani",
+        "Pootharekulu",
+        "Andhra"
+      ],
+      "details": {
+        "dish": "Konaseema Biryani & Pootharekulu",
+        "origin": "Amalapuram",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-02-026": {
+      "primaryCategoryId": "himalayan-ne",
+      "summary": "Kullu offers Beas riverside dhaba trout, steamed Siddu, and hearty mountain home-cooked feasts.",
+      "tags": [
+        "Kullu Trout",
+        "Siddu",
+        "Beas Valley"
+      ],
+      "details": {
+        "dish": "River Trout & Siddu",
+        "origin": "Kullu",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-386": {
+      "primaryCategoryId": "eastern-delta",
+      "summary": "Bhubaneswar (Khordha) showcases authentic Odia Dalma, spiced fish curries, mutton fry, and Chhena Poda.",
+      "tags": [
+        "Odia Dalma",
+        "Chhena Poda",
+        "Bhubaneswar"
+      ],
+      "details": {
+        "dish": "Dalma & Odia Fish Curry",
+        "origin": "Bhubaneswar",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-589": {
+      "primaryCategoryId": "coastal-spice",
+      "summary": "Kannur is renowned for aromatic Malabar Thalassery-Kannur Biryani, Kallummakkaya mussels, and beachside snacks.",
+      "tags": [
+        "Kannur Biryani",
+        "Malabar",
+        "Seafood"
+      ],
+      "details": {
+        "dish": "Kannur Biryani & Mussels",
+        "origin": "Kannur",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-598": {
+      "primaryCategoryId": "coastal-spice",
+      "summary": "Alappuzha serves traditional Kerala Sadya platters and pearl-spot Karimeen Pollichathu along its historic canals.",
+      "tags": [
+        "Karimeen",
+        "Kerala Sadya",
+        "Alappuzha"
+      ],
+      "details": {
+        "dish": "Karimeen Pollichathu & Sadya",
+        "origin": "Alappuzha",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-528": {
+      "primaryCategoryId": "coastal-spice",
+      "summary": "Chiplun and Ratnagiri pair Malvani coconut-kokum fish curries and Solkadhi with GI-tagged Alphonso mangoes.",
+      "tags": [
+        "Malvani",
+        "Solkadhi",
+        "Chiplun"
+      ],
+      "details": {
+        "dish": "Malvani Fish Curry & Solkadhi",
+        "origin": "Chiplun / Ratnagiri",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-563": {
+      "primaryCategoryId": "coastal-spice",
+      "summary": "Karwar in Uttara Kannada is famous for Konkani-style fish thalis,tisryo clams, and kokum-spiced curries.",
+      "tags": [
+        "Karwar Thali",
+        "Konkani Seafood",
+        "Uttara Kannada"
+      ],
+      "details": {
+        "dish": "Karwar Fish Thali",
+        "origin": "Karwar",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-550": {
+      "primaryCategoryId": "coastal-spice",
+      "summary": "Nellore is celebrated for tangy Nellore Chepala Pulusu (tamarind fish curry) and fiery coastal Andhra fare.",
+      "tags": [
+        "Chepala Pulusu",
+        "Nellore",
+        "Andhra"
+      ],
+      "details": {
+        "dish": "Nellore Chepala Pulusu",
+        "origin": "Nellore",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05-064": {
+      "primaryCategoryId": "himalayan-ne",
+      "summary": "Ranikhet in Almora pairs Kumaoni mountain staples like Bhatt ki Churkani with historic hill-station dhaba fare.",
+      "tags": [
+        "Kumaoni",
+        "Ranikhet",
+        "Almora"
+      ],
+      "details": {
+        "dish": "Kumaoni Mutton & Bhatt ki Churkani",
+        "origin": "Ranikhet",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05-063": {
+      "primaryCategoryId": "himalayan-ne",
+      "summary": "Kausani in Bageshwar serves warm Kumaoni hill meals framed by panoramic views of the Nanda Devi massif.",
+      "tags": [
+        "Kausani",
+        "Kumaoni",
+        "Nanda Devi"
+      ],
+      "details": {
+        "dish": "Kumaoni Hill Thali",
+        "origin": "Kausani",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
       ]

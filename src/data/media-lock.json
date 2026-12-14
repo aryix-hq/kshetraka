@@ -848,18 +848,72 @@
       "sha256": "3213d4250e58",
       "bytes": 67421,
       "contentType": "audio/mp4"
+    },
+    "stop-mines-and-minerals-IN-20-355.m4a": {
+      "key": "audio/stories/stop-mines-and-minerals-IN-20-355.d399705dfa1c.m4a",
+      "sha256": "d399705dfa1c",
+      "bytes": 55354,
+      "contentType": "audio/mp4"
+    },
+    "stop-mines-and-minerals-IN-23-426.m4a": {
+      "key": "audio/stories/stop-mines-and-minerals-IN-23-426.cb0a415b657f.m4a",
+      "sha256": "cb0a415b657f",
+      "bytes": 53001,
+      "contentType": "audio/mp4"
+    },
+    "stop-mines-and-minerals-IN-29-565.m4a": {
+      "key": "audio/stories/stop-mines-and-minerals-IN-29-565.ccae00719956.m4a",
+      "sha256": "ccae00719956",
+      "bytes": 50883,
+      "contentType": "audio/mp4"
+    },
+    "stop-mines-and-minerals-IN-29-581.m4a": {
+      "key": "audio/stories/stop-mines-and-minerals-IN-29-581.e2894a4a0354.m4a",
+      "sha256": "e2894a4a0354",
+      "bytes": 56513,
+      "contentType": "audio/mp4"
+    },
+    "stop-mines-and-minerals-IN-33-617.m4a": {
+      "key": "audio/stories/stop-mines-and-minerals-IN-33-617.686e550438ba.m4a",
+      "sha256": "686e550438ba",
+      "bytes": 40651,
+      "contentType": "audio/mp4"
+    },
+    "stop-stones-and-rocks-IN-08-115.m4a": {
+      "key": "audio/stories/stop-stones-and-rocks-IN-08-115.c4e6fc9d1ef3.m4a",
+      "sha256": "c4e6fc9d1ef3",
+      "bytes": 52252,
+      "contentType": "audio/mp4"
+    },
+    "stop-stones-and-rocks-IN-23-451.m4a": {
+      "key": "audio/stories/stop-stones-and-rocks-IN-23-451.bd3c1a0367b2.m4a",
+      "sha256": "bd3c1a0367b2",
+      "bytes": 60561,
+      "contentType": "audio/mp4"
+    },
+    "stop-stones-and-rocks-IN-27-515.m4a": {
+      "key": "audio/stories/stop-stones-and-rocks-IN-27-515.d4fe524e776b.m4a",
+      "sha256": "d4fe524e776b",
+      "bytes": 68088,
+      "contentType": "audio/mp4"
+    },
+    "stop-stones-and-rocks-IN-29-572.m4a": {
+      "key": "audio/stories/stop-stones-and-rocks-IN-29-572.a5d940fb3fb9.m4a",
+      "sha256": "a5d940fb3fb9",
+      "bytes": 63448,
+      "contentType": "audio/mp4"
     }
   },
   "bundles": {
     "plugins-catalog.json": {
-      "key": "datasets/catalog/plugins-catalog.f090bedd090e.json",
-      "sha256": "f090bedd090e",
+      "key": "datasets/catalog/plugins-catalog.28c255f510dc.json",
+      "sha256": "28c255f510dc",
       "bytes": 19050,
       "contentType": "application/json"
     },
     "atlas-index.json": {
-      "key": "datasets/search/atlas-index.4cc26a6b5c4b.json",
-      "sha256": "4cc26a6b5c4b",
+      "key": "datasets/search/atlas-index.8465c5f8f831.json",
+      "sha256": "8465c5f8f831",
       "bytes": 10245,
       "contentType": "application/json"
     }

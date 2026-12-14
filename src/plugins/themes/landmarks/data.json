@@ -962,6 +962,46 @@
           }
         }
       ]
+    },
+    "IN-32-598": {
+      "primaryCategoryId": "fort",
+      "summary": "Alappuzha, planned in 1762 by Raja Kesavadas, is Kerala oldest planned canal-grid port town and backwater gateway.",
+      "tags": [
+        "Alappuzha Canals",
+        "Planned Port",
+        "Kerala"
+      ],
+      "details": {
+        "era": "1762 CE (Travancore)",
+        "significance": "Oldest planned town in Kerala",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05-063": {
+      "primaryCategoryId": "temple",
+      "summary": "Kausani ridge in Bageshwar offers an iconic 300-km Himalayan panorama of Nanda Devi, Trisul, and Panchachuli peaks.",
+      "tags": [
+        "Kausani",
+        "Nanda Devi",
+        "Himalayan Ridge"
+      ],
+      "details": {
+        "elevation": "1,890 m",
+        "significance": "Himalayan Ridge & Anasakti Ashram",
+        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+      },
+      "sources": [
+        {
+          "sourceId": "highway-on-my-plate",
+          "confidence": "high"
+        }
+      ]
     }
   }
 }
