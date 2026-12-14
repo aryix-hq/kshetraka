@@ -5,7 +5,7 @@ import { DynamicLegend } from "./core/DynamicLegend";
 import { ElectionsPanel } from "./core/ElectionsPanel";
 import { AtlasBrowser } from "./core/AtlasBrowser";
 import { MapCanvas } from "./core/MapCanvas";
-import type { ThemeMode } from "./core/palettes";
+import { resolvePaletteHex, type ThemeMode } from "./core/palettes";
 import { RegionDrawer } from "./core/RegionDrawer";
 import { StoryRail } from "./core/StoryRail";
 import { TimelineScrubber } from "./core/TimelineScrubber";
@@ -89,6 +89,14 @@ export function App() {
     pluginId: string | null;
     topology: Topology | null;
     meta: Record<string, { name: string; stateName: string; categoryId: string; summary: string }> | null;
+  }>({ pluginId: null, topology: null, meta: null });
+  const [polityGeo, setPolityGeo] = useState<{
+    pluginId: string | null;
+    topology: Topology | null;
+    meta: Record<
+      string,
+      { name: string; stateName: string; polityId: string; category: string; paletteToken: string; sampleRegionId: string }
+    > | null;
   }>({ pluginId: null, topology: null, meta: null });
   const [inMapView, setInMapView] = useState<boolean>(detectInitialMapView);
   const [initialStoryOpen, setInitialStoryOpen] = useState<boolean>(() => {
@@ -326,9 +334,80 @@ export function App() {
     return { topology: domainGeo.topology, fills, meta: domainGeo.meta };
   }, [domainGeo, activeManifest?.id, legendItems, activeFilterIds]);
 
+  const HISTORIC_POLITY_YEARS = new Set([1947, 1950, 1953, 1954, 1956, 1960, 1962, 1963, 1966, 1971, 1972]);
+  const isHistoricPolity =
+    activeManifest?.domain === "polities" &&
+    Boolean(activeManifest.year && HISTORIC_POLITY_YEARS.has(activeManifest.year));
+
+  useEffect(() => {
+    if (!isHistoricPolity || !activeManifest) {
+      setPolityGeo({ pluginId: null, topology: null, meta: null });
+      return;
+    }
+    let cancelled = false;
+    Promise.all([
+      fetch(`/geo/polities/${activeManifest.id}.topo.json`).then((r) =>
+        r.ok ? (r.json() as Promise<Topology>) : null
+      ),
+      fetch("/geo/polities-geo-index.json").then((r) =>
+        r.ok
+          ? (r.json() as Promise<
+              Record<
+                string,
+                Record<
+                  string,
+                  {
+                    name: string;
+                    stateName: string;
+                    polityId: string;
+                    category: string;
+                    paletteToken: string;
+                    sampleRegionId: string;
+                  }
+                >
+              >
+            >)
+          : null
+      )
+    ])
+      .then(([topo, idx]) => {
+        if (cancelled) return;
+        setPolityGeo({
+          pluginId: activeManifest.id,
+          topology: topo,
+          meta: idx ? idx[activeManifest.id] ?? null : null
+        });
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, [isHistoricPolity, activeManifest?.id]);
+
+  const polityOverlay = useMemo(() => {
+    if (!polityGeo.topology || !polityGeo.meta || polityGeo.pluginId !== activeManifest?.id) {
+      return null;
+    }
+    const fills: Record<string, string> = {};
+    for (const [zid, info] of Object.entries(polityGeo.meta)) {
+      const baseColor = resolvePaletteHex(info.paletteToken, theme);
+      fills[zid] =
+        activeFilterIds.size > 0 && !activeFilterIds.has(info.polityId) && !activeFilterIds.has(info.category)
+          ? "rgba(120,110,96,0.2)"
+          : baseColor;
+    }
+    return { topology: polityGeo.topology, fills, meta: polityGeo.meta };
+  }, [polityGeo, activeManifest?.id, theme, activeFilterIds]);
+
   const selectedRegion = useMemo(() => {
     if (!selectedRegionId || !regionsIndex) return null;
     if (regionsIndex.regions[selectedRegionId]) return regionsIndex.regions[selectedRegionId];
+    if (selectedRegionId.startsWith("POLITY-") && polityGeo.meta?.[selectedRegionId]) {
+      const p = polityGeo.meta[selectedRegionId];
+      if (p.sampleRegionId && regionsIndex.regions[p.sampleRegionId]) {
+        return regionsIndex.regions[p.sampleRegionId];
+      }
+    }
     if (selectedRegionId.startsWith("ZONE-") && domainGeo.meta?.[selectedRegionId]) {
       const z = domainGeo.meta[selectedRegionId];
       // Map clicked scientific zone to a representative district in that category
@@ -431,13 +510,19 @@ export function App() {
           showDistrictBorders={showDistrictBorders}
           hasOpenDrawer={!isElectionDomain && Boolean(selectedRegion)}
           electionTopology={
-            isElectionDomain ? electionOverlay.topology : domainOverlay?.topology ?? null
+            isElectionDomain
+              ? electionOverlay.topology
+              : polityOverlay?.topology ?? domainOverlay?.topology ?? null
           }
           electionFills={
-            isElectionDomain ? electionOverlay.fills : domainOverlay?.fills ?? null
+            isElectionDomain
+              ? electionOverlay.fills
+              : polityOverlay?.fills ?? domainOverlay?.fills ?? null
           }
           electionMeta={
-            isElectionDomain ? electionOverlay.meta : domainOverlay?.meta ?? null
+            isElectionDomain
+              ? electionOverlay.meta
+              : polityOverlay?.meta ?? domainOverlay?.meta ?? null
           }
           onSelectRegion={handleSelectRegion}
           onCanvasReady={setMapCanvasEl}
