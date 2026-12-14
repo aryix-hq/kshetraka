@@ -1850,6 +1850,2382 @@
       "sha256": "b245aec3c899",
       "bytes": 31752,
       "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-01.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-01.ff76af905d8a.m4a",
+      "sha256": "ff76af905d8a",
+      "bytes": 32654,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-02.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-02.965307ef9b88.m4a",
+      "sha256": "965307ef9b88",
+      "bytes": 37585,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-03.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-03.9a2745deda15.m4a",
+      "sha256": "9a2745deda15",
+      "bytes": 39473,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-04.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-04.daf637677785.m4a",
+      "sha256": "daf637677785",
+      "bytes": 23811,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-05.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-05.8033556f248d.m4a",
+      "sha256": "8033556f248d",
+      "bytes": 39186,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-06.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-06.59e5d6e53914.m4a",
+      "sha256": "59e5d6e53914",
+      "bytes": 34785,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-07.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-07.539773e939fc.m4a",
+      "sha256": "539773e939fc",
+      "bytes": 42374,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-08.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-08.8eb563faae85.m4a",
+      "sha256": "8eb563faae85",
+      "bytes": 44334,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-09.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-09.c13c443c577f.m4a",
+      "sha256": "c13c443c577f",
+      "bytes": 42803,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-10.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-10.faa3b5203254.m4a",
+      "sha256": "faa3b5203254",
+      "bytes": 40795,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-11.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-11.1e9f8227de64.m4a",
+      "sha256": "1e9f8227de64",
+      "bytes": 31471,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-12.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-12.6558a8f7dbf7.m4a",
+      "sha256": "6558a8f7dbf7",
+      "bytes": 36616,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-13.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-13.d34d33f74aa0.m4a",
+      "sha256": "d34d33f74aa0",
+      "bytes": 34511,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-14.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-14.f0ca6c5ee5be.m4a",
+      "sha256": "f0ca6c5ee5be",
+      "bytes": 31673,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-15.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-15.31ced75e4f7d.m4a",
+      "sha256": "31ced75e4f7d",
+      "bytes": 31346,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-16.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-16.6e7917dc9896.m4a",
+      "sha256": "6e7917dc9896",
+      "bytes": 32001,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-17.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-17.24449a953134.m4a",
+      "sha256": "24449a953134",
+      "bytes": 29250,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-18.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-18.c44f0bfe38bb.m4a",
+      "sha256": "c44f0bfe38bb",
+      "bytes": 35701,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-19.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-19.ac859d8ba119.m4a",
+      "sha256": "ac859d8ba119",
+      "bytes": 36961,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-20.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-20.b64b5a66259f.m4a",
+      "sha256": "b64b5a66259f",
+      "bytes": 36681,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-21.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-21.86d9cb51c5b7.m4a",
+      "sha256": "86d9cb51c5b7",
+      "bytes": 50668,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-22.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-22.863313389086.m4a",
+      "sha256": "863313389086",
+      "bytes": 25928,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-23.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-23.bff7a9581613.m4a",
+      "sha256": "bff7a9581613",
+      "bytes": 40620,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-24.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-24.01a719a7d9ec.m4a",
+      "sha256": "01a719a7d9ec",
+      "bytes": 43213,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-25.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-25.b4c6a584f252.m4a",
+      "sha256": "b4c6a584f252",
+      "bytes": 20613,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-26.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-26.702ce7ab1251.m4a",
+      "sha256": "702ce7ab1251",
+      "bytes": 25744,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-27.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-27.71de6992c278.m4a",
+      "sha256": "71de6992c278",
+      "bytes": 38368,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-28.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-28.1771905a8fdb.m4a",
+      "sha256": "1771905a8fdb",
+      "bytes": 38363,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-29.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-29.2ba2c8738c86.m4a",
+      "sha256": "2ba2c8738c86",
+      "bytes": 40778,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-30.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-30.ca88a5439a1d.m4a",
+      "sha256": "ca88a5439a1d",
+      "bytes": 39592,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-31.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-31.219bcdb0db03.m4a",
+      "sha256": "219bcdb0db03",
+      "bytes": 27122,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-32.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-32.80c4d80bb701.m4a",
+      "sha256": "80c4d80bb701",
+      "bytes": 38530,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-33.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-33.00ea69403176.m4a",
+      "sha256": "00ea69403176",
+      "bytes": 42900,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-34.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-34.35df2108c180.m4a",
+      "sha256": "35df2108c180",
+      "bytes": 27554,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-35.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-35.867208b342f0.m4a",
+      "sha256": "867208b342f0",
+      "bytes": 30639,
+      "contentType": "audio/mp4"
+    },
+    "state-birds-of-india-IN-99.m4a": {
+      "key": "audio/stories/state-birds-of-india-IN-99.ed31d70771fe.m4a",
+      "sha256": "ed31d70771fe",
+      "bytes": 34089,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-01.m4a": {
+      "key": "audio/stories/state-crops-IN-01.f36f117e2eb2.m4a",
+      "sha256": "f36f117e2eb2",
+      "bytes": 29598,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-02.m4a": {
+      "key": "audio/stories/state-crops-IN-02.b6af7e4dfce2.m4a",
+      "sha256": "b6af7e4dfce2",
+      "bytes": 28315,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-03.m4a": {
+      "key": "audio/stories/state-crops-IN-03.3c158f499850.m4a",
+      "sha256": "3c158f499850",
+      "bytes": 26276,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-04.m4a": {
+      "key": "audio/stories/state-crops-IN-04.5f695de12e33.m4a",
+      "sha256": "5f695de12e33",
+      "bytes": 24087,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-05.m4a": {
+      "key": "audio/stories/state-crops-IN-05.794eff4ae65a.m4a",
+      "sha256": "794eff4ae65a",
+      "bytes": 31833,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-06.m4a": {
+      "key": "audio/stories/state-crops-IN-06.51bfdc493354.m4a",
+      "sha256": "51bfdc493354",
+      "bytes": 30922,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-07.m4a": {
+      "key": "audio/stories/state-crops-IN-07.7f70f9c25a6a.m4a",
+      "sha256": "7f70f9c25a6a",
+      "bytes": 25266,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-08.m4a": {
+      "key": "audio/stories/state-crops-IN-08.55b390f989b0.m4a",
+      "sha256": "55b390f989b0",
+      "bytes": 31298,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-09.m4a": {
+      "key": "audio/stories/state-crops-IN-09.b1fc24195963.m4a",
+      "sha256": "b1fc24195963",
+      "bytes": 34029,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-10.m4a": {
+      "key": "audio/stories/state-crops-IN-10.f040d28ed6f8.m4a",
+      "sha256": "f040d28ed6f8",
+      "bytes": 29557,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-11.m4a": {
+      "key": "audio/stories/state-crops-IN-11.85faa0ea67f5.m4a",
+      "sha256": "85faa0ea67f5",
+      "bytes": 39841,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-12.m4a": {
+      "key": "audio/stories/state-crops-IN-12.b571b20d996f.m4a",
+      "sha256": "b571b20d996f",
+      "bytes": 29722,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-13.m4a": {
+      "key": "audio/stories/state-crops-IN-13.6e5b3f925ff5.m4a",
+      "sha256": "6e5b3f925ff5",
+      "bytes": 29456,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-14.m4a": {
+      "key": "audio/stories/state-crops-IN-14.9fab98da9c48.m4a",
+      "sha256": "9fab98da9c48",
+      "bytes": 29958,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-15.m4a": {
+      "key": "audio/stories/state-crops-IN-15.ec1d9ab4a637.m4a",
+      "sha256": "ec1d9ab4a637",
+      "bytes": 24281,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-16.m4a": {
+      "key": "audio/stories/state-crops-IN-16.34ccd703cadc.m4a",
+      "sha256": "34ccd703cadc",
+      "bytes": 24181,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-17.m4a": {
+      "key": "audio/stories/state-crops-IN-17.30d0f8bcca1d.m4a",
+      "sha256": "30d0f8bcca1d",
+      "bytes": 33248,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-18.m4a": {
+      "key": "audio/stories/state-crops-IN-18.eb6142c7c4fe.m4a",
+      "sha256": "eb6142c7c4fe",
+      "bytes": 31584,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-19.m4a": {
+      "key": "audio/stories/state-crops-IN-19.f6c0db0b0be5.m4a",
+      "sha256": "f6c0db0b0be5",
+      "bytes": 34824,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-20.m4a": {
+      "key": "audio/stories/state-crops-IN-20.06ff1217a8dd.m4a",
+      "sha256": "06ff1217a8dd",
+      "bytes": 26437,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-21.m4a": {
+      "key": "audio/stories/state-crops-IN-21.0824634a1a75.m4a",
+      "sha256": "0824634a1a75",
+      "bytes": 30612,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-22.m4a": {
+      "key": "audio/stories/state-crops-IN-22.e07fa094dbad.m4a",
+      "sha256": "e07fa094dbad",
+      "bytes": 31879,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-23.m4a": {
+      "key": "audio/stories/state-crops-IN-23.37bdf815ad4b.m4a",
+      "sha256": "37bdf815ad4b",
+      "bytes": 30268,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-24.m4a": {
+      "key": "audio/stories/state-crops-IN-24.d573e97f32eb.m4a",
+      "sha256": "d573e97f32eb",
+      "bytes": 31436,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-25.m4a": {
+      "key": "audio/stories/state-crops-IN-25.cce80f1afade.m4a",
+      "sha256": "cce80f1afade",
+      "bytes": 25386,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-26.m4a": {
+      "key": "audio/stories/state-crops-IN-26.cbb08e22feb2.m4a",
+      "sha256": "cbb08e22feb2",
+      "bytes": 19448,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-27.m4a": {
+      "key": "audio/stories/state-crops-IN-27.879402c586d4.m4a",
+      "sha256": "879402c586d4",
+      "bytes": 33652,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-28.m4a": {
+      "key": "audio/stories/state-crops-IN-28.e736e295fd92.m4a",
+      "sha256": "e736e295fd92",
+      "bytes": 34636,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-29.m4a": {
+      "key": "audio/stories/state-crops-IN-29.6e5026f351f4.m4a",
+      "sha256": "6e5026f351f4",
+      "bytes": 35276,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-30.m4a": {
+      "key": "audio/stories/state-crops-IN-30.35db7f3d579d.m4a",
+      "sha256": "35db7f3d579d",
+      "bytes": 31359,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-31.m4a": {
+      "key": "audio/stories/state-crops-IN-31.f38c4c85cab9.m4a",
+      "sha256": "f38c4c85cab9",
+      "bytes": 23518,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-32.m4a": {
+      "key": "audio/stories/state-crops-IN-32.14a864a8c6a4.m4a",
+      "sha256": "14a864a8c6a4",
+      "bytes": 29560,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-33.m4a": {
+      "key": "audio/stories/state-crops-IN-33.5215d9376158.m4a",
+      "sha256": "5215d9376158",
+      "bytes": 35724,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-34.m4a": {
+      "key": "audio/stories/state-crops-IN-34.7a2ec9d152e6.m4a",
+      "sha256": "7a2ec9d152e6",
+      "bytes": 21303,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-35.m4a": {
+      "key": "audio/stories/state-crops-IN-35.4aea09f6fa30.m4a",
+      "sha256": "4aea09f6fa30",
+      "bytes": 24353,
+      "contentType": "audio/mp4"
+    },
+    "state-crops-IN-99.m4a": {
+      "key": "audio/stories/state-crops-IN-99.a414e21e4b51.m4a",
+      "sha256": "a414e21e4b51",
+      "bytes": 24817,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-01.m4a": {
+      "key": "audio/stories/state-food-IN-01.22de7393a926.m4a",
+      "sha256": "22de7393a926",
+      "bytes": 28366,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-02.m4a": {
+      "key": "audio/stories/state-food-IN-02.3ce41c7f5e1b.m4a",
+      "sha256": "3ce41c7f5e1b",
+      "bytes": 29703,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-03.m4a": {
+      "key": "audio/stories/state-food-IN-03.afb3b2192080.m4a",
+      "sha256": "afb3b2192080",
+      "bytes": 29349,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-04.m4a": {
+      "key": "audio/stories/state-food-IN-04.b9d845e61184.m4a",
+      "sha256": "b9d845e61184",
+      "bytes": 32603,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-05.m4a": {
+      "key": "audio/stories/state-food-IN-05.024bb860f928.m4a",
+      "sha256": "024bb860f928",
+      "bytes": 25399,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-06.m4a": {
+      "key": "audio/stories/state-food-IN-06.b648e42244b8.m4a",
+      "sha256": "b648e42244b8",
+      "bytes": 30971,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-07.m4a": {
+      "key": "audio/stories/state-food-IN-07.4f858c2f9828.m4a",
+      "sha256": "4f858c2f9828",
+      "bytes": 29660,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-08.m4a": {
+      "key": "audio/stories/state-food-IN-08.203d049d7670.m4a",
+      "sha256": "203d049d7670",
+      "bytes": 28609,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-09.m4a": {
+      "key": "audio/stories/state-food-IN-09.a68a817bfb62.m4a",
+      "sha256": "a68a817bfb62",
+      "bytes": 35087,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-10.m4a": {
+      "key": "audio/stories/state-food-IN-10.41ebf30ad5d0.m4a",
+      "sha256": "41ebf30ad5d0",
+      "bytes": 26148,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-11.m4a": {
+      "key": "audio/stories/state-food-IN-11.d93438c0a65f.m4a",
+      "sha256": "d93438c0a65f",
+      "bytes": 27010,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-12.m4a": {
+      "key": "audio/stories/state-food-IN-12.0e80507d6bde.m4a",
+      "sha256": "0e80507d6bde",
+      "bytes": 23313,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-13.m4a": {
+      "key": "audio/stories/state-food-IN-13.e588b2b824ac.m4a",
+      "sha256": "e588b2b824ac",
+      "bytes": 34978,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-14.m4a": {
+      "key": "audio/stories/state-food-IN-14.b9614960c2ec.m4a",
+      "sha256": "b9614960c2ec",
+      "bytes": 32353,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-15.m4a": {
+      "key": "audio/stories/state-food-IN-15.6197ce544801.m4a",
+      "sha256": "6197ce544801",
+      "bytes": 27751,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-16.m4a": {
+      "key": "audio/stories/state-food-IN-16.bed759380c95.m4a",
+      "sha256": "bed759380c95",
+      "bytes": 21651,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-17.m4a": {
+      "key": "audio/stories/state-food-IN-17.e2019bc38cbb.m4a",
+      "sha256": "e2019bc38cbb",
+      "bytes": 31445,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-18.m4a": {
+      "key": "audio/stories/state-food-IN-18.c0ba76f877ee.m4a",
+      "sha256": "c0ba76f877ee",
+      "bytes": 38253,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-19.m4a": {
+      "key": "audio/stories/state-food-IN-19.823aefd4e6c2.m4a",
+      "sha256": "823aefd4e6c2",
+      "bytes": 31494,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-20.m4a": {
+      "key": "audio/stories/state-food-IN-20.20469f1d73c4.m4a",
+      "sha256": "20469f1d73c4",
+      "bytes": 27615,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-21.m4a": {
+      "key": "audio/stories/state-food-IN-21.15e207bc5e01.m4a",
+      "sha256": "15e207bc5e01",
+      "bytes": 44257,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-22.m4a": {
+      "key": "audio/stories/state-food-IN-22.10a6658a1044.m4a",
+      "sha256": "10a6658a1044",
+      "bytes": 23805,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-23.m4a": {
+      "key": "audio/stories/state-food-IN-23.bb8d106385d4.m4a",
+      "sha256": "bb8d106385d4",
+      "bytes": 24790,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-24.m4a": {
+      "key": "audio/stories/state-food-IN-24.294df02c3435.m4a",
+      "sha256": "294df02c3435",
+      "bytes": 32741,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-25.m4a": {
+      "key": "audio/stories/state-food-IN-25.c1cb4de350ba.m4a",
+      "sha256": "c1cb4de350ba",
+      "bytes": 32253,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-26.m4a": {
+      "key": "audio/stories/state-food-IN-26.922396e1f379.m4a",
+      "sha256": "922396e1f379",
+      "bytes": 29102,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-27.m4a": {
+      "key": "audio/stories/state-food-IN-27.70ac3ba44f01.m4a",
+      "sha256": "70ac3ba44f01",
+      "bytes": 36327,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-28.m4a": {
+      "key": "audio/stories/state-food-IN-28.8b032b16e2cb.m4a",
+      "sha256": "8b032b16e2cb",
+      "bytes": 32170,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-29.m4a": {
+      "key": "audio/stories/state-food-IN-29.ba04a7e25285.m4a",
+      "sha256": "ba04a7e25285",
+      "bytes": 36999,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-30.m4a": {
+      "key": "audio/stories/state-food-IN-30.c591361a0b8e.m4a",
+      "sha256": "c591361a0b8e",
+      "bytes": 32969,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-31.m4a": {
+      "key": "audio/stories/state-food-IN-31.3b086815436e.m4a",
+      "sha256": "3b086815436e",
+      "bytes": 25167,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-32.m4a": {
+      "key": "audio/stories/state-food-IN-32.11fca5ff2a46.m4a",
+      "sha256": "11fca5ff2a46",
+      "bytes": 39041,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-33.m4a": {
+      "key": "audio/stories/state-food-IN-33.c1dc8cd1a956.m4a",
+      "sha256": "c1dc8cd1a956",
+      "bytes": 39855,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-34.m4a": {
+      "key": "audio/stories/state-food-IN-34.7ec5da02107f.m4a",
+      "sha256": "7ec5da02107f",
+      "bytes": 32243,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-35.m4a": {
+      "key": "audio/stories/state-food-IN-35.b001d2b3caf2.m4a",
+      "sha256": "b001d2b3caf2",
+      "bytes": 27863,
+      "contentType": "audio/mp4"
+    },
+    "state-food-IN-99.m4a": {
+      "key": "audio/stories/state-food-IN-99.bee0a388bafe.m4a",
+      "sha256": "bee0a388bafe",
+      "bytes": 26503,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-01.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-01.f31bf1fb40c6.m4a",
+      "sha256": "f31bf1fb40c6",
+      "bytes": 31046,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-02.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-02.ebb03450312f.m4a",
+      "sha256": "ebb03450312f",
+      "bytes": 48295,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-03.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-03.88f8f5ea05cf.m4a",
+      "sha256": "88f8f5ea05cf",
+      "bytes": 41720,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-04.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-04.d26dddd6ece4.m4a",
+      "sha256": "d26dddd6ece4",
+      "bytes": 34541,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-05.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-05.87fcef88cffe.m4a",
+      "sha256": "87fcef88cffe",
+      "bytes": 41548,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-06.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-06.f2b39066f4ac.m4a",
+      "sha256": "f2b39066f4ac",
+      "bytes": 46361,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-07.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-07.1e2f219141b6.m4a",
+      "sha256": "1e2f219141b6",
+      "bytes": 34456,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-08.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-08.001813956236.m4a",
+      "sha256": "001813956236",
+      "bytes": 44569,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-09.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-09.06834a9494c9.m4a",
+      "sha256": "06834a9494c9",
+      "bytes": 40222,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-10.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-10.02bb7eedebcb.m4a",
+      "sha256": "02bb7eedebcb",
+      "bytes": 35704,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-11.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-11.dfce8f0ec605.m4a",
+      "sha256": "dfce8f0ec605",
+      "bytes": 34007,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-12.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-12.3a88c78d1797.m4a",
+      "sha256": "3a88c78d1797",
+      "bytes": 29629,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-13.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-13.ccc5d953277a.m4a",
+      "sha256": "ccc5d953277a",
+      "bytes": 29645,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-14.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-14.0ffad115fbb6.m4a",
+      "sha256": "0ffad115fbb6",
+      "bytes": 28554,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-15.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-15.77dec5a89813.m4a",
+      "sha256": "77dec5a89813",
+      "bytes": 25273,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-16.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-16.7b51cbf16636.m4a",
+      "sha256": "7b51cbf16636",
+      "bytes": 29819,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-17.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-17.ac3a986b16fd.m4a",
+      "sha256": "ac3a986b16fd",
+      "bytes": 27650,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-18.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-18.f40109a149b4.m4a",
+      "sha256": "f40109a149b4",
+      "bytes": 35588,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-19.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-19.0c2ac59bde13.m4a",
+      "sha256": "0c2ac59bde13",
+      "bytes": 43457,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-20.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-20.0dc3e9677cc0.m4a",
+      "sha256": "0dc3e9677cc0",
+      "bytes": 42064,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-21.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-21.974c2e4c025b.m4a",
+      "sha256": "974c2e4c025b",
+      "bytes": 43926,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-22.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-22.2d1de9b7c2cc.m4a",
+      "sha256": "2d1de9b7c2cc",
+      "bytes": 36785,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-23.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-23.fe94454449dc.m4a",
+      "sha256": "fe94454449dc",
+      "bytes": 34949,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-24.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-24.c8ba4a382528.m4a",
+      "sha256": "c8ba4a382528",
+      "bytes": 43330,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-25.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-25.db828687937f.m4a",
+      "sha256": "db828687937f",
+      "bytes": 30298,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-26.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-26.25eca72d2283.m4a",
+      "sha256": "25eca72d2283",
+      "bytes": 36628,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-27.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-27.5c8ffd527c2c.m4a",
+      "sha256": "5c8ffd527c2c",
+      "bytes": 47453,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-28.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-28.16f97248c6e1.m4a",
+      "sha256": "16f97248c6e1",
+      "bytes": 42417,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-29.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-29.4d6779024e43.m4a",
+      "sha256": "4d6779024e43",
+      "bytes": 52698,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-30.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-30.64af55c50bae.m4a",
+      "sha256": "64af55c50bae",
+      "bytes": 31249,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-31.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-31.c2db118ff84a.m4a",
+      "sha256": "c2db118ff84a",
+      "bytes": 32642,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-32.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-32.9a27fa838779.m4a",
+      "sha256": "9a27fa838779",
+      "bytes": 45709,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-33.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-33.278f0bc9140b.m4a",
+      "sha256": "278f0bc9140b",
+      "bytes": 44208,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-34.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-34.91a6ec7e75ae.m4a",
+      "sha256": "91a6ec7e75ae",
+      "bytes": 26720,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-35.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-35.d6d66442443e.m4a",
+      "sha256": "d6d66442443e",
+      "bytes": 28958,
+      "contentType": "audio/mp4"
+    },
+    "state-industries-of-india-IN-99.m4a": {
+      "key": "audio/stories/state-industries-of-india-IN-99.7972dcbc4083.m4a",
+      "sha256": "7972dcbc4083",
+      "bytes": 31749,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-01.m4a": {
+      "key": "audio/stories/state-languages-IN-01.07043da2388e.m4a",
+      "sha256": "07043da2388e",
+      "bytes": 32932,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-02.m4a": {
+      "key": "audio/stories/state-languages-IN-02.c1715403b3ad.m4a",
+      "sha256": "c1715403b3ad",
+      "bytes": 40930,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-03.m4a": {
+      "key": "audio/stories/state-languages-IN-03.8282a8e67fde.m4a",
+      "sha256": "8282a8e67fde",
+      "bytes": 32617,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-04.m4a": {
+      "key": "audio/stories/state-languages-IN-04.a88631ee061d.m4a",
+      "sha256": "a88631ee061d",
+      "bytes": 36427,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-05.m4a": {
+      "key": "audio/stories/state-languages-IN-05.164df9574341.m4a",
+      "sha256": "164df9574341",
+      "bytes": 22566,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-06.m4a": {
+      "key": "audio/stories/state-languages-IN-06.67c0c8d02d9b.m4a",
+      "sha256": "67c0c8d02d9b",
+      "bytes": 28602,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-07.m4a": {
+      "key": "audio/stories/state-languages-IN-07.1a6023ef377b.m4a",
+      "sha256": "1a6023ef377b",
+      "bytes": 31022,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-08.m4a": {
+      "key": "audio/stories/state-languages-IN-08.73d626291a4c.m4a",
+      "sha256": "73d626291a4c",
+      "bytes": 33240,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-09.m4a": {
+      "key": "audio/stories/state-languages-IN-09.a4b21b33bc2b.m4a",
+      "sha256": "a4b21b33bc2b",
+      "bytes": 34257,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-10.m4a": {
+      "key": "audio/stories/state-languages-IN-10.4bdfbcc5e6db.m4a",
+      "sha256": "4bdfbcc5e6db",
+      "bytes": 30183,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-11.m4a": {
+      "key": "audio/stories/state-languages-IN-11.418c799cfd61.m4a",
+      "sha256": "418c799cfd61",
+      "bytes": 28550,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-12.m4a": {
+      "key": "audio/stories/state-languages-IN-12.71f7ce75e37f.m4a",
+      "sha256": "71f7ce75e37f",
+      "bytes": 33693,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-13.m4a": {
+      "key": "audio/stories/state-languages-IN-13.d97d0a17724d.m4a",
+      "sha256": "d97d0a17724d",
+      "bytes": 31454,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-14.m4a": {
+      "key": "audio/stories/state-languages-IN-14.7f5c97bfe583.m4a",
+      "sha256": "7f5c97bfe583",
+      "bytes": 36760,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-15.m4a": {
+      "key": "audio/stories/state-languages-IN-15.4612d544b1c9.m4a",
+      "sha256": "4612d544b1c9",
+      "bytes": 26662,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-16.m4a": {
+      "key": "audio/stories/state-languages-IN-16.9ba1ba625351.m4a",
+      "sha256": "9ba1ba625351",
+      "bytes": 19971,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-17.m4a": {
+      "key": "audio/stories/state-languages-IN-17.10b3dd5cb209.m4a",
+      "sha256": "10b3dd5cb209",
+      "bytes": 27516,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-18.m4a": {
+      "key": "audio/stories/state-languages-IN-18.746190e50c4c.m4a",
+      "sha256": "746190e50c4c",
+      "bytes": 28482,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-19.m4a": {
+      "key": "audio/stories/state-languages-IN-19.616a4083fd6e.m4a",
+      "sha256": "616a4083fd6e",
+      "bytes": 29231,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-20.m4a": {
+      "key": "audio/stories/state-languages-IN-20.b0ceb90d2102.m4a",
+      "sha256": "b0ceb90d2102",
+      "bytes": 33787,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-21.m4a": {
+      "key": "audio/stories/state-languages-IN-21.dfec2148cd3a.m4a",
+      "sha256": "dfec2148cd3a",
+      "bytes": 46000,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-22.m4a": {
+      "key": "audio/stories/state-languages-IN-22.83b55ecaf2ea.m4a",
+      "sha256": "83b55ecaf2ea",
+      "bytes": 31074,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-23.m4a": {
+      "key": "audio/stories/state-languages-IN-23.fb1877bf7374.m4a",
+      "sha256": "fb1877bf7374",
+      "bytes": 25494,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-24.m4a": {
+      "key": "audio/stories/state-languages-IN-24.e588839290da.m4a",
+      "sha256": "e588839290da",
+      "bytes": 35671,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-25.m4a": {
+      "key": "audio/stories/state-languages-IN-25.5dcb4605b605.m4a",
+      "sha256": "5dcb4605b605",
+      "bytes": 20421,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-26.m4a": {
+      "key": "audio/stories/state-languages-IN-26.0d85383cd6eb.m4a",
+      "sha256": "0d85383cd6eb",
+      "bytes": 28228,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-27.m4a": {
+      "key": "audio/stories/state-languages-IN-27.8ad4d7463e07.m4a",
+      "sha256": "8ad4d7463e07",
+      "bytes": 36506,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-28.m4a": {
+      "key": "audio/stories/state-languages-IN-28.d6e78a2cdda7.m4a",
+      "sha256": "d6e78a2cdda7",
+      "bytes": 36241,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-29.m4a": {
+      "key": "audio/stories/state-languages-IN-29.0f6bc1f5532d.m4a",
+      "sha256": "0f6bc1f5532d",
+      "bytes": 42572,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-30.m4a": {
+      "key": "audio/stories/state-languages-IN-30.9bf9db714751.m4a",
+      "sha256": "9bf9db714751",
+      "bytes": 30209,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-31.m4a": {
+      "key": "audio/stories/state-languages-IN-31.7fdcc58d1450.m4a",
+      "sha256": "7fdcc58d1450",
+      "bytes": 26466,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-32.m4a": {
+      "key": "audio/stories/state-languages-IN-32.8c1c925cc021.m4a",
+      "sha256": "8c1c925cc021",
+      "bytes": 27874,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-33.m4a": {
+      "key": "audio/stories/state-languages-IN-33.d78a8dcf8d05.m4a",
+      "sha256": "d78a8dcf8d05",
+      "bytes": 28206,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-34.m4a": {
+      "key": "audio/stories/state-languages-IN-34.0961d3f4928c.m4a",
+      "sha256": "0961d3f4928c",
+      "bytes": 34212,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-35.m4a": {
+      "key": "audio/stories/state-languages-IN-35.205718108827.m4a",
+      "sha256": "205718108827",
+      "bytes": 32633,
+      "contentType": "audio/mp4"
+    },
+    "state-languages-IN-99.m4a": {
+      "key": "audio/stories/state-languages-IN-99.1d1958213708.m4a",
+      "sha256": "1d1958213708",
+      "bytes": 25060,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-01.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-01.60fb2cce61c3.m4a",
+      "sha256": "60fb2cce61c3",
+      "bytes": 37927,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-02.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-02.1d8524b2e185.m4a",
+      "sha256": "1d8524b2e185",
+      "bytes": 24294,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-03.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-03.08394f021238.m4a",
+      "sha256": "08394f021238",
+      "bytes": 27114,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-04.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-04.6f978a727b8d.m4a",
+      "sha256": "6f978a727b8d",
+      "bytes": 20207,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-05.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-05.61b95a5853f6.m4a",
+      "sha256": "61b95a5853f6",
+      "bytes": 35342,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-06.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-06.88b85e969506.m4a",
+      "sha256": "88b85e969506",
+      "bytes": 21917,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-07.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-07.97ba78c18348.m4a",
+      "sha256": "97ba78c18348",
+      "bytes": 20780,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-08.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-08.53348b5f0b47.m4a",
+      "sha256": "53348b5f0b47",
+      "bytes": 43850,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-09.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-09.a622cc92020d.m4a",
+      "sha256": "a622cc92020d",
+      "bytes": 40666,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-10.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-10.387216a43c6c.m4a",
+      "sha256": "387216a43c6c",
+      "bytes": 35004,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-11.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-11.55f81c11feab.m4a",
+      "sha256": "55f81c11feab",
+      "bytes": 27700,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-12.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-12.805797471baa.m4a",
+      "sha256": "805797471baa",
+      "bytes": 21113,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-13.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-13.5b900403eb4f.m4a",
+      "sha256": "5b900403eb4f",
+      "bytes": 29663,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-14.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-14.5eec8c431a66.m4a",
+      "sha256": "5eec8c431a66",
+      "bytes": 20888,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-15.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-15.df61216d8505.m4a",
+      "sha256": "df61216d8505",
+      "bytes": 21111,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-16.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-16.e48db8ce4821.m4a",
+      "sha256": "e48db8ce4821",
+      "bytes": 24597,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-17.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-17.df2e9e1c49b3.m4a",
+      "sha256": "df2e9e1c49b3",
+      "bytes": 25656,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-18.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-18.26f4a54dd772.m4a",
+      "sha256": "26f4a54dd772",
+      "bytes": 29718,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-19.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-19.f380bb0ff52b.m4a",
+      "sha256": "f380bb0ff52b",
+      "bytes": 43210,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-20.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-20.82a8cbe23050.m4a",
+      "sha256": "82a8cbe23050",
+      "bytes": 44600,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-21.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-21.4e8a55dbeac3.m4a",
+      "sha256": "4e8a55dbeac3",
+      "bytes": 39271,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-22.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-22.6706dcadc602.m4a",
+      "sha256": "6706dcadc602",
+      "bytes": 28082,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-23.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-23.883f20b18919.m4a",
+      "sha256": "883f20b18919",
+      "bytes": 38223,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-24.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-24.00c8fca09ac7.m4a",
+      "sha256": "00c8fca09ac7",
+      "bytes": 31687,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-25.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-25.08162dec3df6.m4a",
+      "sha256": "08162dec3df6",
+      "bytes": 18940,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-26.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-26.f86a60b15752.m4a",
+      "sha256": "f86a60b15752",
+      "bytes": 14106,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-27.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-27.bb07d714453b.m4a",
+      "sha256": "bb07d714453b",
+      "bytes": 33927,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-28.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-28.28dbc5e7ec50.m4a",
+      "sha256": "28dbc5e7ec50",
+      "bytes": 44156,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-29.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-29.b8700c6699db.m4a",
+      "sha256": "b8700c6699db",
+      "bytes": 31084,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-30.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-30.ee1980bfde3b.m4a",
+      "sha256": "ee1980bfde3b",
+      "bytes": 26491,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-31.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-31.3876d7bd8fff.m4a",
+      "sha256": "3876d7bd8fff",
+      "bytes": 26856,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-32.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-32.b8a2dbd4141b.m4a",
+      "sha256": "b8a2dbd4141b",
+      "bytes": 40322,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-33.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-33.b78c51156c8a.m4a",
+      "sha256": "b78c51156c8a",
+      "bytes": 34751,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-34.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-34.b5d8a801388d.m4a",
+      "sha256": "b5d8a801388d",
+      "bytes": 18176,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-35.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-35.7c68802bdab5.m4a",
+      "sha256": "7c68802bdab5",
+      "bytes": 29578,
+      "contentType": "audio/mp4"
+    },
+    "state-mines-and-minerals-IN-99.m4a": {
+      "key": "audio/stories/state-mines-and-minerals-IN-99.a1032d836cc1.m4a",
+      "sha256": "a1032d836cc1",
+      "bytes": 20924,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-01.m4a": {
+      "key": "audio/stories/state-rivers-IN-01.d885248978e4.m4a",
+      "sha256": "d885248978e4",
+      "bytes": 32892,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-02.m4a": {
+      "key": "audio/stories/state-rivers-IN-02.4990b3a2eb73.m4a",
+      "sha256": "4990b3a2eb73",
+      "bytes": 34937,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-03.m4a": {
+      "key": "audio/stories/state-rivers-IN-03.52614b7537a4.m4a",
+      "sha256": "52614b7537a4",
+      "bytes": 35350,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-04.m4a": {
+      "key": "audio/stories/state-rivers-IN-04.fbdc5a3e98c1.m4a",
+      "sha256": "fbdc5a3e98c1",
+      "bytes": 28901,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-05.m4a": {
+      "key": "audio/stories/state-rivers-IN-05.858039eb4742.m4a",
+      "sha256": "858039eb4742",
+      "bytes": 30732,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-06.m4a": {
+      "key": "audio/stories/state-rivers-IN-06.fadb202e4044.m4a",
+      "sha256": "fadb202e4044",
+      "bytes": 32328,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-07.m4a": {
+      "key": "audio/stories/state-rivers-IN-07.6b05badcc278.m4a",
+      "sha256": "6b05badcc278",
+      "bytes": 29780,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-08.m4a": {
+      "key": "audio/stories/state-rivers-IN-08.47d3b6c48df1.m4a",
+      "sha256": "47d3b6c48df1",
+      "bytes": 32223,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-09.m4a": {
+      "key": "audio/stories/state-rivers-IN-09.27d870907007.m4a",
+      "sha256": "27d870907007",
+      "bytes": 34294,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-10.m4a": {
+      "key": "audio/stories/state-rivers-IN-10.b30de12b1ebf.m4a",
+      "sha256": "b30de12b1ebf",
+      "bytes": 31987,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-11.m4a": {
+      "key": "audio/stories/state-rivers-IN-11.a8adf5e48562.m4a",
+      "sha256": "a8adf5e48562",
+      "bytes": 30440,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-12.m4a": {
+      "key": "audio/stories/state-rivers-IN-12.b924e7f2318e.m4a",
+      "sha256": "b924e7f2318e",
+      "bytes": 32734,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-13.m4a": {
+      "key": "audio/stories/state-rivers-IN-13.2c8d3cb316ef.m4a",
+      "sha256": "2c8d3cb316ef",
+      "bytes": 32919,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-14.m4a": {
+      "key": "audio/stories/state-rivers-IN-14.81763d4bf11e.m4a",
+      "sha256": "81763d4bf11e",
+      "bytes": 32167,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-15.m4a": {
+      "key": "audio/stories/state-rivers-IN-15.77708606a1b7.m4a",
+      "sha256": "77708606a1b7",
+      "bytes": 29923,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-16.m4a": {
+      "key": "audio/stories/state-rivers-IN-16.f7d0529db1c2.m4a",
+      "sha256": "f7d0529db1c2",
+      "bytes": 30536,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-17.m4a": {
+      "key": "audio/stories/state-rivers-IN-17.ee3622661206.m4a",
+      "sha256": "ee3622661206",
+      "bytes": 23195,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-18.m4a": {
+      "key": "audio/stories/state-rivers-IN-18.cdd7a89c9d48.m4a",
+      "sha256": "cdd7a89c9d48",
+      "bytes": 24353,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-19.m4a": {
+      "key": "audio/stories/state-rivers-IN-19.07fe3835ed94.m4a",
+      "sha256": "07fe3835ed94",
+      "bytes": 33339,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-20.m4a": {
+      "key": "audio/stories/state-rivers-IN-20.efb70f5aae11.m4a",
+      "sha256": "efb70f5aae11",
+      "bytes": 30180,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-21.m4a": {
+      "key": "audio/stories/state-rivers-IN-21.ca6a10ca86ec.m4a",
+      "sha256": "ca6a10ca86ec",
+      "bytes": 34014,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-22.m4a": {
+      "key": "audio/stories/state-rivers-IN-22.ea236f7a7cba.m4a",
+      "sha256": "ea236f7a7cba",
+      "bytes": 32599,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-23.m4a": {
+      "key": "audio/stories/state-rivers-IN-23.5e61c8dbe78f.m4a",
+      "sha256": "5e61c8dbe78f",
+      "bytes": 36974,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-24.m4a": {
+      "key": "audio/stories/state-rivers-IN-24.656e736a5d73.m4a",
+      "sha256": "656e736a5d73",
+      "bytes": 34224,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-25.m4a": {
+      "key": "audio/stories/state-rivers-IN-25.1132c5795d7b.m4a",
+      "sha256": "1132c5795d7b",
+      "bytes": 22606,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-26.m4a": {
+      "key": "audio/stories/state-rivers-IN-26.fdb2da419edf.m4a",
+      "sha256": "fdb2da419edf",
+      "bytes": 29666,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-27.m4a": {
+      "key": "audio/stories/state-rivers-IN-27.253732a1ac95.m4a",
+      "sha256": "253732a1ac95",
+      "bytes": 29939,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-28.m4a": {
+      "key": "audio/stories/state-rivers-IN-28.76828f0f1509.m4a",
+      "sha256": "76828f0f1509",
+      "bytes": 29270,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-29.m4a": {
+      "key": "audio/stories/state-rivers-IN-29.c42c21407afd.m4a",
+      "sha256": "c42c21407afd",
+      "bytes": 37026,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-30.m4a": {
+      "key": "audio/stories/state-rivers-IN-30.0eec1fd32475.m4a",
+      "sha256": "0eec1fd32475",
+      "bytes": 30386,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-31.m4a": {
+      "key": "audio/stories/state-rivers-IN-31.3838258658e4.m4a",
+      "sha256": "3838258658e4",
+      "bytes": 26387,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-32.m4a": {
+      "key": "audio/stories/state-rivers-IN-32.4814265f8d3b.m4a",
+      "sha256": "4814265f8d3b",
+      "bytes": 32357,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-33.m4a": {
+      "key": "audio/stories/state-rivers-IN-33.bc3a92bccc09.m4a",
+      "sha256": "bc3a92bccc09",
+      "bytes": 29998,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-34.m4a": {
+      "key": "audio/stories/state-rivers-IN-34.d37a2ba4fa50.m4a",
+      "sha256": "d37a2ba4fa50",
+      "bytes": 34437,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-35.m4a": {
+      "key": "audio/stories/state-rivers-IN-35.9fff8e779a68.m4a",
+      "sha256": "9fff8e779a68",
+      "bytes": 31622,
+      "contentType": "audio/mp4"
+    },
+    "state-rivers-IN-99.m4a": {
+      "key": "audio/stories/state-rivers-IN-99.1b2edfa6b198.m4a",
+      "sha256": "1b2edfa6b198",
+      "bytes": 20462,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-01.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-01.e9763b9a3842.m4a",
+      "sha256": "e9763b9a3842",
+      "bytes": 38918,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-02.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-02.78796f787457.m4a",
+      "sha256": "78796f787457",
+      "bytes": 34653,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-03.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-03.941ccccd704c.m4a",
+      "sha256": "941ccccd704c",
+      "bytes": 40126,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-04.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-04.15271c9c158e.m4a",
+      "sha256": "15271c9c158e",
+      "bytes": 25529,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-05.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-05.42ba5bb3dfdd.m4a",
+      "sha256": "42ba5bb3dfdd",
+      "bytes": 39561,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-06.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-06.862fd22dc141.m4a",
+      "sha256": "862fd22dc141",
+      "bytes": 41876,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-07.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-07.b4a4ba12bc73.m4a",
+      "sha256": "b4a4ba12bc73",
+      "bytes": 31876,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-08.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-08.404f3f6cbd6e.m4a",
+      "sha256": "404f3f6cbd6e",
+      "bytes": 41116,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-09.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-09.33c4f8f79c17.m4a",
+      "sha256": "33c4f8f79c17",
+      "bytes": 42530,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-10.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-10.ccd4d24d70bc.m4a",
+      "sha256": "ccd4d24d70bc",
+      "bytes": 36627,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-11.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-11.35e0f83563f2.m4a",
+      "sha256": "35e0f83563f2",
+      "bytes": 34461,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-12.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-12.547901e5e121.m4a",
+      "sha256": "547901e5e121",
+      "bytes": 34974,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-13.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-13.7de3b01c6876.m4a",
+      "sha256": "7de3b01c6876",
+      "bytes": 24253,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-14.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-14.3624514903f4.m4a",
+      "sha256": "3624514903f4",
+      "bytes": 33087,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-15.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-15.ba81189375ad.m4a",
+      "sha256": "ba81189375ad",
+      "bytes": 26075,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-16.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-16.aaca339698f5.m4a",
+      "sha256": "aaca339698f5",
+      "bytes": 34015,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-17.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-17.2f16f62c188a.m4a",
+      "sha256": "2f16f62c188a",
+      "bytes": 39199,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-18.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-18.760ee6656968.m4a",
+      "sha256": "760ee6656968",
+      "bytes": 39288,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-19.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-19.2bb143a5934b.m4a",
+      "sha256": "2bb143a5934b",
+      "bytes": 42420,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-20.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-20.83de1c39a0da.m4a",
+      "sha256": "83de1c39a0da",
+      "bytes": 29094,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-21.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-21.032326c381ac.m4a",
+      "sha256": "032326c381ac",
+      "bytes": 44482,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-22.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-22.0fd2b0aa1e6a.m4a",
+      "sha256": "0fd2b0aa1e6a",
+      "bytes": 38626,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-23.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-23.bffc4df05f9c.m4a",
+      "sha256": "bffc4df05f9c",
+      "bytes": 41732,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-24.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-24.88786120b93a.m4a",
+      "sha256": "88786120b93a",
+      "bytes": 41917,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-25.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-25.1ac281c18fe0.m4a",
+      "sha256": "1ac281c18fe0",
+      "bytes": 25377,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-26.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-26.498248f46082.m4a",
+      "sha256": "498248f46082",
+      "bytes": 29262,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-27.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-27.beec9c046bbf.m4a",
+      "sha256": "beec9c046bbf",
+      "bytes": 39702,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-28.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-28.1e0c1a7dd659.m4a",
+      "sha256": "1e0c1a7dd659",
+      "bytes": 47108,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-29.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-29.3bb338b0f9d4.m4a",
+      "sha256": "3bb338b0f9d4",
+      "bytes": 42477,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-30.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-30.dc747d556a2a.m4a",
+      "sha256": "dc747d556a2a",
+      "bytes": 40001,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-31.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-31.283f625eb3b1.m4a",
+      "sha256": "283f625eb3b1",
+      "bytes": 30441,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-32.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-32.17596cbf98a2.m4a",
+      "sha256": "17596cbf98a2",
+      "bytes": 38788,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-33.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-33.763afff2bd49.m4a",
+      "sha256": "763afff2bd49",
+      "bytes": 45261,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-34.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-34.6cdafb9f1243.m4a",
+      "sha256": "6cdafb9f1243",
+      "bytes": 28277,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-35.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-35.bfd64d0f5e15.m4a",
+      "sha256": "bfd64d0f5e15",
+      "bytes": 31540,
+      "contentType": "audio/mp4"
+    },
+    "state-soils-of-india-IN-99.m4a": {
+      "key": "audio/stories/state-soils-of-india-IN-99.996ac2a53dc4.m4a",
+      "sha256": "996ac2a53dc4",
+      "bytes": 38414,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-01.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-01.4c60fb748e85.m4a",
+      "sha256": "4c60fb748e85",
+      "bytes": 33725,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-02.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-02.8487a4fc0718.m4a",
+      "sha256": "8487a4fc0718",
+      "bytes": 34324,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-03.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-03.463e6688ff16.m4a",
+      "sha256": "463e6688ff16",
+      "bytes": 38592,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-04.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-04.229e755365f1.m4a",
+      "sha256": "229e755365f1",
+      "bytes": 21280,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-05.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-05.410827ea169f.m4a",
+      "sha256": "410827ea169f",
+      "bytes": 34281,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-06.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-06.99c8805100b9.m4a",
+      "sha256": "99c8805100b9",
+      "bytes": 38133,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-07.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-07.cbd0aaf9f8df.m4a",
+      "sha256": "cbd0aaf9f8df",
+      "bytes": 31703,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-08.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-08.f238e5b41048.m4a",
+      "sha256": "f238e5b41048",
+      "bytes": 40777,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-09.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-09.780917a7bb3f.m4a",
+      "sha256": "780917a7bb3f",
+      "bytes": 39283,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-10.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-10.e722137cc9e5.m4a",
+      "sha256": "e722137cc9e5",
+      "bytes": 39077,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-11.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-11.b528586a082d.m4a",
+      "sha256": "b528586a082d",
+      "bytes": 36868,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-12.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-12.8bb0ad5ac368.m4a",
+      "sha256": "8bb0ad5ac368",
+      "bytes": 40359,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-13.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-13.29d57ad09d2e.m4a",
+      "sha256": "29d57ad09d2e",
+      "bytes": 35630,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-14.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-14.d378e5d51072.m4a",
+      "sha256": "d378e5d51072",
+      "bytes": 33457,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-15.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-15.a85d05a9dec3.m4a",
+      "sha256": "a85d05a9dec3",
+      "bytes": 31209,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-16.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-16.85ebb707614b.m4a",
+      "sha256": "85ebb707614b",
+      "bytes": 32798,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-17.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-17.28f3fe8f1cc2.m4a",
+      "sha256": "28f3fe8f1cc2",
+      "bytes": 44874,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-18.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-18.f6df55695aea.m4a",
+      "sha256": "f6df55695aea",
+      "bytes": 42508,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-19.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-19.ef5c225357e6.m4a",
+      "sha256": "ef5c225357e6",
+      "bytes": 40943,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-20.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-20.73cf89fa7e3d.m4a",
+      "sha256": "73cf89fa7e3d",
+      "bytes": 38969,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-21.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-21.07c61c39697c.m4a",
+      "sha256": "07c61c39697c",
+      "bytes": 35997,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-22.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-22.82e02dbb282f.m4a",
+      "sha256": "82e02dbb282f",
+      "bytes": 36253,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-23.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-23.41fb04370508.m4a",
+      "sha256": "41fb04370508",
+      "bytes": 35874,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-24.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-24.8066d16806be.m4a",
+      "sha256": "8066d16806be",
+      "bytes": 41797,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-25.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-25.91f00a41d7eb.m4a",
+      "sha256": "91f00a41d7eb",
+      "bytes": 27664,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-26.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-26.955e33fc961e.m4a",
+      "sha256": "955e33fc961e",
+      "bytes": 20416,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-27.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-27.9720be290017.m4a",
+      "sha256": "9720be290017",
+      "bytes": 46906,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-28.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-28.b0fef34fc9bc.m4a",
+      "sha256": "b0fef34fc9bc",
+      "bytes": 46254,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-29.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-29.33e5c2791373.m4a",
+      "sha256": "33e5c2791373",
+      "bytes": 41712,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-30.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-30.930f5f386780.m4a",
+      "sha256": "930f5f386780",
+      "bytes": 32899,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-31.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-31.175d173eca9d.m4a",
+      "sha256": "175d173eca9d",
+      "bytes": 28426,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-32.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-32.753a3222871a.m4a",
+      "sha256": "753a3222871a",
+      "bytes": 36501,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-33.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-33.a10112f9ea0c.m4a",
+      "sha256": "a10112f9ea0c",
+      "bytes": 46486,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-34.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-34.a267771f78f1.m4a",
+      "sha256": "a267771f78f1",
+      "bytes": 42806,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-35.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-35.3927bb2a38a1.m4a",
+      "sha256": "3927bb2a38a1",
+      "bytes": 43176,
+      "contentType": "audio/mp4"
+    },
+    "state-stones-and-rocks-IN-99.m4a": {
+      "key": "audio/stories/state-stones-and-rocks-IN-99.545f87603d95.m4a",
+      "sha256": "545f87603d95",
+      "bytes": 34591,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-01.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-01.fd02c9820401.m4a",
+      "sha256": "fd02c9820401",
+      "bytes": 39552,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-02.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-02.a688f6223ee2.m4a",
+      "sha256": "a688f6223ee2",
+      "bytes": 35439,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-03.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-03.7609aed4dae8.m4a",
+      "sha256": "7609aed4dae8",
+      "bytes": 36217,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-04.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-04.a01e8ace23e1.m4a",
+      "sha256": "a01e8ace23e1",
+      "bytes": 32356,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-05.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-05.fb36184ce155.m4a",
+      "sha256": "fb36184ce155",
+      "bytes": 43338,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-06.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-06.1eedcce7840c.m4a",
+      "sha256": "1eedcce7840c",
+      "bytes": 41387,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-07.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-07.26a7092508d7.m4a",
+      "sha256": "26a7092508d7",
+      "bytes": 34677,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-08.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-08.f9f0ce620fc8.m4a",
+      "sha256": "f9f0ce620fc8",
+      "bytes": 46942,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-09.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-09.d6f041dbf51c.m4a",
+      "sha256": "d6f041dbf51c",
+      "bytes": 39525,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-10.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-10.d44833d7bd81.m4a",
+      "sha256": "d44833d7bd81",
+      "bytes": 38126,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-11.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-11.4b56ec7d5ef9.m4a",
+      "sha256": "4b56ec7d5ef9",
+      "bytes": 41241,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-12.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-12.6fa3d79e2281.m4a",
+      "sha256": "6fa3d79e2281",
+      "bytes": 50349,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-13.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-13.6e7be19e6f2c.m4a",
+      "sha256": "6e7be19e6f2c",
+      "bytes": 35941,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-14.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-14.59e7e5da44a4.m4a",
+      "sha256": "59e7e5da44a4",
+      "bytes": 41775,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-15.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-15.d6a6bb7b4240.m4a",
+      "sha256": "d6a6bb7b4240",
+      "bytes": 47085,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-16.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-16.807da8d9e63b.m4a",
+      "sha256": "807da8d9e63b",
+      "bytes": 37061,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-17.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-17.b3467bf294a4.m4a",
+      "sha256": "b3467bf294a4",
+      "bytes": 44716,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-18.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-18.64e751777e61.m4a",
+      "sha256": "64e751777e61",
+      "bytes": 40791,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-19.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-19.41c02e5d3d1e.m4a",
+      "sha256": "41c02e5d3d1e",
+      "bytes": 44239,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-20.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-20.d5afb4c60cc2.m4a",
+      "sha256": "d5afb4c60cc2",
+      "bytes": 33861,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-21.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-21.85cdfdbc8e9d.m4a",
+      "sha256": "85cdfdbc8e9d",
+      "bytes": 34545,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-22.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-22.0a4a5054a02c.m4a",
+      "sha256": "0a4a5054a02c",
+      "bytes": 35120,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-23.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-23.bad6f2fd0b66.m4a",
+      "sha256": "bad6f2fd0b66",
+      "bytes": 39085,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-24.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-24.d4ca1d64dd18.m4a",
+      "sha256": "d4ca1d64dd18",
+      "bytes": 41183,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-25.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-25.e6f70e63522f.m4a",
+      "sha256": "e6f70e63522f",
+      "bytes": 25862,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-26.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-26.f9162a63cd81.m4a",
+      "sha256": "f9162a63cd81",
+      "bytes": 26405,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-27.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-27.888aaf747933.m4a",
+      "sha256": "888aaf747933",
+      "bytes": 45912,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-28.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-28.b536c4add8d9.m4a",
+      "sha256": "b536c4add8d9",
+      "bytes": 42771,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-29.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-29.d44793cc0705.m4a",
+      "sha256": "d44793cc0705",
+      "bytes": 43805,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-30.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-30.ad9138ce98c2.m4a",
+      "sha256": "ad9138ce98c2",
+      "bytes": 35376,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-31.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-31.edf7e7def97e.m4a",
+      "sha256": "edf7e7def97e",
+      "bytes": 31743,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-32.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-32.3f40a7b6a992.m4a",
+      "sha256": "3f40a7b6a992",
+      "bytes": 44501,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-33.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-33.a4573ca1c2c5.m4a",
+      "sha256": "a4573ca1c2c5",
+      "bytes": 43197,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-34.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-34.28c99bf48042.m4a",
+      "sha256": "28c99bf48042",
+      "bytes": 30588,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-35.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-35.7d39b829f220.m4a",
+      "sha256": "7d39b829f220",
+      "bytes": 36501,
+      "contentType": "audio/mp4"
+    },
+    "state-vegetation-and-forests-IN-99.m4a": {
+      "key": "audio/stories/state-vegetation-and-forests-IN-99.a48d7aeb8ea4.m4a",
+      "sha256": "a48d7aeb8ea4",
+      "bytes": 33777,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-01.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-01.fff143bf5ab3.m4a",
+      "sha256": "fff143bf5ab3",
+      "bytes": 34001,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-02.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-02.8cdba61abee6.m4a",
+      "sha256": "8cdba61abee6",
+      "bytes": 36706,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-03.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-03.e8b14f2c1258.m4a",
+      "sha256": "e8b14f2c1258",
+      "bytes": 32706,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-04.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-04.e3e770140f52.m4a",
+      "sha256": "e3e770140f52",
+      "bytes": 31974,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-05.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-05.93de247827c0.m4a",
+      "sha256": "93de247827c0",
+      "bytes": 47453,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-06.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-06.18cd307e80a1.m4a",
+      "sha256": "18cd307e80a1",
+      "bytes": 30912,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-07.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-07.30e8b7bb9375.m4a",
+      "sha256": "30e8b7bb9375",
+      "bytes": 37322,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-08.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-08.9847bb258eb5.m4a",
+      "sha256": "9847bb258eb5",
+      "bytes": 39809,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-09.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-09.0956e614443e.m4a",
+      "sha256": "0956e614443e",
+      "bytes": 33485,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-10.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-10.e78f9cc7a3d3.m4a",
+      "sha256": "e78f9cc7a3d3",
+      "bytes": 31574,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-11.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-11.f8ba1514a85a.m4a",
+      "sha256": "f8ba1514a85a",
+      "bytes": 36893,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-12.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-12.219ed3753acb.m4a",
+      "sha256": "219ed3753acb",
+      "bytes": 32424,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-13.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-13.b99f5524647e.m4a",
+      "sha256": "b99f5524647e",
+      "bytes": 30835,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-14.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-14.28a2e40ac4ac.m4a",
+      "sha256": "28a2e40ac4ac",
+      "bytes": 35863,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-15.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-15.37cedbc07dbb.m4a",
+      "sha256": "37cedbc07dbb",
+      "bytes": 30294,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-16.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-16.b3faff3c9b2e.m4a",
+      "sha256": "b3faff3c9b2e",
+      "bytes": 39154,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-17.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-17.73e8c0be3303.m4a",
+      "sha256": "73e8c0be3303",
+      "bytes": 31756,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-18.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-18.989e02fd8365.m4a",
+      "sha256": "989e02fd8365",
+      "bytes": 43827,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-19.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-19.20edb6d26183.m4a",
+      "sha256": "20edb6d26183",
+      "bytes": 47557,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-20.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-20.5494caa2592b.m4a",
+      "sha256": "5494caa2592b",
+      "bytes": 29250,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-21.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-21.addd0b4eace6.m4a",
+      "sha256": "addd0b4eace6",
+      "bytes": 51415,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-22.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-22.fed805d1148f.m4a",
+      "sha256": "fed805d1148f",
+      "bytes": 41643,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-23.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-23.478d3c85dd2e.m4a",
+      "sha256": "478d3c85dd2e",
+      "bytes": 40864,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-24.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-24.33c91f8bd72e.m4a",
+      "sha256": "33c91f8bd72e",
+      "bytes": 45053,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-25.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-25.e6e30c4dbada.m4a",
+      "sha256": "e6e30c4dbada",
+      "bytes": 20804,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-26.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-26.222a96c8332e.m4a",
+      "sha256": "222a96c8332e",
+      "bytes": 27371,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-27.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-27.c93aaaaaee30.m4a",
+      "sha256": "c93aaaaaee30",
+      "bytes": 41437,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-28.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-28.d7c7d6e03bfd.m4a",
+      "sha256": "d7c7d6e03bfd",
+      "bytes": 44183,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-29.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-29.99388616eb91.m4a",
+      "sha256": "99388616eb91",
+      "bytes": 47368,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-30.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-30.8c541b5cad90.m4a",
+      "sha256": "8c541b5cad90",
+      "bytes": 45349,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-31.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-31.b991810829d9.m4a",
+      "sha256": "b991810829d9",
+      "bytes": 27929,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-32.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-32.9469c945c002.m4a",
+      "sha256": "9469c945c002",
+      "bytes": 44320,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-33.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-33.6d6aa93bdf9f.m4a",
+      "sha256": "6d6aa93bdf9f",
+      "bytes": 42123,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-34.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-34.359db6d8a206.m4a",
+      "sha256": "359db6d8a206",
+      "bytes": 31277,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-35.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-35.eb247adab1f6.m4a",
+      "sha256": "eb247adab1f6",
+      "bytes": 35528,
+      "contentType": "audio/mp4"
+    },
+    "state-wildlife-and-fauna-IN-99.m4a": {
+      "key": "audio/stories/state-wildlife-and-fauna-IN-99.fc80842d3809.m4a",
+      "sha256": "fc80842d3809",
+      "bytes": 35334,
+      "contentType": "audio/mp4"
     }
   },
   "bundles": {

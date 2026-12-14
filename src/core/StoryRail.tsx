@@ -170,7 +170,7 @@ export function StoryRail({
     }
   }, [activeManifest?.id]);
 
-  const speakText = (text: string, onDone?: () => void, audioKey?: string) => {
+  const speakText = (text: string, onDone?: () => void, audioKey?: string, fallbackKey?: string) => {
     const hadActiveSpeech =
       typeof window !== "undefined" &&
       "speechSynthesis" in window &&
@@ -179,7 +179,7 @@ export function StoryRail({
     stopSpeech();
     const myGen = genIdRef.current;
 
-    const pregenUrl = audioMode === "studio" ? resolveAudioUrl(audioKey) : undefined;
+    const pregenUrl = audioMode === "studio" ? resolveAudioUrl(audioKey, fallbackKey) : undefined;
     if (pregenUrl) {
       const el = audioElRef.current ?? new Audio();
       audioElRef.current = el;
@@ -355,7 +355,12 @@ export function StoryRail({
     if (target) {
       onFocusRegion(target.regionId);
       if (wasListening && activeManifest) {
-        speakText(target.narrationText, undefined, `stop-${activeManifest.domain}-${target.regionId}`);
+        speakText(
+          target.narrationText,
+          undefined,
+          `stop-${activeManifest.domain}-${target.regionId}`,
+          `state-${activeManifest.domain}-${target.regionId.slice(0, 5)}`
+        );
       }
     }
   };
@@ -402,7 +407,14 @@ export function StoryRail({
       setTourActive(false);
       stopSpeech();
     } else {
-      speakText(narrationPayload, undefined, activeAudioKey);
+      speakText(
+        narrationPayload,
+        undefined,
+        activeAudioKey,
+        !chronicle && activeTourStop
+          ? `state-${activeManifest.domain}-${activeTourStop.regionId.slice(0, 5)}`
+          : undefined
+      );
     }
   };
 

@@ -95,6 +95,10 @@ def extract_narrations() -> dict[str, str]:
                 key = f"stop-{domain}-{rid}"
                 if isinstance(rec, dict) and rec.get("summary") and key not in items:
                     items[key] = rec["summary"]
+            for sc, srec in (djson.get("stateDefaults") or {}).items():
+                skey = f"state-{domain}-{sc}"
+                if isinstance(srec, dict) and srec.get("summary") and skey not in items:
+                    items[skey] = srec["summary"]
 
     return items
 

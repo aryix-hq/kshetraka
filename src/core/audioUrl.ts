@@ -11,9 +11,13 @@ const MEDIA_LOCK_AUDIO = (
  * On deployed Cloudflare Pages (`www.kshetraka.in`), serves the content-addressed R2 object
  * via `/api/media/<r2Key>` (`kshetraka` bucket); locally serves `/audio/stories/<key>.m4a`.
  */
-export function resolveAudioUrl(audioKey?: string | null): string | undefined {
-  if (!audioKey) return undefined;
-  const localUrl = AUDIO_MANIFEST[audioKey];
+export function resolveAudioUrl(
+  audioKey?: string | null,
+  fallbackKey?: string | null
+): string | undefined {
+  const localUrl =
+    (audioKey ? AUDIO_MANIFEST[audioKey] : undefined) ??
+    (fallbackKey ? AUDIO_MANIFEST[fallbackKey] : undefined);
   if (!localUrl) return undefined;
 
   const isLocalHost =
