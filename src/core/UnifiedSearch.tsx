@@ -8,7 +8,7 @@ interface UnifiedSearchProps {
 }
 
 const DOMAIN_SYNONYMS: Record<string, string[]> = {
-  food: ["food", "foods", "cuisine", "cuisines", "dish", "dishes", "culinary", "sweet", "sweets", "thali", "gi food", "odop"],
+  food: ["food", "foods", "eat", "cuisine", "cuisines", "dish", "dishes", "culinary", "sweet", "sweets", "thali", "gi food", "odop", "famous"],
   landmarks: ["landmark", "landmarks", "historic", "historical", "monument", "monuments", "heritage", "temple", "temples", "fort", "forts", "unesco"],
   "art-forms": ["art", "arts", "art form", "art forms", "dance", "dances", "craft", "crafts", "painting", "folk"],
   rivers: ["river", "rivers", "basin", "basins", "water"],
@@ -48,16 +48,21 @@ export function UnifiedSearch({ activeDomain, plugins = [], onSelectEntry }: Uni
         setLoading(false);
       }
     }
-    if (activeDomain && !loadedShardsRef.current.has(activeDomain)) {
-      loadedShardsRef.current.add(activeDomain);
-      try {
-        const shardRes = await fetch(`/data/search/${activeDomain}.json`);
-        if (shardRes.ok) {
-          const shardData = (await shardRes.json()) as SearchIndexEntry[];
-          setEntries((prev) => [...(prev ?? []), ...shardData]);
+    const shardsToLoad = activeDomain
+      ? [activeDomain]
+      : ["food", "landmarks", "art-forms", "stones-and-rocks", "mines-and-minerals"];
+    for (const domain of shardsToLoad) {
+      if (!loadedShardsRef.current.has(domain)) {
+        loadedShardsRef.current.add(domain);
+        try {
+          const shardRes = await fetch(`/data/search/${domain}.json`);
+          if (shardRes.ok) {
+            const shardData = (await shardRes.json()) as SearchIndexEntry[];
+            setEntries((prev) => [...(prev ?? []), ...shardData]);
+          }
+        } catch {
+          // Optional domain shard
         }
-      } catch {
-        // Optional domain shard
       }
     }
   };
@@ -104,11 +109,14 @@ export function UnifiedSearch({ activeDomain, plugins = [], onSelectEntry }: Uni
     const scopedResults: SearchIndexEntry[] = [];
     const relMatch = q.match(/^(.+?)\s+(?:in|of|from|across)\s+(.+)$/);
     if (relMatch) {
-      const topicPart = relMatch[1].trim();
-      const placePart = relMatch[2].trim();
+      const rawTopic = relMatch[1].trim();
+      const topicPart = rawTopic
+        .replace(/^(?:what is|what to|what|which|where to|are there)\s+/i, "")
+        .replace(/\s+(?:are there|is there)$/i, "")
+        .trim();
+      const placePart = relMatch[2].replace(/[?!.]+$/, "").trim();
 
-      // Resolve topic -> domain/plugin
-      let matchedPlugin: (PluginManifest & { dataUrl: string }) | null = null;
+      const matchedPlugins: Array<PluginManifest & { dataUrl: string }> = [];
       for (const [domain, plugin] of domainMap.entries()) {
         const syns = DOMAIN_SYNONYMS[domain] ?? [];
         const pName = fold(plugin.name);
@@ -119,41 +127,53 @@ export function UnifiedSearch({ activeDomain, plugins = [], onSelectEntry }: Uni
           syns.some((s) => topicPart.includes(s) || s.includes(topicPart)) ||
           pKeywords.some((k) => k === topicPart || topicPart.includes(k))
         ) {
-          matchedPlugin = plugin;
-          break;
+          matchedPlugins.push(plugin);
         }
       }
 
-      if (matchedPlugin && placePart.length >= 2) {
-        // Match states first
-        for (const st of statesList) {
-          if (st.folded.includes(placePart) || placePart.includes(st.folded)) {
-            scopedResults.push({
-              id: `scope:${matchedPlugin.id}:${st.stateCode}`,
-              kind: "theme-record",
-              title: `${matchedPlugin.domain === "polities" ? "Polities" : matchedPlugin.name} in ${st.stateName}`,
-              subtitle: `Filter map & stories to ${st.stateName} (${st.stateCode})`,
-              keywords: [topicPart, st.folded],
-              targetPluginId: matchedPlugin.id,
-              targetStateCode: st.stateCode,
-              targetStateName: st.stateName
-            });
+      if (topicPart === "famous" && matchedPlugins.length <= 1) {
+        for (const d of ["landmarks", "art-forms"]) {
+          const extra = domainMap.get(d);
+          if (extra && !matchedPlugins.some((p) => p.id === extra.id)) {
+            matchedPlugins.push(extra);
           }
         }
-        // Also match specific districts
-        for (const e of entries) {
-          if (e.kind === "region" && fold(e.title).includes(placePart)) {
-            scopedResults.push({
-              id: `scope-dist:${matchedPlugin.id}:${e.targetRegionId}`,
-              kind: "theme-record",
-              title: `${matchedPlugin.name} in ${e.title}`,
-              subtitle: e.subtitle,
-              keywords: [topicPart, fold(e.title)],
-              targetPluginId: matchedPlugin.id,
-              targetRegionId: e.targetRegionId
-            });
-            if (scopedResults.length >= 6) break;
+      }
+
+      if (matchedPlugins.length > 0 && placePart.length >= 2) {
+        for (const matchedPlugin of matchedPlugins) {
+          for (const st of statesList) {
+            if (st.folded.includes(placePart) || placePart.includes(st.folded)) {
+              scopedResults.push({
+                id: `scope:${matchedPlugin.id}:${st.stateCode}`,
+                kind: "theme-record",
+                title: `${matchedPlugin.domain === "polities" ? "Polities" : matchedPlugin.name} in ${st.stateName}`,
+                subtitle: `Filter map & stories to ${st.stateName} (${st.stateCode})`,
+                keywords: [topicPart, st.folded],
+                targetPluginId: matchedPlugin.id,
+                targetStateCode: st.stateCode,
+                targetStateName: st.stateName
+              });
+            }
           }
+          for (const e of entries) {
+            if (
+              e.kind === "region" &&
+              (fold(e.title).includes(placePart) || e.keywords.some((k) => fold(k) === placePart))
+            ) {
+              scopedResults.push({
+                id: `scope-dist:${matchedPlugin.id}:${e.targetRegionId}`,
+                kind: "theme-record",
+                title: `${matchedPlugin.name} in ${e.title}`,
+                subtitle: e.subtitle,
+                keywords: [topicPart, fold(e.title)],
+                targetPluginId: matchedPlugin.id,
+                targetRegionId: e.targetRegionId
+              });
+              if (scopedResults.length >= 8) break;
+            }
+          }
+          if (scopedResults.length >= 8) break;
         }
       }
     }

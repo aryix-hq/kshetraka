@@ -99,7 +99,11 @@ def extract_narrations() -> dict[str, str]:
     return items
 
 
+_KOKORO_PIPELINE = None
+
+
 def synthesize_kokoro(text: str, out_m4a: str, ffmpeg_bin: str) -> bool:
+    global _KOKORO_PIPELINE
     try:
         from kokoro import KPipeline
         import soundfile as sf
@@ -107,8 +111,9 @@ def synthesize_kokoro(text: str, out_m4a: str, ffmpeg_bin: str) -> bool:
     except ImportError:
         return False
 
-    pipeline = KPipeline(lang_code="a")
-    chunks = [audio for _, _, audio in pipeline(text, voice="af_heart", speed=1.0)]
+    if _KOKORO_PIPELINE is None:
+        _KOKORO_PIPELINE = KPipeline(lang_code="a", repo_id="hexgrad/Kokoro-82M")
+    chunks = [audio for _, _, audio in _KOKORO_PIPELINE(text, voice="af_heart", speed=1.0)]
     if not chunks:
         return False
     combined = np.concatenate(chunks)

@@ -26,7 +26,7 @@
     "IN-29-577": {
       "regionId": "IN-29-577",
       "primaryCategoryId": "traditional-painting",
-      "summary": "Mysore Painting is renowned for its intricate gesso work, muted natural pigments, and delicate gold-leaf ornamentation.",
+      "summary": "Mysore is celebrated for its rich cultural heritage, including traditional dance forms like the Mysore Yakshagana and the Mysore Doll Show.",
       "tags": [
         "Mysore Painting",
         "Gesso",
@@ -36,13 +36,16 @@
         "mysore",
         "karnataka",
         "painting",
-        "gesso"
+        "gesso",
+        "heritage",
+        "palaces",
+        "culture",
+        "cleanliness"
       ],
       "details": {
         "artFormName": "Mysore Traditional Painting",
         "discipline": "visual",
-        "giStatus": "Registered GI",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "giStatus": "Registered GI"
       },
       "storyIds": [
         "mysore-painting"
@@ -62,7 +65,7 @@
     "IN-33-603": {
       "regionId": "IN-33-603",
       "primaryCategoryId": "classical-performing",
-      "summary": "Chennai serves as a premier global hub for Bharatanatyam and Carnatic music traditions rooted in Tamil temple heritage.",
+      "summary": "Chennai is a vibrant center of art and culture, with a rich heritage that includes classical music, dance, and literature. The city hosts several festivals and cultural events throughout the year,.",
       "tags": [
         "Bharatanatyam",
         "Carnatic Music",
@@ -72,13 +75,16 @@
         "chennai",
         "madras",
         "bharatanatyam",
-        "carnatic"
+        "carnatic",
+        "capital of Tamil Nadu",
+        "diverse culinary scene",
+        "artistic heritage",
+        "landmarks"
       ],
       "details": {
         "artFormName": "Bharatanatyam & Carnatic Music",
         "discipline": "performing",
-        "traditionAge": "Classical / Sangam roots",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "traditionAge": "Classical / Sangam roots"
       },
       "sources": [
         {
@@ -123,7 +129,7 @@
     "IN-32-595": {
       "regionId": "IN-32-595",
       "primaryCategoryId": "classical-performing",
-      "summary": "Central Kerala sustains Kathakali, Kutiyattam (UNESCO Intangible Heritage), and Mohiniyattam classical dance-drama.",
+      "summary": "Ernakulam, while not primarily an art and culture hub, is part of Kochi, a city rich in cultural heritage and traditions.",
       "tags": [
         "Kathakali",
         "Kutiyattam",
@@ -134,13 +140,15 @@
         "ernakulam",
         "kochi",
         "kathakali",
-        "kutiyattam"
+        "kutiyattam",
+        "urban development",
+        "major institutions",
+        "Kochi business district"
       ],
       "details": {
         "artFormName": "Kathakali & Kutiyattam",
         "discipline": "performing",
-        "traditionAge": "Ancient Sanskrit Theatre",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "traditionAge": "Ancient Sanskrit Theatre"
       },
       "sources": [
         {
@@ -213,7 +221,7 @@
     "IN-21-387": {
       "regionId": "IN-21-387",
       "primaryCategoryId": "traditional-painting",
-      "summary": "Puri & Raghurajpur are the heartland of Pattachitra scroll painting, Odissi classical dance, and Gotipua acrobatics.",
+      "summary": "Puri is renowned for its rich cultural heritage, including traditional festivals and rituals.",
       "tags": [
         "Pattachitra",
         "Odissi",
@@ -223,13 +231,15 @@
         "puri",
         "odisha",
         "pattachitra",
-        "odissi"
+        "odissi",
+        "Puri (food)",
+        "Cultural heritage",
+        "Historical significance"
       ],
       "details": {
         "artFormName": "Pattachitra & Odissi",
         "discipline": "visual",
-        "giStatus": "Registered GI",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "giStatus": "Registered GI"
       },
       "sources": [
         {
@@ -303,7 +313,7 @@
     "IN-09-157": {
       "regionId": "IN-09-157",
       "primaryCategoryId": "classical-performing",
-      "summary": "Lucknow is the cradle of the Lucknow Gharana of Kathak, celebrated for expressive abhinaya and Chikankari embroidery.",
+      "summary": "Lucknow is celebrated for its rich cultural heritage, including classical music, poetry, and the arts, with a strong tradition of Urdu literature and Mughal architecture.",
       "tags": [
         "Kathak",
         "Lucknow Gharana",
@@ -313,13 +323,16 @@
         "lucknow",
         "kathak",
         "awadh",
-        "chikankari"
+        "chikankari",
+        "Awadhi cuisine",
+        "historical landmarks",
+        "cultural heritage",
+        "Urdu literature"
       ],
       "details": {
         "artFormName": "Kathak (Lucknow Gharana)",
         "discipline": "performing",
-        "giStatus": "Chikankari GI",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "giStatus": "Chikankari GI"
       },
       "sources": [
         {
@@ -336,7 +349,7 @@
     "IN-09-197": {
       "regionId": "IN-09-197",
       "primaryCategoryId": "craft-and-textile",
-      "summary": "Varanasi (Banaras) is globally famed for Banarasi brocade silk weaving, Benares Gharana Hindustani music, and Ramlila.",
+      "summary": "Varanasi has a syncretic tradition of Islamic artisanship, blending Hindu and Islamic influences in its architecture and crafts.",
       "tags": [
         "Banarasi Brocade",
         "Benares Gharana",
@@ -347,13 +360,15 @@
         "banaras",
         "kashi",
         "silk",
-        "saree"
+        "saree",
+        "Hindu pilgrimage",
+        "Ganges river",
+        "art and culture"
       ],
       "details": {
         "artFormName": "Banarasi Silk Weaving & Music",
         "discipline": "textile",
-        "giStatus": "Registered GI",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "giStatus": "Registered GI"
       },
       "sources": [
         {
@@ -370,7 +385,7 @@
     "IN-08-110": {
       "regionId": "IN-08-110",
       "primaryCategoryId": "craft-and-textile",
-      "summary": "Jaipur is celebrated for Blue Pottery, Sanganeri & Bagru block-printing, and Jaipur Gharana Kathak.",
+      "summary": "Jaipur's vibrant culture includes traditional Rajasthani music, dance, and crafts like block printing, tie-dye, and silver filigree work.",
       "tags": [
         "Blue Pottery",
         "Block Printing",
@@ -380,13 +395,16 @@
         "jaipur",
         "rajasthan",
         "blue pottery",
-        "sanganeri"
+        "sanganeri",
+        "Amber Fort",
+        "Hawa Mahal",
+        "Rajasthani culture",
+        "Pink City"
       ],
       "details": {
         "artFormName": "Jaipur Blue Pottery & Sanganeri Print",
         "discipline": "craft",
-        "giStatus": "Registered GI",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "giStatus": "Registered GI"
       },
       "sources": [
         {
@@ -432,7 +450,7 @@
     "IN-19-342": {
       "regionId": "IN-19-342",
       "primaryCategoryId": "traditional-painting",
-      "summary": "Kalighat Painting evolved in 19th-century Kolkata with bold sweeping brushwork and satirical social commentary.",
+      "summary": "Kolkata is celebrated as the cultural capital of India, with a vibrant arts scene, museums, and a rich literary tradition.",
       "tags": [
         "Kalighat Patachitra",
         "Patua",
@@ -442,13 +460,16 @@
         "kolkata",
         "calcutta",
         "kalighat",
-        "patachitra"
+        "patachitra",
+        "cultural capital",
+        "artistic heritage",
+        "Bengali cuisine",
+        "landmarks"
       ],
       "details": {
         "artFormName": "Kalighat Painting",
         "discipline": "visual",
-        "traditionAge": "19th Century",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "traditionAge": "19th Century"
       },
       "sources": [
         {
@@ -465,7 +486,7 @@
     "IN-27-519": {
       "regionId": "IN-27-519",
       "primaryCategoryId": "folk-performing",
-      "summary": "Maharashtra's coastal and Konkan belt sustains Lavani folk theatre alongside Warli tribal geometric wall painting.",
+      "summary": "Mumbai's rich cultural heritage is reflected in its numerous art galleries, museums, and festivals, including the annual Filmfare Awards.",
       "tags": [
         "Lavani",
         "Tamasha",
@@ -475,13 +496,16 @@
         "mumbai",
         "maharashtra",
         "lavani",
-        "warli"
+        "warli",
+        "financial capital",
+        "diverse cuisine",
+        "landmarks",
+        "art and culture"
       ],
       "details": {
         "artFormName": "Lavani & Warli Traditions",
         "discipline": "performing",
-        "giStatus": "Warli GI (region)",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "giStatus": "Warli GI (region)"
       },
       "sources": [
         {
@@ -525,7 +549,7 @@
     },
     "IN-02-026": {
       "primaryCategoryId": "craft-and-textile",
-      "summary": "Kullu is celebrated for GI-tagged handwoven Kullu Shawls with geometric borders and soft Angora wool textiles.",
+      "summary": "Kullu is renowned for its vibrant culture, including the annual Dasain festival, and is home to several ancient temples and monasteries.",
       "tags": [
         "Kullu Shawl",
         "Angora Wool",
@@ -533,19 +557,25 @@
       ],
       "details": {
         "craft": "GI Kullu Shawl Weaving",
-        "origin": "Kullu",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Kullu"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Kullu Valley",
+        "Dasain festival",
+        "Himachali cuisine",
+        "Beas River",
+        "Himalayan Ranges"
       ]
     },
     "IN-29-569": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Udupi is a heartland of coastal Karnataka Yakshagana dance-drama combining elaborate headgear, drumming, and epics.",
+      "summary": "Udupi is celebrated for its temples, particularly the Krishna Temple, and is also known as Parashurama Kshetra.",
       "tags": [
         "Yakshagana",
         "Udupi",
@@ -553,19 +583,25 @@
       ],
       "details": {
         "form": "Yakshagana",
-        "origin": "Udupi",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Udupi"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Krishna Temple",
+        "Udupi cuisine",
+        "Parashurama Kshetra",
+        "Kanakana kindi",
+        "Temple city"
       ]
     },
     "IN-32-601": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Kerala is renowned for its rich cultural heritage, including traditional dance forms like Kathakali and music styles like Carnatic music.",
+      "summary": "The city is renowned for its vibrant art and culture scene, with traditional dance forms like Kathakali and music festivals like the Thrissur Pooram.",
       "tags": [
         "food",
         "surfing",
@@ -573,19 +609,25 @@
         "Thiruvananthapuram"
       ],
       "details": {
-        "region": "Thiruvananthapuram",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Thiruvananthapuram"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "heritage",
+        "maritime activities",
+        "IT sector",
+        "space research",
+        "biosciences"
       ]
     },
     "IN-28-545": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Andhra Pradesh is renowned for its vibrant culture and art, with a strong emphasis on food as a part of its identity.",
+      "summary": "The district is culturally rich, with influences from both Telugu and Andhra traditions.",
       "tags": [
         "Andhra cuisine",
         "biryani",
@@ -593,19 +635,25 @@
         "cultural heritage"
       ],
       "details": {
-        "region": "East Godavari",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "East Godavari"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "agriculture",
+        "Andhra cuisine",
+        "administrative center",
+        "Telugu culture",
+        "Andhra traditions"
       ]
     },
     "IN-29-575": {
       "primaryCategoryId": "folk-performing",
-      "summary": "The city has a rich cultural heritage with influences from Hindu, Muslim, and Christian communities.",
+      "summary": "The district is rich in art and culture, with traditional dance forms like Yakshagana and folk music being popular.",
       "tags": [
         "Mangalore",
         "Karnataka",
@@ -613,19 +661,24 @@
         "Goli Baji"
       ],
       "details": {
-        "region": "Dakshina Kannada",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Dakshina Kannada"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "coastal beauty",
+        "agriculture",
+        "banking hub",
+        "Yakshagana"
       ]
     },
     "IN-30-585": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Goa has a rich cultural heritage influenced by both Indian and Portuguese traditions, evident in its architecture and festivals.",
+      "summary": "North Goa has a rich cultural heritage, influenced by its coastal location and historical ties with Portugal.",
       "tags": [
         "beach",
         "seafood",
@@ -633,19 +686,25 @@
         "Goan cuisine"
       ],
       "details": {
-        "region": "North Goa",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "North Goa"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "seafood",
+        "Goan cuisine",
+        "coastal beauty",
+        "historical significance",
+        "cultural heritage"
       ]
     },
     "IN-21-386": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Odisha is famous for its intricate temple architecture and traditional dance forms like Odissi.",
+      "summary": "Khordha, being part of Odisha, is influenced by the rich cultural heritage of the state, including traditional Odissi dance and music.",
       "tags": [
         "Oriya cuisine",
         "Bhubaneswar",
@@ -653,19 +712,25 @@
         "temples"
       ],
       "details": {
-        "region": "Khordha",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Khordha"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "proximity to Bhubaneswar",
+        "Odisha State Highway 1",
+        "National Highway 16",
+        "cultural heritage",
+        "traditional Odissi dance"
       ]
     },
     "IN-32-589": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Kannur is known for its rich cultural heritage and historical landmarks.",
+      "summary": "Kannur has a vibrant art and culture scene, with traditional dance forms like Kaliyattam and folk music playing a significant role.",
       "tags": [
         "coastal town",
         "fishing",
@@ -673,19 +738,25 @@
         "Kerala"
       ],
       "details": {
-        "region": "Kannur",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Kannur"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Kozhikode biryani",
+        "Malabar parotta",
+        "St. Angelo Fort",
+        "Pazhassi Raja Museum",
+        "Kaliyattam"
       ]
     },
     "IN-32-598": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Kerala is known for its rich cultural heritage and traditional cuisine.",
+      "summary": "The city is renowned for its vibrant art scene, including the Kerala Kalamandalam, a prestigious institution for traditional arts and culture.",
       "tags": [
         "Kerala cuisine",
         "Alappuzha",
@@ -693,19 +764,25 @@
         "traditional food"
       ],
       "details": {
-        "region": "Alappuzha",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Alappuzha"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "backwaters",
+        "houseboats",
+        "Kerala cuisine",
+        "art and culture",
+        "lighthouse"
       ]
     },
     "IN-27-528": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Malvani cuisine reflects the cultural influences of the Konkan region, blending local traditions with Portuguese and Arabian influences.",
+      "summary": "Ratnagiri is part of the Konkan division of Maharashtra and is known for its rich cultural heritage and historical significance.",
       "tags": [
         "coastal cuisine",
         "Malvani",
@@ -713,19 +790,24 @@
         "seafood"
       ],
       "details": {
-        "region": "Ratnagiri",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Ratnagiri"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Hapus mangoes",
+        "Arabian Sea",
+        "Konkan division",
+        "Mango City"
       ]
     },
     "IN-29-563": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Karwar has a rich cultural heritage, with influences from both the Arabian and Konkani cultures.",
+      "summary": "The district's culture is deeply rooted in its agricultural heritage and is celebrated through various festivals and local traditions.",
       "tags": [
         "seafood",
         "beaches",
@@ -733,38 +815,50 @@
         "Karnataka"
       ],
       "details": {
-        "region": "Uttara Kannada",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Uttara Kannada"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "agriculture",
+        "coastal influence",
+        "diverse cuisine",
+        "landscapes",
+        "festivals"
       ]
     },
     "IN-05-064": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Kausani is known as 'Switzerland of India'.",
+      "summary": "Almora is renowned for its traditional Kumaoni art, including wood carvings and textiles, reflecting its rich cultural heritage.",
       "tags": [
         "mutton chops",
         "Nanda Devi range",
         "Switzerland of India"
       ],
       "details": {
-        "region": "Almora",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Almora"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Kumaon Hills",
+        "Himalayan views",
+        "Kumaoni cuisine",
+        "wood carvings",
+        "textiles"
       ]
     },
     "IN-24-486": {
       "primaryCategoryId": "craft-and-textile",
-      "summary": "Gujarat is renowned for its rich cultural heritage, including traditional textiles like Bandhani and intricate jewelry.",
+      "summary": "Vadodara is recognized as the Sanskrutik Nagari (City of Culture) and Kala Nagari (City of Art) of India, reflecting its rich cultural and artistic heritage.",
       "tags": [
         "Gujarati cuisine",
         "Bhakarwadi",
@@ -772,19 +866,25 @@
         "Gujarat culture"
       ],
       "details": {
-        "region": "Vadodara",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Vadodara"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "banyan trees",
+        "Vishwamitri River",
+        "cultural heritage",
+        "artistic legacy",
+        "Kadhi Kadamba"
       ]
     },
     "IN-34-635": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Puducherry has a rich cultural heritage, blending French, Indian, and Tamil influences.",
+      "summary": "The city is rich in cultural heritage, with influences from French, Indian, and Tamil cultures, evident in its art, music, and festivals.",
       "tags": [
         "coastal food",
         "Vietnamese cuisine",
@@ -792,19 +892,25 @@
         "cultural blend"
       ],
       "details": {
-        "region": "Puducherry",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Puducherry"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "French colonial architecture",
+        "cultural diversity",
+        "artistic heritage",
+        "French cuisine",
+        "Tamil influence"
       ]
     },
     "IN-24-482": {
       "primaryCategoryId": "craft-and-textile",
-      "summary": "Gujarat is famous for its vibrant textiles, particularly the Patola sarees, and its traditional dance forms like Garba and Dandiya.",
+      "summary": "Anand's culture is deeply rooted in Hindu traditions, with vibrant festivals and local art forms reflecting its heritage.",
       "tags": [
         "Gujarati cuisine",
         "clay pot cooking",
@@ -812,19 +918,25 @@
         "textiles"
       ],
       "details": {
-        "region": "Anand",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Anand"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "agriculture",
+        "Gujarati cuisine",
+        "temples",
+        "festivals",
+        "local art"
       ]
     },
     "IN-24-478": {
       "primaryCategoryId": "craft-and-textile",
-      "summary": "Gujarat is famous for its textiles, particularly Kutch embroidery and Patola sarees.",
+      "summary": "Porbandar's art and culture are deeply influenced by its historical significance, particularly its association with Mahatma Gandhi and the Indian independence movement.",
       "tags": [
         "coastal",
         "vegetarian",
@@ -832,19 +944,25 @@
         "textiles"
       ],
       "details": {
-        "region": "Porbandar",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Porbandar"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Mahatma Gandhi",
+        "birthplace",
+        "Gujarat",
+        "royal history",
+        "cultural heritage"
       ]
     },
     "IN-25-494": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Diu's architecture reflects its colonial past, with Portuguese-style buildings and forts.",
+      "summary": "Diu's cultural heritage is a blend of Indian, Portuguese, and African influences, evident in its art, music, and festivals.",
       "tags": [
         "coastal",
         "shark",
@@ -852,19 +970,25 @@
         "Gujarat"
       ],
       "details": {
-        "region": "Diu",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Diu"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Portuguese architecture",
+        "historical forts",
+        "local cuisine",
+        "Arabian Sea views",
+        "cultural diversity"
       ]
     },
     "IN-09-175": {
       "primaryCategoryId": "folk-performing",
-      "summary": "The city has a rich cultural history, with significant contributions to Indian art, literature, and philosophy.",
+      "summary": "Allahabad is renowned for its cultural and historical significance, including the Kumbh Mela, one of the largest religious gatherings in the world.",
       "tags": [
         "Indian food",
         "Kumbh Mela",
@@ -872,19 +996,24 @@
         "Cultural hub"
       ],
       "details": {
-        "region": "Allahabad",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Allahabad"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Kumbh Mela",
+        "Allahabad High Court",
+        "Cultural heritage",
+        "Historical landmarks"
       ]
     },
     "IN-03-049": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Punjabi culture is rich with vibrant traditions, including folk music, dance, and festivals like Baisakhi.",
+      "summary": "The city is a hub of Sikh culture, with vibrant festivals like Baisakhi and Vaisakhi celebrated annually, showcasing traditional music, dance, and art.",
       "tags": [
         "Amritsari kulcha",
         "Punjabi cuisine",
@@ -892,19 +1021,25 @@
         "Baisakhi"
       ],
       "details": {
-        "region": "Amritsar",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Amritsar"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Golden Temple",
+        "Sikh culture",
+        "Baisakhi festival",
+        "Amritsari cuisine",
+        "Transportation hub"
       ]
     },
     "IN-09-138": {
       "primaryCategoryId": "folk-performing",
-      "summary": "The city has a vibrant cultural scene with various festivals and traditional music performances.",
+      "summary": "Meerut has a rich cultural heritage, with historical landmarks such as the Meerut Fort and the Chhatarpur Fort, reflecting its past as a significant trading center.",
       "tags": [
         "food",
         "history",
@@ -912,19 +1047,25 @@
         "cuisine"
       ],
       "details": {
-        "region": "Meerut",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Meerut"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "administrative headquarters",
+        "diverse culinary offerings",
+        "historical landmarks",
+        "cultural heritage",
+        "trading center"
       ]
     },
     "IN-05-060": {
       "primaryCategoryId": "folk-performing",
-      "summary": "The city has a rich cultural heritage, with influences from both Hindu and Buddhist traditions.",
+      "summary": "The city has a rich cultural heritage, with numerous temples, art galleries, and traditional music and dance performances.",
       "tags": [
         "food tour",
         "Dehradun",
@@ -932,19 +1073,25 @@
         "cultural journey"
       ],
       "details": {
-        "region": "Dehradun",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Dehradun"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Winter capital",
+        "Doon Valley",
+        "Himalayan foothills",
+        "Temperate climate",
+        "Cultural heritage"
       ]
     },
     "IN-02-033": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Shimla has a rich cultural heritage, blending British colonial influences with local traditions, evident in its architecture and festivals.",
+      "summary": "The city hosts various cultural events and festivals, reflecting its heritage and artistic traditions.",
       "tags": [
         "food",
         "cuisine",
@@ -952,19 +1099,24 @@
         "culture"
       ],
       "details": {
-        "region": "Shimla",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Shimla"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "summer capital",
+        "Himachali cuisine",
+        "colonial architecture",
+        "cultural events"
       ]
     },
     "IN-07-094": {
       "primaryCategoryId": "folk-performing",
-      "summary": "The city is rich in cultural heritage, with influences from various religions and traditions.",
+      "summary": "The city is a hub for art and culture, hosting numerous museums, galleries, and cultural events.",
       "tags": [
         "street food",
         "curry",
@@ -972,19 +1124,25 @@
         "cultural heritage"
       ],
       "details": {
-        "region": "New Delhi",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "New Delhi"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Government seat",
+        "Historical landmarks",
+        "Cultural diversity",
+        "Artistic heritage",
+        "Political significance"
       ]
     },
     "IN-29-572": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Bengaluru is known for its vibrant art scene, including the Lalbagh Botanical Garden and the National Gallery of Modern Art.",
+      "summary": "Bangalore has a rich cultural heritage, with a thriving arts scene, including the National Gallery of Modern Art and the Lalbagh Botanical Gardens.",
       "tags": [
         "spicy food",
         "IT hub",
@@ -992,19 +1150,25 @@
         "Bengaluru"
       ],
       "details": {
-        "region": "Bangalore",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Bangalore"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Garden City",
+        "IT hub",
+        "cultural diversity",
+        "food",
+        "landmarks"
       ]
     },
     "IN-20-364": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Ranchi has a vibrant art scene, with several galleries and cultural institutions showcasing local and international art.",
+      "summary": "Ranchi's art and culture scene is vibrant, influenced by its tribal heritage and rich history, with festivals like the Jharkhandi Music Festival celebrating local traditions.",
       "tags": [
         "Ranchi",
         "Jharkhand",
@@ -1012,39 +1176,49 @@
         "capital city"
       ],
       "details": {
-        "region": "Ranchi",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Ranchi"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Jharkhand movement",
+        "Smart City initiative",
+        "Tribal culture",
+        "Steel industry"
       ]
     },
     "IN-03-048": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Lohri is a popular Punjabi festival celebrated with bonfires, traditional songs, and dances.",
+      "summary": "Patiala has a vibrant culture with a mix of traditional Punjabi and Mughal influences, evident in its art, music, and festivals.",
       "tags": [
         "Punjabi cuisine",
         "Lohri festival",
-        "Patiala culture",
-        "Highway On My Plate"
+        "Patiala culture"
       ],
       "details": {
-        "region": "Patiala",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Patiala"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Punjabi cuisine",
+        "Qila Mubarak",
+        "Patiala daal",
+        "Patiala roti",
+        "Cultural heritage"
       ]
     },
     "IN-04-055": {
       "primaryCategoryId": "folk-performing",
-      "summary": "The city is home to several art galleries and cultural institutions, reflecting its rich artistic heritage.",
+      "summary": "The city is celebrated for its vibrant art scene, with numerous galleries and cultural events reflecting its cosmopolitan character.",
       "tags": [
         "Punjabi cuisine",
         "architectural marvel",
@@ -1052,19 +1226,25 @@
         "foodie destination"
       ],
       "details": {
-        "region": "Chandigarh",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Chandigarh"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "modern architecture",
+        "artistic culture",
+        "planned city",
+        "Punjabi cuisine",
+        "Haryanvi influence"
       ]
     },
     "IN-27-530": {
       "primaryCategoryId": "folk-performing",
-      "summary": "The city is also known for its traditional Maratha culture and the annual Kolhapur Chariot Festival.",
+      "summary": "Kolhapur has a vibrant art and culture scene, with traditional crafts like Kolhapuri Leather Goods and the famous Kolhapuri Chappal.",
       "tags": [
         "Kolhapuri cuisine",
         "Shri Someshwar Temple",
@@ -1072,19 +1252,25 @@
         "Chariot Festival"
       ],
       "details": {
-        "region": "Kolhapur",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Kolhapur"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Kolhapuri Biryani",
+        "Khandvi",
+        "Kolhapuri Leather Goods",
+        "Panchganga River",
+        "Shri Someshwar Temple"
       ]
     },
     "IN-27-521": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Maharashtra is known for its rich culinary traditions, with rice playing a central role in many dishes.",
+      "summary": "Pune has a rich cultural heritage, with numerous art galleries, museums, and festivals celebrating local traditions and classical music.",
       "tags": [
         "Maharashtra",
         "Rice",
@@ -1092,19 +1278,23 @@
         "Nostalgia"
       ],
       "details": {
-        "region": "Pune",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Pune"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "IT hub",
+        "automobile industry",
+        "education"
       ]
     },
     "IN-05-066": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Nainital is known for its rich cultural heritage and scenic beauty, often referred to as the 'Queen of the Hills'.",
+      "summary": "Nainital has a rich cultural heritage, with several temples and historical sites reflecting its significance in the region.",
       "tags": [
         "education",
         "cuisine",
@@ -1112,19 +1302,25 @@
         "nature"
       ],
       "details": {
-        "region": "Nainital",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Nainital"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Nainital Lake",
+        "Scenic Beauty",
+        "Tourism",
+        "High Court of Uttarakhand",
+        "Governor's Residence"
       ]
     },
     "IN-21-381": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Odisha is renowned for its rich cultural heritage, including classical dance forms like Odissi and vibrant festivals like Durga Puja.",
+      "summary": "The city is rich in cultural heritage, with a blend of Odia and Indian influences evident in its art, festivals, and traditional practices.",
       "tags": [
         "seafood",
         "Oriya cuisine",
@@ -1132,19 +1328,25 @@
         "Durga Puja"
       ],
       "details": {
-        "region": "Cuttack",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Cuttack"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Barabati Fort",
+        "Millennium City",
+        "Silver City",
+        "Cultural heritage",
+        "Seafood"
       ]
     },
     "IN-24-492": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Surat has a rich cultural heritage, including the famous Surat Diamond Bourse and the Surat Museum.",
+      "summary": "Surat's cultural landscape is deeply influenced by its historical significance as a seaport and its thriving diamond industry.",
       "tags": [
         "foodie",
         "cultural",
@@ -1152,19 +1354,25 @@
         "diverse cuisine"
       ],
       "details": {
-        "region": "Surat",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Surat"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "diamond cutting",
+        "textile industry",
+        "commercial center",
+        "urban agglomeration",
+        "Gujarati culture"
       ]
     },
     "IN-13-270": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Nagaland is famous for its vibrant tribal culture, with various tribes contributing to the state's rich art and cultural traditions.",
+      "summary": "Kohima's art and culture are rich with Naga traditions, including vibrant festivals like the Hornbill Festival, celebrating the region's diverse tribes and their cultures.",
       "tags": [
         "Nagaland",
         "Kohima",
@@ -1172,19 +1380,25 @@
         "unconventional food"
       ],
       "details": {
-        "region": "Kohima",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Kohima"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "War Memorial",
+        "Japfü Hills",
+        "Naga cuisine",
+        "Hornbill Festival",
+        "diverse ethnicities"
       ]
     },
     "IN-13-265": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Nagaland is famous for its vibrant tribal culture, including colorful traditional attire and unique art forms like bamboo carvings and weavings.",
+      "summary": "Dimapur's cultural heritage is rich, reflecting the diverse influences of Nagaland and neighboring states.",
       "tags": [
         "Nagaland",
         "Dimapur",
@@ -1192,19 +1406,23 @@
         "tribal culture"
       ],
       "details": {
-        "region": "Dimapur",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Dimapur"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "commercial center",
+        "railway station",
+        "World War II logistics hub"
       ]
     },
     "IN-08-130": {
       "primaryCategoryId": "craft-and-textile",
-      "summary": "Rajasthan is renowned for its rich cultural heritage, vibrant textiles like tie-dye and block prints, and traditional music and dance forms such as Kathakali and Rajasthani folk music.",
+      "summary": "Udaipur's rich cultural heritage is evident in its vibrant festivals, traditional music, and the intricate craftsmanship of its jewelry and textiles.",
       "tags": [
         "City of Lakes",
         "Rajasthani Cuisine",
@@ -1212,19 +1430,25 @@
         "Lake Palaces"
       ],
       "details": {
-        "region": "Udaipur",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Udaipur"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "City of Lakes",
+        "Rajasthani culture",
+        "Historic palaces",
+        "Festivals",
+        "Craftsmanship"
       ]
     },
     "IN-23-451": {
       "primaryCategoryId": "folk-performing",
-      "summary": "The city has a rich cultural heritage, with vibrant festivals like the Ganga Mahotsav and the annual Chhatarpur Fair celebrating local art and traditions.",
+      "summary": "Jabalpur has a rich cultural heritage, with landmarks like the Madhya Pradesh High Court and various temples and mosques.",
       "tags": [
         "foodie",
         "cultural",
@@ -1232,19 +1456,24 @@
         "adventure"
       ],
       "details": {
-        "region": "Jabalpur",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Jabalpur"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Narmada River",
+        "Madhya Pradesh High Court",
+        "administrative headquarters",
+        "cultural heritage"
       ]
     },
     "IN-08-101": {
       "primaryCategoryId": "craft-and-textile",
-      "summary": "The city is rich in Rajasthani culture, with vibrant festivals and traditional crafts.",
+      "summary": "Bikaner's culture is deeply rooted in its Rajput heritage, with vibrant festivals like Bikaner Camel Festival and rich traditional arts.",
       "tags": [
         "Rajasthan",
         "Bikaner",
@@ -1252,19 +1481,25 @@
         "Cultural Trail"
       ],
       "details": {
-        "region": "Bikaner",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Bikaner"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Rajasthani culture",
+        "Camel festival",
+        "Historical landmarks",
+        "Spicy cuisine",
+        "Desert city"
       ]
     },
     "IN-06-089": {
       "primaryCategoryId": "folk-performing",
-      "summary": "The city has a rich cultural heritage, with temples and mosques reflecting the diverse religious landscape of the region.",
+      "summary": "Palwal, part of the Braj region, is rich in cultural heritage and historical significance, known for its temples and traditional festivals.",
       "tags": [
         "food",
         "cuisine",
@@ -1272,19 +1507,25 @@
         "Palwal"
       ],
       "details": {
-        "region": "Palwal",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Palwal"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "cotton trade",
+        "Braj region",
+        "cultural heritage",
+        "historical significance",
+        "National Capital Region"
       ]
     },
     "IN-06-076": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Sonipat is known for its rich cultural heritage and historical significance.",
+      "summary": "Sonipat has a rich historical background, with its former name being Swarnprastha, reflecting its cultural heritage.",
       "tags": [
         "Haryana",
         "Indian cuisine",
@@ -1292,19 +1533,25 @@
         "Cultural hub"
       ],
       "details": {
-        "region": "Sonipat",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Sonipat"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "planned industrial city",
+        "administrative headquarters",
+        "National Capital Region",
+        "Yamuna River",
+        "historical significance"
       ]
     },
     "IN-33-605": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Vellore is known for its rich cultural heritage and historical landmarks.",
+      "summary": "Vellore is home to several cultural institutions and events, reflecting its vibrant art and heritage.",
       "tags": [
         "education",
         "food",
@@ -1312,38 +1559,50 @@
         "culture"
       ],
       "details": {
-        "region": "Vellore",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Vellore"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Vellore Fort",
+        "Vellore biryani",
+        "dosas",
+        "cultural heritage",
+        "UNESCO World Heritage site"
       ]
     },
     "IN-28-536": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Hyderabad is known for its rich Mughal and Nizam culture.",
+      "summary": "Hyderabad has a vibrant art and culture scene, with contributions from both Islamic and Hindu traditions.",
       "tags": [
         "South Indian cuisine",
         "spicy food",
         "Mughal culture"
       ],
       "details": {
-        "region": "Hyderabad",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Hyderabad"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Charminar",
+        "Golconda Fort",
+        "Mughlai cuisine",
+        "Telugu culture",
+        "Hyderabad biryani"
       ]
     },
     "IN-23-421": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Gwalior is known for its rich history and culture, including its association with the great hockey player Dhyan Chand.",
+      "summary": "Gwalior is celebrated as the music city of India, home to the oldest musical gharana of the Indian subcontinent and the earliest known epigraphical inscription using the number zero.",
       "tags": [
         "food",
         "culture",
@@ -1351,19 +1610,25 @@
         "hockey"
       ],
       "details": {
-        "region": "Gwalior",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Gwalior"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "music",
+        "fortress",
+        "history",
+        "cultural heritage",
+        "Hindu numeral system"
       ]
     },
     "IN-25-495": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Daman is an erstwhile union territory known for its beaches and green pastures.",
+      "summary": "Daman's cultural heritage is a blend of Indian and Portuguese influences, evident in its festivals and traditional music.",
       "tags": [
         "beaches",
         "green pastures",
@@ -1371,19 +1636,25 @@
         "food"
       ],
       "details": {
-        "region": "Daman",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Daman"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Portuguese influence",
+        "forts",
+        "cultural fusion",
+        "historical architecture",
+        "seafood"
       ]
     },
     "IN-01-021": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Jammu has a vibrant culture with influences from Hindu, Muslim, and Sikh traditions, evident in its festivals like Baisakhi and Eid.",
+      "summary": "The city has a rich cultural heritage, with traditional music, dance, and festivals like the Baisakhi and Eid celebrations.",
       "tags": [
         "High Altitude Warfare School",
         "Indian Army",
@@ -1391,19 +1662,25 @@
         "Culinary Heritage"
       ],
       "details": {
-        "region": "Jammu",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Jammu"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "winter capital",
+        "Himalayan backdrop",
+        "cultural heritage",
+        "river Tawi",
+        "Maha Bodhi Temple"
       ]
     },
     "IN-08-119": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Explored the intricate Ajmer Fort and its historical significance.",
+      "summary": "Ajmer's culture is deeply rooted in its Islamic heritage, with vibrant festivals and traditional music and dance.",
       "tags": [
         "Rajasthan",
         "Ajmer",
@@ -1411,19 +1688,25 @@
         "CulturalHeritage"
       ],
       "details": {
-        "region": "Ajmer",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Ajmer"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Ajmer Sharif Dargah",
+        "Ajmer Fort",
+        "Rajasthani culture",
+        "Laal Maas",
+        "Pyaz Kachori"
       ]
     },
     "IN-08-123": {
       "primaryCategoryId": "craft-and-textile",
-      "summary": "Rajasthan is famous for its vibrant culture, including traditional music, dance, and intricate textiles like block prints and embroidery.",
+      "summary": "Rajsamand is part of the Mewar region, known for its rich cultural heritage and historical significance.",
       "tags": [
         "Rajasthan",
         "Rajsamand Lake",
@@ -1431,19 +1714,25 @@
         "Cultural Tourism"
       ],
       "details": {
-        "region": "Rajsamand",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Rajsamand"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Rajsamand Lake",
+        "Mewar culture",
+        "Historical significance",
+        "Rajnagar",
+        "Kankroli"
       ]
     },
     "IN-08-126": {
       "primaryCategoryId": "craft-and-textile",
-      "summary": "The city is famous for its intricate Rajasthani art, including block prints and textiles.",
+      "summary": "The city is renowned for its vibrant art scene, including traditional Rajasthani miniature paintings and folk music, reflecting its rich cultural heritage.",
       "tags": [
         "Rajasthan",
         "Chittaurgarh Fort",
@@ -1451,19 +1740,25 @@
         "UNESCO World Heritage"
       ],
       "details": {
-        "region": "Chittaurgarh",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Chittaurgarh"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Chittorgarh Fort",
+        "Rajasthani culture",
+        "Historic significance",
+        "Berach River",
+        "Miniature paintings"
       ]
     },
     "IN-08-127": {
       "primaryCategoryId": "craft-and-textile",
-      "summary": "Kota is famous for its traditional Sadi (embroidery) work, which is highly appreciated for its intricate designs and vibrant colors.",
+      "summary": "Kota is renowned for its vibrant art and culture, including the Kota Kalam style of miniature painting.",
       "tags": [
         "Rajasthan",
         "Sadi",
@@ -1471,19 +1766,25 @@
         "Kota"
       ],
       "details": {
-        "region": "Kota",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Kota"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Rajasthani cuisine",
+        "Kota Fort",
+        "Kota Kalam",
+        "Chhatris",
+        "Historical landmarks"
       ]
     },
     "IN-08-121": {
       "primaryCategoryId": "folk-performing",
-      "summary": "Bundi is famous for its unique architecture, blending Mughal and Rajasthani styles, and is known for its vibrant culture and festivals.",
+      "summary": "Bundi's culture is deeply rooted in Rajasthani traditions, with vibrant festivals like Gangaur and Teej celebrated annually.",
       "tags": [
         "Rajasthan",
         "Raniji ki Baori",
@@ -1491,19 +1792,25 @@
         "Rajasthani Culture"
       ],
       "details": {
-        "region": "Bundi",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Bundi"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Fort of Bundi",
+        "Rajasthani cuisine",
+        "Gangaur festival",
+        "Palace of Karauli",
+        "UNESCO World Heritage site"
       ]
     },
     "IN-08-105": {
       "primaryCategoryId": "folk-performing",
-      "summary": "The city has a blend of Mughal and Rajasthani architecture, with notable structures like the Lohagarh Fort and the Kishori Mahal.",
+      "summary": "Bharatpur has a rich cultural heritage, with influences from Rajasthani and Mughal art, evident in its forts and temples.",
       "tags": [
         "Rajasthan",
         "Bharatpur Bird Sanctuary",
@@ -1511,14 +1818,20 @@
         "Rajasthani Cuisine"
       ],
       "details": {
-        "region": "Bharatpur",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "region": "Bharatpur"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Keoladeo National Park",
+        "Rajasthani cuisine",
+        "Cultural heritage",
+        "Birdwatching",
+        "Forts and temples"
       ]
     }
   }

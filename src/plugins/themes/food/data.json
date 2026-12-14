@@ -714,8 +714,7 @@
       "details": {
         "dish": "Mysuru Pak",
         "festival": "Dasara Feast",
-        "origin": "Mysore Palace Kitchens",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Mysore Palace Kitchens"
       },
       "sources": [
         {
@@ -741,6 +740,13 @@
             "shareAlikeRequired": true
           }
         }
+      ],
+      "keywords": [
+        "heritage",
+        "palaces",
+        "culture",
+        "cleanliness",
+        "food"
       ]
     },
     "IN-29-576": {
@@ -773,8 +779,7 @@
       ],
       "details": {
         "dish": "Neer Dosa & Ghee Roast",
-        "origin": "Dakshina Kannada",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Dakshina Kannada"
       },
       "sources": [
         {
@@ -800,6 +805,12 @@
             "shareAlikeRequired": true
           }
         }
+      ],
+      "keywords": [
+        "coastal beauty",
+        "agriculture",
+        "banking hub",
+        "Yakshagana"
       ]
     },
     "IN-28-536": {
@@ -813,8 +824,7 @@
       "details": {
         "dish": "Hyderabadi Dum Biryani",
         "festival": "Eid al-Adha & Ramadan",
-        "origin": "Asaf Jahi Kitchens",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Asaf Jahi Kitchens"
       },
       "sources": [
         {
@@ -840,6 +850,13 @@
             "shareAlikeRequired": false
           }
         }
+      ],
+      "keywords": [
+        "Charminar",
+        "Golconda Fort",
+        "Mughlai cuisine",
+        "Telugu culture",
+        "Hyderabad biryani"
       ]
     },
     "IN-28-548": {
@@ -917,7 +934,7 @@
     },
     "IN-34-635": {
       "primaryCategoryId": "coastal-spice",
-      "summary": "Puducherry's Franco-Tamil culinary heritage: Creole Meen Puyabaise alongside traditional Tamil tiffin.",
+      "summary": "Puducherry's cuisine blends French, Indian, and Tamil influences, offering dishes like curries, dosas, and pastries.",
       "tags": [
         "Franco-Tamil",
         "Creole",
@@ -925,8 +942,7 @@
       ],
       "details": {
         "dish": "Franco-Tamil Fish Bouillabaisse",
-        "origin": "Puducherry",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Puducherry"
       },
       "sources": [
         {
@@ -937,6 +953,13 @@
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "French colonial architecture",
+        "cultural diversity",
+        "artistic heritage",
+        "French cuisine",
+        "Tamil influence"
       ]
     },
     "IN-32-595": {
@@ -950,8 +973,7 @@
       "details": {
         "dish": "Onam Sadya & Appam Stew",
         "festival": "Onam",
-        "origin": "Ernakulam / Kochi",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Ernakulam / Kochi"
       },
       "sources": [
         {
@@ -977,6 +999,11 @@
             "shareAlikeRequired": true
           }
         }
+      ],
+      "keywords": [
+        "urban development",
+        "major institutions",
+        "Kochi business district"
       ]
     },
     "IN-30-585": {
@@ -990,8 +1017,7 @@
       "details": {
         "dish": "Goan Fish Curry & Bebinca",
         "festival": "Christmas & Ganesh Chaturthi",
-        "origin": "North Goa",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "North Goa"
       },
       "sources": [
         {
@@ -1017,6 +1043,13 @@
             "shareAlikeRequired": false
           }
         }
+      ],
+      "keywords": [
+        "seafood",
+        "Goan cuisine",
+        "coastal beauty",
+        "historical significance",
+        "cultural heritage"
       ]
     },
     "IN-27-521": {
@@ -1030,8 +1063,7 @@
       "details": {
         "dish": "Ukadiche Modak & Puran Poli",
         "festival": "Ganesh Chaturthi & Gudi Padwa",
-        "origin": "Pune",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Pune"
       },
       "sources": [
         {
@@ -1057,6 +1089,11 @@
             "shareAlikeRequired": true
           }
         }
+      ],
+      "keywords": [
+        "IT hub",
+        "automobile industry",
+        "education"
       ]
     },
     "IN-27-519": {
@@ -1069,8 +1106,7 @@
       ],
       "details": {
         "dish": "Vada Pav & Bombil Fry",
-        "origin": "Mumbai",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Mumbai"
       },
       "sources": [
         {
@@ -1096,6 +1132,13 @@
             "shareAlikeRequired": true
           }
         }
+      ],
+      "keywords": [
+        "financial capital",
+        "diverse cuisine",
+        "landmarks",
+        "art and culture",
+        "population"
       ]
     },
     "IN-24-474": {
@@ -1179,8 +1222,7 @@
       "details": {
         "dish": "Malai Ghevar & Lal Maas",
         "festival": "Teej & Gangaur",
-        "origin": "Jaipur",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Jaipur"
       },
       "sources": [
         {
@@ -1206,6 +1248,13 @@
             "shareAlikeRequired": true
           }
         }
+      ],
+      "keywords": [
+        "Amber Fort",
+        "Hawa Mahal",
+        "Rajasthani culture",
+        "Pink City",
+        "Laal Maas"
       ]
     },
     "IN-23-444": {
@@ -1259,7 +1308,7 @@
         "dish": "Abadha Mahaprasad",
         "festival": "Rath Yatra",
         "origin": "Puri",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "famousDishes": "Puri"
       },
       "sources": [
         {
@@ -1285,6 +1334,13 @@
             "shareAlikeRequired": true
           }
         }
+      ],
+      "keywords": [
+        "Puri (food)",
+        "Cultural heritage",
+        "Historical significance",
+        "Odisha",
+        "Puri"
       ]
     },
     "IN-19-342": {
@@ -1298,8 +1354,7 @@
       "details": {
         "dish": "Banglar Rosogolla & Shorshe Ilish",
         "festival": "Durga Puja",
-        "origin": "Kolkata",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Kolkata"
       },
       "sources": [
         {
@@ -1325,6 +1380,13 @@
             "shareAlikeRequired": true
           }
         }
+      ],
+      "keywords": [
+        "cultural capital",
+        "artistic heritage",
+        "Bengali cuisine",
+        "landmarks",
+        "financial hub"
       ]
     },
     "IN-19-333": {
@@ -1391,8 +1453,7 @@
       ],
       "details": {
         "dish": "Galouti Kebab & Makhan Malai",
-        "origin": "Lucknow",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Lucknow"
       },
       "sources": [
         {
@@ -1418,6 +1479,13 @@
             "shareAlikeRequired": true
           }
         }
+      ],
+      "keywords": [
+        "Awadhi cuisine",
+        "historical landmarks",
+        "cultural heritage",
+        "Urdu literature",
+        "Mughal architecture"
       ]
     },
     "IN-09-136": {
@@ -1449,8 +1517,7 @@
       "details": {
         "dish": "Banarasi Paan & Malaiyo",
         "festival": "Dev Deepawali & Ganga Dussehra",
-        "origin": "Varanasi",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Varanasi"
       },
       "sources": [
         {
@@ -1476,6 +1543,13 @@
             "shareAlikeRequired": false
           }
         }
+      ],
+      "keywords": [
+        "Hindu pilgrimage",
+        "Ganges river",
+        "art and culture",
+        "syncretic traditions",
+        "spiritual tourism"
       ]
     },
     "IN-09-145": {
@@ -1533,7 +1607,7 @@
     },
     "IN-07-094": {
       "primaryCategoryId": "awadhi-north",
-      "summary": "Old Delhi's Shahjahanabad kitchens: Paranthe Wali Gali, Nihari, Daulat ki Chaat, and Karwa Chauth / Diwali sweets.",
+      "summary": "New Delhi's cuisine is a blend of Mughlai, Punjabi, and Indian street food, reflecting its rich cultural heritage.",
       "tags": [
         "Old Delhi",
         "Nihari",
@@ -1542,8 +1616,7 @@
       "details": {
         "dish": "Nihari & Daulat ki Chaat",
         "festival": "Diwali & Eid",
-        "origin": "New Delhi",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "New Delhi"
       },
       "sources": [
         {
@@ -1554,6 +1627,13 @@
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Government seat",
+        "Historical landmarks",
+        "Cultural diversity",
+        "Artistic heritage",
+        "Political significance"
       ]
     },
     "IN-03-049": {
@@ -1568,8 +1648,7 @@
       "details": {
         "dish": "Amritsari Kulcha & Kada Prasad",
         "festival": "Baisakhi & Guru Nanak Jayanti",
-        "origin": "Amritsar",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Amritsar"
       },
       "sources": [
         {
@@ -1595,6 +1674,13 @@
             "shareAlikeRequired": true
           }
         }
+      ],
+      "keywords": [
+        "Golden Temple",
+        "Sikh culture",
+        "Baisakhi festival",
+        "Amritsari cuisine",
+        "Transportation hub"
       ]
     },
     "IN-02-024": {
@@ -1618,7 +1704,7 @@
     },
     "IN-05-066": {
       "primaryCategoryId": "himalayan-ne",
-      "summary": "Kumaon's heirloom mountain fare in Nainital: iron-wok Bhatt ki Churkani, Aloo ke Gutke, and roasted Bal Mithai.",
+      "summary": "Nainital is known for its scenic beauty and is a popular tourist destination rather than a culinary hub.",
       "tags": [
         "Bal Mithai",
         "Bhatt ki Churkani",
@@ -1626,8 +1712,7 @@
       ],
       "details": {
         "dish": "Bhatt ki Churkani & Bal Mithai",
-        "origin": "Nainital",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Nainital"
       },
       "sources": [
         {
@@ -1638,6 +1723,13 @@
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Nainital Lake",
+        "Scenic Beauty",
+        "Tourism",
+        "High Court of Uttarakhand",
+        "Governor's Residence"
       ]
     },
     "IN-01-010": {
@@ -1769,7 +1861,7 @@
     },
     "IN-13-270": {
       "primaryCategoryId": "himalayan-ne",
-      "summary": "Kohima's Naga heritage kitchen: Axone fermented soybean, bamboo-shoot curries, and fiery Raja Mircha.",
+      "summary": "Kohima's cuisine reflects the diverse ethnicities of Nagaland, featuring dishes like chakuli, a type of flatbread, and pork-based stews.",
       "tags": [
         "Axone",
         "Raja Mircha",
@@ -1778,8 +1870,7 @@
       "details": {
         "dish": "Axone & Bamboo Shoot Curry",
         "festival": "Hornbill Festival",
-        "origin": "Kohima",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Kohima"
       },
       "sources": [
         {
@@ -1790,6 +1881,13 @@
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "War Memorial",
+        "Japfü Hills",
+        "Naga cuisine",
+        "Hornbill Festival",
+        "diverse ethnicities"
       ]
     },
     "IN-28-554": {
@@ -1814,7 +1912,7 @@
     },
     "IN-29-569": {
       "primaryCategoryId": "coastal-spice",
-      "summary": "Udupi cuisine, originating from coastal Karnataka, features dishes like Masala Dosa and temple cuisine, highlighting regional culinary heritage.",
+      "summary": "Udupi cuisine is renowned for its vegetarian dishes, with Kanakana kindi being a popular specialty.",
       "tags": [
         "coastal",
         "Karnataka",
@@ -1824,7 +1922,7 @@
       "details": {
         "dish": "Masala Dosa",
         "origin": "Udupi, Karnataka",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "famousDishes": "Kanakana kindi"
       },
       "sources": [
         {
@@ -1835,6 +1933,13 @@
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Krishna Temple",
+        "Udupi cuisine",
+        "Parashurama Kshetra",
+        "Kanakana kindi",
+        "Temple city"
       ]
     },
     "IN-08-101": {
@@ -1848,8 +1953,7 @@
       ],
       "details": {
         "dish": "Bikaneri Bhujia",
-        "origin": "Bikaner, Rajasthan, India",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Bikaner, Rajasthan, India"
       },
       "sources": [
         {
@@ -1875,11 +1979,18 @@
             "shareAlikeRequired": false
           }
         }
+      ],
+      "keywords": [
+        "Rajasthani culture",
+        "Camel festival",
+        "Historical landmarks",
+        "Spicy cuisine",
+        "Desert city"
       ]
     },
     "IN-08-130": {
       "primaryCategoryId": "royal-desert",
-      "summary": "Mewari cuisine, featuring dishes like Dal Baati Churma and Gatte, reflects the culinary heritage of Udaipur in Rajasthan, influenced by arid region ingredients and Hindu temple traditions.",
+      "summary": "Udaipur's cuisine reflects the Rajasthani tradition, featuring dishes like Dal Baati Churma and Laal Maas.",
       "tags": [
         "Rajasthani cuisine",
         "Udaipur",
@@ -1888,8 +1999,7 @@
       ],
       "details": {
         "dish": "Dal Baati Churma",
-        "origin": "Udaipur, Rajasthan",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Udaipur, Rajasthan"
       },
       "sources": [
         {
@@ -1900,6 +2010,13 @@
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "City of Lakes",
+        "Rajasthani culture",
+        "Historic palaces",
+        "Festivals",
+        "Craftsmanship"
       ]
     },
     "IN-27-505": {
@@ -1967,8 +2084,7 @@
       ],
       "details": {
         "dish": "Dahibara Aludum",
-        "origin": "Cuttack, Odisha",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Cuttack, Odisha"
       },
       "sources": [
         {
@@ -1994,6 +2110,13 @@
             "shareAlikeRequired": true
           }
         }
+      ],
+      "keywords": [
+        "Barabati Fort",
+        "Millennium City",
+        "Silver City",
+        "Cultural heritage",
+        "Seafood"
       ]
     },
     "IN-14-277": {
@@ -2110,7 +2233,7 @@
     },
     "IN-24-492": {
       "primaryCategoryId": "royal-desert",
-      "summary": "Surat's celebrated foodways: steamed Surti Locho, winter Undhiyu, and rich pistachio-mava Surti Ghari.",
+      "summary": "Surat is known for its rich culinary heritage, particularly in diamond cutting and polishing.",
       "tags": [
         "Surti Ghari",
         "Surti Locho",
@@ -2119,8 +2242,7 @@
       "details": {
         "dish": "Surti Ghari & Locho",
         "festival": "Chandi Padvo",
-        "origin": "Surat",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Surat"
       },
       "sources": [
         {
@@ -2131,11 +2253,18 @@
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "diamond cutting",
+        "textile industry",
+        "commercial center",
+        "urban agglomeration",
+        "Gujarati culture"
       ]
     },
     "IN-27-530": {
       "primaryCategoryId": "deccan-millet",
-      "summary": "Kolhapur's royal Maratha kitchens: fiery Tambda Rassa, coconut-spiced Pandhra Rassa, and Kolhapuri Misal.",
+      "summary": "Kolhapur is known for its rich culinary heritage, including dishes like Kolhapuri Biryani and Khandvi.",
       "tags": [
         "Tambda Rassa",
         "Pandhra Rassa",
@@ -2143,8 +2272,7 @@
       ],
       "details": {
         "dish": "Tambda & Pandhra Rassa",
-        "origin": "Kolhapur",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Kolhapur"
       },
       "sources": [
         {
@@ -2155,6 +2283,13 @@
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Kolhapuri Biryani",
+        "Khandvi",
+        "Kolhapuri Leather Goods",
+        "Panchganga River",
+        "Shri Someshwar Temple"
       ]
     },
     "IN-17-298": {
@@ -2178,7 +2313,7 @@
     },
     "IN-01-021": {
       "primaryCategoryId": "awadhi-north",
-      "summary": "Dogra heritage cuisine in Jammu: pan-seared Kaladi cheese kulcha, sweet-sour Ambal pumpkin, and Rajma Chawal.",
+      "summary": "Jammu's cuisine is a blend of Kashmiri and Punjabi influences, featuring dishes like Rogan Josh and Butter Chicken.",
       "tags": [
         "Kaladi Kulcha",
         "Ambal",
@@ -2186,8 +2321,7 @@
       ],
       "details": {
         "dish": "Kaladi Kulcha & Ambal",
-        "origin": "Jammu",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Jammu"
       },
       "sources": [
         {
@@ -2198,6 +2332,13 @@
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "winter capital",
+        "Himalayan backdrop",
+        "cultural heritage",
+        "river Tawi",
+        "Maha Bodhi Temple"
       ]
     },
     "IN-23-439": {
@@ -2571,7 +2712,7 @@
     },
     "IN-32-601": {
       "primaryCategoryId": "coastal-spice",
-      "summary": "Thiruvananthapuram blends Malabar coastal seafood, crisp appam-stew, and surf-coast eateries.",
+      "summary": "Thiruvananthapuram, the capital of Kerala, is known for its rich culinary heritage, featuring dishes like fish curry and coconut-based stews.",
       "tags": [
         "Appam",
         "Kerala Seafood",
@@ -2579,19 +2720,25 @@
       ],
       "details": {
         "dish": "Appam & Coastal Fish Curry",
-        "origin": "Thiruvananthapuram",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Thiruvananthapuram"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "heritage",
+        "maritime activities",
+        "IT sector",
+        "space research",
+        "biosciences"
       ]
     },
     "IN-28-545": {
       "primaryCategoryId": "coastal-spice",
-      "summary": "Amalapuram in East Godavari is famed for Konaseema biryani, spicy coastal curries, and Pootharekulu sweets.",
+      "summary": "East Godavari is known for its rich agricultural produce and traditional Andhra cuisine.",
       "tags": [
         "Konaseema Biryani",
         "Pootharekulu",
@@ -2599,19 +2746,25 @@
       ],
       "details": {
         "dish": "Konaseema Biryani & Pootharekulu",
-        "origin": "Amalapuram",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Amalapuram"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "agriculture",
+        "Andhra cuisine",
+        "administrative center",
+        "Telugu culture",
+        "Andhra traditions"
       ]
     },
     "IN-02-026": {
       "primaryCategoryId": "himalayan-ne",
-      "summary": "Kullu offers Beas riverside dhaba trout, steamed Siddu, and hearty mountain home-cooked feasts.",
+      "summary": "Kullu is known for its traditional Himachali cuisine, featuring dishes like chow mein, momos, and thukpa.",
       "tags": [
         "Kullu Trout",
         "Siddu",
@@ -2619,19 +2772,25 @@
       ],
       "details": {
         "dish": "River Trout & Siddu",
-        "origin": "Kullu",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Kullu"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Kullu Valley",
+        "Dasain festival",
+        "Himachali cuisine",
+        "Beas River",
+        "Himalayan Ranges"
       ]
     },
     "IN-21-386": {
       "primaryCategoryId": "eastern-delta",
-      "summary": "Bhubaneswar (Khordha) showcases authentic Odia Dalma, spiced fish curries, mutton fry, and Chhena Poda.",
+      "summary": "Khordha, a municipality in Odisha, India, is known for its proximity to Bhubaneswar and its role in connecting major highways.",
       "tags": [
         "Odia Dalma",
         "Chhena Poda",
@@ -2639,19 +2798,25 @@
       ],
       "details": {
         "dish": "Dalma & Odia Fish Curry",
-        "origin": "Bhubaneswar",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Bhubaneswar"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "proximity to Bhubaneswar",
+        "Odisha State Highway 1",
+        "National Highway 16",
+        "cultural heritage",
+        "traditional Odissi dance"
       ]
     },
     "IN-32-589": {
       "primaryCategoryId": "coastal-spice",
-      "summary": "Kannur is renowned for aromatic Malabar Thalassery-Kannur Biryani, Kallummakkaya mussels, and beachside snacks.",
+      "summary": "Kannur is known for its rich culinary heritage, featuring dishes like Kozhikode biryani and Malabar parotta.",
       "tags": [
         "Kannur Biryani",
         "Malabar",
@@ -2659,19 +2824,25 @@
       ],
       "details": {
         "dish": "Kannur Biryani & Mussels",
-        "origin": "Kannur",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Kannur"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Kozhikode biryani",
+        "Malabar parotta",
+        "St. Angelo Fort",
+        "Pazhassi Raja Museum",
+        "Kaliyattam"
       ]
     },
     "IN-32-598": {
       "primaryCategoryId": "coastal-spice",
-      "summary": "Alappuzha serves traditional Kerala Sadya platters and pearl-spot Karimeen Pollichathu along its historic canals.",
+      "summary": "Alappuzha is known for its rich culinary heritage, including traditional Kerala dishes like fish curry and coconut-based sweets.",
       "tags": [
         "Karimeen",
         "Kerala Sadya",
@@ -2679,19 +2850,25 @@
       ],
       "details": {
         "dish": "Karimeen Pollichathu & Sadya",
-        "origin": "Alappuzha",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Alappuzha"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "backwaters",
+        "houseboats",
+        "Kerala cuisine",
+        "art and culture",
+        "lighthouse"
       ]
     },
     "IN-27-528": {
       "primaryCategoryId": "coastal-spice",
-      "summary": "Chiplun and Ratnagiri pair Malvani coconut-kokum fish curries and Solkadhi with GI-tagged Alphonso mangoes.",
+      "summary": "Ratnagiri is renowned for its Hapus or Alphonso mangoes, a prized variety of mangoes.",
       "tags": [
         "Malvani",
         "Solkadhi",
@@ -2699,19 +2876,24 @@
       ],
       "details": {
         "dish": "Malvani Fish Curry & Solkadhi",
-        "origin": "Chiplun / Ratnagiri",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Chiplun / Ratnagiri"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Hapus mangoes",
+        "Arabian Sea",
+        "Konkan division",
+        "Mango City"
       ]
     },
     "IN-29-563": {
       "primaryCategoryId": "coastal-spice",
-      "summary": "Karwar in Uttara Kannada is famous for Konkani-style fish thalis,tisryo clams, and kokum-spiced curries.",
+      "summary": "Uttara Kannada is known for its rich agricultural produce and diverse cuisine, influenced by both coastal and inland regions.",
       "tags": [
         "Karwar Thali",
         "Konkani Seafood",
@@ -2719,14 +2901,20 @@
       ],
       "details": {
         "dish": "Karwar Fish Thali",
-        "origin": "Karwar",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Karwar"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "agriculture",
+        "coastal influence",
+        "diverse cuisine",
+        "landscapes",
+        "festivals"
       ]
     },
     "IN-28-550": {
@@ -2739,8 +2927,7 @@
       ],
       "details": {
         "dish": "Nellore Chepala Pulusu",
-        "origin": "Nellore",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Nellore"
       },
       "sources": [
         {
@@ -2751,7 +2938,7 @@
     },
     "IN-05-064": {
       "primaryCategoryId": "himalayan-ne",
-      "summary": "Ranikhet in Almora pairs Kumaoni mountain staples like Bhatt ki Churkani with historic hill-station dhaba fare.",
+      "summary": "Almora is known for its rich Kumaoni cuisine, featuring dishes like Kumaoni dumplings and roasted meats.",
       "tags": [
         "Kumaoni",
         "Ranikhet",
@@ -2759,14 +2946,20 @@
       ],
       "details": {
         "dish": "Kumaoni Mutton & Bhatt ki Churkani",
-        "origin": "Ranikhet",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Ranikhet"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Kumaon Hills",
+        "Himalayan views",
+        "Kumaoni cuisine",
+        "wood carvings",
+        "textiles"
       ]
     },
     "IN-05-063": {
@@ -2779,8 +2972,7 @@
       ],
       "details": {
         "dish": "Kumaoni Hill Thali",
-        "origin": "Kausani",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Kausani"
       },
       "sources": [
         {
@@ -2791,7 +2983,7 @@
     },
     "IN-24-486": {
       "primaryCategoryId": "royal-desert",
-      "summary": "Rocky and Mayur enjoy Bhakarwadi, a popular Gujarati snack made with a secret blend of ingredients.",
+      "summary": "Vadodara is known for its rich culinary heritage, including dishes like Kadhi Kadamba and Kadhi Khandvi.",
       "tags": [
         "Gujarati cuisine",
         "Bhakarwadi",
@@ -2799,20 +2991,25 @@
         "Gujarat culture"
       ],
       "details": {
-        "episode": "It's snack time for Rocky, Mayur in Vadodara",
-        "origin": "Vadodara",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Vadodara"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "banyan trees",
+        "Vishwamitri River",
+        "cultural heritage",
+        "artistic legacy",
+        "Kadhi Kadamba"
       ]
     },
     "IN-24-482": {
       "primaryCategoryId": "royal-desert",
-      "summary": "Gujarati snacks and a unique dish cooked in a clay pot.",
+      "summary": "Anand is a town in Gujarat, India, known for its agricultural wealth and traditional Gujarati cuisine.",
       "tags": [
         "Gujarati cuisine",
         "clay pot cooking",
@@ -2820,20 +3017,25 @@
         "textiles"
       ],
       "details": {
-        "episode": "Rocky, Mayur continue their food adventure in Gujarat",
-        "origin": "Anand",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Anand"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "agriculture",
+        "Gujarati cuisine",
+        "temples",
+        "festivals",
+        "local art"
       ]
     },
     "IN-24-478": {
       "primaryCategoryId": "royal-desert",
-      "summary": "Gujarati cuisine, known for its vegetarian dishes, spices, and dairy products.",
+      "summary": "Porbandar is known for its rich culinary heritage, though specific dishes are not widely documented.",
       "tags": [
         "coastal",
         "vegetarian",
@@ -2841,20 +3043,25 @@
         "textiles"
       ],
       "details": {
-        "episode": "Rocky, Mayur gorge on Gujarati khaana",
-        "origin": "Porbandar",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Porbandar"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Mahatma Gandhi",
+        "birthplace",
+        "Gujarat",
+        "royal history",
+        "cultural heritage"
       ]
     },
     "IN-25-494": {
       "primaryCategoryId": "awadhi-north",
-      "summary": "Rocky tries shark, a unique coastal dish in Diu.",
+      "summary": "Diu, a small city in India, is known for its local cuisine influenced by Portuguese and Gujarati flavors.",
       "tags": [
         "coastal",
         "shark",
@@ -2862,20 +3069,25 @@
         "Gujarat"
       ],
       "details": {
-        "episode": "Rocky, Mayur are at large in Diu",
-        "origin": "Diu",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Diu"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Portuguese architecture",
+        "historical forts",
+        "local cuisine",
+        "Arabian Sea views",
+        "cultural diversity"
       ]
     },
     "IN-09-175": {
       "primaryCategoryId": "awadhi-north",
-      "summary": "Allahabad is renowned for its rich culinary heritage, offering quintessential Indian dishes that are a must-try for food enthusiasts.",
+      "summary": "Allahabad, now Prayagraj, is known for its rich cultural heritage and historical significance rather than specific culinary dishes.",
       "tags": [
         "Indian food",
         "Kumbh Mela",
@@ -2883,20 +3095,24 @@
         "Cultural hub"
       ],
       "details": {
-        "episode": "Allahabad - Highway on My Plate (Highest Rated) | Full Video",
-        "origin": "Allahabad",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Allahabad"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Kumbh Mela",
+        "Allahabad High Court",
+        "Cultural heritage",
+        "Historical landmarks"
       ]
     },
     "IN-09-138": {
       "primaryCategoryId": "awadhi-north",
-      "summary": "Meerut is known for its rich culinary heritage, including dishes like chana masala, paratha, and kachoris.",
+      "summary": "Meerut is known for its diverse culinary offerings, including local specialties like chana masala and kachori.",
       "tags": [
         "food",
         "history",
@@ -2904,20 +3120,25 @@
         "cuisine"
       ],
       "details": {
-        "episode": "Rocky and Mayur head to Meerut",
-        "origin": "Meerut",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Meerut"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "administrative headquarters",
+        "diverse culinary offerings",
+        "historical landmarks",
+        "cultural heritage",
+        "trading center"
       ]
     },
     "IN-05-060": {
       "primaryCategoryId": "himalayan-ne",
-      "summary": "Rocky and Mayur explore Dehradun's diverse culinary scene, sampling local specialties and street food.",
+      "summary": "Dehradun's cuisine is influenced by the local culture and the surrounding Himalayan region, featuring dishes like chana masala and tandoori.",
       "tags": [
         "food tour",
         "Dehradun",
@@ -2925,20 +3146,25 @@
         "cultural journey"
       ],
       "details": {
-        "episode": "Rocky, Mayur on a food spree in Dehradun",
-        "origin": "Dehradun",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Dehradun"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Winter capital",
+        "Doon Valley",
+        "Himalayan foothills",
+        "Temperate climate",
+        "Cultural heritage"
       ]
     },
     "IN-02-033": {
       "primaryCategoryId": "himalayan-ne",
-      "summary": "Experience Shimla's diverse culinary scene from traditional dishes like channa-infused goodness and doodh-jalebi to modern offerings such as hummus and pita bread.",
+      "summary": "Shimla is known for its rich Himachali cuisine, featuring dishes like chowmein, momos, and thukpa.",
       "tags": [
         "food",
         "cuisine",
@@ -2946,20 +3172,24 @@
         "culture"
       ],
       "details": {
-        "episode": "Rocky & Mayur get a taste of Shimla",
-        "origin": "Shimla",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Shimla"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "summer capital",
+        "Himachali cuisine",
+        "colonial architecture",
+        "cultural events"
       ]
     },
     "IN-29-572": {
       "primaryCategoryId": "deccan-millet",
-      "summary": "Spicy rasam, chicken kalmi, chicken biryani, and more.",
+      "summary": "Bangalore is known for its diverse cuisine, blending South Indian, North Indian, and international flavors.",
       "tags": [
         "spicy food",
         "IT hub",
@@ -2967,20 +3197,25 @@
         "Bengaluru"
       ],
       "details": {
-        "episode": "Rocky, Mayur taste the spices of Bengaluru",
-        "origin": "Bangalore",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Bangalore"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Garden City",
+        "IT hub",
+        "cultural diversity",
+        "food",
+        "landmarks"
       ]
     },
     "IN-20-364": {
       "primaryCategoryId": "eastern-delta",
-      "summary": "Started the day with a local brew at a park in Ranchi.",
+      "summary": "Ranchi, the capital of Jharkhand, offers a blend of tribal and Indian cuisine, with dishes like Jharkhandi and Santhal Pargana specialties.",
       "tags": [
         "Ranchi",
         "Jharkhand",
@@ -2988,41 +3223,49 @@
         "capital city"
       ],
       "details": {
-        "episode": "Rocky and Mayur in Ranchi",
-        "origin": "Ranchi",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Ranchi"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Jharkhand movement",
+        "Smart City initiative",
+        "Tribal culture",
+        "Steel industry"
       ]
     },
     "IN-03-048": {
       "primaryCategoryId": "awadhi-north",
-      "summary": "Rocky and Mayur celebrate Lohri, enjoying authentic Punjabi delicacies.",
+      "summary": "Patiala is known for its rich Punjabi cuisine, including dishes like Patiala daal and Patiala roti.",
       "tags": [
         "Punjabi cuisine",
         "Lohri festival",
-        "Patiala culture",
-        "Highway On My Plate"
+        "Patiala culture"
       ],
       "details": {
-        "episode": "Rocky, Mayur celebrate Lohri in Patiala",
-        "origin": "Patiala",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Patiala"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Punjabi cuisine",
+        "Qila Mubarak",
+        "Patiala daal",
+        "Patiala roti",
+        "Cultural heritage"
       ]
     },
     "IN-04-055": {
       "primaryCategoryId": "awadhi-north",
-      "summary": "Chandigarh is known for its Punjabi cuisine, including dishes like tandoori chicken, butter chicken, and parathas.",
+      "summary": "Chandigarh's cuisine is a blend of Punjabi and Haryanvi flavors, known for its rich and diverse menu.",
       "tags": [
         "Punjabi cuisine",
         "architectural marvel",
@@ -3030,20 +3273,25 @@
         "foodie destination"
       ],
       "details": {
-        "episode": "Rocky and Mayur off to Chandigarh",
-        "origin": "Chandigarh",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Chandigarh"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "modern architecture",
+        "artistic culture",
+        "planned city",
+        "Punjabi cuisine",
+        "Haryanvi influence"
       ]
     },
     "IN-13-265": {
       "primaryCategoryId": "himalayan-ne",
-      "summary": "Dimapur offers a blend of local and Assamese cuisine, with dishes like Jadoh (sticky rice cakes) and Tenga (fermented bamboo shoots).",
+      "summary": "Dimapur, the commercial hub of Nagaland, offers a blend of local and Assamese cuisine.",
       "tags": [
         "Nagaland",
         "Dimapur",
@@ -3051,20 +3299,23 @@
         "tribal culture"
       ],
       "details": {
-        "episode": "Rocky and Mayur visit Dimapur",
-        "origin": "Dimapur",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Dimapur"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "commercial center",
+        "railway station",
+        "World War II logistics hub"
       ]
     },
     "IN-33-603": {
       "primaryCategoryId": "coastal-spice",
-      "summary": "Chennai, known for its rich culinary heritage, offers a blend of traditional South Indian dishes and influences from other cultures, making it a vibrant food destination.",
+      "summary": "Chennai, India's sixth-most-populous city, is known for its diverse culinary scene, blending traditional Tamil dishes with influences from South Indian, North Indian, and international cuisines.",
       "tags": [
         "South Indian cuisine",
         "Chennai food",
@@ -3072,20 +3323,25 @@
         "Historical landmarks"
       ],
       "details": {
-        "episode": "Chennai's culinary delights",
-        "origin": "Chennai",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Chennai"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "capital of Tamil Nadu",
+        "diverse culinary scene",
+        "artistic heritage",
+        "landmarks",
+        "cultural events"
       ]
     },
     "IN-23-451": {
       "primaryCategoryId": "deccan-millet",
-      "summary": "Rocky and Mayur explore local street food and traditional dishes in Jabalpur, indulging in spicy curries and sweet treats.",
+      "summary": "Jabalpur is known for its rich culinary heritage, including dishes like Malpua and Jowar Bhakri.",
       "tags": [
         "foodie",
         "cultural",
@@ -3093,20 +3349,24 @@
         "adventure"
       ],
       "details": {
-        "episode": "Rocky, Mayur on the road to Jabalpur",
-        "origin": "Jabalpur",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Jabalpur"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Narmada River",
+        "Madhya Pradesh High Court",
+        "administrative headquarters",
+        "cultural heritage"
       ]
     },
     "IN-06-089": {
       "primaryCategoryId": "awadhi-north",
-      "summary": "Rocky and Mayur explore the local cuisine of Palwal, Haryana, indulging in traditional dishes and street food.",
+      "summary": "Palwal is known for its cotton trade and is part of the Braj region, famous for its rich cultural heritage and historical significance.",
       "tags": [
         "food",
         "cuisine",
@@ -3114,20 +3374,25 @@
         "Palwal"
       ],
       "details": {
-        "episode": "Rocky & Mayur hit the road to Palwal",
-        "origin": "Palwal",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Palwal"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "cotton trade",
+        "Braj region",
+        "cultural heritage",
+        "historical significance",
+        "National Capital Region"
       ]
     },
     "IN-06-076": {
       "primaryCategoryId": "awadhi-north",
-      "summary": "Paneer curry, rice, raita, daal, and chapatis.",
+      "summary": "Sonipat, a planned industrial city in Haryana, India, is known for its proximity to New Delhi and its historical significance as Swarnprastha.",
       "tags": [
         "Haryana",
         "Indian cuisine",
@@ -3135,20 +3400,25 @@
         "Cultural hub"
       ],
       "details": {
-        "episode": "Rocky, Mayur visit Motilal Nehru School of Sports, Sonipat",
-        "origin": "Sonipat",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Sonipat"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "planned industrial city",
+        "administrative headquarters",
+        "National Capital Region",
+        "Yamuna River",
+        "historical significance"
       ]
     },
     "IN-33-605": {
       "primaryCategoryId": "coastal-spice",
-      "summary": "Future doctors at Christian Medical College are enjoying meals prepared by the Highwaymen.",
+      "summary": "Vellore is known for its rich culinary heritage, including dishes like Vellore biryani and dosas.",
       "tags": [
         "education",
         "food",
@@ -3156,20 +3426,25 @@
         "culture"
       ],
       "details": {
-        "episode": "Rocky, Mayur get ready to rock Christian Medical College",
-        "origin": "Vellore",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Vellore"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Vellore Fort",
+        "Vellore biryani",
+        "dosas",
+        "cultural heritage",
+        "UNESCO World Heritage site"
       ]
     },
     "IN-23-421": {
       "primaryCategoryId": "deccan-millet",
-      "summary": "Visited Bahadura Ke Laddoo, known for serving breakfast to India's hockey champions.",
+      "summary": "Gwalior is known for its rich cultural heritage and historical significance, but specific restaurant or dish information is not provided in the given context.",
       "tags": [
         "food",
         "culture",
@@ -3177,20 +3452,25 @@
         "hockey"
       ],
       "details": {
-        "episode": "Story behind ‘Ghamandi lassi’, & finding India’s best biryani in Bhopal | Highway On My Podcast Ep 4",
-        "origin": "Gwalior",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Gwalior"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "music",
+        "fortress",
+        "history",
+        "cultural heritage",
+        "Hindu numeral system"
       ]
     },
     "IN-25-495": {
       "primaryCategoryId": "awadhi-north",
-      "summary": "Visited Veere Da Dhaba for a chilled drink and food on a hot afternoon.",
+      "summary": "Daman, a Portuguese colony in India, is known for its fusion of Indian and Portuguese cuisine.",
       "tags": [
         "beaches",
         "green pastures",
@@ -3198,20 +3478,25 @@
         "food"
       ],
       "details": {
-        "episode": "Masala Shark and cold beer in Daman, and a game of cricket on the beach | Highway On My Podcast",
-        "origin": "Daman",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Daman"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Portuguese influence",
+        "forts",
+        "cultural fusion",
+        "historical architecture",
+        "seafood"
       ]
     },
     "IN-08-119": {
       "primaryCategoryId": "royal-desert",
-      "summary": "Breakfast in Ajmer, traditional Rajasthani dishes like dal, roti, and lassi.",
+      "summary": "Ajmer is known for its rich Rajasthani cuisine, featuring dishes like Laal Maas and Pyaz Kachori.",
       "tags": [
         "Rajasthan",
         "Ajmer",
@@ -3219,20 +3504,25 @@
         "CulturalHeritage"
       ],
       "details": {
-        "episode": "#RoadTrippinWithRnM | Day 3 | Vlog 01 | Rocky Mayur | Jaipur to Ajmer",
-        "origin": "Ajmer",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Ajmer"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Ajmer Sharif Dargah",
+        "Ajmer Fort",
+        "Rajasthani culture",
+        "Laal Maas",
+        "Pyaz Kachori"
       ]
     },
     "IN-08-123": {
       "primaryCategoryId": "royal-desert",
-      "summary": "Rajasthani cuisine, known for its rich flavors and use of spices, is a must-try. Dishes like dal, roti, and sweets are popular.",
+      "summary": "Rajsamand is known for its proximity to Rajsamand Lake, which influences the local cuisine.",
       "tags": [
         "Rajasthan",
         "Rajsamand Lake",
@@ -3240,39 +3530,48 @@
         "Cultural Tourism"
       ],
       "details": {
-        "episode": "#RoadTrippinWithRnM | Day 4 | Vlog 05 | Rocky Mayur | Rajsamand Lake",
-        "origin": "Rajsamand",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Rajsamand"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Rajsamand Lake",
+        "Mewar culture",
+        "Historical significance",
+        "Rajnagar",
+        "Kankroli"
       ]
     },
     "IN-08-121": {
       "primaryCategoryId": "royal-desert",
-      "summary": "रोड ट्रिप पर सबसे ज़रूरी सामान है, अरमान। एक नई जगह देखने का और कुछ नए अनुभव जीने का अरमान। @RockyEatsYT की अगली मंज़िल है-बूंदी। #RoadTrippinWithRnM and @OYO D.",
+      "summary": "Bundi is known for its rich Rajasthani cuisine, featuring dishes like dal baati churma and laal maas.",
       "tags": [
-        "Highway on My Plate",
         "NDTV Good Times"
       ],
       "details": {
-        "episode": "#RoadTrippinWithRnM | Day 12 | Vlog 01 | Rocky Mayur | Chittorgarh to Bundi",
-        "origin": "Bundi",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Bundi"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Fort of Bundi",
+        "Rajasthani cuisine",
+        "Gangaur festival",
+        "Palace of Karauli",
+        "UNESCO World Heritage site"
       ]
     },
     "IN-08-126": {
       "primaryCategoryId": "royal-desert",
-      "summary": "Chittaurgarh is known for its rich Rajasthani cuisine, including dishes like dal, roti, and laal maas.",
+      "summary": "Chittaurgarh, a historic city in Rajasthan, is known for its rich cultural heritage and traditional Rajasthani cuisine.",
       "tags": [
         "Rajasthan",
         "Chittaurgarh Fort",
@@ -3280,20 +3579,25 @@
         "UNESCO World Heritage"
       ],
       "details": {
-        "episode": "#RoadTrippinWithRnM | Day 12 | Vlog 02 | Rocky Mayur | Highway Safety Tips",
-        "origin": "Chittaurgarh",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Chittaurgarh"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Chittorgarh Fort",
+        "Rajasthani culture",
+        "Historic significance",
+        "Berach River",
+        "Miniature paintings"
       ]
     },
     "IN-08-127": {
       "primaryCategoryId": "royal-desert",
-      "summary": "Kota is known for its rich culinary heritage, including dishes like Malpua, Kheer, and local bread like Roti and Paratha.",
+      "summary": "Kota is known for its rich culinary heritage, particularly in the preparation of traditional Rajasthani dishes.",
       "tags": [
         "Rajasthan",
         "Sadi",
@@ -3301,20 +3605,25 @@
         "Kota"
       ],
       "details": {
-        "episode": "#RoadTrippinWithRnM | Day 12 | Vlog 03 | Rocky Mayur | Seven Wonders Park | Kota",
-        "origin": "Kota",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Kota"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Rajasthani cuisine",
+        "Kota Fort",
+        "Kota Kalam",
+        "Chhatris",
+        "Historical landmarks"
       ]
     },
     "IN-08-105": {
       "primaryCategoryId": "royal-desert",
-      "summary": "Bharatpur is known for its rich culinary heritage, including dishes like Bharatpur ki Kachori, Malpua, and Ghevar.",
+      "summary": "Bharatpur is known for its rich culinary traditions, including dishes like Bharatpuri and Malwa roti.",
       "tags": [
         "Rajasthan",
         "Bharatpur Bird Sanctuary",
@@ -3322,15 +3631,20 @@
         "Rajasthani Cuisine"
       ],
       "details": {
-        "episode": "#RoadTrippinWithRnM | Day 14 | Vlog 01 | Rocky Mayur | Ranthambore to Bharatpur",
-        "origin": "Bharatpur",
-        "featuredIn": "Highway on My Plate, NDTV Good Times — Rocky and Mayur"
+        "origin": "Bharatpur"
       },
       "sources": [
         {
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "keywords": [
+        "Keoladeo National Park",
+        "Rajasthani cuisine",
+        "Cultural heritage",
+        "Birdwatching",
+        "Forts and temples"
       ]
     }
   }

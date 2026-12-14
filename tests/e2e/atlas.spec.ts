@@ -92,5 +92,14 @@ test.describe("Kshetraka Atlas E2E Gate (TC-001 to TC-029)", () => {
 
     await page.goto("/explore?theme=stones-and-rocks&story=1");
     await expect(page.getByText(/Lalbagh Peninsular Gneiss/i).first()).toBeVisible();
+
+    await page.getByRole("button", { name: /Open unified search/i }).click();
+    const searchInput = page.getByPlaceholder(/Type a district, art form/i);
+    await searchInput.fill("what to eat in Jaipur");
+    await expect(page.getByRole("button", { name: /Regional Culinary Heritage.*in Jaipur/i }).first()).toBeVisible();
+    await searchInput.fill("which landmark are there in Chennai");
+    await expect(page.getByRole("button", { name: /Heritage Sites.*in Chennai/i }).first()).toBeVisible();
+    await searchInput.fill("what is famous in Delhi");
+    await expect(page.getByRole("button", { name: /in New Delhi|in Delhi/i }).first()).toBeVisible();
   });
 });
