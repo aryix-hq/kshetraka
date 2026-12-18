@@ -822,6 +822,214 @@
           }
         ]
       }
+    ],
+    "IN-07-094": [
+      {
+        "polityId": "entity-delhi-union-territory",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Delhi (Union Territory)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "States Reorganisation Act, 1956",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "New Delhi administered under Delhi (Union Territory) (1956)."
+      }
+    ],
+    "IN-27-519": [
+      {
+        "polityId": "entity-bombay-state-vidarbha-marathwada-merged",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bombay State (Vidarbha & Marathwada merged)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "States Reorganisation Act, 1956",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Mumbai administered under Bombay State (Vidarbha & Marathwada merged) (1956)."
+      }
+    ],
+    "IN-19-342": [
+      {
+        "polityId": "entity-west-bengal-purulia-islampur-added",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "West Bengal (Purulia & Islampur added)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "States Reorganisation Act, 1956",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Kolkata administered under West Bengal (Purulia & Islampur added) (1956)."
+      }
+    ],
+    "IN-33-603": [
+      {
+        "polityId": "entity-madras-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madras State",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "States Reorganisation Act, 1956",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Chennai administered under Madras State (1956)."
+      }
+    ],
+    "IN-28-536": [
+      {
+        "polityId": "entity-andhra-pradesh-andhra-telangana-merged",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Andhra Pradesh (Andhra + Telangana merged)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "States Reorganisation Act, 1956",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Hyderabad administered under Andhra Pradesh (Andhra + Telangana merged) (1956)."
+      }
+    ],
+    "IN-24-473": [
+      {
+        "polityId": "entity-bombay-state-gujarat-saurashtra-kutch",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bombay State (Gujarat, Saurashtra & Kutch)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "States Reorganisation Act, 1956",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Ahmedabad administered under Bombay State (Gujarat, Saurashtra & Kutch) (1956)."
+      }
+    ],
+    "IN-08-110": [
+      {
+        "polityId": "entity-rajasthan-merged-with-ajmer-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Rajasthan (Merged with Ajmer State)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "States Reorganisation Act, 1956",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Jaipur administered under Rajasthan (Merged with Ajmer State) (1956)."
+      }
+    ],
+    "IN-09-157": [
+      {
+        "polityId": "entity-uttar-pradesh",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Uttar Pradesh",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "States Reorganisation Act, 1956",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Lucknow administered under Uttar Pradesh (1956)."
+      }
+    ],
+    "IN-10-229": [
+      {
+        "polityId": "entity-bihar-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bihar State",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "States Reorganisation Act, 1956",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Patna administered under Bihar State (1956)."
+      }
+    ],
+    "IN-32-601": [
+      {
+        "polityId": "entity-kerala-state-travancore-cochin-malabar",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Kerala State (Travancore-Cochin + Malabar)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "States Reorganisation Act, 1956",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Thiruvananthapuram administered under Kerala State (Travancore-Cochin + Malabar) (1956)."
+      }
+    ],
+    "IN-18-312": [
+      {
+        "polityId": "entity-assam-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Assam State",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "States Reorganisation Act, 1956",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Guwahati administered under Assam State (1956)."
+      }
+    ],
+    "IN-01-010": [
+      {
+        "polityId": "entity-jammu-kashmir-state",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Jammu & Kashmir State",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "States Reorganisation Act, 1956",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Srinagar administered under Jammu & Kashmir State (1956)."
+      }
+    ],
+    "IN-03-048": [
+      {
+        "polityId": "entity-punjab-state-merged-with-pepsu",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Punjab State (Merged with PEPSU)",
+        "areaShareBps": 10000,
+        "transitionNote": "PEPSU merged into enlarged Punjab State on Nov 1, 1956.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "States Reorganisation Act, 1956",
+            "confidence": "high"
+          }
+        ]
+      }
     ]
   }
 }

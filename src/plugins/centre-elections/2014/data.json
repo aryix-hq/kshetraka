@@ -644,7 +644,7 @@
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
-        "rajyaSabha": "1 seats from Sikkim",
+        "rajyaSabha": "1 seat from Sikkim",
         "keyNationalConstituenciesByParty": {
           "BJP (282 seats)": [
             "Varanasi",
@@ -698,7 +698,7 @@
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
-        "rajyaSabha": "1 seats from Arunachal Pradesh",
+        "rajyaSabha": "1 seat from Arunachal Pradesh",
         "keyNationalConstituenciesByParty": {
           "BJP (282 seats)": [
             "Varanasi",
@@ -752,7 +752,7 @@
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
-        "rajyaSabha": "1 seats from Nagaland",
+        "rajyaSabha": "1 seat from Nagaland",
         "keyNationalConstituenciesByParty": {
           "BJP (282 seats)": [
             "Varanasi",
@@ -806,7 +806,7 @@
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
-        "rajyaSabha": "1 seats from Manipur",
+        "rajyaSabha": "1 seat from Manipur",
         "keyNationalConstituenciesByParty": {
           "BJP (282 seats)": [
             "Varanasi",
@@ -860,7 +860,7 @@
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
-        "rajyaSabha": "1 seats from Mizoram",
+        "rajyaSabha": "1 seat from Mizoram",
         "keyNationalConstituenciesByParty": {
           "BJP (282 seats)": [
             "Varanasi",
@@ -914,7 +914,7 @@
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
-        "rajyaSabha": "1 seats from Tripura",
+        "rajyaSabha": "1 seat from Tripura",
         "keyNationalConstituenciesByParty": {
           "BJP (282 seats)": [
             "Varanasi",
@@ -968,7 +968,7 @@
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
-        "rajyaSabha": "1 seats from Meghalaya",
+        "rajyaSabha": "1 seat from Meghalaya",
         "keyNationalConstituenciesByParty": {
           "BJP (282 seats)": [
             "Varanasi",
@@ -1670,7 +1670,7 @@
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
-        "rajyaSabha": "1 seats from Goa",
+        "rajyaSabha": "1 seat from Goa",
         "keyNationalConstituenciesByParty": {
           "BJP (282 seats)": [
             "Varanasi",
@@ -1886,7 +1886,7 @@
       ],
       "details": {
         "lokSabha": "16th Lok Sabha — PM Narendra Modi",
-        "rajyaSabha": "1 seats from Puducherry",
+        "rajyaSabha": "1 seat from Puducherry",
         "keyNationalConstituenciesByParty": {
           "BJP (282 seats)": [
             "Varanasi",
@@ -1988,55 +1988,432 @@
   "records": {
     "IN-07-094": {
       "primaryCategoryId": "bjp-nda",
-      "summary": "New Delhi (2014): 16th Lok Sabha — National Democratic Alliance (BJP) forms the Union Government with Narendra Modi as Prime Minister.",
+      "summary": "New Delhi (2014 Lok Sabha — NEW DELHI): Won by MEENAKASHI LEKHI (BJP), margin 162,708.",
       "tags": [
-        "16th Lok Sabha",
-        "Narendra Modi",
-        "National Democratic Alliance (BJP)"
+        "BJP",
+        "New Delhi",
+        "NEW DELHI"
       ],
       "details": {
         "lokSabha": "16th Lok Sabha",
         "primeMinister": "Narendra Modi",
-        "coalition": "National Democratic Alliance (BJP)",
-        "constituenciesByParty": {
-          "BJP (282 seats)": [
-            "Varanasi",
-            "Vadodara",
-            "Lucknow",
-            "Gandhinagar",
-            "Nagpur",
-            "New Delhi",
-            "Bangalore South",
-            "Indore",
-            "Patna Sahib"
-          ],
-          "INC (44 seats)": [
-            "Rae Bareli",
-            "Amethi",
-            "Thiruvananthapuram",
-            "Chhindwara",
-            "Kaliabor",
-            "Amritsar"
-          ],
-          "AIADMK (37 seats)": [
-            "Chennai South",
-            "Coimbatore",
-            "Madurai",
-            "Salem",
-            "Tiruchirappalli"
-          ],
-          "AITC (34 seats)": [
-            "Diamond Harbour",
-            "Kolkata Dakshin",
-            "Howrah",
-            "Krishnanagar"
-          ]
-        },
-        "winningParty": "BJP / NDA"
+        "constituency": "NEW DELHI",
+        "winner": "MEENAKASHI LEKHI",
+        "winningParty": "BJP",
+        "margin": "162708"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "pageOrSection": "2014 Lok Sabha (NEW DELHI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-197": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Varanasi (2014 Lok Sabha — Varanasi): Won by NARENDRA MODI (BJP), margin 371,784.",
+      "tags": [
+        "BJP",
+        "Varanasi",
+        "Varanasi"
+      ],
+      "details": {
+        "lokSabha": "16th Lok Sabha",
+        "primeMinister": "Narendra Modi",
+        "constituency": "Varanasi",
+        "winner": "NARENDRA MODI",
+        "winningParty": "BJP",
+        "margin": "371784"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "2014 Lok Sabha (Varanasi)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-157": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Lucknow (2014 Lok Sabha — Lucknow): Won by RAJ NATH SINGH (BJP), margin 272,749.",
+      "tags": [
+        "BJP",
+        "Lucknow",
+        "Lucknow"
+      ],
+      "details": {
+        "lokSabha": "16th Lok Sabha",
+        "primeMinister": "Narendra Modi",
+        "constituency": "Lucknow",
+        "winner": "RAJ NATH SINGH",
+        "winningParty": "BJP",
+        "margin": "272749"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "2014 Lok Sabha (Lucknow)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-158": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Rae Bareli (2014 Lok Sabha — Rae Bareli): Won by SONIA GANDHI (INC), margin 352,713.",
+      "tags": [
+        "INC",
+        "Rae Bareli",
+        "Rae Bareli"
+      ],
+      "details": {
+        "lokSabha": "16th Lok Sabha",
+        "primeMinister": "Narendra Modi",
+        "constituency": "Rae Bareli",
+        "winner": "SONIA GANDHI",
+        "winningParty": "INC",
+        "margin": "352713"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "2014 Lok Sabha (Rae Bareli)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-473": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Ahmedabad (2014 Lok Sabha — Gandhinagar): Won by L.K.ADVANI (BJP), margin 483,121.",
+      "tags": [
+        "BJP",
+        "Ahmedabad",
+        "Gandhinagar"
+      ],
+      "details": {
+        "lokSabha": "16th Lok Sabha",
+        "primeMinister": "Narendra Modi",
+        "constituency": "Gandhinagar",
+        "winner": "L.K.ADVANI",
+        "winningParty": "BJP",
+        "margin": "483121"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "2014 Lok Sabha (Gandhinagar)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-505": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Nagpur (2014 Lok Sabha — Nagpur): Won by GADKARI NITIN JAIRAM (BJP), margin 284,848.",
+      "tags": [
+        "BJP",
+        "Nagpur",
+        "Nagpur"
+      ],
+      "details": {
+        "lokSabha": "16th Lok Sabha",
+        "primeMinister": "Narendra Modi",
+        "constituency": "Nagpur",
+        "winner": "GADKARI NITIN JAIRAM",
+        "winningParty": "BJP",
+        "margin": "284848"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "2014 Lok Sabha (Nagpur)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-519": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Mumbai (2014 Lok Sabha — Mumbai North): Won by GOPAL CHINAYYA SHETTY (BJP), margin 446,582.",
+      "tags": [
+        "BJP",
+        "Mumbai",
+        "Mumbai North"
+      ],
+      "details": {
+        "lokSabha": "16th Lok Sabha",
+        "primeMinister": "Narendra Modi",
+        "constituency": "Mumbai North",
+        "winner": "GOPAL CHINAYYA SHETTY",
+        "winningParty": "BJP",
+        "margin": "446582"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "2014 Lok Sabha (Mumbai North)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-572": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Bengaluru (2014 Lok Sabha — Bangalore Rural): Won by D K SURESH (INC), margin 231,480.",
+      "tags": [
+        "INC",
+        "Bengaluru",
+        "Bangalore Rural"
+      ],
+      "details": {
+        "lokSabha": "16th Lok Sabha",
+        "primeMinister": "Narendra Modi",
+        "constituency": "Bangalore Rural",
+        "winner": "D K SURESH",
+        "winningParty": "INC",
+        "margin": "231480"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "2014 Lok Sabha (Bangalore Rural)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-603": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Chennai (2014 Lok Sabha — Chennai South): Won by DR. J. JAYAVARDHAN (ADMK), margin 135,575.",
+      "tags": [
+        "ADMK",
+        "Chennai",
+        "Chennai South"
+      ],
+      "details": {
+        "lokSabha": "16th Lok Sabha",
+        "primeMinister": "Narendra Modi",
+        "constituency": "Chennai South",
+        "winner": "DR. J. JAYAVARDHAN",
+        "winningParty": "ADMK",
+        "margin": "135575"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "2014 Lok Sabha (Chennai South)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-342": {
+      "primaryCategoryId": "regional-east",
+      "summary": "Kolkata (2014 Lok Sabha — Kolkata Dakshin): Won by SUBRATA BAKSHI (AITC), margin 136,339.",
+      "tags": [
+        "AITC",
+        "Kolkata",
+        "Kolkata Dakshin"
+      ],
+      "details": {
+        "lokSabha": "16th Lok Sabha",
+        "primeMinister": "Narendra Modi",
+        "constituency": "Kolkata Dakshin",
+        "winner": "SUBRATA BAKSHI",
+        "winningParty": "AITC",
+        "margin": "136339"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "2014 Lok Sabha (Kolkata Dakshin)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-536": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Hyderabad (2014 Lok Sabha — Hyderabad): Won by ASADUDDIN OWAISI (AIMIM), margin 202,454.",
+      "tags": [
+        "AIMIM",
+        "Hyderabad",
+        "Hyderabad"
+      ],
+      "details": {
+        "lokSabha": "16th Lok Sabha",
+        "primeMinister": "Narendra Modi",
+        "constituency": "Hyderabad",
+        "winner": "ASADUDDIN OWAISI",
+        "winningParty": "AIMIM",
+        "margin": "202454"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "2014 Lok Sabha (Hyderabad)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-229": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Patna (2014 Lok Sabha — Patna Sahib): Won by SHATRUGHANA SINHA (BJP), margin 265,805.",
+      "tags": [
+        "BJP",
+        "Patna",
+        "Patna Sahib"
+      ],
+      "details": {
+        "lokSabha": "16th Lok Sabha",
+        "primeMinister": "Narendra Modi",
+        "constituency": "Patna Sahib",
+        "winner": "SHATRUGHANA SINHA",
+        "winningParty": "BJP",
+        "margin": "265805"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "2014 Lok Sabha (Patna Sahib)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-601": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Thiruvananthapuram (2014 Lok Sabha — Thiruvananthapuram): Won by DR. SHASHI THAROOR (INC), margin 15,470.",
+      "tags": [
+        "INC",
+        "Thiruvananthapuram",
+        "Thiruvananthapuram"
+      ],
+      "details": {
+        "lokSabha": "16th Lok Sabha",
+        "primeMinister": "Narendra Modi",
+        "constituency": "Thiruvananthapuram",
+        "winner": "DR. SHASHI THAROOR",
+        "winningParty": "INC",
+        "margin": "15470"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "2014 Lok Sabha (Thiruvananthapuram)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-110": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Jaipur (2014 Lok Sabha — Jaipur Rural): Won by RAJYAVARDHAN SINGH RATHORE (BJP), margin 332,896.",
+      "tags": [
+        "BJP",
+        "Jaipur",
+        "Jaipur Rural"
+      ],
+      "details": {
+        "lokSabha": "16th Lok Sabha",
+        "primeMinister": "Narendra Modi",
+        "constituency": "Jaipur Rural",
+        "winner": "RAJYAVARDHAN SINGH RATHORE",
+        "winningParty": "BJP",
+        "margin": "332896"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "2014 Lok Sabha (Jaipur Rural)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-439": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Indore (2014 Lok Sabha — INDORE): Won by SUMITRA MAHAJAN (TAI) (BJP), margin 466,901.",
+      "tags": [
+        "BJP",
+        "Indore",
+        "INDORE"
+      ],
+      "details": {
+        "lokSabha": "16th Lok Sabha",
+        "primeMinister": "Narendra Modi",
+        "constituency": "INDORE",
+        "winner": "SUMITRA MAHAJAN (TAI)",
+        "winningParty": "BJP",
+        "margin": "466901"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "2014 Lok Sabha (INDORE)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-385": {
+      "primaryCategoryId": "regional-east",
+      "summary": "Puri (2014 Lok Sabha — Puri): Won by PINAKI MISRA (BJD), margin 263,361.",
+      "tags": [
+        "BJD",
+        "Puri",
+        "Puri"
+      ],
+      "details": {
+        "lokSabha": "16th Lok Sabha",
+        "primeMinister": "Narendra Modi",
+        "constituency": "Puri",
+        "winner": "PINAKI MISRA",
+        "winningParty": "BJD",
+        "margin": "263361"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "2014 Lok Sabha (Puri)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03-048": {
+      "primaryCategoryId": "regional-north",
+      "summary": "Patiala (2014 Lok Sabha — Patiala): Won by DR. DHARAM VIRA GANDHI (AAP), margin 20,942.",
+      "tags": [
+        "AAP",
+        "Patiala",
+        "Patiala"
+      ],
+      "details": {
+        "lokSabha": "16th Lok Sabha",
+        "primeMinister": "Narendra Modi",
+        "constituency": "Patiala",
+        "winner": "DR. DHARAM VIRA GANDHI",
+        "winningParty": "AAP",
+        "margin": "20942"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "2014 Lok Sabha (Patiala)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18-312": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Guwahati (2014 Lok Sabha — Gauhati): Won by BIJOYA CHAKRAVARTY (BJP), margin 315,784.",
+      "tags": [
+        "BJP",
+        "Guwahati",
+        "Gauhati"
+      ],
+      "details": {
+        "lokSabha": "16th Lok Sabha",
+        "primeMinister": "Narendra Modi",
+        "constituency": "Gauhati",
+        "winner": "BIJOYA CHAKRAVARTY",
+        "winningParty": "BJP",
+        "margin": "315784"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "2014 Lok Sabha (Gauhati)",
           "confidence": "high"
         }
       ]

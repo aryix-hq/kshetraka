@@ -136,4 +136,32 @@ test.describe("Kshetraka Atlas E2E Gate (TC-001 to TC-029)", () => {
     await page.goto("/explore?theme=soils-of-india&story=1");
     await expect(page.getByRole("complementary", { name: "Map Legend" }).getByText(/Alluvial/i).first()).toBeVisible();
   });
+
+  test("Sprint 3: Telangana (IN-36) & AP (IN-28) Vidhan Sabha, standalone rajya-sabha, and 375px mobile", async ({ page }) => {
+    const failedUrls: string[] = [];
+    page.on("response", (res) => {
+      if (res.status() >= 400 && !res.url().includes("favicon")) {
+        failedUrls.push(`${res.status()} ${res.url()}`);
+      }
+    });
+
+    await page.goto("/explore?theme=rajya-sabha");
+    await expect(page.locator("#rs-year-select")).toBeVisible();
+    await page.locator("#rs-year-select").selectOption("2026");
+    await expect(page.getByText(/Rajya Sabha has no constituency polygons/i)).toBeVisible();
+
+    await page.getByRole("button", { name: "Vidhan Sabha" }).click();
+    await page.locator("#vs-state-select").selectOption("IN-36");
+    await expect(page.getByText(/119\/119 seats mapped/i)).toBeVisible();
+
+    await page.locator("#vs-state-select").selectOption("IN-28");
+    await expect(page.getByText(/175\/175 seats mapped/i)).toBeVisible();
+    expect(failedUrls).toEqual([]);
+
+    await page.setViewportSize({ width: 375, height: 812 });
+    await page.goto("/explore?theme=polities-2026&region=IN-29-572");
+    await expect(page.getByText(/Constitutional Timeline/i)).toBeVisible();
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
+    expect(overflow).toBe(false);
+  });
 });

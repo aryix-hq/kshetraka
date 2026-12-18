@@ -90,6 +90,9 @@ export function ElectionsPanel({
   const [vsYear, setVsYear] = useState<number>(2023);
   const [rsYear, setRsYear] = useState<number>(2024);
   const [partyFilter, setPartyFilter] = useState<string | null>(null);
+  const [showAllParties, setShowAllParties] = useState(false);
+  const [collapsed, setCollapsed] = useState(false);
+  const [loadError, setLoadError] = useState<string | null>(null);
   const [showUnmapped, setShowUnmapped] = useState(false);
 
   const [pcTopo, setPcTopo] = useState<Topology | null>(null);
@@ -101,11 +104,17 @@ export function ElectionsPanel({
 
   useEffect(() => {
     setMode(initialMode);
+    setPartyFilter(null);
+    setSeatHistory([]);
+    setShowAllParties(false);
   }, [initialMode]);
 
   useEffect(() => {
     fetch("/data/elections/elections-index.json")
-      .then((r) => r.json())
+      .then((r) => {
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        return r.json();
+      })
       .then((d: ElectionsIndex) => {
         setIndex(d);
         if (d.lokSabhaYears.length > 0 && !d.lokSabhaYears.includes(lsYear)) {
@@ -116,7 +125,7 @@ export function ElectionsPanel({
           setVsYear(stYears[stYears.length - 1]);
         }
       })
-      .catch(() => {});
+      .catch(() => setLoadError("Unable to load elections index."));
   }, []);
 
   // Load Lok Sabha PC TopoJSON + year shard
@@ -147,13 +156,14 @@ export function ElectionsPanel({
     if (!targetYr) return;
     if (targetYr !== vsYear) setVsYear(targetYr);
 
+    const topoKey = vsState === "IN-28" && targetYr <= 2014 ? "IN-28-pre2014" : vsState;
     let cancelled = false;
     (async () => {
-      if (!acTopos[vsState]) {
-        const res = await fetch(`/geo/ac/${vsState}.topo.json`);
+      if (!acTopos[topoKey]) {
+        const res = await fetch(`/geo/ac/${topoKey}.topo.json`);
         if (res.ok && !cancelled) {
           const t = (await res.json()) as Topology;
-          setAcTopos((prev) => ({ ...prev, [vsState]: t }));
+          setAcTopos((prev) => ({ ...prev, [topoKey]: t }));
         }
       }
       const shardRes = await fetch(`/data/elections/vs/${vsState}/${targetYr}.json`);
@@ -199,7 +209,12 @@ export function ElectionsPanel({
         };
       }
       onMapOverlayChange({ topology: pcTopo, fills, meta });
-    } else if (mode === "vidhan-sabha" && acTopos[vsState] && vsShard) {
+    } else if (
+      mode === "vidhan-sabha" &&
+      vsShard &&
+      acTopos[vsState === "IN-28" && vsShard.year <= 2014 ? "IN-28-pre2014" : vsState]
+    ) {
+      const topoKey = vsState === "IN-28" && vsShard.year <= 2014 ? "IN-28-pre2014" : vsState;
       const fills: Record<string, string> = {};
       const meta: Record<string, { name: string; stateName: string; stateCode?: string }> = {};
       for (const [gid, seat] of Object.entries(vsShard.seats)) {
@@ -211,7 +226,7 @@ export function ElectionsPanel({
           stateCode: vsState
         };
       }
-      onMapOverlayChange({ topology: acTopos[vsState], fills, meta });
+      onMapOverlayChange({ topology: acTopos[topoKey], fills, meta });
     } else if (mode === "rajya-sabha" && rsShard && regionsIndex) {
       const fills: Record<string, string> = {};
       const meta: Record<string, { name: string; stateName: string; stateCode?: string }> = {};
@@ -274,23 +289,81 @@ export function ElectionsPanel({
     return rsShard.states[sc] ?? null;
   }, [mode, rsShard, selectedRegionId, regionsIndex]);
 
+  const RS_PARTY_COLORS: Record<string, string> = {
+    BJP: "#E09F3E",
+    INC: "#4E88B8",
+    AITC: "#5CA4A9",
+    DMK: "#C95D63",
+    AAP: "#4A7C59",
+    BJD: "#6B9E78",
+    YSRCP: "#4F86C6",
+    BRS: "#B06F9B",
+    BHRS: "#B06F9B",
+    SP: "#D4634E",
+    "CPI(M)": "#C84B31",
+    CPI: "#D4634E",
+    "JD(U)": "#6D9F71",
+    RJD: "#5C8D5A",
+    SHS: "#D97706",
+    NCP: "#3B82F6",
+    AIADMK: "#4D7C5F",
+    TDP: "#EAB308",
+    IND: "#8A8275"
+  };
+
   const rsPartyTotals = useMemo(() => {
     if (!rsShard) return [];
     const totals: Record<string, { seats: number; color: string }> = {};
     for (const st of Object.values(rsShard.states)) {
       for (const [party, count] of Object.entries(st.partyTally)) {
-        if (!totals[party]) totals[party] = { seats: 0, color: st.color };
+        if (!totals[party]) {
+          totals[party] = { seats: 0, color: RS_PARTY_COLORS[party] ?? "#8A8275" };
+        }
         totals[party].seats += count;
       }
     }
     return Object.entries(totals).sort((a, b) => b[1].seats - a[1].seats);
   }, [rsShard]);
 
+  if (collapsed) {
+    return (
+      <div className="pointer-events-auto">
+        <button
+          type="button"
+          onClick={() => setCollapsed(false)}
+          className="min-h-11 rounded-xl border border-[var(--border-subtle)] bg-surface/95 px-3.5 text-xs font-semibold text-primary shadow-lg hover:bg-elevated"
+        >
+          ▶ Elections Explorer
+        </button>
+      </div>
+    );
+  }
+
   return (
     <aside
       aria-label="ECI Elections Explorer"
       className="pointer-events-auto flex max-h-[75dvh] min-h-0 flex-col gap-3 overflow-y-auto rounded-2xl border border-[var(--border-subtle)] bg-surface/95 p-4 shadow-xl"
     >
+      <div className="flex items-center justify-between gap-2">
+        <span className="font-mono text-xs font-semibold uppercase tracking-wider text-accent">
+          Elections Explorer
+        </span>
+        <button
+          type="button"
+          onClick={() => setCollapsed(true)}
+          aria-label="Collapse Elections Explorer"
+          className="min-h-11 rounded-lg px-2 text-xs text-muted hover:bg-subtle hover:text-primary"
+        >
+          Minimize
+        </button>
+      </div>
+
+      {loadError && (
+        <div role="alert" className="rounded-lg border border-[var(--border-strong)] bg-elevated px-3 py-2 text-xs text-primary">
+          {loadError}
+        </div>
+      )}
+
       <div className="flex flex-wrap items-center gap-1 rounded-xl border border-[var(--border-subtle)] bg-elevated p-1">
         {(
           [
@@ -304,6 +377,9 @@ export function ElectionsPanel({
             type="button"
             onClick={() => {
               setMode(m);
+              setPartyFilter(null);
+              setSeatHistory([]);
+              setShowAllParties(false);
               onSelectRegion(null);
             }}
             className={`min-h-11 flex-1 rounded-lg px-2 text-xs font-semibold transition ${
@@ -411,27 +487,44 @@ export function ElectionsPanel({
           </div>
 
           <div className="flex flex-wrap gap-1.5">
-            {Object.entries(activeShard.parties)
-              .slice(0, 12)
-              .map(([party, info]) => (
-                <button
-                  key={party}
-                  type="button"
-                  onClick={() => setPartyFilter((p) => (p === party ? null : party))}
-                  className={`flex min-h-11 items-center gap-1.5 rounded-lg border px-2.5 text-xs font-medium transition ${
-                    partyFilter === party
-                      ? "border-[var(--accent-primary)] bg-subtle text-primary"
-                      : "border-[var(--border-subtle)] bg-surface text-secondary hover:text-primary"
-                  }`}
-                >
-                  <span
-                    className="h-2.5 w-2.5 shrink-0 rounded-sm"
-                    style={{ backgroundColor: info.color }}
-                  />
-                  <span>{party}</span>
-                  <span className="font-mono text-muted">{info.seats}</span>
-                </button>
-              ))}
+            {(() => {
+              const sortedParties = Object.entries(activeShard.parties).sort(
+                (a, b) => b[1].seats - a[1].seats
+              );
+              const visibleParties = showAllParties ? sortedParties : sortedParties.slice(0, 12);
+              return (
+                <>
+                  {visibleParties.map(([party, info]) => (
+                    <button
+                      key={party}
+                      type="button"
+                      onClick={() => setPartyFilter((p) => (p === party ? null : party))}
+                      className={`flex min-h-11 items-center gap-1.5 rounded-lg border px-2.5 text-xs font-medium transition ${
+                        partyFilter === party
+                          ? "border-[var(--accent-primary)] bg-subtle text-primary"
+                          : "border-[var(--border-subtle)] bg-surface text-secondary hover:text-primary"
+                      }`}
+                    >
+                      <span
+                        className="h-2.5 w-2.5 shrink-0 rounded-sm"
+                        style={{ backgroundColor: info.color }}
+                      />
+                      <span>{party}</span>
+                      <span className="font-mono text-muted">{info.seats}</span>
+                    </button>
+                  ))}
+                  {sortedParties.length > 12 && (
+                    <button
+                      type="button"
+                      onClick={() => setShowAllParties((v) => !v)}
+                      className="min-h-11 rounded-lg border border-[var(--border-subtle)] bg-surface px-2.5 text-xs font-medium text-accent hover:bg-subtle"
+                    >
+                      {showAllParties ? "Show fewer" : `+${sortedParties.length - 12} more`}
+                    </button>
+                  )}
+                </>
+              );
+            })()}
           </div>
 
           {activeShard.unmappedSeats.length > 0 && (
@@ -538,6 +631,10 @@ export function ElectionsPanel({
                     : "border-[var(--border-subtle)] bg-surface text-secondary"
                 }`}
               >
+                <span
+                  className="h-2.5 w-2.5 shrink-0 rounded-sm"
+                  style={{ backgroundColor: info.color }}
+                />
                 <span>{party}</span>
                 <span className="font-mono text-muted">{info.seats}</span>
               </button>

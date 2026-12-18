@@ -16,9 +16,19 @@ export function preloadDomainAudio(domain?: string | null): void {
   pendingFetches.set(domain, p);
 }
 
+export const AUDIO_STOP_EVENT = "kshetraka:audio-stop";
+
+export function notifyAudioStarted(source: string): void {
+  if (typeof window !== "undefined") {
+    window.dispatchEvent(new CustomEvent(AUDIO_STOP_EVENT, { detail: source }));
+  }
+}
+
 /**
  * Resolves a story/card audio key to its pre-generated Kokoro-82M `.m4a` URL
  * without bundling the full 1,000+ key manifest into the main JS chunk.
+ * Returns `undefined` when domain manifests are loaded and lack the key,
+ * preventing speculative 404 requests.
  */
 export function resolveAudioUrl(
   audioKey?: string | null,
@@ -28,6 +38,7 @@ export function resolveAudioUrl(
     if (audioKey && map[audioKey]) return map[audioKey];
     if (fallbackKey && map[fallbackKey]) return map[fallbackKey];
   }
+  if (loadedDomains.size > 0) return undefined;
   const key = audioKey || fallbackKey;
   return key ? `/audio/stories/${key}.m4a` : undefined;
 }

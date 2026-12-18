@@ -1,0 +1,620 @@
+{
+  "coverageMode": "complete",
+  "categories": {
+    "BJP": {
+      "categoryId": "BJP",
+      "label": "BJP-led State Delegation",
+      "paletteToken": "ochre-saffron"
+    },
+    "INC": {
+      "categoryId": "INC",
+      "label": "INC-led State Delegation",
+      "paletteToken": "indus-cerulean"
+    },
+    "Regional / Other": {
+      "categoryId": "Regional / Other",
+      "label": "Regional Party / Coalition Delegation",
+      "paletteToken": "peacock-teal"
+    },
+    "No RS Allocation": {
+      "categoryId": "No RS Allocation",
+      "label": "UT Without Rajya Sabha Allocation",
+      "paletteToken": "cardamom-sage"
+    }
+  },
+  "stateDefaults": {
+    "IN-01": {
+      "summary": "4 elected Rajya Sabha seats (dominant: IND). Members: Sajjad Ahmad Kichloo (IND), Chowdry Mohammad Ramzan (IND), Gurwinder Singh Oberoi (IND), Sat Paul Sharma (IND).",
+      "details": {
+        "totalStateSeats": "4",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-99": {
+      "summary": "IN-99: Union Territory without elected Rajya Sabha seats under the Fourth Schedule.",
+      "details": {
+        "totalStateSeats": "0",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Fourth Schedule",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "No RS Allocation"
+    },
+    "IN-02": {
+      "summary": "3 elected Rajya Sabha seats (dominant: IND). Members: Harsh Mahajan (IND), Sikander Kumar (IND), Anurag Sharma (IND).",
+      "details": {
+        "totalStateSeats": "3",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-03": {
+      "summary": "7 elected Rajya Sabha seats (dominant: IND). Members: Vikramjit Singh Sahney (IND), Ashok Mittal (IND), Raghav Chadha (IND), Sandeep Pathak (IND).",
+      "details": {
+        "totalStateSeats": "7",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-04": {
+      "summary": "IN-04: Union Territory without elected Rajya Sabha seats under the Fourth Schedule.",
+      "details": {
+        "totalStateSeats": "0",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Fourth Schedule",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "No RS Allocation"
+    },
+    "IN-05": {
+      "summary": "3 elected Rajya Sabha seats (dominant: IND). Members: Dinesh Arya (IND), Mahendra Bhatt (IND), Kalpana Saini (IND).",
+      "details": {
+        "totalStateSeats": "3",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-06": {
+      "summary": "5 elected Rajya Sabha seats (dominant: IND). Members: Sanjay Bhatia (IND), Subhash Barala (IND), Rekha Sharma (IND), Karamvir Singh Boudh (IND).",
+      "details": {
+        "totalStateSeats": "5",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-07": {
+      "summary": "3 elected Rajya Sabha seats (dominant: IND). Members: Sanjay Singh (IND), Narain Dass Gupta (IND), Swati Maliwal (IND).",
+      "details": {
+        "totalStateSeats": "3",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-08": {
+      "summary": "10 elected Rajya Sabha seats (dominant: IND). Members: Satish Poonia (IND), Alka Gurjar (IND), Chunnilal Garasiya (IND), Madan Rathore (IND).",
+      "details": {
+        "totalStateSeats": "10",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-09": {
+      "summary": "31 elected Rajya Sabha seats (dominant: IND). Members: Dharmpal Singh (IND), Radha Kant Ojha (IND), Prakash Pal (IND), Vidyasagar Sonkar (IND).",
+      "details": {
+        "totalStateSeats": "31",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-10": {
+      "summary": "16 elected Rajya Sabha seats (dominant: IND). Members: Nitin Nabin (IND), Shivesh Kumar (IND), Dharamshila Gupta (IND), Bhim Singh (IND).",
+      "details": {
+        "totalStateSeats": "16",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-11": {
+      "summary": "1 elected Rajya Sabha seat (dominant: IND). Members: Dorjee Tshering Lepcha (IND).",
+      "details": {
+        "totalStateSeats": "1",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-12": {
+      "summary": "1 elected Rajya Sabha seat (dominant: IND). Members: Tai Tagak (IND).",
+      "details": {
+        "totalStateSeats": "1",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-13": {
+      "summary": "1 elected Rajya Sabha seat (dominant: IND). Members: Phangnon Konyak (IND).",
+      "details": {
+        "totalStateSeats": "1",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-14": {
+      "summary": "1 elected Rajya Sabha seat (dominant: IND). Members: Adhikarimayum Sharda Devi (IND).",
+      "details": {
+        "totalStateSeats": "1",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-15": {
+      "summary": "1 elected Rajya Sabha seat (dominant: IND). Members: Khiangte Laltluangkima (IND).",
+      "details": {
+        "totalStateSeats": "1",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-16": {
+      "summary": "1 elected Rajya Sabha seat (dominant: IND). Members: Rajib Bhattacharjee (IND).",
+      "details": {
+        "totalStateSeats": "1",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-17": {
+      "summary": "1 elected Rajya Sabha seat (dominant: IND). Members: James Sangma (IND).",
+      "details": {
+        "totalStateSeats": "1",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-18": {
+      "summary": "7 elected Rajya Sabha seats (dominant: IND). Members: Jogen Mohan (IND), Terash Gowalla (IND), Kanad Purkayastha (IND), Pabitra Margherita (IND).",
+      "details": {
+        "totalStateSeats": "7",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-19": {
+      "summary": "16 elected Rajya Sabha seats (dominant: IND). Members: Babul Supriyo (IND), Menaka Guruswamy (IND), Rajeev Kumar (IND), Sagarika Ghose (IND).",
+      "details": {
+        "totalStateSeats": "16",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-20": {
+      "summary": "6 elected Rajya Sabha seats (dominant: IND). Members: Baidyanath Ram (IND), Sarfaraz Ahmad (IND), Mahua Maji (IND), Pradip Kumar Varma (IND).",
+      "details": {
+        "totalStateSeats": "6",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-21": {
+      "summary": "10 elected Rajya Sabha seats (dominant: IND). Members: Santrupt Misra (IND), Subhashish Khuntia (IND), Sasmit Patra (IND), Manas Mangaraj (IND).",
+      "details": {
+        "totalStateSeats": "10",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-22": {
+      "summary": "5 elected Rajya Sabha seats (dominant: IND). Members: Phulo Devi Netam (IND), Ranjeet Ranjan (IND), Rajeev Shukla (IND), Laxmi Verma (IND).",
+      "details": {
+        "totalStateSeats": "5",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-23": {
+      "summary": "11 elected Rajya Sabha seats (dominant: IND). Members: Mahesh Kewat (IND), Rajneesh Agrawal (IND), Tarun Chugh (IND), Maya Naroliya (IND).",
+      "details": {
+        "totalStateSeats": "11",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-24": {
+      "summary": "11 elected Rajya Sabha seats (dominant: IND). Members: Rajesh Shukla (IND), Mukesh Rathwa (IND), Mansingh Parmar (IND), Jitendra Kanjariya (IND).",
+      "details": {
+        "totalStateSeats": "11",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-25": {
+      "summary": "IN-25: Union Territory without elected Rajya Sabha seats under the Fourth Schedule.",
+      "details": {
+        "totalStateSeats": "0",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Fourth Schedule",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "No RS Allocation"
+    },
+    "IN-26": {
+      "summary": "IN-26: Union Territory without elected Rajya Sabha seats under the Fourth Schedule.",
+      "details": {
+        "totalStateSeats": "0",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Fourth Schedule",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "No RS Allocation"
+    },
+    "IN-27": {
+      "summary": "19 elected Rajya Sabha seats (dominant: IND). Members: Vinod Tawde (IND), Maya Ivnate (IND), Ashok Chavan (IND), Medha Kulkarni (IND).",
+      "details": {
+        "totalStateSeats": "19",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-28": {
+      "summary": "11 elected Rajya Sabha seats (dominant: IND). Members: Bhashyam Rama Krishna (IND), Sana Sathish (IND), Chintakayala Vijay (IND), Beeda Masthan Rao (IND).",
+      "details": {
+        "totalStateSeats": "11",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-29": {
+      "summary": "12 elected Rajya Sabha seats (dominant: IND). Members: Mallikarjun Kharge (IND), Pawan Khera (IND), Mansoor Ali Khan (IND), Ajay Maken (IND).",
+      "details": {
+        "totalStateSeats": "12",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-30": {
+      "summary": "1 elected Rajya Sabha seat (dominant: IND). Members: Sadanand Tanavade (IND).",
+      "details": {
+        "totalStateSeats": "1",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-31": {
+      "summary": "IN-31: Union Territory without elected Rajya Sabha seats under the Fourth Schedule.",
+      "details": {
+        "totalStateSeats": "0",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Fourth Schedule",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "No RS Allocation"
+    },
+    "IN-32": {
+      "summary": "9 elected Rajya Sabha seats (dominant: IND). Members: A. A. Rahim (IND), V. Sivadasan (IND), John Brittas (IND), P. P. Suneer (IND).",
+      "details": {
+        "totalStateSeats": "9",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-33": {
+      "summary": "18 elected Rajya Sabha seats (dominant: IND). Members: Tiruchi Siva (IND), Constandine Ravindran (IND), Rajathi (IND), S. R. Sivalingam (IND).",
+      "details": {
+        "totalStateSeats": "18",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-34": {
+      "summary": "1 elected Rajya Sabha seat (dominant: IND). Members: S. Selvaganapathy (IND).",
+      "details": {
+        "totalStateSeats": "1",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    },
+    "IN-35": {
+      "summary": "IN-35: Union Territory without elected Rajya Sabha seats under the Fourth Schedule.",
+      "details": {
+        "totalStateSeats": "0",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Fourth Schedule",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "No RS Allocation"
+    }
+  },
+  "records": {
+    "IN-07-094": {
+      "summary": "New Delhi (Parliament House / Sansad Bhavan): Seat of the 245-member Rajya Sabha (233 elected by State/UT MLAs + 12 nominated).",
+      "tags": [
+        "rajya sabha",
+        "parliament",
+        "new delhi",
+        "upper house"
+      ],
+      "details": {
+        "totalSeats": "245 (233 Elected + 12 Nominated)",
+        "termLength": "6 years (1/3 retiring every 2 years)"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Rajya Sabha",
+          "confidence": "high"
+        }
+      ],
+      "primaryCategoryId": "Regional / Other"
+    }
+  }
+}

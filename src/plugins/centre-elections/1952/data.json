@@ -545,7 +545,7 @@
       ],
       "details": {
         "lokSabha": "1st Lok Sabha — PM Jawaharlal Nehru",
-        "rajyaSabha": "1 seats from Sikkim",
+        "rajyaSabha": "1 seat from Sikkim",
         "keyNationalConstituenciesByParty": {
           "INC (364 seats)": [
             "Phulpur",
@@ -590,7 +590,7 @@
       ],
       "details": {
         "lokSabha": "1st Lok Sabha — PM Jawaharlal Nehru",
-        "rajyaSabha": "1 seats from Arunachal Pradesh",
+        "rajyaSabha": "1 seat from Arunachal Pradesh",
         "keyNationalConstituenciesByParty": {
           "INC (364 seats)": [
             "Phulpur",
@@ -635,7 +635,7 @@
       ],
       "details": {
         "lokSabha": "1st Lok Sabha — PM Jawaharlal Nehru",
-        "rajyaSabha": "1 seats from Nagaland",
+        "rajyaSabha": "1 seat from Nagaland",
         "keyNationalConstituenciesByParty": {
           "INC (364 seats)": [
             "Phulpur",
@@ -680,7 +680,7 @@
       ],
       "details": {
         "lokSabha": "1st Lok Sabha — PM Jawaharlal Nehru",
-        "rajyaSabha": "1 seats from Manipur",
+        "rajyaSabha": "1 seat from Manipur",
         "keyNationalConstituenciesByParty": {
           "INC (364 seats)": [
             "Phulpur",
@@ -725,7 +725,7 @@
       ],
       "details": {
         "lokSabha": "1st Lok Sabha — PM Jawaharlal Nehru",
-        "rajyaSabha": "1 seats from Mizoram",
+        "rajyaSabha": "1 seat from Mizoram",
         "keyNationalConstituenciesByParty": {
           "INC (364 seats)": [
             "Phulpur",
@@ -770,7 +770,7 @@
       ],
       "details": {
         "lokSabha": "1st Lok Sabha — PM Jawaharlal Nehru",
-        "rajyaSabha": "1 seats from Tripura",
+        "rajyaSabha": "1 seat from Tripura",
         "keyNationalConstituenciesByParty": {
           "INC (364 seats)": [
             "Phulpur",
@@ -815,7 +815,7 @@
       ],
       "details": {
         "lokSabha": "1st Lok Sabha — PM Jawaharlal Nehru",
-        "rajyaSabha": "1 seats from Meghalaya",
+        "rajyaSabha": "1 seat from Meghalaya",
         "keyNationalConstituenciesByParty": {
           "INC (364 seats)": [
             "Phulpur",
@@ -1400,7 +1400,7 @@
       ],
       "details": {
         "lokSabha": "1st Lok Sabha — PM Jawaharlal Nehru",
-        "rajyaSabha": "1 seats from Goa",
+        "rajyaSabha": "1 seat from Goa",
         "keyNationalConstituenciesByParty": {
           "INC (364 seats)": [
             "Phulpur",
@@ -1580,7 +1580,7 @@
       ],
       "details": {
         "lokSabha": "1st Lok Sabha — PM Jawaharlal Nehru",
-        "rajyaSabha": "1 seats from Puducherry",
+        "rajyaSabha": "1 seat from Puducherry",
         "keyNationalConstituenciesByParty": {
           "INC (364 seats)": [
             "Phulpur",
@@ -1664,46 +1664,384 @@
   "records": {
     "IN-07-094": {
       "primaryCategoryId": "inc-upa",
-      "summary": "New Delhi (1952): 1st Lok Sabha — Indian National Congress forms the Union Government with Jawaharlal Nehru as Prime Minister.",
+      "summary": "New Delhi (1952 Lok Sabha — NEW DELHI): Won by SUCHETIA KRIPALANI (KMPP), margin 7,671.",
       "tags": [
-        "1st Lok Sabha",
-        "Jawaharlal Nehru",
-        "Indian National Congress"
+        "KMPP",
+        "New Delhi",
+        "NEW DELHI"
       ],
       "details": {
         "lokSabha": "1st Lok Sabha",
         "primeMinister": "Jawaharlal Nehru",
-        "coalition": "Indian National Congress",
-        "constituenciesByParty": {
-          "INC (364 seats)": [
-            "Phulpur",
-            "Allahabad West",
-            "Lucknow District Central",
-            "Bombay City North",
-            "Madras",
-            "Calcutta North West",
-            "Patna Central",
-            "Nagpur"
-          ],
-          "CPI (16 seats)": [
-            "Nalgonda",
-            "Khammam",
-            "Alleppey",
-            "Trivandrum",
-            "Calcutta South East"
-          ],
-          "Socialist Party (12 seats)": [
-            "Banka",
-            "Begusarai",
-            "Bettiah",
-            "Gorakhpur South"
-          ]
-        },
-        "winningParty": "INC"
+        "constituency": "NEW DELHI",
+        "winner": "SUCHETIA KRIPALANI",
+        "winningParty": "KMPP",
+        "margin": "7671"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "pageOrSection": "1952 Lok Sabha (NEW DELHI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-197": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Varanasi (1952 Lok Sabha — BANARAS DISTRICT (CENTRAL)): Won by RAGHUNATH SINGH (INC), margin 39,317.",
+      "tags": [
+        "INC",
+        "Varanasi",
+        "BANARAS DISTRICT (CENTRAL)"
+      ],
+      "details": {
+        "lokSabha": "1st Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "BANARAS DISTRICT (CENTRAL)",
+        "winner": "RAGHUNATH SINGH",
+        "winningParty": "INC",
+        "margin": "39317"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1952 Lok Sabha (BANARAS DISTRICT (CENTRAL))",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-157": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Lucknow (1952 Lok Sabha — LUCKNOW DISTT CUM BARA BANKI DISTT): Won by GANGA DEVI (INC), margin 13,064.",
+      "tags": [
+        "INC",
+        "Lucknow",
+        "LUCKNOW DISTT CUM BARA BANKI DISTT"
+      ],
+      "details": {
+        "lokSabha": "1st Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "LUCKNOW DISTT CUM BARA BANKI DISTT",
+        "winner": "GANGA DEVI",
+        "winningParty": "INC",
+        "margin": "13064"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1952 Lok Sabha (LUCKNOW DISTT CUM BARA BANKI DISTT)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-473": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Ahmedabad (1952 Lok Sabha — AHMEDABAD): Won by MAVLANKAR GANESH VASUDEO (INC), margin 26,850.",
+      "tags": [
+        "INC",
+        "Ahmedabad",
+        "AHMEDABAD"
+      ],
+      "details": {
+        "lokSabha": "1st Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "AHMEDABAD",
+        "winner": "MAVLANKAR GANESH VASUDEO",
+        "winningParty": "INC",
+        "margin": "26850"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1952 Lok Sabha (AHMEDABAD)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-505": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Nagpur (1952 Lok Sabha — NAGPUR): Won by ANUSAYABAI PURUSHOTTAM KALE (INC), margin 59,064.",
+      "tags": [
+        "INC",
+        "Nagpur",
+        "NAGPUR"
+      ],
+      "details": {
+        "lokSabha": "1st Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "NAGPUR",
+        "winner": "ANUSAYABAI PURUSHOTTAM KALE",
+        "winningParty": "INC",
+        "margin": "59064"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1952 Lok Sabha (NAGPUR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-572": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Bengaluru (1952 Lok Sabha — BANGALORE NORTH): Won by N. KESHAVAIENGAR (INC), margin 58,847.",
+      "tags": [
+        "INC",
+        "Bengaluru",
+        "BANGALORE NORTH"
+      ],
+      "details": {
+        "lokSabha": "1st Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "BANGALORE NORTH",
+        "winner": "N. KESHAVAIENGAR",
+        "winningParty": "INC",
+        "margin": "58847"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1952 Lok Sabha (BANGALORE NORTH)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-603": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Chennai (1952 Lok Sabha — MADRAS): Won by T. T. KRISHNAMACHARI (INC), margin 16,177.",
+      "tags": [
+        "INC",
+        "Chennai",
+        "MADRAS"
+      ],
+      "details": {
+        "lokSabha": "1st Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "MADRAS",
+        "winner": "T. T. KRISHNAMACHARI",
+        "winningParty": "INC",
+        "margin": "16177"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1952 Lok Sabha (MADRAS)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-342": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Kolkata (1952 Lok Sabha — CALCUTTA SOUTH WEST): Won by ASHIM KRISHNA DUTT (INC), margin 34,198.",
+      "tags": [
+        "INC",
+        "Kolkata",
+        "CALCUTTA SOUTH WEST"
+      ],
+      "details": {
+        "lokSabha": "1st Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "CALCUTTA SOUTH WEST",
+        "winner": "ASHIM KRISHNA DUTT",
+        "winningParty": "INC",
+        "margin": "34198"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1952 Lok Sabha (CALCUTTA SOUTH WEST)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-536": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Hyderabad (1952 Lok Sabha — HYDERABAD CITY): Won by AHMED MOHIUDDIN (INC), margin 15,660.",
+      "tags": [
+        "INC",
+        "Hyderabad",
+        "HYDERABAD CITY"
+      ],
+      "details": {
+        "lokSabha": "1st Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "HYDERABAD CITY",
+        "winner": "AHMED MOHIUDDIN",
+        "winningParty": "INC",
+        "margin": "15660"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1952 Lok Sabha (HYDERABAD CITY)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-229": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Patna (1952 Lok Sabha — PATALIPUTRA): Won by SARANGDHAR SINGH (INC), margin 26,698.",
+      "tags": [
+        "INC",
+        "Patna",
+        "PATALIPUTRA"
+      ],
+      "details": {
+        "lokSabha": "1st Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "PATALIPUTRA",
+        "winner": "SARANGDHAR SINGH",
+        "winningParty": "INC",
+        "margin": "26698"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1952 Lok Sabha (PATALIPUTRA)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-601": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Thiruvananthapuram (1952 Lok Sabha — TRIVANDRUM): Won by ANNIE MASCARENE (IND), margin 68,117.",
+      "tags": [
+        "IND",
+        "Thiruvananthapuram",
+        "TRIVANDRUM"
+      ],
+      "details": {
+        "lokSabha": "1st Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "TRIVANDRUM",
+        "winner": "ANNIE MASCARENE",
+        "winningParty": "IND",
+        "margin": "68117"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1952 Lok Sabha (TRIVANDRUM)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-110": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Jaipur (1952 Lok Sabha — JAIPUR): Won by DAULAT MAL (INC), margin 13,784.",
+      "tags": [
+        "INC",
+        "Jaipur",
+        "JAIPUR"
+      ],
+      "details": {
+        "lokSabha": "1st Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "JAIPUR",
+        "winner": "DAULAT MAL",
+        "winningParty": "INC",
+        "margin": "13784"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1952 Lok Sabha (JAIPUR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-439": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Indore (1952 Lok Sabha — INDORE): Won by NANDLAL SURYA NARAYAN (INC), margin 62,517.",
+      "tags": [
+        "INC",
+        "Indore",
+        "INDORE"
+      ],
+      "details": {
+        "lokSabha": "1st Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "INDORE",
+        "winner": "NANDLAL SURYA NARAYAN",
+        "winningParty": "INC",
+        "margin": "62517"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1952 Lok Sabha (INDORE)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-385": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Puri (1952 Lok Sabha — PURI): Won by LOKANATH MISRA (INC), margin 16,268.",
+      "tags": [
+        "INC",
+        "Puri",
+        "PURI"
+      ],
+      "details": {
+        "lokSabha": "1st Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "PURI",
+        "winner": "LOKANATH MISRA",
+        "winningParty": "INC",
+        "margin": "16268"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1952 Lok Sabha (PURI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03-048": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Patiala (1952 Lok Sabha — PATIALA): Won by RAM PARTAP (INC), margin 22,604.",
+      "tags": [
+        "INC",
+        "Patiala",
+        "PATIALA"
+      ],
+      "details": {
+        "lokSabha": "1st Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "PATIALA",
+        "winner": "RAM PARTAP",
+        "winningParty": "INC",
+        "margin": "22604"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1952 Lok Sabha (PATIALA)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18-312": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Guwahati (1952 Lok Sabha — GAUHATI): Won by ROHINI KUMAR CHAUDHURY (INC), margin 23,569.",
+      "tags": [
+        "INC",
+        "Guwahati",
+        "GAUHATI"
+      ],
+      "details": {
+        "lokSabha": "1st Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "GAUHATI",
+        "winner": "ROHINI KUMAR CHAUDHURY",
+        "winningParty": "INC",
+        "margin": "23569"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1952 Lok Sabha (GAUHATI)",
           "confidence": "high"
         }
       ]

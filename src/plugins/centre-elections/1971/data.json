@@ -677,7 +677,7 @@
       ],
       "details": {
         "lokSabha": "5th Lok Sabha — PM Indira Gandhi",
-        "rajyaSabha": "1 seats from Sikkim",
+        "rajyaSabha": "1 seat from Sikkim",
         "keyNationalConstituenciesByParty": {
           "INC(R) (352 seats)": [
             "Rae Bareli",
@@ -734,7 +734,7 @@
       ],
       "details": {
         "lokSabha": "5th Lok Sabha — PM Indira Gandhi",
-        "rajyaSabha": "1 seats from Arunachal Pradesh",
+        "rajyaSabha": "1 seat from Arunachal Pradesh",
         "keyNationalConstituenciesByParty": {
           "INC(R) (352 seats)": [
             "Rae Bareli",
@@ -791,7 +791,7 @@
       ],
       "details": {
         "lokSabha": "5th Lok Sabha — PM Indira Gandhi",
-        "rajyaSabha": "1 seats from Nagaland",
+        "rajyaSabha": "1 seat from Nagaland",
         "keyNationalConstituenciesByParty": {
           "INC(R) (352 seats)": [
             "Rae Bareli",
@@ -848,7 +848,7 @@
       ],
       "details": {
         "lokSabha": "5th Lok Sabha — PM Indira Gandhi",
-        "rajyaSabha": "1 seats from Manipur",
+        "rajyaSabha": "1 seat from Manipur",
         "keyNationalConstituenciesByParty": {
           "INC(R) (352 seats)": [
             "Rae Bareli",
@@ -905,7 +905,7 @@
       ],
       "details": {
         "lokSabha": "5th Lok Sabha — PM Indira Gandhi",
-        "rajyaSabha": "1 seats from Mizoram",
+        "rajyaSabha": "1 seat from Mizoram",
         "keyNationalConstituenciesByParty": {
           "INC(R) (352 seats)": [
             "Rae Bareli",
@@ -962,7 +962,7 @@
       ],
       "details": {
         "lokSabha": "5th Lok Sabha — PM Indira Gandhi",
-        "rajyaSabha": "1 seats from Tripura",
+        "rajyaSabha": "1 seat from Tripura",
         "keyNationalConstituenciesByParty": {
           "INC(R) (352 seats)": [
             "Rae Bareli",
@@ -1019,7 +1019,7 @@
       ],
       "details": {
         "lokSabha": "5th Lok Sabha — PM Indira Gandhi",
-        "rajyaSabha": "1 seats from Meghalaya",
+        "rajyaSabha": "1 seat from Meghalaya",
         "keyNationalConstituenciesByParty": {
           "INC(R) (352 seats)": [
             "Rae Bareli",
@@ -1760,7 +1760,7 @@
       ],
       "details": {
         "lokSabha": "5th Lok Sabha — PM Indira Gandhi",
-        "rajyaSabha": "1 seats from Goa",
+        "rajyaSabha": "1 seat from Goa",
         "keyNationalConstituenciesByParty": {
           "INC(R) (352 seats)": [
             "Rae Bareli",
@@ -1988,7 +1988,7 @@
       ],
       "details": {
         "lokSabha": "5th Lok Sabha — PM Indira Gandhi",
-        "rajyaSabha": "1 seats from Puducherry",
+        "rajyaSabha": "1 seat from Puducherry",
         "keyNationalConstituenciesByParty": {
           "INC(R) (352 seats)": [
             "Rae Bareli",
@@ -2096,58 +2096,432 @@
   "records": {
     "IN-07-094": {
       "primaryCategoryId": "inc-upa",
-      "summary": "New Delhi (1971): 5th Lok Sabha — Indian National Congress (R) forms the Union Government with Indira Gandhi as Prime Minister.",
+      "summary": "New Delhi (1971 Lok Sabha — NEW DELHI): Won by MUKUL BANERJI (INC), margin 44,533.",
       "tags": [
-        "5th Lok Sabha",
-        "Indira Gandhi",
-        "Indian National Congress (R)"
+        "INC",
+        "New Delhi",
+        "NEW DELHI"
       ],
       "details": {
         "lokSabha": "5th Lok Sabha",
         "primeMinister": "Indira Gandhi",
-        "coalition": "Indian National Congress (R)",
-        "constituenciesByParty": {
-          "INC(R) (352 seats)": [
-            "Rae Bareli",
-            "Amethi",
-            "New Delhi",
-            "Bombay South",
-            "Baramati",
-            "Chikmagalur",
-            "Ahmedabad"
-          ],
-          "CPI(M) (25 seats)": [
-            "Diamond Harbour",
-            "Jadavpur",
-            "Burdwan",
-            "Kasaragod",
-            "Tripura East"
-          ],
-          "CPI (23 seats)": [
-            "Madhubani",
-            "Banka",
-            "Indore",
-            "Thrissur",
-            "Bhatinda"
-          ],
-          "DMK (23 seats)": [
-            "Madras Central",
-            "Madras South",
-            "Salem",
-            "Madurai"
-          ],
-          "BJS (22 seats)": [
-            "Gwalior",
-            "Atal Bihari Vajpayee (Gwalior)",
-            "Kota",
-            "Ujjain"
-          ]
-        },
-        "winningParty": "INC(R)"
+        "constituency": "NEW DELHI",
+        "winner": "MUKUL BANERJI",
+        "winningParty": "INC",
+        "margin": "44533"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "pageOrSection": "1971 Lok Sabha (NEW DELHI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-197": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Varanasi (1971 Lok Sabha — VARANASI): Won by RAJA RAM SHASTRI (INC), margin 85,848.",
+      "tags": [
+        "INC",
+        "Varanasi",
+        "VARANASI"
+      ],
+      "details": {
+        "lokSabha": "5th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "VARANASI",
+        "winner": "RAJA RAM SHASTRI",
+        "winningParty": "INC",
+        "margin": "85848"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1971 Lok Sabha (VARANASI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-157": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Lucknow (1971 Lok Sabha — LUCKNOW): Won by SHEELA KAUL (INC), margin 119,201.",
+      "tags": [
+        "INC",
+        "Lucknow",
+        "LUCKNOW"
+      ],
+      "details": {
+        "lokSabha": "5th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "LUCKNOW",
+        "winner": "SHEELA KAUL",
+        "winningParty": "INC",
+        "margin": "119201"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1971 Lok Sabha (LUCKNOW)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-158": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Rae Bareli (1971 Lok Sabha — RAE BARELI): Won by INDIRA NEHRU GANDHI (INC), margin 111,810.",
+      "tags": [
+        "INC",
+        "Rae Bareli",
+        "RAE BARELI"
+      ],
+      "details": {
+        "lokSabha": "5th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "RAE BARELI",
+        "winner": "INDIRA NEHRU GANDHI",
+        "winningParty": "INC",
+        "margin": "111810"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1971 Lok Sabha (RAE BARELI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-473": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Ahmedabad (1971 Lok Sabha — GANDHINAGAR (SC)): Won by SOMCHANDBHAI MANUBHAI SOLANKI (NCO), margin 3,502.",
+      "tags": [
+        "NCO",
+        "Ahmedabad",
+        "GANDHINAGAR (SC)"
+      ],
+      "details": {
+        "lokSabha": "5th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "GANDHINAGAR (SC)",
+        "winner": "SOMCHANDBHAI MANUBHAI SOLANKI",
+        "winningParty": "NCO",
+        "margin": "3502"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1971 Lok Sabha (GANDHINAGAR (SC))",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-505": {
+      "primaryCategoryId": "left-front",
+      "summary": "Nagpur (1971 Lok Sabha — NAGPUR): Won by JAMBUWANTRAO BAPURAO BHOTE (AIFB), margin 2,056.",
+      "tags": [
+        "AIFB",
+        "Nagpur",
+        "NAGPUR"
+      ],
+      "details": {
+        "lokSabha": "5th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "NAGPUR",
+        "winner": "JAMBUWANTRAO BAPURAO BHOTE",
+        "winningParty": "AIFB",
+        "margin": "2056"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1971 Lok Sabha (NAGPUR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-519": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Mumbai (1971 Lok Sabha — BOMBAY SOUTH): Won by KAILAS NARAIN NARULA SHIVNARAIN (INC), margin 19,749.",
+      "tags": [
+        "INC",
+        "Mumbai",
+        "BOMBAY SOUTH"
+      ],
+      "details": {
+        "lokSabha": "5th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "BOMBAY SOUTH",
+        "winner": "KAILAS NARAIN NARULA SHIVNARAIN",
+        "winningParty": "INC",
+        "margin": "19749"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1971 Lok Sabha (BOMBAY SOUTH)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-572": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Bengaluru (1971 Lok Sabha — BANGALORE): Won by K. HANUMANTHAIYA (INC), margin 104,030.",
+      "tags": [
+        "INC",
+        "Bengaluru",
+        "BANGALORE"
+      ],
+      "details": {
+        "lokSabha": "5th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "BANGALORE",
+        "winner": "K. HANUMANTHAIYA",
+        "winningParty": "INC",
+        "margin": "104030"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1971 Lok Sabha (BANGALORE)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-603": {
+      "primaryCategoryId": "regional-south",
+      "summary": "Chennai (1971 Lok Sabha — MADRAS NORTH): Won by K. MANOHARAN (DMK), margin 51,594.",
+      "tags": [
+        "DMK",
+        "Chennai",
+        "MADRAS NORTH"
+      ],
+      "details": {
+        "lokSabha": "5th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "MADRAS NORTH",
+        "winner": "K. MANOHARAN",
+        "winningParty": "DMK",
+        "margin": "51594"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1971 Lok Sabha (MADRAS NORTH)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-342": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Kolkata (1971 Lok Sabha — CALCUTTA NORTH WEST): Won by ASOKE KUMAR SEN (INC), margin 73,279.",
+      "tags": [
+        "INC",
+        "Kolkata",
+        "CALCUTTA NORTH WEST"
+      ],
+      "details": {
+        "lokSabha": "5th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "CALCUTTA NORTH WEST",
+        "winner": "ASOKE KUMAR SEN",
+        "winningParty": "INC",
+        "margin": "73279"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1971 Lok Sabha (CALCUTTA NORTH WEST)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-536": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Hyderabad (1971 Lok Sabha — HYDERABAD): Won by G. S. MELKOTE (TPS), margin 49,412.",
+      "tags": [
+        "TPS",
+        "Hyderabad",
+        "HYDERABAD"
+      ],
+      "details": {
+        "lokSabha": "5th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "HYDERABAD",
+        "winner": "G. S. MELKOTE",
+        "winningParty": "TPS",
+        "margin": "49412"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1971 Lok Sabha (HYDERABAD)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-229": {
+      "primaryCategoryId": "left-front",
+      "summary": "Patna (1971 Lok Sabha — PATNA): Won by RAMAVATAR SHASTRI (CPI), margin 77,426.",
+      "tags": [
+        "CPI",
+        "Patna",
+        "PATNA"
+      ],
+      "details": {
+        "lokSabha": "5th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "PATNA",
+        "winner": "RAMAVATAR SHASTRI",
+        "winningParty": "CPI",
+        "margin": "77426"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1971 Lok Sabha (PATNA)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-601": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Thiruvananthapuram (1971 Lok Sabha — TRIVANDRUM): Won by V. K. KRISHNA MENON (IND), margin 24,127.",
+      "tags": [
+        "IND",
+        "Thiruvananthapuram",
+        "TRIVANDRUM"
+      ],
+      "details": {
+        "lokSabha": "5th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "TRIVANDRUM",
+        "winner": "V. K. KRISHNA MENON",
+        "winningParty": "IND",
+        "margin": "24127"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1971 Lok Sabha (TRIVANDRUM)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-110": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Jaipur (1971 Lok Sabha — JAIPUR): Won by GYATRI DEVI (SWA), margin 50,644.",
+      "tags": [
+        "SWA",
+        "Jaipur",
+        "JAIPUR"
+      ],
+      "details": {
+        "lokSabha": "5th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "JAIPUR",
+        "winner": "GYATRI DEVI",
+        "winningParty": "SWA",
+        "margin": "50644"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1971 Lok Sabha (JAIPUR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-439": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Indore (1971 Lok Sabha — INDORE): Won by PRAKASH CHANDRA SETHI (INC), margin 45,698.",
+      "tags": [
+        "INC",
+        "Indore",
+        "INDORE"
+      ],
+      "details": {
+        "lokSabha": "5th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "INDORE",
+        "winner": "PRAKASH CHANDRA SETHI",
+        "winningParty": "INC",
+        "margin": "45698"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1971 Lok Sabha (INDORE)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-385": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Puri (1971 Lok Sabha — PURI): Won by BANAMALI PATANAIK (INC), margin 46,777.",
+      "tags": [
+        "INC",
+        "Puri",
+        "PURI"
+      ],
+      "details": {
+        "lokSabha": "5th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "PURI",
+        "winner": "BANAMALI PATANAIK",
+        "winningParty": "INC",
+        "margin": "46777"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1971 Lok Sabha (PURI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03-048": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Patiala (1971 Lok Sabha — PATIALA): Won by SAT PAL (INC), margin 41,697.",
+      "tags": [
+        "INC",
+        "Patiala",
+        "PATIALA"
+      ],
+      "details": {
+        "lokSabha": "5th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "PATIALA",
+        "winner": "SAT PAL",
+        "winningParty": "INC",
+        "margin": "41697"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1971 Lok Sabha (PATIALA)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18-312": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Guwahati (1971 Lok Sabha — GAUHATI): Won by DINESH CHANDRA GOSWAMI (INC), margin 96,001.",
+      "tags": [
+        "INC",
+        "Guwahati",
+        "GAUHATI"
+      ],
+      "details": {
+        "lokSabha": "5th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "GAUHATI",
+        "winner": "DINESH CHANDRA GOSWAMI",
+        "winningParty": "INC",
+        "margin": "96001"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1971 Lok Sabha (GAUHATI)",
           "confidence": "high"
         }
       ]

@@ -788,5 +788,230 @@
       }
     ]
   },
-  "records": {}
+  "records": {
+    "IN-07-094": [
+      {
+        "polityId": "entity-delhi-chief-commissioner-s-province",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Delhi Chief Commissioner's Province",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Dominion Provinces (1947)",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "New Delhi administered under Delhi Chief Commissioner's Province (1947)."
+      }
+    ],
+    "IN-27-519": [
+      {
+        "polityId": "entity-bombay-province-deccan-states",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bombay Province & Deccan States",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Dominion Provinces (1947)",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Mumbai administered under Bombay Province & Deccan States (1947)."
+      }
+    ],
+    "IN-19-342": [
+      {
+        "polityId": "entity-west-bengal-province-cooch-behar",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "West Bengal Province & Cooch Behar",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Partition of Bengal (1947)",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Kolkata administered under West Bengal Province & Cooch Behar (1947)."
+      }
+    ],
+    "IN-33-603": [
+      {
+        "polityId": "entity-madras-province",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madras Province",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Dominion Provinces (1947)",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Chennai administered under Madras Province (1947)."
+      }
+    ],
+    "IN-29-572": [
+      {
+        "polityId": "entity-kingdom-of-mysore-bombay-madras-karnatak",
+        "sovereigntyStatus": "princely-merger",
+        "rulingEntity": "Kingdom of Mysore & Bombay/Madras Karnatak",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Mysore Accession (1947)",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Bengaluru administered under Kingdom of Mysore & Bombay/Madras Karnatak (1947)."
+      }
+    ],
+    "IN-28-536": [
+      {
+        "polityId": "entity-hyderabad-state-integrated-sept-1948-madras-andh",
+        "sovereigntyStatus": "disputed",
+        "rulingEntity": "Hyderabad State (Integrated Sept 1948) & Madras Andhra",
+        "areaShareBps": 10000,
+        "transitionNote": "Telangana districts were under Hyderabad Standstill until Sept 1948; Coastal Andhra & Rayalaseema were in Madras Province.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Hyderabad Integration (1947–1948)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-24-473": [
+      {
+        "polityId": "entity-bombay-province-baroda-kathiawar-states",
+        "sovereigntyStatus": "princely-merger",
+        "rulingEntity": "Bombay Province, Baroda & Kathiawar States",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Western India States (1947)",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Ahmedabad administered under Bombay Province, Baroda & Kathiawar States (1947)."
+      }
+    ],
+    "IN-08-110": [
+      {
+        "polityId": "entity-rajputana-agency-states-ajmer-merwara",
+        "sovereigntyStatus": "princely-merger",
+        "rulingEntity": "Rajputana Agency States & Ajmer-Merwara",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Rajputana Integration (1947)",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Jaipur administered under Rajputana Agency States & Ajmer-Merwara (1947)."
+      }
+    ],
+    "IN-09-157": [
+      {
+        "polityId": "entity-united-provinces-of-agra-and-oudh",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "United Provinces of Agra and Oudh",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Dominion Provinces (1947)",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Lucknow administered under United Provinces of Agra and Oudh (1947)."
+      }
+    ],
+    "IN-10-229": [
+      {
+        "polityId": "entity-bihar-province",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bihar Province",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Dominion Provinces (1947)",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Patna administered under Bihar Province (1947)."
+      }
+    ],
+    "IN-32-601": [
+      {
+        "polityId": "entity-travancore-cochin-malabar-madras",
+        "sovereigntyStatus": "princely-merger",
+        "rulingEntity": "Travancore, Cochin & Malabar (Madras)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Travancore-Cochin Accession (1947)",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Thiruvananthapuram administered under Travancore, Cochin & Malabar (Madras) (1947)."
+      }
+    ],
+    "IN-18-312": [
+      {
+        "polityId": "entity-assam-province",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Assam Province",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Dominion Provinces (1947)",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Guwahati administered under Assam Province (1947)."
+      }
+    ],
+    "IN-01-010": [
+      {
+        "polityId": "entity-jammu-kashmir-acceded-oct-26-1947",
+        "sovereigntyStatus": "disputed",
+        "rulingEntity": "Jammu & Kashmir (Acceded Oct 26, 1947)",
+        "areaShareBps": 10000,
+        "transitionNote": "Signed Standstill Agreement in Aug 1947; Maharaja Hari Singh signed Instrument of Accession on Oct 26, 1947.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Accession of Jammu & Kashmir (1947)",
+            "confidence": "high"
+          }
+        ]
+      }
+    ],
+    "IN-03-048": [
+      {
+        "polityId": "entity-east-punjab-province-pepsu-states",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "East Punjab Province & PEPSU States",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Partition of Punjab (1947)",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Patiala administered under East Punjab Province & PEPSU States (1947)."
+      }
+    ]
+  }
 }

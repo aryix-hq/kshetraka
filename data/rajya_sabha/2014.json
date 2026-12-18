@@ -269,11 +269,11 @@
     "IN-28": {
       "stateCode": "IN-28",
       "electionYear": 2014,
-      "totalStateSeats": 18,
+      "totalStateSeats": 11,
       "dominantParty": "Coalition",
       "color": "#8B9B6B",
       "partyTally": {
-        "Coalition": 18
+        "Coalition": 11
       },
       "members": []
     },
@@ -329,6 +329,17 @@
       "color": "#8B9B6B",
       "partyTally": {
         "Coalition": 1
+      },
+      "members": []
+    },
+    "IN-36": {
+      "stateCode": "IN-36",
+      "electionYear": 2014,
+      "totalStateSeats": 7,
+      "dominantParty": "Coalition",
+      "color": "#8B9B6B",
+      "partyTally": {
+        "Coalition": 7
       },
       "members": []
     }

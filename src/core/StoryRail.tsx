@@ -1,6 +1,6 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from "react";
 import { BRAND } from "../config/brand";
-import { resolveAudioUrl } from "./audioUrl";
+import { AUDIO_STOP_EVENT, notifyAudioStarted, resolveAudioUrl } from "./audioUrl";
 import {
   CENTRE_ELECTIONS_CHRONICLES,
   COMPANION_LEDGERS,
@@ -63,6 +63,8 @@ export function StoryRail({
   const [stopIdx, setStopIdx] = useState(0);
   const [speaking, setSpeaking] = useState(false);
   const [speed, setSpeed] = useState<1 | 1.25 | 1.5>(1);
+  const [voiceSource, setVoiceSource] = useState<"studio" | "browser" | "unavailable">("studio");
+  const [failedImgUrl, setFailedImgUrl] = useState<string | null>(null);
   const [shareFeedback, setShareFeedback] = useState<string | null>(null);
 
   const genIdRef = useRef(0);
@@ -197,6 +199,7 @@ export function StoryRail({
       (window.speechSynthesis.speaking || window.speechSynthesis.pending);
 
     stopSpeech();
+    notifyAudioStarted("story-rail");
     const myGen = genIdRef.current;
 
     const pregenUrl = resolveAudioUrl(audioKey, fallbackKey);
@@ -205,6 +208,7 @@ export function StoryRail({
       audioElRef.current = el;
       el.src = pregenUrl;
       el.playbackRate = speed;
+      setVoiceSource("studio");
       setSpeaking(true);
       el.onended = () => {
         if (genIdRef.current !== myGen) return;
@@ -233,6 +237,7 @@ export function StoryRail({
     onDone?: () => void
   ) => {
     if (typeof window === "undefined" || !("speechSynthesis" in window) || !text.trim()) {
+      setVoiceSource("unavailable");
       setSpeaking(false);
       onDone?.();
       return;
@@ -241,6 +246,7 @@ export function StoryRail({
     const wordCount = text.split(/\s+/).length;
     const maxMs = Math.max(12000, (wordCount * 650) / speed);
 
+    setVoiceSource("browser");
     setSpeaking(true);
     watchdogRef.current = window.setTimeout(() => {
       if (genIdRef.current !== myGen) return;
@@ -403,21 +409,28 @@ export function StoryRail({
   };
 
   useEffect(() => {
-    if (collapsed || allTourStops.length === 0) return;
-    const onKey = (e: KeyboardEvent) => {
-      const tag = (e.target as HTMLElement | null)?.tagName;
-      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
-      if (e.key === "ArrowRight") {
-        e.preventDefault();
-        stepTo((stopIdx + 1) % allTourStops.length);
-      } else if (e.key === "ArrowLeft" && stopIdx > 0) {
-        e.preventDefault();
-        stepTo(stopIdx - 1);
+    const onOtherAudio = (e: Event) => {
+      if ((e as CustomEvent<string>).detail !== "story-rail") {
+        setTourActive(false);
+        stopSpeech();
       }
     };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [collapsed, stopIdx, allTourStops.length, tourActive, speaking]);
+    window.addEventListener(AUDIO_STOP_EVENT, onOtherAudio);
+    return () => window.removeEventListener(AUDIO_STOP_EVENT, onOtherAudio);
+  }, []);
+
+  const handleAsideKeyDown = (e: ReactKeyboardEvent<HTMLElement>) => {
+    if (collapsed || allTourStops.length === 0) return;
+    const tag = (e.target as HTMLElement | null)?.tagName;
+    if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+    if (e.key === "ArrowRight") {
+      e.preventDefault();
+      stepTo((stopIdx + 1) % allTourStops.length);
+    } else if (e.key === "ArrowLeft" && stopIdx > 0) {
+      e.preventDefault();
+      stepTo(stopIdx - 1);
+    }
+  };
 
   if (!activeManifest || !domainStory) return null;
 
@@ -573,6 +586,7 @@ export function StoryRail({
   return (
     <aside
       aria-label="Dataset Story and Audio Narration"
+      onKeyDown={handleAsideKeyDown}
       className="pointer-events-auto flex min-h-0 flex-col gap-3 overflow-y-auto rounded-2xl border border-[var(--border-subtle)] bg-surface/95 p-4 shadow-xl"
     >
       <div className="flex items-start justify-between gap-2">
@@ -720,17 +734,22 @@ export function StoryRail({
               key={activeStopMedia.url}
               className="overflow-hidden rounded-lg border border-[var(--border-subtle)] bg-surface"
             >
-              <img
-                src={activeStopMedia.url}
-                alt={activeStopMedia.caption}
-                loading="lazy"
-                referrerPolicy="no-referrer"
-                className="h-28 w-full object-cover"
-                onError={(e) => {
-                  (e.currentTarget.parentElement as HTMLElement).style.display = "none";
-                }}
-              />
-              <figcaption className="flex items-center justify-between gap-2 px-2 py-1 text-[10px] text-muted">
+              {failedImgUrl === activeStopMedia.url ? (
+                <div className="flex h-28 w-full flex-col items-center justify-center gap-1 bg-subtle px-3 text-center text-xs text-muted">
+                  <span>Image preview unavailable</span>
+                  <span className="max-w-full truncate text-secondary">{activeStopMedia.caption}</span>
+                </div>
+              ) : (
+                <img
+                  src={activeStopMedia.url}
+                  alt={activeStopMedia.caption}
+                  loading="lazy"
+                  referrerPolicy="no-referrer"
+                  className="h-28 w-full object-cover"
+                  onError={() => setFailedImgUrl(activeStopMedia.url)}
+                />
+              )}
+              <figcaption className="flex items-center justify-between gap-2 px-2 py-1 text-xs text-muted">
                 <span className="truncate">{activeStopMedia.caption}</span>
                 <a
                   href={activeStopMedia.sourceUrl}
@@ -816,15 +835,22 @@ export function StoryRail({
               audioElRef.current.playbackRate = next;
             }
           }}
+          aria-label={`Playback speed ${speed}x`}
           className="min-h-11 rounded-lg border border-[var(--border-subtle)] bg-elevated px-2.5 font-mono text-xs text-secondary hover:bg-subtle"
         >
           {speed}x
         </button>
       </div>
 
-      <div className="flex items-center justify-between gap-2 text-[11px] text-muted">
+      <div role="status" aria-live="polite" className="flex items-center justify-between gap-2 text-xs text-muted">
         <span>Voice:</span>
-        <span className="font-medium text-accent">Kokoro Studio (Single Voice)</span>
+        <span className="font-medium text-accent">
+          {voiceSource === "browser"
+            ? "Browser Voice (Fallback)"
+            : voiceSource === "unavailable"
+              ? "Audio Unavailable"
+              : "Studio Audio (Single Voice)"}
+        </span>
       </div>
 
       <div className="flex items-center justify-between gap-2 text-xs">

@@ -105,6 +105,8 @@ export function MapCanvas({
     moved: false
   });
   const rafRef = useRef<number | null>(null);
+  const drawCanvasRef = useRef<() => void>(() => {});
+  const hatchCacheRef = useRef<{ key: string; pattern: CanvasPattern | null } | null>(null);
 
   const [hoveredId, setHoveredId] = useState<string | null>(null);
   const [tooltipPos, setTooltipPos] = useState<{ x: number; y: number } | null>(null);
@@ -210,11 +212,14 @@ export function MapCanvas({
       const rid = String(feat?.id ?? feat?.properties?.regionId ?? "");
       if (TELANGANA_IDS.has(rid)) return "IN-TG";
       if (LADAKH_IDS.has(rid)) return "IN-LA";
-      const sc = regionsIndex?.regions[rid]?.stateCode ?? rid.slice(0, 5);
+      const sc =
+        (feat?.properties?.stateCode ? String(feat.properties.stateCode) : undefined) ??
+        regionsIndex?.regions[rid]?.stateCode ??
+        rid.slice(0, 5);
       return sc === "IN-99" ? "IN-01" : sc;
     };
 
-    if (topology?.objects.externalBoundary) {
+    if (!electionTopology && topology?.objects.externalBoundary) {
       const ext = topojson.feature(topology, topology.objects.externalBoundary);
       const extSvg = strGen(ext as unknown as GeoJSON.FeatureCollection) ?? "";
       externalPath2DRef.current = extSvg ? new Path2D(extSvg) : null;
@@ -304,7 +309,14 @@ export function MapCanvas({
     ctx.lineWidth = 0.75 / k;
     ctx.strokeStyle = strokeCol;
 
-    const hatchPattern = createHatchPattern(ctx, disputedStripe);
+    const hatchKey = `${theme}:${disputedStripe}`;
+    if (!hatchCacheRef.current || hatchCacheRef.current.key !== hatchKey) {
+      hatchCacheRef.current = {
+        key: hatchKey,
+        pattern: createHatchPattern(ctx, disputedStripe)
+      };
+    }
+    const hatchPattern = hatchCacheRef.current.pattern;
 
     const isRiversLayer = Boolean(
       dataset && "riverCourses" in dataset && Array.isArray(dataset.riverCourses)
@@ -364,6 +376,18 @@ export function MapCanvas({
         ctx.strokeStyle = paint.primaryColor;
         ctx.lineWidth = 0.7 / k;
         ctx.stroke(r.path2d);
+      }
+
+      if (r.isPointHint && k < 3.5) {
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(r.centroidPx[0], r.centroidPx[1], 3.5 / k, 0, Math.PI * 2);
+        ctx.fillStyle = paint.primaryColor;
+        ctx.fill();
+        ctx.lineWidth = 1 / k;
+        ctx.strokeStyle = extStroke;
+        ctx.stroke();
+        ctx.restore();
       }
     }
 
@@ -594,6 +618,8 @@ export function MapCanvas({
     };
   }, [stateScopeCode]);
 
+  drawCanvasRef.current = drawCanvas;
+
   useEffect(() => {
     scheduleDraw();
   }, [dataset, theme, activeFilterIds, showStateBorders, showDistrictBorders, stateScopeCode, electionFills]);
@@ -602,7 +628,11 @@ export function MapCanvas({
     const el = containerRef.current;
     if (!el) return;
     const ro = new ResizeObserver(() => {
-      scheduleDraw();
+      if (rafRef.current !== null) return;
+      rafRef.current = requestAnimationFrame(() => {
+        rafRef.current = null;
+        drawCanvasRef.current();
+      });
     });
     ro.observe(el);
     return () => ro.disconnect();
@@ -619,7 +649,7 @@ export function MapCanvas({
     const my = (sy - ty) / k;
 
     const key = (Math.floor(mx / 32) + 50) * 1000 + (Math.floor(my / 32) + 50);
-    const candidates = gridRef.current.get(key) ?? compiledRef.current;
+    const candidates = gridRef.current.get(key) ?? [];
     for (const r of candidates) {
       if (r.isPointHint && k < 3.5) {
         const cx = r.centroidPx[0] * k + tx;
@@ -653,7 +683,11 @@ export function MapCanvas({
     }
     const hit = hitTest(e.clientX, e.clientY);
     if (hit !== hoveredId) setHoveredId(hit);
-    setTooltipPos(hit ? { x: e.clientX, y: e.clientY } : null);
+    if (hit) {
+      setTooltipPos({ x: e.clientX, y: e.clientY });
+    } else if (tooltipPos !== null) {
+      setTooltipPos(null);
+    }
   };
 
   const handlePointerUp = (e: React.PointerEvent) => {
@@ -707,11 +741,46 @@ export function MapCanvas({
         : null)
     : null;
 
+  const handleKeyDown = (e: React.KeyboardEvent<HTMLDivElement>) => {
+    const step = 40;
+    if (e.key === "ArrowLeft") {
+      e.preventDefault();
+      cameraRef.current.tx += step;
+      scheduleDraw();
+    } else if (e.key === "ArrowRight") {
+      e.preventDefault();
+      cameraRef.current.tx -= step;
+      scheduleDraw();
+    } else if (e.key === "ArrowUp") {
+      e.preventDefault();
+      cameraRef.current.ty += step;
+      scheduleDraw();
+    } else if (e.key === "ArrowDown") {
+      e.preventDefault();
+      cameraRef.current.ty -= step;
+      scheduleDraw();
+    } else if (e.key === "+" || e.key === "=") {
+      e.preventDefault();
+      zoomBy(1.3);
+    } else if (e.key === "-" || e.key === "_") {
+      e.preventDefault();
+      zoomBy(0.75);
+    } else if (e.key === "0") {
+      e.preventDefault();
+      fitCamera();
+      scheduleDraw();
+    }
+  };
+
   return (
     <div
       ref={containerRef}
-      className="relative h-dvh w-full overflow-hidden select-none"
+      tabIndex={0}
+      role="application"
+      aria-label="Interactive map of India. Use arrow keys to pan, plus and minus to zoom, 0 to reset view."
+      className="relative h-dvh w-full overflow-hidden select-none focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent-primary)]"
       style={{ contain: "layout style size", touchAction: "none" }}
+      onKeyDown={handleKeyDown}
       onPointerDown={handlePointerDown}
       onPointerMove={handlePointerMove}
       onPointerUp={handlePointerUp}
@@ -771,8 +840,8 @@ export function MapCanvas({
       <div
         onPointerDown={(e) => e.stopPropagation()}
         onPointerUp={(e) => e.stopPropagation()}
-        className={`pointer-events-auto absolute bottom-32 z-40 flex flex-col gap-2 transition-[right] md:bottom-14 ${
-          hasOpenDrawer ? "right-4 md:right-[364px] lg:right-[424px]" : "right-4"
+        className={`pointer-events-auto absolute bottom-32 z-40 flex-col gap-2 transition-[right] md:bottom-14 ${
+          hasOpenDrawer ? "hidden md:flex md:right-[364px] lg:right-[424px]" : "flex right-4"
         }`}
       >
         <button

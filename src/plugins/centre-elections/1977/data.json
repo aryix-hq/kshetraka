@@ -622,7 +622,7 @@
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
-        "rajyaSabha": "1 seats from Sikkim",
+        "rajyaSabha": "1 seat from Sikkim",
         "keyNationalConstituenciesByParty": {
           "Janata Party (295 seats)": [
             "New Delhi",
@@ -674,7 +674,7 @@
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
-        "rajyaSabha": "1 seats from Arunachal Pradesh",
+        "rajyaSabha": "1 seat from Arunachal Pradesh",
         "keyNationalConstituenciesByParty": {
           "Janata Party (295 seats)": [
             "New Delhi",
@@ -726,7 +726,7 @@
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
-        "rajyaSabha": "1 seats from Nagaland",
+        "rajyaSabha": "1 seat from Nagaland",
         "keyNationalConstituenciesByParty": {
           "Janata Party (295 seats)": [
             "New Delhi",
@@ -778,7 +778,7 @@
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
-        "rajyaSabha": "1 seats from Manipur",
+        "rajyaSabha": "1 seat from Manipur",
         "keyNationalConstituenciesByParty": {
           "Janata Party (295 seats)": [
             "New Delhi",
@@ -830,7 +830,7 @@
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
-        "rajyaSabha": "1 seats from Mizoram",
+        "rajyaSabha": "1 seat from Mizoram",
         "keyNationalConstituenciesByParty": {
           "Janata Party (295 seats)": [
             "New Delhi",
@@ -882,7 +882,7 @@
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
-        "rajyaSabha": "1 seats from Tripura",
+        "rajyaSabha": "1 seat from Tripura",
         "keyNationalConstituenciesByParty": {
           "Janata Party (295 seats)": [
             "New Delhi",
@@ -934,7 +934,7 @@
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
-        "rajyaSabha": "1 seats from Meghalaya",
+        "rajyaSabha": "1 seat from Meghalaya",
         "keyNationalConstituenciesByParty": {
           "Janata Party (295 seats)": [
             "New Delhi",
@@ -1610,7 +1610,7 @@
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
-        "rajyaSabha": "1 seats from Goa",
+        "rajyaSabha": "1 seat from Goa",
         "keyNationalConstituenciesByParty": {
           "Janata Party (295 seats)": [
             "New Delhi",
@@ -1818,7 +1818,7 @@
       ],
       "details": {
         "lokSabha": "6th Lok Sabha — PM Morarji Desai",
-        "rajyaSabha": "1 seats from Puducherry",
+        "rajyaSabha": "1 seat from Puducherry",
         "keyNationalConstituenciesByParty": {
           "Janata Party (295 seats)": [
             "New Delhi",
@@ -1916,53 +1916,432 @@
   "records": {
     "IN-07-094": {
       "primaryCategoryId": "regional-north",
-      "summary": "New Delhi (1977): 6th Lok Sabha — Janata Party forms the Union Government with Morarji Desai as Prime Minister.",
+      "summary": "New Delhi (1977 Lok Sabha — NEW DELHI): Won by ATAL BIHARI VAJPAYEE (BLD), margin 77,186.",
       "tags": [
-        "6th Lok Sabha",
-        "Morarji Desai",
-        "Janata Party"
+        "BLD",
+        "New Delhi",
+        "NEW DELHI"
       ],
       "details": {
         "lokSabha": "6th Lok Sabha",
         "primeMinister": "Morarji Desai",
-        "coalition": "Janata Party",
-        "constituenciesByParty": {
-          "Janata Party (295 seats)": [
-            "New Delhi",
-            "Lucknow",
-            "Baghpat",
-            "Bombay South",
-            "Surat",
-            "Muzaffarpur",
-            "Patna",
-            "Gandhinagar"
-          ],
-          "INC (154 seats)": [
-            "Medak",
-            "Chikmagalur",
-            "Baramati",
-            "Nanded",
-            "Bangalore North",
-            "Hyderabad"
-          ],
-          "CPI(M) (22 seats)": [
-            "Diamond Harbour",
-            "Jadavpur",
-            "Howrah",
-            "Alappuzha"
-          ],
-          "AIADMK (18 seats)": [
-            "Coimbatore",
-            "Madurai",
-            "Thanjavur",
-            "Tirunelveli"
-          ]
-        },
-        "winningParty": "Janata Party"
+        "constituency": "NEW DELHI",
+        "winner": "ATAL BIHARI VAJPAYEE",
+        "winningParty": "BLD",
+        "margin": "77186"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "pageOrSection": "1977 Lok Sabha (NEW DELHI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-197": {
+      "primaryCategoryId": "regional-north",
+      "summary": "Varanasi (1977 Lok Sabha — VARANASI): Won by CHANDRA SHEKHER (BLD), margin 171,854.",
+      "tags": [
+        "BLD",
+        "Varanasi",
+        "VARANASI"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha",
+        "primeMinister": "Morarji Desai",
+        "constituency": "VARANASI",
+        "winner": "CHANDRA SHEKHER",
+        "winningParty": "BLD",
+        "margin": "171854"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1977 Lok Sabha (VARANASI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-157": {
+      "primaryCategoryId": "regional-north",
+      "summary": "Lucknow (1977 Lok Sabha — LUCKNOW): Won by HEMWATI NANDAN BAHUGUNA (BLD), margin 165,345.",
+      "tags": [
+        "BLD",
+        "Lucknow",
+        "LUCKNOW"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha",
+        "primeMinister": "Morarji Desai",
+        "constituency": "LUCKNOW",
+        "winner": "HEMWATI NANDAN BAHUGUNA",
+        "winningParty": "BLD",
+        "margin": "165345"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1977 Lok Sabha (LUCKNOW)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-158": {
+      "primaryCategoryId": "regional-north",
+      "summary": "Rae Bareli (1977 Lok Sabha — RAE BARELI): Won by RAJ NARAIN (BLD), margin 55,202.",
+      "tags": [
+        "BLD",
+        "Rae Bareli",
+        "RAE BARELI"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha",
+        "primeMinister": "Morarji Desai",
+        "constituency": "RAE BARELI",
+        "winner": "RAJ NARAIN",
+        "winningParty": "BLD",
+        "margin": "55202"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1977 Lok Sabha (RAE BARELI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-473": {
+      "primaryCategoryId": "regional-north",
+      "summary": "Ahmedabad (1977 Lok Sabha — GANDHINAGAR): Won by PURUSHOTTAM GANESH MAVALANKAR (BLD), margin 60,117.",
+      "tags": [
+        "BLD",
+        "Ahmedabad",
+        "GANDHINAGAR"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha",
+        "primeMinister": "Morarji Desai",
+        "constituency": "GANDHINAGAR",
+        "winner": "PURUSHOTTAM GANESH MAVALANKAR",
+        "winningParty": "BLD",
+        "margin": "60117"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1977 Lok Sabha (GANDHINAGAR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-505": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Nagpur (1977 Lok Sabha — NAGPUR): Won by AWARI GEV MANCHARSHA (INC), margin 41,553.",
+      "tags": [
+        "INC",
+        "Nagpur",
+        "NAGPUR"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha",
+        "primeMinister": "Morarji Desai",
+        "constituency": "NAGPUR",
+        "winner": "AWARI GEV MANCHARSHA",
+        "winningParty": "INC",
+        "margin": "41553"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1977 Lok Sabha (NAGPUR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-519": {
+      "primaryCategoryId": "regional-north",
+      "summary": "Mumbai (1977 Lok Sabha — BOMBAY SOUTH): Won by RAJADA RATANSINGH GOKULDAS (BLD), margin 64,394.",
+      "tags": [
+        "BLD",
+        "Mumbai",
+        "BOMBAY SOUTH"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha",
+        "primeMinister": "Morarji Desai",
+        "constituency": "BOMBAY SOUTH",
+        "winner": "RAJADA RATANSINGH GOKULDAS",
+        "winningParty": "BLD",
+        "margin": "64394"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1977 Lok Sabha (BOMBAY SOUTH)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-572": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Bengaluru (1977 Lok Sabha — BANGALORE NORTH): Won by C. K. JAFAR SHARIF (INC), margin 40,184.",
+      "tags": [
+        "INC",
+        "Bengaluru",
+        "BANGALORE NORTH"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha",
+        "primeMinister": "Morarji Desai",
+        "constituency": "BANGALORE NORTH",
+        "winner": "C. K. JAFAR SHARIF",
+        "winningParty": "INC",
+        "margin": "40184"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1977 Lok Sabha (BANGALORE NORTH)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-603": {
+      "primaryCategoryId": "regional-south",
+      "summary": "Chennai (1977 Lok Sabha — MADRAS NORTH): Won by ASAI THAMBI A.V.P. (DMK), margin 45,103.",
+      "tags": [
+        "DMK",
+        "Chennai",
+        "MADRAS NORTH"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha",
+        "primeMinister": "Morarji Desai",
+        "constituency": "MADRAS NORTH",
+        "winner": "ASAI THAMBI A.V.P.",
+        "winningParty": "DMK",
+        "margin": "45103"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1977 Lok Sabha (MADRAS NORTH)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-342": {
+      "primaryCategoryId": "regional-north",
+      "summary": "Kolkata (1977 Lok Sabha — CALCUTTA NORTH WEST): Won by BIJOY SINGH NAHAR (BLD), margin 69,633.",
+      "tags": [
+        "BLD",
+        "Kolkata",
+        "CALCUTTA NORTH WEST"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha",
+        "primeMinister": "Morarji Desai",
+        "constituency": "CALCUTTA NORTH WEST",
+        "winner": "BIJOY SINGH NAHAR",
+        "winningParty": "BLD",
+        "margin": "69633"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1977 Lok Sabha (CALCUTTA NORTH WEST)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-536": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Hyderabad (1977 Lok Sabha — HYDERABAD): Won by K. S. NARAYANA (INC), margin 65,068.",
+      "tags": [
+        "INC",
+        "Hyderabad",
+        "HYDERABAD"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha",
+        "primeMinister": "Morarji Desai",
+        "constituency": "HYDERABAD",
+        "winner": "K. S. NARAYANA",
+        "winningParty": "INC",
+        "margin": "65068"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1977 Lok Sabha (HYDERABAD)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-229": {
+      "primaryCategoryId": "regional-north",
+      "summary": "Patna (1977 Lok Sabha — PATNA): Won by MAHA MAYA PRASAD SINHA (BLD), margin 323,125.",
+      "tags": [
+        "BLD",
+        "Patna",
+        "PATNA"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha",
+        "primeMinister": "Morarji Desai",
+        "constituency": "PATNA",
+        "winner": "MAHA MAYA PRASAD SINHA",
+        "winningParty": "BLD",
+        "margin": "323125"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1977 Lok Sabha (PATNA)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-601": {
+      "primaryCategoryId": "left-front",
+      "summary": "Thiruvananthapuram (1977 Lok Sabha — TRIVANDRUM): Won by M. N. GOVINDAN NAIR (CPI), margin 69,822.",
+      "tags": [
+        "CPI",
+        "Thiruvananthapuram",
+        "TRIVANDRUM"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha",
+        "primeMinister": "Morarji Desai",
+        "constituency": "TRIVANDRUM",
+        "winner": "M. N. GOVINDAN NAIR",
+        "winningParty": "CPI",
+        "margin": "69822"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1977 Lok Sabha (TRIVANDRUM)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-110": {
+      "primaryCategoryId": "regional-north",
+      "summary": "Jaipur (1977 Lok Sabha — JAIPUR): Won by SATISH CHANDER (BLD), margin 189,482.",
+      "tags": [
+        "BLD",
+        "Jaipur",
+        "JAIPUR"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha",
+        "primeMinister": "Morarji Desai",
+        "constituency": "JAIPUR",
+        "winner": "SATISH CHANDER",
+        "winningParty": "BLD",
+        "margin": "189482"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1977 Lok Sabha (JAIPUR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-439": {
+      "primaryCategoryId": "regional-north",
+      "summary": "Indore (1977 Lok Sabha — INDORE): Won by KALYAN JAIN (BLD), margin 36,636.",
+      "tags": [
+        "BLD",
+        "Indore",
+        "INDORE"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha",
+        "primeMinister": "Morarji Desai",
+        "constituency": "INDORE",
+        "winner": "KALYAN JAIN",
+        "winningParty": "BLD",
+        "margin": "36636"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1977 Lok Sabha (INDORE)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-385": {
+      "primaryCategoryId": "regional-north",
+      "summary": "Puri (1977 Lok Sabha — PURI): Won by PADMACHARAN SAMANTASINHAR (BLD), margin 70,541.",
+      "tags": [
+        "BLD",
+        "Puri",
+        "PURI"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha",
+        "primeMinister": "Morarji Desai",
+        "constituency": "PURI",
+        "winner": "PADMACHARAN SAMANTASINHAR",
+        "winningParty": "BLD",
+        "margin": "70541"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1977 Lok Sabha (PURI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03-048": {
+      "primaryCategoryId": "regional-south",
+      "summary": "Patiala (1977 Lok Sabha — PATIALA): Won by GURCHARAN SING TOHRA (SAD), margin 90,317.",
+      "tags": [
+        "SAD",
+        "Patiala",
+        "PATIALA"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha",
+        "primeMinister": "Morarji Desai",
+        "constituency": "PATIALA",
+        "winner": "GURCHARAN SING TOHRA",
+        "winningParty": "SAD",
+        "margin": "90317"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1977 Lok Sabha (PATIALA)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18-312": {
+      "primaryCategoryId": "regional-north",
+      "summary": "Guwahati (1977 Lok Sabha — GAUHATI): Won by RENUKA DEVI BARKTAKI (BLD), margin 36,440.",
+      "tags": [
+        "BLD",
+        "Guwahati",
+        "GAUHATI"
+      ],
+      "details": {
+        "lokSabha": "6th Lok Sabha",
+        "primeMinister": "Morarji Desai",
+        "constituency": "GAUHATI",
+        "winner": "RENUKA DEVI BARKTAKI",
+        "winningParty": "BLD",
+        "margin": "36440"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1977 Lok Sabha (GAUHATI)",
           "confidence": "high"
         }
       ]

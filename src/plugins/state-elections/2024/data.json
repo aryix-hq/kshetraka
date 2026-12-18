@@ -264,13 +264,13 @@
     },
     "IN-07": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Delhi Vidhan Sabha (2024): Led by Chief Minister Rekha Gupta (Gupta) in the 70-seat Delhi Vidhan Sabha.",
+      "summary": "Delhi (2024): AAP government led by Chief Minister Arvind Kejriwal.",
       "tags": [
         "CM: Rekha Gupta",
         "Gupta"
       ],
       "details": {
-        "chiefMinister": "Rekha Gupta",
+        "chiefMinister": "Arvind Kejriwal",
         "party": "Gupta",
         "legislature": "70-seat Delhi Vidhan Sabha",
         "constituenciesByParty": {
@@ -286,7 +286,8 @@
             "Seelampur",
             "Ballimaran"
           ]
-        }
+        },
+        "rulingParty": "AAP"
       },
       "sources": [
         {
@@ -698,13 +699,13 @@
     },
     "IN-19": {
       "primaryCategoryId": "federal-mix",
-      "summary": "West Bengal Vidhan Sabha (2024): Led by Chief Minister Suvendu Adhikari (Adhikari) in the 294-seat Vidhan Sabha.",
+      "summary": "West Bengal (2024): AITC government led by Chief Minister Mamata Banerjee.",
       "tags": [
         "CM: Suvendu Adhikari",
         "Adhikari"
       ],
       "details": {
-        "chiefMinister": "Suvendu Adhikari",
+        "chiefMinister": "Mamata Banerjee",
         "party": "Adhikari",
         "legislature": "294-seat Vidhan Sabha",
         "constituenciesByParty": {
@@ -719,7 +720,8 @@
             "Siliguri",
             "Alipurduar"
           ]
-        }
+        },
+        "rulingParty": "AITC"
       },
       "sources": [
         {
@@ -989,7 +991,7 @@
     },
     "IN-28": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Andhra Pradesh & Telangana Vidhan Sabha (2024): Led by Chief Minister N. Chandrababu Naidu (TDP) in the 175-seat AP & 119-seat Telangana Vidhan Sabhas.",
+      "summary": "Andhra Pradesh (2024): TDP-JSP-BJP government led by Chief Minister N. Chandrababu Naidu.",
       "tags": [
         "CM: N. Chandrababu Naidu",
         "TDP"
@@ -1013,7 +1015,8 @@
             "Pulivendula",
             "Punganur"
           ]
-        }
+        },
+        "rulingParty": "TDP (NDA)"
       },
       "sources": [
         {
@@ -1028,13 +1031,13 @@
     },
     "IN-29": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Karnataka Vidhan Sabha (2024): Led by Chief Minister D. K. Shivakumar (INC) in the 224-seat Vidhan Sabha.",
+      "summary": "Karnataka (2024): INC government led by Chief Minister Siddaramaiah.",
       "tags": [
         "CM: D. K. Shivakumar",
         "INC"
       ],
       "details": {
-        "chiefMinister": "D. K. Shivakumar",
+        "chiefMinister": "Siddaramaiah",
         "party": "INC",
         "legislature": "224-seat Vidhan Sabha",
         "constituenciesByParty": {
@@ -1053,7 +1056,8 @@
             "Holenarasipura",
             "Channarayapatna"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1122,13 +1126,13 @@
     },
     "IN-32": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Kerala Vidhan Sabha (2024): Led by Chief Minister V. D. Satheesan (UDF) in the 140-seat Vidhan Sabha.",
+      "summary": "Kerala (2024): LDF government led by Chief Minister Pinarayi Vijayan.",
       "tags": [
         "CM: V. D. Satheesan",
         "UDF"
       ],
       "details": {
-        "chiefMinister": "V. D. Satheesan",
+        "chiefMinister": "Pinarayi Vijayan",
         "party": "UDF",
         "legislature": "140-seat Vidhan Sabha",
         "constituenciesByParty": {
@@ -1143,7 +1147,8 @@
             "Nemom (prior)",
             "Aluva"
           ]
-        }
+        },
+        "rulingParty": "CPI(M) / LDF"
       },
       "sources": [
         {
@@ -1158,13 +1163,13 @@
     },
     "IN-33": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Tamil Nadu Vidhan Sabha (2024): Led by Chief Minister C. Joseph Vijay (TVK) in the 234-seat Vidhan Sabha.",
+      "summary": "Tamil Nadu (2024): DMK government led by Chief Minister M. K. Stalin.",
       "tags": [
         "CM: C. Joseph Vijay",
         "TVK"
       ],
       "details": {
-        "chiefMinister": "C. Joseph Vijay",
+        "chiefMinister": "M. K. Stalin",
         "party": "TVK",
         "legislature": "234-seat Vidhan Sabha",
         "constituenciesByParty": {
@@ -1179,7 +1184,8 @@
             "Bodinayakanur",
             "Gummidipoondi (PMK)"
           ]
-        }
+        },
+        "rulingParty": "DMK"
       },
       "sources": [
         {
@@ -1407,14 +1413,14 @@
     },
     "IN-07-094": {
       "primaryCategoryId": "federal-mix",
-      "summary": "New Delhi (Delhi, 2024): 70-seat Delhi Vidhan Sabha led by Chief Minister Rekha Gupta (Gupta).",
+      "summary": "New Delhi (Delhi, 2024): 70-seat Delhi Vidhan Sabha led by Chief Minister Arvind Kejriwal (AAP).",
       "tags": [
         "Rekha Gupta",
         "Gupta",
         "2024"
       ],
       "details": {
-        "chiefMinister": "Rekha Gupta",
+        "chiefMinister": "Arvind Kejriwal",
         "party": "Gupta",
         "assembly": "70-seat Delhi Vidhan Sabha",
         "constituenciesByParty": {
@@ -1430,7 +1436,8 @@
             "Seelampur",
             "Ballimaran"
           ]
-        }
+        },
+        "rulingParty": "AAP"
       },
       "sources": [
         {
@@ -1676,14 +1683,14 @@
     },
     "IN-19-342": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Kolkata (West Bengal, 2024): 294-seat Vidhan Sabha led by Chief Minister Suvendu Adhikari (Adhikari).",
+      "summary": "Kolkata (West Bengal, 2024): 294-seat Vidhan Sabha led by Chief Minister Mamata Banerjee (AITC).",
       "tags": [
         "Suvendu Adhikari",
         "Adhikari",
         "2024"
       ],
       "details": {
-        "chiefMinister": "Suvendu Adhikari",
+        "chiefMinister": "Mamata Banerjee",
         "party": "Adhikari",
         "assembly": "294-seat Vidhan Sabha",
         "constituenciesByParty": {
@@ -1698,7 +1705,8 @@
             "Siliguri",
             "Alipurduar"
           ]
-        }
+        },
+        "rulingParty": "AITC"
       },
       "sources": [
         {
@@ -1938,14 +1946,14 @@
     },
     "IN-28-536": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Hyderabad / Amaravati (Andhra Pradesh & Telangana, 2024): 175-seat AP & 119-seat Telangana Vidhan Sabhas led by Chief Minister N. Chandrababu Naidu (TDP).",
+      "summary": "Hyderabad (Telangana, 2024): 119-seat Telangana Vidhan Sabha led by Chief Minister A. Revanth Reddy (INC).",
       "tags": [
         "N. Chandrababu Naidu",
         "TDP",
         "2024"
       ],
       "details": {
-        "chiefMinister": "N. Chandrababu Naidu",
+        "chiefMinister": "A. Revanth Reddy",
         "party": "TDP",
         "assembly": "175-seat AP & 119-seat Telangana Vidhan Sabhas",
         "constituenciesByParty": {
@@ -1963,7 +1971,8 @@
             "Pulivendula",
             "Punganur"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -1978,14 +1987,14 @@
     },
     "IN-29-572": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Bengaluru (Karnataka, 2024): 224-seat Vidhan Sabha led by Chief Minister D. K. Shivakumar (INC).",
+      "summary": "Bengaluru (Karnataka, 2024): 224-seat Vidhan Sabha led by Chief Minister Siddaramaiah (INC).",
       "tags": [
         "D. K. Shivakumar",
         "INC",
         "2024"
       ],
       "details": {
-        "chiefMinister": "D. K. Shivakumar",
+        "chiefMinister": "Siddaramaiah",
         "party": "INC",
         "assembly": "224-seat Vidhan Sabha",
         "constituenciesByParty": {
@@ -2004,7 +2013,8 @@
             "Holenarasipura",
             "Channarayapatna"
           ]
-        }
+        },
+        "rulingParty": "INC"
       },
       "sources": [
         {
@@ -2056,14 +2066,14 @@
     },
     "IN-32-601": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Thiruvananthapuram (Kerala, 2024): 140-seat Vidhan Sabha led by Chief Minister V. D. Satheesan (UDF).",
+      "summary": "Thiruvananthapuram (Kerala, 2024): 140-seat Vidhan Sabha led by Chief Minister Pinarayi Vijayan (LDF).",
       "tags": [
         "V. D. Satheesan",
         "UDF",
         "2024"
       ],
       "details": {
-        "chiefMinister": "V. D. Satheesan",
+        "chiefMinister": "Pinarayi Vijayan",
         "party": "UDF",
         "assembly": "140-seat Vidhan Sabha",
         "constituenciesByParty": {
@@ -2078,7 +2088,8 @@
             "Nemom (prior)",
             "Aluva"
           ]
-        }
+        },
+        "rulingParty": "CPI(M) / LDF"
       },
       "sources": [
         {
@@ -2093,14 +2104,14 @@
     },
     "IN-33-603": {
       "primaryCategoryId": "federal-mix",
-      "summary": "Chennai (Tamil Nadu, 2024): 234-seat Vidhan Sabha led by Chief Minister C. Joseph Vijay (TVK).",
+      "summary": "Chennai (Tamil Nadu, 2024): 234-seat Vidhan Sabha led by Chief Minister M. K. Stalin (DMK).",
       "tags": [
         "C. Joseph Vijay",
         "TVK",
         "2024"
       ],
       "details": {
-        "chiefMinister": "C. Joseph Vijay",
+        "chiefMinister": "M. K. Stalin",
         "party": "TVK",
         "assembly": "234-seat Vidhan Sabha",
         "constituenciesByParty": {
@@ -2115,7 +2126,8 @@
             "Bodinayakanur",
             "Gummidipoondi (PMK)"
           ]
-        }
+        },
+        "rulingParty": "DMK"
       },
       "sources": [
         {

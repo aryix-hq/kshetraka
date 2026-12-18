@@ -269,11 +269,11 @@
     "IN-28": {
       "stateCode": "IN-28",
       "electionYear": 2022,
-      "totalStateSeats": 18,
+      "totalStateSeats": 11,
       "dominantParty": "BJP",
       "color": "#E09F3E",
       "partyTally": {
-        "BJP": 18
+        "BJP": 11
       },
       "members": []
     },
@@ -329,6 +329,17 @@
       "color": "#E09F3E",
       "partyTally": {
         "BJP": 1
+      },
+      "members": []
+    },
+    "IN-36": {
+      "stateCode": "IN-36",
+      "electionYear": 2022,
+      "totalStateSeats": 7,
+      "dominantParty": "BJP",
+      "color": "#E09F3E",
+      "partyTally": {
+        "BJP": 7
       },
       "members": []
     }

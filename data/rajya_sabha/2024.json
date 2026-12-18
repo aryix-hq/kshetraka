@@ -9,8 +9,7 @@
       "dominantParty": "IND",
       "color": "#8A8275",
       "partyTally": {
-        "IND": 2,
-        "25-Oct-2025": 2
+        "IND": 4
       },
       "members": [
         {
@@ -21,15 +20,15 @@
         },
         {
           "elected_mp_name": "Chowdry Mohammad Ramzan",
-          "party": "25-Oct-2025",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "25-Oct-2025",
+          "term_end": "24-Oct-2031"
         },
         {
           "elected_mp_name": "Gurwinder Singh Oberoi",
-          "party": "25-Oct-2025",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "25-Oct-2025",
+          "term_end": "24-Oct-2031"
         },
         {
           "elected_mp_name": "Sat Paul Sharma",
@@ -46,8 +45,7 @@
       "dominantParty": "IND",
       "color": "#8A8275",
       "partyTally": {
-        "IND": 2,
-        "03-Apr-2022": 1
+        "IND": 3
       },
       "members": [
         {
@@ -58,9 +56,9 @@
         },
         {
           "elected_mp_name": "Sikander Kumar",
-          "party": "03-Apr-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2022",
+          "term_end": "02-Apr-2028"
         },
         {
           "elected_mp_name": "Anurag Sharma",
@@ -74,12 +72,10 @@
       "stateCode": "IN-03",
       "electionYear": 2024,
       "totalStateSeats": 7,
-      "dominantParty": "10-Apr-2022",
-      "color": "#6B8E9B",
+      "dominantParty": "IND",
+      "color": "#8A8275",
       "partyTally": {
-        "IND": 2,
-        "10-Apr-2022": 4,
-        "24-Oct-2025": 1
+        "IND": 7
       },
       "members": [
         {
@@ -90,33 +86,33 @@
         },
         {
           "elected_mp_name": "Ashok Mittal",
-          "party": "10-Apr-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "10-Apr-2022",
+          "term_end": "09-Apr-2028"
         },
         {
           "elected_mp_name": "Raghav Chadha",
-          "party": "10-Apr-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "10-Apr-2022",
+          "term_end": "09-Apr-2028"
         },
         {
           "elected_mp_name": "Sandeep Pathak",
-          "party": "10-Apr-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "10-Apr-2022",
+          "term_end": "09-Apr-2028"
         },
         {
           "elected_mp_name": "Harbhajan Singh",
-          "party": "10-Apr-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "10-Apr-2022",
+          "term_end": "09-Apr-2028"
         },
         {
           "elected_mp_name": "Rajinder Gupta",
-          "party": "24-Oct-2025",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "24-Oct-2025",
+          "term_end": "09-Apr-2028"
         },
         {
           "elected_mp_name": "Balbir Singh Seechewal",
@@ -133,9 +129,7 @@
       "dominantParty": "IND",
       "color": "#8A8275",
       "partyTally": {
-        "IND": 1,
-        "03-Apr-2024": 1,
-        "05-Jul-2022": 1
+        "IND": 3
       },
       "members": [
         {
@@ -146,15 +140,15 @@
         },
         {
           "elected_mp_name": "Mahendra Bhatt",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Kalpana Saini",
-          "party": "05-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "05-Jul-2022",
+          "term_end": "04-Jul-2028"
         }
       ]
     },
@@ -165,9 +159,7 @@
       "dominantParty": "IND",
       "color": "#8A8275",
       "partyTally": {
-        "IND": 3,
-        "03-Apr-2024": 1,
-        "13-Dec-2024": 1
+        "IND": 5
       },
       "members": [
         {
@@ -178,15 +170,15 @@
         },
         {
           "elected_mp_name": "Subhash Barala",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Rekha Sharma",
-          "party": "13-Dec-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "13-Dec-2024",
+          "term_end": "01-Aug-2028"
         },
         {
           "elected_mp_name": "Karamvir Singh Boudh",
@@ -209,8 +201,7 @@
       "dominantParty": "IND",
       "color": "#8A8275",
       "partyTally": {
-        "IND": 2,
-        "28-Jan-2024": 1
+        "IND": 3
       },
       "members": [
         {
@@ -221,9 +212,9 @@
         },
         {
           "elected_mp_name": "Narain Dass Gupta",
-          "party": "28-Jan-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "28-Jan-2024",
+          "term_end": "27-Jan-2030"
         },
         {
           "elected_mp_name": "Swati Maliwal",
@@ -237,13 +228,10 @@
       "stateCode": "IN-08",
       "electionYear": 2024,
       "totalStateSeats": 10,
-      "dominantParty": "05-Jul-2022",
-      "color": "#6B8E9B",
+      "dominantParty": "IND",
+      "color": "#8A8275",
       "partyTally": {
-        "IND": 2,
-        "22-Jun-2026": 1,
-        "04-Apr-2024": 3,
-        "05-Jul-2022": 4
+        "IND": 10
       },
       "members": [
         {
@@ -254,27 +242,27 @@
         },
         {
           "elected_mp_name": "Alka Gurjar",
-          "party": "22-Jun-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "22-Jun-2026",
+          "term_end": "21-Jun-2032"
         },
         {
           "elected_mp_name": "Chunnilal Garasiya",
-          "party": "04-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "04-Apr-2024",
+          "term_end": "03-Apr-2030"
         },
         {
           "elected_mp_name": "Madan Rathore",
-          "party": "04-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "04-Apr-2024",
+          "term_end": "03-Apr-2030"
         },
         {
           "elected_mp_name": "Ghanshyam Tiwari",
-          "party": "05-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "05-Jul-2022",
+          "term_end": "04-Jul-2028"
         },
         {
           "elected_mp_name": "Neeraj Dangi",
@@ -284,27 +272,27 @@
         },
         {
           "elected_mp_name": "Sonia Gandhi",
-          "party": "04-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "04-Apr-2024",
+          "term_end": "03-Apr-2030"
         },
         {
           "elected_mp_name": "Randeep Surjewala",
-          "party": "05-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "05-Jul-2022",
+          "term_end": "04-Jul-2028"
         },
         {
           "elected_mp_name": "Mukul Wasnik",
-          "party": "05-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "05-Jul-2022",
+          "term_end": "04-Jul-2028"
         },
         {
           "elected_mp_name": "Pramod Tiwari",
-          "party": "05-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "05-Jul-2022",
+          "term_end": "04-Jul-2028"
         }
       ]
     },
@@ -312,13 +300,10 @@
       "stateCode": "IN-09",
       "electionYear": 2024,
       "totalStateSeats": 31,
-      "dominantParty": "03-Apr-2024",
-      "color": "#6B7FA3",
+      "dominantParty": "IND",
+      "color": "#8A8275",
       "partyTally": {
-        "IND": 4,
-        "26-Nov-2026": 8,
-        "03-Apr-2024": 10,
-        "05-Jul-2022": 9
+        "IND": 31
       },
       "members": [
         {
@@ -329,141 +314,141 @@
         },
         {
           "elected_mp_name": "Radha Kant Ojha",
-          "party": "26-Nov-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "26-Nov-2026",
+          "term_end": "25-Nov-2032"
         },
         {
           "elected_mp_name": "Prakash Pal",
-          "party": "26-Nov-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "26-Nov-2026",
+          "term_end": "25-Nov-2032"
         },
         {
           "elected_mp_name": "Vidyasagar Sonkar",
-          "party": "26-Nov-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "26-Nov-2026",
+          "term_end": "25-Nov-2032"
         },
         {
           "elected_mp_name": "Gopi Krishna Pandey",
-          "party": "26-Nov-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "26-Nov-2026",
+          "term_end": "25-Nov-2032"
         },
         {
           "elected_mp_name": "Priyanka Singh Rawat",
-          "party": "26-Nov-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "26-Nov-2026",
+          "term_end": "25-Nov-2032"
         },
         {
           "elected_mp_name": "Ram Pratap Singh Chauhan",
-          "party": "26-Nov-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "26-Nov-2026",
+          "term_end": "25-Nov-2032"
         },
         {
           "elected_mp_name": "Shruti Gangwar",
-          "party": "26-Nov-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "26-Nov-2026",
+          "term_end": "25-Nov-2032"
         },
         {
           "elected_mp_name": "Sudhanshu Trivedi",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Sanjay Seth",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Naveen Jain",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Sadhana Singh",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Sangeeta Balwant",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Ratanjit Pratap Narain Singh",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Chaudhary Tejveer Singh",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Amarpal Maurya",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Laxmikant Bajpai",
-          "party": "05-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "05-Jul-2022",
+          "term_end": "04-Jul-2028"
         },
         {
           "elected_mp_name": "Radha Mohan Das Agarwal",
-          "party": "05-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "05-Jul-2022",
+          "term_end": "04-Jul-2028"
         },
         {
           "elected_mp_name": "Surendra Singh Nagar",
-          "party": "05-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "05-Jul-2022",
+          "term_end": "04-Jul-2028"
         },
         {
           "elected_mp_name": "Sangeeta Yadav",
-          "party": "05-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "05-Jul-2022",
+          "term_end": "04-Jul-2028"
         },
         {
           "elected_mp_name": "Darshana Singh",
-          "party": "05-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "05-Jul-2022",
+          "term_end": "04-Jul-2028"
         },
         {
           "elected_mp_name": "Baburam Nishad",
-          "party": "05-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "05-Jul-2022",
+          "term_end": "04-Jul-2028"
         },
         {
           "elected_mp_name": "K. Laxman",
-          "party": "05-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "05-Jul-2022",
+          "term_end": "04-Jul-2028"
         },
         {
           "elected_mp_name": "Mithlesh Kumar",
-          "party": "05-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "05-Jul-2022",
+          "term_end": "04-Jul-2028"
         },
         {
           "elected_mp_name": "Ram Gopal Yadav",
@@ -473,27 +458,27 @@
         },
         {
           "elected_mp_name": "Dhanraj Nathwani",
-          "party": "26-Nov-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "26-Nov-2026",
+          "term_end": "25-Nov-2032"
         },
         {
           "elected_mp_name": "Jaya Bachchan",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Ramji Lal Suman",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Javed Ali Khan",
-          "party": "05-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "05-Jul-2022",
+          "term_end": "04-Jul-2028"
         },
         {
           "elected_mp_name": "Jayant Chaudhary",
@@ -516,11 +501,7 @@
       "dominantParty": "IND",
       "color": "#8A8275",
       "partyTally": {
-        "IND": 5,
-        "10-Apr-2026": 2,
-        "03-Apr-2024": 4,
-        "08-Jul-2022": 4,
-        "28-Aug-2024": 1
+        "IND": 16
       },
       "members": [
         {
@@ -531,39 +512,39 @@
         },
         {
           "elected_mp_name": "Shivesh Kumar",
-          "party": "10-Apr-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "10-Apr-2026",
+          "term_end": "09-Apr-2032"
         },
         {
           "elected_mp_name": "Dharamshila Gupta",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Bhim Singh",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Satish Chandra Dubey",
-          "party": "08-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "08-Jul-2022",
+          "term_end": "07-July-2028"
         },
         {
           "elected_mp_name": "Shambhu Sharan Patel",
-          "party": "08-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "08-Jul-2022",
+          "term_end": "07-July-2028"
         },
         {
           "elected_mp_name": "Manan Kumar Mishra",
-          "party": "28-Aug-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "28-Aug-2024",
+          "term_end": "07-July-2028"
         },
         {
           "elected_mp_name": "Nitish Kumar",
@@ -573,21 +554,21 @@
         },
         {
           "elected_mp_name": "Ram Nath Thakur",
-          "party": "10-Apr-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "10-Apr-2026",
+          "term_end": "09-Apr-2032"
         },
         {
           "elected_mp_name": "Sanjay Kumar Jha",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Khiru Mahto",
-          "party": "08-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "08-Jul-2022",
+          "term_end": "07-Jul-2028"
         },
         {
           "elected_mp_name": "Manoj Jha",
@@ -597,15 +578,15 @@
         },
         {
           "elected_mp_name": "Sanjay Yadav",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Faiyaz Ahmad",
-          "party": "08-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "08-Jul-2022",
+          "term_end": "07-Jul-2028"
         },
         {
           "elected_mp_name": "Upendra Kushwaha",
@@ -754,10 +735,7 @@
       "dominantParty": "IND",
       "color": "#8A8275",
       "partyTally": {
-        "IND": 3,
-        "10-Apr-2026": 1,
-        "15-Jun-2025": 1,
-        "03-Apr-2022": 2
+        "IND": 7
       },
       "members": [
         {
@@ -768,21 +746,21 @@
         },
         {
           "elected_mp_name": "Terash Gowalla",
-          "party": "10-Apr-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "10-Apr-2026",
+          "term_end": "09-Apr-2032"
         },
         {
           "elected_mp_name": "Kanad Purkayastha",
-          "party": "15-Jun-2025",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "15-Jun-2025",
+          "term_end": "14-Jun-2031"
         },
         {
           "elected_mp_name": "Pabitra Margherita",
-          "party": "03-Apr-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2022",
+          "term_end": "02-Apr-2028"
         },
         {
           "elected_mp_name": "Pramod Boro",
@@ -792,9 +770,9 @@
         },
         {
           "elected_mp_name": "Rwngwra Narzary",
-          "party": "03-Apr-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2022",
+          "term_end": "02-Apr-2028"
         },
         {
           "elected_mp_name": "Birendra Prasad Baishya",
@@ -808,15 +786,10 @@
       "stateCode": "IN-19",
       "electionYear": 2024,
       "totalStateSeats": 16,
-      "dominantParty": "03-Apr-2024",
-      "color": "#6B7FA3",
+      "dominantParty": "IND",
+      "color": "#8A8275",
       "partyTally": {
-        "IND": 2,
-        "03-Apr-2026": 2,
-        "03-Apr-2024": 4,
-        "19-Aug-2023": 4,
-        "10-Oct-2026": 1,
-        "17-Jul-2026": 3
+        "IND": 16
       },
       "members": [
         {
@@ -827,51 +800,51 @@
         },
         {
           "elected_mp_name": "Menaka Guruswamy",
-          "party": "03-Apr-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2026",
+          "term_end": "02-Apr-2032"
         },
         {
           "elected_mp_name": "Rajeev Kumar",
-          "party": "03-Apr-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2026",
+          "term_end": "02-Apr-2032"
         },
         {
           "elected_mp_name": "Sagarika Ghose",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Mamata Bala Thakur",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Nadimul Haque",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Derek O'Brien",
-          "party": "19-Aug-2023",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "19-Aug-2023",
+          "term_end": "18-Aug-2029"
         },
         {
           "elected_mp_name": "Dola Sen",
-          "party": "19-Aug-2023",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "19-Aug-2023",
+          "term_end": "18-Aug-2029"
         },
         {
           "elected_mp_name": "Samirul Islam",
-          "party": "19-Aug-2023",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "19-Aug-2023",
+          "term_end": "18-Aug-2029"
         },
         {
           "elected_mp_name": "Rahul Sinha",
@@ -881,39 +854,39 @@
         },
         {
           "elected_mp_name": "Koel Mallick",
-          "party": "10-Oct-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "10-Oct-2026",
+          "term_end": "2-Apr-2032"
         },
         {
           "elected_mp_name": "Samik Bhattacharya",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Sushmita Dev",
-          "party": "17-Jul-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "17-Jul-2026",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Nagendra Ray",
-          "party": "19-Aug-2023",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "19-Aug-2023",
+          "term_end": "18-Aug-2029"
         },
         {
           "elected_mp_name": "Sukhendu Sekhar Roy",
-          "party": "17-Jul-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "17-Jul-2026",
+          "term_end": "18-Aug-2029"
         },
         {
           "elected_mp_name": "Prakash Chik Baraik",
-          "party": "17-Jul-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "17-Jul-2026",
+          "term_end": "18-Aug-2029"
         }
       ]
     },
@@ -924,9 +897,7 @@
       "dominantParty": "IND",
       "color": "#8A8275",
       "partyTally": {
-        "IND": 3,
-        "04-May-2024": 1,
-        "08-Jul-2022": 2
+        "IND": 6
       },
       "members": [
         {
@@ -937,15 +908,15 @@
         },
         {
           "elected_mp_name": "Sarfaraz Ahmad",
-          "party": "04-May-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "04-May-2024",
+          "term_end": "03-May-2030"
         },
         {
           "elected_mp_name": "Mahua Maji",
-          "party": "08-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "08-Jul-2022",
+          "term_end": "07-Jul-2028"
         },
         {
           "elected_mp_name": "Pradip Kumar Varma",
@@ -955,9 +926,9 @@
         },
         {
           "elected_mp_name": "Aditya Sahu",
-          "party": "08-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "08-Jul-2022",
+          "term_end": "07-Jul-2028"
         },
         {
           "elected_mp_name": "Parimal Nathwani",
@@ -974,11 +945,7 @@
       "dominantParty": "IND",
       "color": "#8A8275",
       "partyTally": {
-        "IND": 3,
-        "04-Apr-2024": 2,
-        "02-Jul-2022": 3,
-        "03-Apr-2026": 1,
-        "08-Jun-2026": 1
+        "IND": 10
       },
       "members": [
         {
@@ -989,27 +956,27 @@
         },
         {
           "elected_mp_name": "Subhashish Khuntia",
-          "party": "04-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "04-Apr-2024",
+          "term_end": "03-Apr-2030"
         },
         {
           "elected_mp_name": "Sasmit Patra",
-          "party": "02-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "02-Jul-2022",
+          "term_end": "01-Jul-2028"
         },
         {
           "elected_mp_name": "Manas Mangaraj",
-          "party": "02-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "02-Jul-2022",
+          "term_end": "01-Jul-2028"
         },
         {
           "elected_mp_name": "Sulata Deo",
-          "party": "02-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "02-Jul-2022",
+          "term_end": "01-Jul-2028"
         },
         {
           "elected_mp_name": "Manmohan Samal",
@@ -1019,21 +986,21 @@
         },
         {
           "elected_mp_name": "Sujeet Kumar",
-          "party": "03-Apr-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2026",
+          "term_end": "02-Apr-2032"
         },
         {
           "elected_mp_name": "Ashwini Vaishnaw",
-          "party": "04-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "04-Apr-2024",
+          "term_end": "03-Apr-2030"
         },
         {
           "elected_mp_name": "Debashish Samantaray",
-          "party": "08-Jun-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "08-Jun-2026",
+          "term_end": "03-Apr-2030"
         },
         {
           "elected_mp_name": "Dilip Ray",
@@ -1050,9 +1017,7 @@
       "dominantParty": "IND",
       "color": "#8A8275",
       "partyTally": {
-        "IND": 2,
-        "30-Jun-2022": 2,
-        "03-Apr-2024": 1
+        "IND": 5
       },
       "members": [
         {
@@ -1063,15 +1028,15 @@
         },
         {
           "elected_mp_name": "Ranjeet Ranjan",
-          "party": "30-Jun-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "30-Jun-2022",
+          "term_end": "29-Jun-2028"
         },
         {
           "elected_mp_name": "Rajeev Shukla",
-          "party": "30-Jun-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "30-Jun-2022",
+          "term_end": "29-Jun-2028"
         },
         {
           "elected_mp_name": "Laxmi Verma",
@@ -1081,9 +1046,9 @@
         },
         {
           "elected_mp_name": "Devendra Pratap Singh",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         }
       ]
     },
@@ -1091,14 +1056,10 @@
       "stateCode": "IN-23",
       "electionYear": 2024,
       "totalStateSeats": 11,
-      "dominantParty": "03-Apr-2024",
-      "color": "#6B7FA3",
+      "dominantParty": "IND",
+      "color": "#8A8275",
       "partyTally": {
-        "IND": 2,
-        "22-Jun-2026": 2,
-        "03-Apr-2024": 3,
-        "05-Nov-2026": 1,
-        "30-Jun-2022": 3
+        "IND": 11
       },
       "members": [
         {
@@ -1109,51 +1070,51 @@
         },
         {
           "elected_mp_name": "Rajneesh Agrawal",
-          "party": "22-Jun-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "22-Jun-2026",
+          "term_end": "21-Jun-2032"
         },
         {
           "elected_mp_name": "Tarun Chugh",
-          "party": "22-Jun-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "22-Jun-2026",
+          "term_end": "21-Jun-2032"
         },
         {
           "elected_mp_name": "Maya Naroliya",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Umesh Nath Maharaj",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Bansilal Gurjar",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Hardeep Singh Puri",
-          "party": "05-Nov-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "05-Nov-2026",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Sumitra Valmiki",
-          "party": "30-Jun-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "30-Jun-2022",
+          "term_end": "29-Jun-2028"
         },
         {
           "elected_mp_name": "Kavita Patidar",
-          "party": "30-Jun-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "30-Jun-2022",
+          "term_end": "29-Jun-2028"
         },
         {
           "elected_mp_name": "Ashok Singh Yadav",
@@ -1163,9 +1124,9 @@
         },
         {
           "elected_mp_name": "Vivek Tankha",
-          "party": "30-Jun-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "30-Jun-2022",
+          "term_end": "29-Jun-2028"
         }
       ]
     },
@@ -1173,13 +1134,10 @@
       "stateCode": "IN-24",
       "electionYear": 2024,
       "totalStateSeats": 11,
-      "dominantParty": "03-Apr-2024",
-      "color": "#6B7FA3",
+      "dominantParty": "IND",
+      "color": "#8A8275",
       "partyTally": {
-        "IND": 1,
-        "22-Jun-2026": 3,
-        "03-Apr-2024": 4,
-        "19-Aug-2023": 3
+        "IND": 11
       },
       "members": [
         {
@@ -1190,63 +1148,63 @@
         },
         {
           "elected_mp_name": "Mukesh Rathwa",
-          "party": "22-Jun-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "22-Jun-2026",
+          "term_end": "21-Jun-2032"
         },
         {
           "elected_mp_name": "Mansingh Parmar",
-          "party": "22-Jun-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "22-Jun-2026",
+          "term_end": "21-Jun-2032"
         },
         {
           "elected_mp_name": "Jitendra Kanjariya",
-          "party": "22-Jun-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "22-Jun-2026",
+          "term_end": "21-Jun-2032"
         },
         {
           "elected_mp_name": "J. P. Nadda",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Govind Dholakia",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Mayankbhai Nayak",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Jasvantsinh Parmar",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "S. Jaishankar",
-          "party": "19-Aug-2023",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "19-Aug-2023",
+          "term_end": "18-Aug-2029"
         },
         {
           "elected_mp_name": "Kesridevsinh Jhala",
-          "party": "19-Aug-2023",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "19-Aug-2023",
+          "term_end": "18-Aug-2029"
         },
         {
           "elected_mp_name": "Babubhai Desai",
-          "party": "19-Aug-2023",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "19-Aug-2023",
+          "term_end": "18-Aug-2029"
         }
       ]
     },
@@ -1257,12 +1215,7 @@
       "dominantParty": "IND",
       "color": "#8A8275",
       "partyTally": {
-        "IND": 7,
-        "03-Apr-2026": 1,
-        "03-Apr-2024": 5,
-        "05-Jul-2022": 3,
-        "28-Aug-2024": 1,
-        "08-Jun-2026": 1
+        "IND": 18
       },
       "members": [
         {
@@ -1273,39 +1226,39 @@
         },
         {
           "elected_mp_name": "Maya Ivnate",
-          "party": "03-Apr-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2026",
+          "term_end": "02-Apr-2032"
         },
         {
           "elected_mp_name": "Ashok Chavan",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Medha Kulkarni",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Ajit Gopchade",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Anil Bonde",
-          "party": "05-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "05-Jul-2022",
+          "term_end": "04-Jul-2028"
         },
         {
           "elected_mp_name": "Dhananjay Mahadik",
-          "party": "05-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "05-Jul-2022",
+          "term_end": "04-Jul-2028"
         },
         {
           "elected_mp_name": "Parth Pawar",
@@ -1315,21 +1268,21 @@
         },
         {
           "elected_mp_name": "Praful Patel",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Nitin Patil",
-          "party": "28-Aug-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "28-Aug-2024",
+          "term_end": "04-Jul-2028"
         },
         {
           "elected_mp_name": "Rajendra Jain",
-          "party": "08-Jun-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "08-Jun-2026",
+          "term_end": "04-Jul-2028"
         },
         {
           "elected_mp_name": "Jyoti Waghmare",
@@ -1339,9 +1292,9 @@
         },
         {
           "elected_mp_name": "Milind Deora",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Chandrakant Handore",
@@ -1351,9 +1304,9 @@
         },
         {
           "elected_mp_name": "Imran Pratapgarhi",
-          "party": "05-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "05-Jul-2022",
+          "term_end": "04-Jul-2028"
         },
         {
           "elected_mp_name": "Ramdas Athawale",
@@ -1378,16 +1331,11 @@
     "IN-28": {
       "stateCode": "IN-28",
       "electionYear": 2024,
-      "totalStateSeats": 18,
+      "totalStateSeats": 11,
       "dominantParty": "IND",
       "color": "#8A8275",
       "partyTally": {
-        "IND": 4,
-        "22-Jun-2026": 2,
-        "13-Dec-2024": 1,
-        "03-Apr-2024": 2,
-        "22-Jun-2022": 1,
-        "01-May-2025": 1
+        "IND": 11
       },
       "members": [
         {
@@ -1398,21 +1346,21 @@
         },
         {
           "elected_mp_name": "Sana Sathish",
-          "party": "22-Jun-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "22-Jun-2026",
+          "term_end": "21-Jun-2032"
         },
         {
           "elected_mp_name": "Chintakayala Vijay",
-          "party": "22-Jun-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "22-Jun-2026",
+          "term_end": "21-Jun-2032"
         },
         {
           "elected_mp_name": "Beeda Masthan Rao",
-          "party": "13-Dec-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "13-Dec-2024",
+          "term_end": "21-Jun-2028"
         },
         {
           "elected_mp_name": "Y. V. Subba Reddy",
@@ -1422,21 +1370,21 @@
         },
         {
           "elected_mp_name": "Meda Raghunadha Reddy",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Golla Babu Rao",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "S. Niranjan Reddy",
-          "party": "22-Jun-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "22-Jun-2022",
+          "term_end": "21-Jun-2028"
         },
         {
           "elected_mp_name": "R. Krishnaiah",
@@ -1446,9 +1394,9 @@
         },
         {
           "elected_mp_name": "Paka Venkata Satyanarayana",
-          "party": "01-May-2025",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "01-May-2025",
+          "term_end": "21-Jun-2028"
         },
         {
           "elected_mp_name": "Lingamaneni Ramesh",
@@ -1462,13 +1410,10 @@
       "stateCode": "IN-29",
       "electionYear": 2024,
       "totalStateSeats": 12,
-      "dominantParty": "03-Apr-2024",
-      "color": "#6B7FA3",
+      "dominantParty": "IND",
+      "color": "#8A8275",
       "partyTally": {
-        "IND": 2,
-        "26-Jun-2026": 2,
-        "03-Apr-2024": 4,
-        "01-Jul-2022": 4
+        "IND": 12
       },
       "members": [
         {
@@ -1479,39 +1424,39 @@
         },
         {
           "elected_mp_name": "Pawan Khera",
-          "party": "26-Jun-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "26-Jun-2026",
+          "term_end": "25-Jun-2032"
         },
         {
           "elected_mp_name": "Mansoor Ali Khan",
-          "party": "26-Jun-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "26-Jun-2026",
+          "term_end": "25-Jun-2032"
         },
         {
           "elected_mp_name": "Ajay Maken",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "G. C. Chandrasekhar",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Syed Naseer Hussain",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Jairam Ramesh",
-          "party": "01-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "01-Jul-2022",
+          "term_end": "30-Jun-2028"
         },
         {
           "elected_mp_name": "M. Nagaraja",
@@ -1521,27 +1466,27 @@
         },
         {
           "elected_mp_name": "Narayana Bhandage",
-          "party": "03-Apr-2024",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
           "elected_mp_name": "Nirmala Sitharaman",
-          "party": "01-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "01-Jul-2022",
+          "term_end": "30-Jun-2028"
         },
         {
           "elected_mp_name": "Jaggesh",
-          "party": "01-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "01-Jul-2022",
+          "term_end": "30-Jun-2028"
         },
         {
           "elected_mp_name": "Lehar Singh Siroya",
-          "party": "01-Jul-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "01-Jul-2022",
+          "term_end": "30-Jun-2028"
         }
       ]
     },
@@ -1570,9 +1515,7 @@
       "dominantParty": "IND",
       "color": "#8A8275",
       "partyTally": {
-        "IND": 5,
-        "24-Apr-2021": 3,
-        "03-Apr-2022": 1
+        "IND": 9
       },
       "members": [
         {
@@ -1583,15 +1526,15 @@
         },
         {
           "elected_mp_name": "V. Sivadasan",
-          "party": "24-Apr-2021",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "24-Apr-2021",
+          "term_end": "23-Apr-2027"
         },
         {
           "elected_mp_name": "John Brittas",
-          "party": "24-Apr-2021",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "24-Apr-2021",
+          "term_end": "23-Apr-2027"
         },
         {
           "elected_mp_name": "P. P. Suneer",
@@ -1601,9 +1544,9 @@
         },
         {
           "elected_mp_name": "P. Santhosh Kumar",
-          "party": "03-Apr-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2022",
+          "term_end": "02-Apr-2028"
         },
         {
           "elected_mp_name": "Haris Beeran",
@@ -1613,9 +1556,9 @@
         },
         {
           "elected_mp_name": "P. V. Abdul Wahab",
-          "party": "24-Apr-2021",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "24-Apr-2021",
+          "term_end": "23-Apr-2027"
         },
         {
           "elected_mp_name": "Jose K. Mani",
@@ -1638,11 +1581,7 @@
       "dominantParty": "IND",
       "color": "#8A8275",
       "partyTally": {
-        "IND": 6,
-        "03-Apr-2026": 1,
-        "25-Jul-2025": 5,
-        "30-Jun-2022": 5,
-        "08-Jun-2026": 1
+        "IND": 18
       },
       "members": [
         {
@@ -1653,45 +1592,45 @@
         },
         {
           "elected_mp_name": "Constandine Ravindran",
-          "party": "03-Apr-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "03-Apr-2026",
+          "term_end": "02-Apr-2032"
         },
         {
           "elected_mp_name": "Rajathi",
-          "party": "25-Jul-2025",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "25-Jul-2025",
+          "term_end": "24-Jul-2031"
         },
         {
           "elected_mp_name": "S. R. Sivalingam",
-          "party": "25-Jul-2025",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "25-Jul-2025",
+          "term_end": "24-Jul-2031"
         },
         {
           "elected_mp_name": "P. Wilson",
-          "party": "25-Jul-2025",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "25-Jul-2025",
+          "term_end": "24-Jul-2031"
         },
         {
           "elected_mp_name": "K. R. N. Rajeshkumar",
-          "party": "30-Jun-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "30-Jun-2022",
+          "term_end": "29-Jun-2028"
         },
         {
           "elected_mp_name": "R. Girirajan",
-          "party": "30-Jun-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "30-Jun-2022",
+          "term_end": "29-Jun-2028"
         },
         {
           "elected_mp_name": "S. Kalyanasundaram",
-          "party": "30-Jun-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "30-Jun-2022",
+          "term_end": "29-Jun-2028"
         },
         {
           "elected_mp_name": "M. Thambidurai",
@@ -1701,21 +1640,21 @@
         },
         {
           "elected_mp_name": "M. Dhanapal",
-          "party": "25-Jul-2025",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "25-Jul-2025",
+          "term_end": "24-Jul-2031"
         },
         {
           "elected_mp_name": "I. S. Inbadurai",
-          "party": "25-Jul-2025",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "25-Jul-2025",
+          "term_end": "24-Jul-2031"
         },
         {
           "elected_mp_name": "R. Dharmar",
-          "party": "30-Jun-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "30-Jun-2022",
+          "term_end": "29-Jun-2028"
         },
         {
           "elected_mp_name": "Christopher Tilak",
@@ -1725,15 +1664,15 @@
         },
         {
           "elected_mp_name": "P. Chidambaram",
-          "party": "30-Jun-2022",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "30-Jun-2022",
+          "term_end": "29-Jun-2028"
         },
         {
           "elected_mp_name": "Praveen Chakravarty",
-          "party": "08-Jun-2026",
-          "term_start": "",
-          "term_end": ""
+          "party": "IND",
+          "term_start": "08-Jun-2026",
+          "term_end": "29-Jun-2028"
         },
         {
           "elected_mp_name": "Anbumani Ramadoss",
@@ -1759,20 +1698,10 @@
       "stateCode": "IN-34",
       "electionYear": 2024,
       "totalStateSeats": 1,
-      "dominantParty": "Social work",
-      "color": "#6B8E9B",
+      "dominantParty": "IND",
+      "color": "#8A8275",
       "partyTally": {
-        "IND": 1,
-        "Journalism": 1,
-        "Literature and Education": 1,
-        "Social work and Education": 1,
-        "Social work": 3,
-        "Art": 2,
-        "Sports": 1,
-        "Diplomacy": 1,
-        "Law": 1,
-        "Education": 1,
-        "245": 1
+        "IND": 1
       },
       "members": [
         {
@@ -1780,86 +1709,136 @@
           "party": "IND",
           "term_start": "07-Oct-2021",
           "term_end": "06-Oct-2027"
-        },
+        }
+      ]
+    },
+    "IN-36": {
+      "stateCode": "IN-36",
+      "electionYear": 2024,
+      "totalStateSeats": 7,
+      "dominantParty": "IND",
+      "color": "#8A8275",
+      "partyTally": {
+        "IND": 7
+      },
+      "members": [
         {
-          "elected_mp_name": "Harivansh Narayan Singh",
-          "party": "Journalism",
+          "elected_mp_name": "Vem Narender Reddy",
+          "party": "IND",
           "term_start": "10-Apr-2026",
           "term_end": "09-Apr-2032"
         },
         {
-          "elected_mp_name": "Meenakshi Jain",
-          "party": "Literature and Education",
-          "term_start": "13-Jul-2025",
-          "term_end": "12-Jul-2031"
+          "elected_mp_name": "Abhishek Singhvi",
+          "party": "IND",
+          "term_start": "10-Apr-2026",
+          "term_end": "09-Apr-2032"
         },
         {
-          "elected_mp_name": "Sudha Murty",
-          "party": "Social work and Education",
-          "term_start": "08-Mar-2024",
-          "term_end": "07-Mar-2030"
+          "elected_mp_name": "M. Anil Kumar Yadav",
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
-          "elected_mp_name": "Veerendra Heggade",
-          "party": "Social work",
-          "term_start": "07-Jul-2022",
-          "term_end": "06-Jul-2028"
+          "elected_mp_name": "Renuka Chowdhury",
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
-          "elected_mp_name": "Ilaiyaraaja",
-          "party": "Art",
-          "term_start": "07-Jul-2022",
-          "term_end": "06-Jul-2028"
+          "elected_mp_name": "Vaddiraju Ravichandra",
+          "party": "IND",
+          "term_start": "03-Apr-2024",
+          "term_end": "02-Apr-2030"
         },
         {
-          "elected_mp_name": "V. Vijayendra Prasad",
-          "party": "Art",
-          "term_start": "07-Jul-2022",
-          "term_end": "06-Jul-2028"
+          "elected_mp_name": "B. Parthasaradhi Reddy",
+          "party": "IND",
+          "term_start": "22-Jun-2022",
+          "term_end": "21-Jun-2028"
         },
         {
-          "elected_mp_name": "P. T. Usha",
-          "party": "Sports",
-          "term_start": "07-Jul-2022",
-          "term_end": "06-Jul-2028"
-        },
-        {
-          "elected_mp_name": "Harsh Vardhan Shringla",
-          "party": "Diplomacy",
-          "term_start": "13-Jul-2025",
-          "term_end": "12-Jul-2031"
-        },
-        {
-          "elected_mp_name": "Ujjwal Nikam",
-          "party": "Law",
-          "term_start": "13-Jul-2025",
-          "term_end": "12-Jul-2031"
-        },
-        {
-          "elected_mp_name": "C. Sadanandan Master",
-          "party": "Social work",
-          "term_start": "13-Jul-2025",
-          "term_end": "12-Jul-2031"
-        },
-        {
-          "elected_mp_name": "Satnam Singh Sandhu",
-          "party": "Education",
-          "term_start": "30-Jan-2024",
-          "term_end": "29-Jan-2030"
-        },
-        {
-          "elected_mp_name": "Ghulam Ali Khatana",
-          "party": "Social work",
-          "term_start": "14-Sep-2022",
-          "term_end": "13-Sep-2028"
-        },
-        {
-          "elected_mp_name": "Total",
-          "party": "245",
-          "term_start": "",
-          "term_end": ""
+          "elected_mp_name": "D. Damodar Rao",
+          "party": "IND",
+          "term_start": "22-Jun-2022",
+          "term_end": "21-Jun-2028"
         }
       ]
     }
-  }
+  },
+  "nominatedMembers": [
+    {
+      "elected_mp_name": "Harivansh Narayan Singh",
+      "party": "Journalism",
+      "term_start": "10-Apr-2026",
+      "term_end": "09-Apr-2032"
+    },
+    {
+      "elected_mp_name": "Meenakshi Jain",
+      "party": "Literature and Education",
+      "term_start": "13-Jul-2025",
+      "term_end": "12-Jul-2031"
+    },
+    {
+      "elected_mp_name": "Sudha Murty",
+      "party": "Social work and Education",
+      "term_start": "08-Mar-2024",
+      "term_end": "07-Mar-2030"
+    },
+    {
+      "elected_mp_name": "Veerendra Heggade",
+      "party": "Social work",
+      "term_start": "07-Jul-2022",
+      "term_end": "06-Jul-2028"
+    },
+    {
+      "elected_mp_name": "Ilaiyaraaja",
+      "party": "Art",
+      "term_start": "07-Jul-2022",
+      "term_end": "06-Jul-2028"
+    },
+    {
+      "elected_mp_name": "V. Vijayendra Prasad",
+      "party": "Art",
+      "term_start": "07-Jul-2022",
+      "term_end": "06-Jul-2028"
+    },
+    {
+      "elected_mp_name": "P. T. Usha",
+      "party": "Sports",
+      "term_start": "07-Jul-2022",
+      "term_end": "06-Jul-2028"
+    },
+    {
+      "elected_mp_name": "Harsh Vardhan Shringla",
+      "party": "Diplomacy",
+      "term_start": "13-Jul-2025",
+      "term_end": "12-Jul-2031"
+    },
+    {
+      "elected_mp_name": "Ujjwal Nikam",
+      "party": "Law",
+      "term_start": "13-Jul-2025",
+      "term_end": "12-Jul-2031"
+    },
+    {
+      "elected_mp_name": "C. Sadanandan Master",
+      "party": "Social work",
+      "term_start": "13-Jul-2025",
+      "term_end": "12-Jul-2031"
+    },
+    {
+      "elected_mp_name": "Satnam Singh Sandhu",
+      "party": "Education",
+      "term_start": "30-Jan-2024",
+      "term_end": "29-Jan-2030"
+    },
+    {
+      "elected_mp_name": "Ghulam Ali Khatana",
+      "party": "Social work",
+      "term_start": "14-Sep-2022",
+      "term_end": "13-Sep-2028"
+    }
+  ]
 }

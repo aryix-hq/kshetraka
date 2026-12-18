@@ -400,58 +400,130 @@ def process_vidhan_sabha(ac_by_st_no, ac_by_st_name):
     return {st: sorted(yrs) for st, yrs in sorted(vs_index.items())}, state_names
 
 
+def _parse_wikitable_with_rowspan(table):
+    rows = table.find_all("tr")
+    grid = []
+    spans = {}
+    for r_idx, tr in enumerate(rows):
+        row_cells = []
+        c_idx = 0
+        cells = tr.find_all(["th", "td"])
+        cell_iter = iter(cells)
+        while True:
+            if (r_idx, c_idx) in spans:
+                row_cells.append(spans.pop((r_idx, c_idx)))
+                c_idx += 1
+                continue
+            try:
+                cell = next(cell_iter)
+            except StopIteration:
+                break
+            text = re.sub(r"\[.*?\]", "", cell.get_text(" ", strip=True)).strip()
+            rs = int(cell.get("rowspan") or 1)
+            cs = int(cell.get("colspan") or 1)
+            for dc in range(cs):
+                for dr in range(rs):
+                    if dr == 0 and dc == 0:
+                        row_cells.append(text)
+                    else:
+                        spans[(r_idx + dr, c_idx + dc)] = text
+                if dc > 0:
+                    row_cells.append(text)
+            c_idx += cs
+        while (r_idx, c_idx) in spans:
+            row_cells.append(spans.pop((r_idx, c_idx)))
+            c_idx += 1
+        if row_cells:
+            grid.append(row_cells)
+    return grid
+
+
 def fetch_rajya_sabha():
     print("Fetching & building Rajya Sabha delegations (1952-2026)...")
-    # Fetch current Rajya Sabha MPs from Wikipedia API for accurate current roster
     rs_members_by_state = defaultdict(list)
+    nominated_members = []
     try:
         url = "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_current_members_of_the_Rajya_Sabha&prop=text&format=json"
         req = urllib.request.Request(url, headers={"User-Agent": "KshetrakaAtlasETL/1.0 (https://www.kshetraka.in)"})
         with urllib.request.urlopen(req, timeout=20) as resp:
             html = json.loads(resp.read().decode("utf-8"))["parse"]["text"]["*"]
-        # Parse state sections and table rows lightly
         from bs4 import BeautifulSoup
         soup = BeautifulSoup(html, "html.parser")
         current_state = ""
+        in_nominated = False
         for el in soup.find_all(["h2", "h3", "table"]):
             if el.name in ("h2", "h3"):
                 txt = el.get_text(" ", strip=True).replace("[edit]", "").strip()
-                if state_to_code(txt):
+                low = txt.lower()
+                if "nominated" in low:
+                    current_state = ""
+                    in_nominated = True
+                elif "telangana" in low:
+                    current_state = "IN-36"
+                    in_nominated = False
+                elif state_to_code(txt):
                     current_state = state_to_code(txt)
-            elif el.name == "table" and current_state and "wikitable" in (el.get("class") or []):
-                for tr in el.find_all("tr")[1:]:
-                    tds = [td.get_text(" ", strip=True) for td in tr.find_all(["td", "th"])]
-                    if len(tds) >= 3:
-                        mp_name = re.sub(r"\[.*?\]", "", tds[1] if tds[0].isdigit() else tds[0]).strip()
-                        party = re.sub(r"\[.*?\]", "", tds[2] if tds[0].isdigit() else tds[1]).strip()
-                        term_start = tds[-2] if len(tds) >= 5 else ""
-                        term_end = tds[-1] if len(tds) >= 5 else ""
-                        if mp_name and not mp_name.lower().startswith("vacant"):
-                            rs_members_by_state[current_state].append({
-                                "elected_mp_name": mp_name,
-                                "party": party or "IND",
-                                "term_start": term_start,
-                                "term_end": term_end,
-                            })
+                    in_nominated = False
+                elif any(k in low for k in ("composition", "summary", "party", "see also", "references", "notes", "total")):
+                    current_state = ""
+                    in_nominated = False
+            elif el.name == "table" and (current_state or in_nominated) and "wikitable" in (el.get("class") or []):
+                grid = _parse_wikitable_with_rowspan(el)
+                if len(grid) < 2:
+                    continue
+                headers = [h.lower() for h in grid[0]]
+                name_col = next((i for i, h in enumerate(headers) if "name" in h or "member" in h), None)
+                party_col = next((i for i, h in enumerate(headers) if "party" in h or "field" in h), None)
+                start_col = next((i for i, h in enumerate(headers) if "appointment" in h or "start" in h or "from" in h), None)
+                end_col = next((i for i, h in enumerate(headers) if "retirement" in h or "end" in h or "until" in h), None)
+                if name_col is None or party_col is None:
+                    continue
+                for row in grid[1:]:
+                    if name_col >= len(row) or party_col >= len(row):
+                        continue
+                    mp_name = row[name_col].strip()
+                    party = row[party_col].strip()
+                    term_start = row[start_col].strip() if start_col is not None and start_col < len(row) else ""
+                    term_end = row[end_col].strip() if end_col is not None and end_col < len(row) else ""
+                    low_name = mp_name.lower()
+                    if not mp_name or low_name.startswith("vacant") or low_name in ("total", "name", "member"):
+                        continue
+                    if re.match(r"^\d{1,2}-[A-Za-z]{3}-\d{4}$", party) or party.isdigit():
+                        party = "IND"
+                    rec = {
+                        "elected_mp_name": mp_name,
+                        "party": party or "IND",
+                        "term_start": term_start,
+                        "term_end": term_end,
+                    }
+                    if in_nominated:
+                        nominated_members.append(rec)
+                    elif current_state:
+                        rs_members_by_state[current_state].append(rec)
     except Exception as e:
         print(f"Rajya Sabha Wikipedia fetch note: {e}")
 
     # Fourth Schedule Rajya Sabha state seat allocations (233 elected seats)
-    RS_SEATS = {
+    RS_SEATS_PRE_2014 = {
         "IN-01": 4, "IN-02": 3, "IN-03": 7, "IN-05": 3, "IN-06": 5, "IN-07": 3,
         "IN-08": 10, "IN-09": 31, "IN-10": 16, "IN-11": 1, "IN-12": 1, "IN-13": 1,
         "IN-14": 1, "IN-15": 1, "IN-16": 1, "IN-17": 1, "IN-18": 7, "IN-19": 16,
         "IN-20": 6, "IN-21": 10, "IN-22": 5, "IN-23": 11, "IN-24": 11, "IN-27": 19,
         "IN-28": 18, "IN-29": 12, "IN-30": 1, "IN-32": 9, "IN-33": 18, "IN-34": 1,
     }
+    RS_SEATS_POST_2014 = {
+        **RS_SEATS_PRE_2014,
+        "IN-28": 11,
+        "IN-36": 7,
+    }
     (DATA_DIR / "rajya_sabha").mkdir(parents=True, exist_ok=True)
     (PUB_ELECTIONS / "rs").mkdir(parents=True, exist_ok=True)
 
-    # Generate biennial/milestone cycles from 1952 to 2026
     cycles = [1952, 1956, 1962, 1968, 1974, 1980, 1986, 1992, 1998, 2004, 2010, 2014, 2018, 2022, 2024, 2026]
     for yr in cycles:
+        seats_map = RS_SEATS_POST_2014 if yr >= 2014 else RS_SEATS_PRE_2014
         states_out = {}
-        for sc, total in RS_SEATS.items():
+        for sc, total in seats_map.items():
             members = rs_members_by_state.get(sc, []) if yr >= 2024 else []
             party_counts = defaultdict(int)
             for m in members:
@@ -468,11 +540,16 @@ def fetch_rajya_sabha():
                 "partyTally": dict(party_counts) if party_counts else {dominant: total},
                 "members": members,
             }
-        shard = {"year": yr, "totalElectedSeats": 233, "states": states_out}
+        shard = {
+            "year": yr,
+            "totalElectedSeats": 233,
+            "states": states_out,
+            **({"nominatedMembers": nominated_members} if yr >= 2024 and nominated_members else {}),
+        }
         (DATA_DIR / "rajya_sabha" / f"{yr}.json").write_text(json.dumps(shard, indent=2))
         (PUB_ELECTIONS / "rs" / f"{yr}.json").write_text(json.dumps(shard))
 
-    print(f"Rajya Sabha done: {len(cycles)} cycles, {sum(len(v) for v in rs_members_by_state.values())} live MPs parsed")
+    print(f"Rajya Sabha done: {len(cycles)} cycles, {sum(len(v) for v in rs_members_by_state.values())} live MPs parsed, {len(nominated_members)} nominated")
     return cycles
 
 

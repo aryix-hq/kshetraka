@@ -600,7 +600,7 @@
       ],
       "details": {
         "lokSabha": "3rd Lok Sabha — PM Jawaharlal Nehru",
-        "rajyaSabha": "1 seats from Sikkim",
+        "rajyaSabha": "1 seat from Sikkim",
         "keyNationalConstituenciesByParty": {
           "INC (361 seats)": [
             "Phulpur",
@@ -650,7 +650,7 @@
       ],
       "details": {
         "lokSabha": "3rd Lok Sabha — PM Jawaharlal Nehru",
-        "rajyaSabha": "1 seats from Arunachal Pradesh",
+        "rajyaSabha": "1 seat from Arunachal Pradesh",
         "keyNationalConstituenciesByParty": {
           "INC (361 seats)": [
             "Phulpur",
@@ -700,7 +700,7 @@
       ],
       "details": {
         "lokSabha": "3rd Lok Sabha — PM Jawaharlal Nehru",
-        "rajyaSabha": "1 seats from Nagaland",
+        "rajyaSabha": "1 seat from Nagaland",
         "keyNationalConstituenciesByParty": {
           "INC (361 seats)": [
             "Phulpur",
@@ -750,7 +750,7 @@
       ],
       "details": {
         "lokSabha": "3rd Lok Sabha — PM Jawaharlal Nehru",
-        "rajyaSabha": "1 seats from Manipur",
+        "rajyaSabha": "1 seat from Manipur",
         "keyNationalConstituenciesByParty": {
           "INC (361 seats)": [
             "Phulpur",
@@ -800,7 +800,7 @@
       ],
       "details": {
         "lokSabha": "3rd Lok Sabha — PM Jawaharlal Nehru",
-        "rajyaSabha": "1 seats from Mizoram",
+        "rajyaSabha": "1 seat from Mizoram",
         "keyNationalConstituenciesByParty": {
           "INC (361 seats)": [
             "Phulpur",
@@ -850,7 +850,7 @@
       ],
       "details": {
         "lokSabha": "3rd Lok Sabha — PM Jawaharlal Nehru",
-        "rajyaSabha": "1 seats from Tripura",
+        "rajyaSabha": "1 seat from Tripura",
         "keyNationalConstituenciesByParty": {
           "INC (361 seats)": [
             "Phulpur",
@@ -900,7 +900,7 @@
       ],
       "details": {
         "lokSabha": "3rd Lok Sabha — PM Jawaharlal Nehru",
-        "rajyaSabha": "1 seats from Meghalaya",
+        "rajyaSabha": "1 seat from Meghalaya",
         "keyNationalConstituenciesByParty": {
           "INC (361 seats)": [
             "Phulpur",
@@ -1550,7 +1550,7 @@
       ],
       "details": {
         "lokSabha": "3rd Lok Sabha — PM Jawaharlal Nehru",
-        "rajyaSabha": "1 seats from Goa",
+        "rajyaSabha": "1 seat from Goa",
         "keyNationalConstituenciesByParty": {
           "INC (361 seats)": [
             "Phulpur",
@@ -1750,7 +1750,7 @@
       ],
       "details": {
         "lokSabha": "3rd Lok Sabha — PM Jawaharlal Nehru",
-        "rajyaSabha": "1 seats from Puducherry",
+        "rajyaSabha": "1 seat from Puducherry",
         "keyNationalConstituenciesByParty": {
           "INC (361 seats)": [
             "Phulpur",
@@ -1844,51 +1844,384 @@
   "records": {
     "IN-07-094": {
       "primaryCategoryId": "inc-upa",
-      "summary": "New Delhi (1962): 3rd Lok Sabha — Indian National Congress forms the Union Government with Jawaharlal Nehru as Prime Minister.",
+      "summary": "New Delhi (1962 Lok Sabha — NEW DELHI): Won by MEHR CHAND KHANNA (INC), margin 31,595.",
       "tags": [
-        "3rd Lok Sabha",
-        "Jawaharlal Nehru",
-        "Indian National Congress"
+        "INC",
+        "New Delhi",
+        "NEW DELHI"
       ],
       "details": {
         "lokSabha": "3rd Lok Sabha",
         "primeMinister": "Jawaharlal Nehru",
-        "coalition": "Indian National Congress",
-        "constituenciesByParty": {
-          "INC (361 seats)": [
-            "Phulpur",
-            "Rae Bareli",
-            "Bombay North",
-            "Ahmedabad",
-            "Baramati",
-            "Mysore",
-            "Patna"
-          ],
-          "CPI (29 seats)": [
-            "Calcutta Central",
-            "Kottayam",
-            "Kakinada",
-            "Bhopal",
-            "Jamshedpur"
-          ],
-          "Swatantra Party (18 seats)": [
-            "Jaipur",
-            "Hazaribagh",
-            "Kalahandi",
-            "Banaskantha"
-          ],
-          "BJS (14 seats)": [
-            "Balrampur",
-            "Ujjain",
-            "Jhalawar",
-            "Bikaner"
-          ]
-        },
-        "winningParty": "INC"
+        "constituency": "NEW DELHI",
+        "winner": "MEHR CHAND KHANNA",
+        "winningParty": "INC",
+        "margin": "31595"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "pageOrSection": "1962 Lok Sabha (NEW DELHI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-197": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Varanasi (1962 Lok Sabha — VARANASI): Won by RAGHUNATH SINGH (INC), margin 45,907.",
+      "tags": [
+        "INC",
+        "Varanasi",
+        "VARANASI"
+      ],
+      "details": {
+        "lokSabha": "3rd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "VARANASI",
+        "winner": "RAGHUNATH SINGH",
+        "winningParty": "INC",
+        "margin": "45907"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1962 Lok Sabha (VARANASI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-157": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Lucknow (1962 Lok Sabha — LUCKNOW): Won by B. K. DHAON (INC), margin 30,017.",
+      "tags": [
+        "INC",
+        "Lucknow",
+        "LUCKNOW"
+      ],
+      "details": {
+        "lokSabha": "3rd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "LUCKNOW",
+        "winner": "B. K. DHAON",
+        "winningParty": "INC",
+        "margin": "30017"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1962 Lok Sabha (LUCKNOW)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-158": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Rae Bareli (1962 Lok Sabha — RAE BARELI (SC)): Won by BAIJNATH KUREEL (INC), margin 14,268.",
+      "tags": [
+        "INC",
+        "Rae Bareli",
+        "RAE BARELI (SC)"
+      ],
+      "details": {
+        "lokSabha": "3rd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "RAE BARELI (SC)",
+        "winner": "BAIJNATH KUREEL",
+        "winningParty": "INC",
+        "margin": "14268"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1962 Lok Sabha (RAE BARELI (SC))",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-473": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Ahmedabad (1962 Lok Sabha — AHMEDABAD): Won by INDULAL KANAIYALAL YAGNIK (NJP), margin 21,592.",
+      "tags": [
+        "NJP",
+        "Ahmedabad",
+        "AHMEDABAD"
+      ],
+      "details": {
+        "lokSabha": "3rd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "AHMEDABAD",
+        "winner": "INDULAL KANAIYALAL YAGNIK",
+        "winningParty": "NJP",
+        "margin": "21592"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1962 Lok Sabha (AHMEDABAD)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-505": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Nagpur (1962 Lok Sabha — NAGPUR): Won by MADHAO SHRIHARI ANEY (IND), margin 46,868.",
+      "tags": [
+        "IND",
+        "Nagpur",
+        "NAGPUR"
+      ],
+      "details": {
+        "lokSabha": "3rd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "NAGPUR",
+        "winner": "MADHAO SHRIHARI ANEY",
+        "winningParty": "IND",
+        "margin": "46868"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1962 Lok Sabha (NAGPUR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-572": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Bengaluru (1962 Lok Sabha — BANGALORE CITY): Won by K. HANUMANTHAIAH (INC), margin 60,539.",
+      "tags": [
+        "INC",
+        "Bengaluru",
+        "BANGALORE CITY"
+      ],
+      "details": {
+        "lokSabha": "3rd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "BANGALORE CITY",
+        "winner": "K. HANUMANTHAIAH",
+        "winningParty": "INC",
+        "margin": "60539"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1962 Lok Sabha (BANGALORE CITY)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-603": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Chennai (1962 Lok Sabha — MADRAS NORTH): Won by P. SRINIVASAN (INC), margin 8,849.",
+      "tags": [
+        "INC",
+        "Chennai",
+        "MADRAS NORTH"
+      ],
+      "details": {
+        "lokSabha": "3rd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "MADRAS NORTH",
+        "winner": "P. SRINIVASAN",
+        "winningParty": "INC",
+        "margin": "8849"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1962 Lok Sabha (MADRAS NORTH)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-342": {
+      "primaryCategoryId": "left-front",
+      "summary": "Kolkata (1962 Lok Sabha — CALCUTTA SOUTH WEST): Won by INDRAJIT GUPTA (CPI), margin 10,990.",
+      "tags": [
+        "CPI",
+        "Kolkata",
+        "CALCUTTA SOUTH WEST"
+      ],
+      "details": {
+        "lokSabha": "3rd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "CALCUTTA SOUTH WEST",
+        "winner": "INDRAJIT GUPTA",
+        "winningParty": "CPI",
+        "margin": "10990"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1962 Lok Sabha (CALCUTTA SOUTH WEST)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-536": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Hyderabad (1962 Lok Sabha — SECUNDERABAD): Won by AHMED MOHIUDDIN (INC), margin 24,570.",
+      "tags": [
+        "INC",
+        "Hyderabad",
+        "SECUNDERABAD"
+      ],
+      "details": {
+        "lokSabha": "3rd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "SECUNDERABAD",
+        "winner": "AHMED MOHIUDDIN",
+        "winningParty": "INC",
+        "margin": "24570"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1962 Lok Sabha (SECUNDERABAD)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-229": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Patna (1962 Lok Sabha — PATNA): Won by RAMDULARI DEVI (INC), margin 25,082.",
+      "tags": [
+        "INC",
+        "Patna",
+        "PATNA"
+      ],
+      "details": {
+        "lokSabha": "3rd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "PATNA",
+        "winner": "RAMDULARI DEVI",
+        "winningParty": "INC",
+        "margin": "25082"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1962 Lok Sabha (PATNA)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-110": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Jaipur (1962 Lok Sabha — JAIPUR): Won by GAYATRI DEVI W/O SAWAI MANSINGH (SWA), margin 157,692.",
+      "tags": [
+        "SWA",
+        "Jaipur",
+        "JAIPUR"
+      ],
+      "details": {
+        "lokSabha": "3rd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "JAIPUR",
+        "winner": "GAYATRI DEVI W/O SAWAI MANSINGH",
+        "winningParty": "SWA",
+        "margin": "157692"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1962 Lok Sabha (JAIPUR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-439": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Indore (1962 Lok Sabha — INDORE): Won by HOMI DAJI (IND), margin 6,293.",
+      "tags": [
+        "IND",
+        "Indore",
+        "INDORE"
+      ],
+      "details": {
+        "lokSabha": "3rd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "INDORE",
+        "winner": "HOMI DAJI",
+        "winningParty": "IND",
+        "margin": "6293"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1962 Lok Sabha (INDORE)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-385": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Puri (1962 Lok Sabha — PURI): Won by BIBUDHENDRA MISRA (INC), margin 29,565.",
+      "tags": [
+        "INC",
+        "Puri",
+        "PURI"
+      ],
+      "details": {
+        "lokSabha": "3rd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "PURI",
+        "winner": "BIBUDHENDRA MISRA",
+        "winningParty": "INC",
+        "margin": "29565"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1962 Lok Sabha (PURI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03-048": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Patiala (1962 Lok Sabha — PATIALA): Won by HUKUM SINGH (INC), margin 10,086.",
+      "tags": [
+        "INC",
+        "Patiala",
+        "PATIALA"
+      ],
+      "details": {
+        "lokSabha": "3rd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "PATIALA",
+        "winner": "HUKUM SINGH",
+        "winningParty": "INC",
+        "margin": "10086"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1962 Lok Sabha (PATIALA)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18-312": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Guwahati (1962 Lok Sabha — GAUHATI): Won by HEM BORUA (PSP), margin 32,062.",
+      "tags": [
+        "PSP",
+        "Guwahati",
+        "GAUHATI"
+      ],
+      "details": {
+        "lokSabha": "3rd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "GAUHATI",
+        "winner": "HEM BORUA",
+        "winningParty": "PSP",
+        "margin": "32062"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1962 Lok Sabha (GAUHATI)",
           "confidence": "high"
         }
       ]
