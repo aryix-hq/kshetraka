@@ -50,19 +50,29 @@ export function RegionDrawer({
     }
   });
   const closeBtnRef = useRef<HTMLButtonElement | null>(null);
+  const previousFocusRef = useRef<HTMLElement | null>(null);
+  const [timelineLoading, setTimelineLoading] = useState(false);
 
   useEffect(() => {
     if (region) {
+      if (!previousFocusRef.current && document.activeElement instanceof HTMLElement) {
+        previousFocusRef.current = document.activeElement;
+      }
       closeBtnRef.current?.focus();
+    } else if (previousFocusRef.current) {
+      previousFocusRef.current.focus();
+      previousFocusRef.current = null;
     }
   }, [region?.regionId]);
 
   useEffect(() => {
     if (!region || activeManifest?.domain !== "polities") {
       setPolityTimeline([]);
+      setTimelineLoading(false);
       return;
     }
     let cancelled = false;
+    setTimelineLoading(true);
     const milestones = allPlugins
       .filter((p) => p.domain === "polities" && p.year)
       .sort((a, b) => (a.year ?? 0) - (b.year ?? 0));
@@ -87,6 +97,7 @@ export function RegionDrawer({
         }
       }
       setPolityTimeline(items);
+      setTimelineLoading(false);
     });
 
     return () => {
@@ -155,9 +166,13 @@ export function RegionDrawer({
     const url = new URL(window.location.href);
     url.searchParams.set("region", region.regionId);
     if (activeManifest) url.searchParams.set("theme", activeManifest.id);
-    await navigator.clipboard.writeText(url.toString());
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2000);
+    try {
+      await navigator.clipboard.writeText(url.toString());
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      setCopied(false);
+    }
   };
 
   const issueUrl = `https://github.com/aryix-hq/kshetraka/issues/new?template=data-correction.yml&title=${encodeURIComponent(
@@ -167,7 +182,7 @@ export function RegionDrawer({
   return (
     <aside
       aria-label={`Details for ${region.name}`}
-      className="pointer-events-auto fixed right-0 bottom-0 left-0 z-40 flex max-h-[65dvh] flex-col rounded-t-2xl border border-[var(--border-subtle)] bg-surface p-4 shadow-2xl md:top-20 md:right-4 md:bottom-12 md:left-auto md:max-h-none md:w-[340px] md:rounded-xl lg:w-[400px]"
+      className="pointer-events-auto fixed right-0 bottom-0 left-0 z-40 flex max-h-[65dvh] flex-col rounded-t-2xl border border-[var(--border-subtle)] bg-surface p-4 shadow-2xl md:top-20 md:right-4 md:bottom-12 md:left-auto md:max-h-none md:w-80 md:rounded-xl lg:w-96"
     >
       <div className="flex items-start justify-between gap-2 border-b border-[var(--border-subtle)] pb-3">
         <div>
@@ -279,7 +294,16 @@ export function RegionDrawer({
           <TemporalPolityCard dataset={dataset} slices={temporalSlices} />
         )}
 
-        {activeManifest?.domain === "polities" && polityTimeline.length > 0 && (
+        {activeManifest?.domain === "polities" && timelineLoading && (
+          <div
+            aria-live="polite"
+            className="animate-pulse rounded-lg border border-[var(--border-subtle)] bg-elevated p-3 text-xs text-muted"
+          >
+            Loading Constitutional Timeline (1947 → 2026)...
+          </div>
+        )}
+
+        {activeManifest?.domain === "polities" && !timelineLoading && polityTimeline.length > 0 && (
           <section
             aria-label="District Constitutional Timeline"
             className="space-y-2 rounded-lg border border-[var(--border-subtle)] bg-elevated p-3"

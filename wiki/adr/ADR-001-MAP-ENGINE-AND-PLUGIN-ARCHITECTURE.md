@@ -34,3 +34,7 @@ Kshetraka Atlas v2.0 requires:
 ### Decision D: SEO & Social Previews — Build-Time SSG Route Shells
 - **Chosen**: Post-build script emits static HTML shells (`dist/year/:year.html`, `dist/layer/:slug.html`, `dist/quiz.html`) with pre-populated OpenGraph/canonical/JSON-LD tags, plus `public/_headers` and `public/_routes.json`.
 - **Rejected**: Runtime Worker SSR.
+
+## Consequences & Trade-offs
+- **Benefits**: Zero-runtime-DB static hosting on Cloudflare Pages, deterministic Canvas2D rendering across 641+ districts and custom PC/AC/polity topologies, and strict Zod/license validation at build time.
+- **Trade-offs**: Updating datasets or adding new themes requires rebuilding `public/data/` catalogs and SSG HTML shells, and client-side search/history rely on sharded JSON + `localStorage`.

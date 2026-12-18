@@ -461,7 +461,9 @@ export function App() {
   };
 
   const isElectionDomain =
-    activeManifest?.domain === "centre-elections" || activeManifest?.domain === "state-elections";
+    activeManifest?.domain === "centre-elections" ||
+    activeManifest?.domain === "state-elections" ||
+    activeManifest?.domain === "rajya-sabha";
 
   useEffect(() => {
     if (activeManifest?.domain) {
@@ -643,6 +645,25 @@ export function App() {
             <div className="absolute top-14 right-0 z-50 flex w-48 flex-col gap-1 rounded-xl border border-[var(--border-strong)] bg-surface p-2 shadow-xl md:hidden">
               <button
                 type="button"
+                onClick={() => setShowStateBorders((v) => !v)}
+                aria-pressed={showStateBorders}
+                className="flex min-h-11 items-center justify-between rounded-lg px-3 text-xs font-medium text-primary hover:bg-subtle"
+              >
+                <span>State Borders</span>
+                <span className="text-accent">{showStateBorders ? "On" : "Off"}</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => setShowDistrictBorders((v) => !v)}
+                aria-pressed={showDistrictBorders}
+                className="flex min-h-11 items-center justify-between rounded-lg px-3 text-xs font-medium text-primary hover:bg-subtle"
+              >
+                <span>District Borders</span>
+                <span className="text-accent">{showDistrictBorders ? "On" : "Off"}</span>
+              </button>
+              <hr className="my-0.5 border-[var(--border-subtle)]" />
+              <button
+                type="button"
                 onClick={() => {
                   setMobileMenuOpen(false);
                   setQuizOpen(true);
@@ -722,13 +743,23 @@ export function App() {
       )}
 
       <div
-        className={`pointer-events-none fixed top-20 left-3 z-20 flex w-[min(80vw,360px)] flex-col justify-between gap-2 md:bottom-14 md:left-4 ${
-          activeManifest?.temporalMode === "time-series" && !isElectionDomain ? "bottom-32" : "bottom-12"
+        className={`pointer-events-none fixed top-20 left-3 z-20 w-[min(80vw,360px)] flex-col justify-between gap-2 md:left-4 ${
+          selectedRegion && !isElectionDomain ? "hidden md:flex" : "flex"
+        } ${
+          activeManifest?.temporalMode === "time-series" && !isElectionDomain
+            ? "bottom-32 md:bottom-28"
+            : "bottom-12 md:bottom-14"
         }`}
       >
         {isElectionDomain && activeManifest ? (
           <ElectionsPanel
-            initialMode={activeManifest.domain === "state-elections" ? "vidhan-sabha" : "lok-sabha"}
+            initialMode={
+              activeManifest.domain === "rajya-sabha"
+                ? "rajya-sabha"
+                : activeManifest.domain === "state-elections"
+                  ? "vidhan-sabha"
+                  : "lok-sabha"
+            }
             initialYear={activeManifest.year}
             selectedRegionId={selectedRegionId}
             regionsIndex={regionsIndex}
@@ -766,14 +797,18 @@ export function App() {
       </div>
 
       {!isElectionDomain && (
-        <div className="pointer-events-none fixed right-0 bottom-12 left-0 z-30 flex flex-col items-center gap-1.5">
+        <div
+          className={`pointer-events-none fixed right-0 bottom-12 left-0 z-30 flex flex-col items-center gap-1.5 md:left-[380px] ${
+            selectedRegion ? "md:right-[400px]" : "md:right-20"
+          }`}
+        >
           <TimelineScrubber
             activeManifest={activeManifest}
             availableTimeSeries={timeSeriesPlugins}
             onSelectYearPlugin={(id) => handleSelectPlugin(id)}
           />
           {activeManifest?.temporalMode === "time-series" && activeManifest.domain === "polities" && (
-            <p className="rounded bg-surface/90 px-2.5 py-0.5 text-[11px] text-muted shadow">
+            <p className="rounded bg-surface/90 px-2.5 py-0.5 text-xs text-muted shadow">
               Historical depiction for archival reference only; not a modern Survey of India boundary.
             </p>
           )}

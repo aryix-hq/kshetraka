@@ -312,7 +312,7 @@ export function QuizPage({
                 key={q.id}
                 className="rounded-xl border border-[var(--border-subtle)] bg-elevated/60 p-4"
               >
-                <p className="font-mono text-[11px] uppercase tracking-wider text-muted">
+                <p className="font-mono text-xs uppercase tracking-wider text-muted">
                   Q{qIdx + 1} · {q.topic}
                 </p>
                 <h2 className="mt-1 text-sm font-semibold text-primary">{q.prompt}</h2>

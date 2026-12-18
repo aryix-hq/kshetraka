@@ -633,7 +633,7 @@
       ],
       "details": {
         "lokSabha": "9th Lok Sabha — PM V. P. Singh",
-        "rajyaSabha": "1 seats from Sikkim",
+        "rajyaSabha": "1 seat from Sikkim",
         "keyNationalConstituenciesByParty": {
           "INC (197 seats)": [
             "Amethi",
@@ -686,7 +686,7 @@
       ],
       "details": {
         "lokSabha": "9th Lok Sabha — PM V. P. Singh",
-        "rajyaSabha": "1 seats from Arunachal Pradesh",
+        "rajyaSabha": "1 seat from Arunachal Pradesh",
         "keyNationalConstituenciesByParty": {
           "INC (197 seats)": [
             "Amethi",
@@ -739,7 +739,7 @@
       ],
       "details": {
         "lokSabha": "9th Lok Sabha — PM V. P. Singh",
-        "rajyaSabha": "1 seats from Nagaland",
+        "rajyaSabha": "1 seat from Nagaland",
         "keyNationalConstituenciesByParty": {
           "INC (197 seats)": [
             "Amethi",
@@ -792,7 +792,7 @@
       ],
       "details": {
         "lokSabha": "9th Lok Sabha — PM V. P. Singh",
-        "rajyaSabha": "1 seats from Manipur",
+        "rajyaSabha": "1 seat from Manipur",
         "keyNationalConstituenciesByParty": {
           "INC (197 seats)": [
             "Amethi",
@@ -845,7 +845,7 @@
       ],
       "details": {
         "lokSabha": "9th Lok Sabha — PM V. P. Singh",
-        "rajyaSabha": "1 seats from Mizoram",
+        "rajyaSabha": "1 seat from Mizoram",
         "keyNationalConstituenciesByParty": {
           "INC (197 seats)": [
             "Amethi",
@@ -898,7 +898,7 @@
       ],
       "details": {
         "lokSabha": "9th Lok Sabha — PM V. P. Singh",
-        "rajyaSabha": "1 seats from Tripura",
+        "rajyaSabha": "1 seat from Tripura",
         "keyNationalConstituenciesByParty": {
           "INC (197 seats)": [
             "Amethi",
@@ -951,7 +951,7 @@
       ],
       "details": {
         "lokSabha": "9th Lok Sabha — PM V. P. Singh",
-        "rajyaSabha": "1 seats from Meghalaya",
+        "rajyaSabha": "1 seat from Meghalaya",
         "keyNationalConstituenciesByParty": {
           "INC (197 seats)": [
             "Amethi",
@@ -1640,7 +1640,7 @@
       ],
       "details": {
         "lokSabha": "9th Lok Sabha — PM V. P. Singh",
-        "rajyaSabha": "1 seats from Goa",
+        "rajyaSabha": "1 seat from Goa",
         "keyNationalConstituenciesByParty": {
           "INC (197 seats)": [
             "Amethi",
@@ -1852,7 +1852,7 @@
       ],
       "details": {
         "lokSabha": "9th Lok Sabha — PM V. P. Singh",
-        "rajyaSabha": "1 seats from Puducherry",
+        "rajyaSabha": "1 seat from Puducherry",
         "keyNationalConstituenciesByParty": {
           "INC (197 seats)": [
             "Amethi",
@@ -1952,54 +1952,408 @@
   "records": {
     "IN-07-094": {
       "primaryCategoryId": "bjp-nda",
-      "summary": "New Delhi (1989): 9th Lok Sabha — National Front (Janata Dal) forms the Union Government with V. P. Singh as Prime Minister.",
+      "summary": "New Delhi (1989 Lok Sabha — NEW DELHI): Won by LAL KRISHNA ADVANI (BJP), margin 31,841.",
       "tags": [
-        "9th Lok Sabha",
-        "V. P. Singh",
-        "National Front (Janata Dal)"
+        "BJP",
+        "New Delhi",
+        "NEW DELHI"
       ],
       "details": {
         "lokSabha": "9th Lok Sabha",
         "primeMinister": "V. P. Singh",
-        "coalition": "National Front (Janata Dal)",
-        "constituenciesByParty": {
-          "INC (197 seats)": [
-            "Amethi",
-            "Rae Bareli",
-            "Baramati",
-            "Chhindwara",
-            "Bangalore North",
-            "Nanded"
-          ],
-          "Janata Dal (143 seats)": [
-            "Fatehpur",
-            "Baghpat",
-            "Hajipur",
-            "Cuttack",
-            "Patna",
-            "Muzaffarnagar"
-          ],
-          "BJP (85 seats)": [
-            "New Delhi",
-            "Lucknow",
-            "Gandhinagar",
-            "Gwalior",
-            "Indore",
-            "Bhopal",
-            "Jaipur"
-          ],
-          "CPI(M) (33 seats)": [
-            "Jadavpur",
-            "Diamond Harbour",
-            "Burdwan",
-            "Kasaragod"
-          ]
-        },
-        "winningParty": "BJP"
+        "constituency": "NEW DELHI",
+        "winner": "LAL KRISHNA ADVANI",
+        "winningParty": "BJP",
+        "margin": "31841"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "pageOrSection": "1989 Lok Sabha (NEW DELHI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-197": {
+      "primaryCategoryId": "regional-north",
+      "summary": "Varanasi (1989 Lok Sabha — VARANASI): Won by ANIL SHASTRI (JD), margin 171,603.",
+      "tags": [
+        "JD",
+        "Varanasi",
+        "VARANASI"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha",
+        "primeMinister": "V. P. Singh",
+        "constituency": "VARANASI",
+        "winner": "ANIL SHASTRI",
+        "winningParty": "JD",
+        "margin": "171603"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1989 Lok Sabha (VARANASI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-157": {
+      "primaryCategoryId": "regional-north",
+      "summary": "Lucknow (1989 Lok Sabha — LUCKNOW): Won by MANDHATA SINGH (JD), margin 15,296.",
+      "tags": [
+        "JD",
+        "Lucknow",
+        "LUCKNOW"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha",
+        "primeMinister": "V. P. Singh",
+        "constituency": "LUCKNOW",
+        "winner": "MANDHATA SINGH",
+        "winningParty": "JD",
+        "margin": "15296"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1989 Lok Sabha (LUCKNOW)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-158": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Rae Bareli (1989 Lok Sabha — RAE BARELI): Won by SHEILA KAUL (INC), margin 83,779.",
+      "tags": [
+        "INC",
+        "Rae Bareli",
+        "RAE BARELI"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha",
+        "primeMinister": "V. P. Singh",
+        "constituency": "RAE BARELI",
+        "winner": "SHEILA KAUL",
+        "winningParty": "INC",
+        "margin": "83779"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1989 Lok Sabha (RAE BARELI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-473": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Ahmedabad (1989 Lok Sabha — GANDHINAGAR): Won by VEGHELA SHANKARJI LAXMANJI (BJP), margin 268,492.",
+      "tags": [
+        "BJP",
+        "Ahmedabad",
+        "GANDHINAGAR"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha",
+        "primeMinister": "V. P. Singh",
+        "constituency": "GANDHINAGAR",
+        "winner": "VEGHELA SHANKARJI LAXMANJI",
+        "winningParty": "BJP",
+        "margin": "268492"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1989 Lok Sabha (GANDHINAGAR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-505": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Nagpur (1989 Lok Sabha — NAGPUR): Won by PURHIT BANWARILAL BHAGWANDAS (INC), margin 90,000.",
+      "tags": [
+        "INC",
+        "Nagpur",
+        "NAGPUR"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha",
+        "primeMinister": "V. P. Singh",
+        "constituency": "NAGPUR",
+        "winner": "PURHIT BANWARILAL BHAGWANDAS",
+        "winningParty": "INC",
+        "margin": "90000"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1989 Lok Sabha (NAGPUR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-519": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Mumbai (1989 Lok Sabha — BOMBAY SOUTH): Won by DEORA MURLI (INC), margin 17,739.",
+      "tags": [
+        "INC",
+        "Mumbai",
+        "BOMBAY SOUTH"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha",
+        "primeMinister": "V. P. Singh",
+        "constituency": "BOMBAY SOUTH",
+        "winner": "DEORA MURLI",
+        "winningParty": "INC",
+        "margin": "17739"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1989 Lok Sabha (BOMBAY SOUTH)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-572": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Bengaluru (1989 Lok Sabha — BANGALORE NORTH): Won by C.K.JAFFER SHARIEFF (INC), margin 107,124.",
+      "tags": [
+        "INC",
+        "Bengaluru",
+        "BANGALORE NORTH"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha",
+        "primeMinister": "V. P. Singh",
+        "constituency": "BANGALORE NORTH",
+        "winner": "C.K.JAFFER SHARIEFF",
+        "winningParty": "INC",
+        "margin": "107124"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1989 Lok Sabha (BANGALORE NORTH)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-603": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Chennai (1989 Lok Sabha — MADRAS NORTH): Won by D. PANDIAN (INC), margin 113,771.",
+      "tags": [
+        "INC",
+        "Chennai",
+        "MADRAS NORTH"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha",
+        "primeMinister": "V. P. Singh",
+        "constituency": "MADRAS NORTH",
+        "winner": "D. PANDIAN",
+        "winningParty": "INC",
+        "margin": "113771"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1989 Lok Sabha (MADRAS NORTH)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-342": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Kolkata (1989 Lok Sabha — CALCUTTA NORTH WEST): Won by DEBI PRASAD PAL (INC), margin 54,732.",
+      "tags": [
+        "INC",
+        "Kolkata",
+        "CALCUTTA NORTH WEST"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha",
+        "primeMinister": "V. P. Singh",
+        "constituency": "CALCUTTA NORTH WEST",
+        "winner": "DEBI PRASAD PAL",
+        "winningParty": "INC",
+        "margin": "54732"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1989 Lok Sabha (CALCUTTA NORTH WEST)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-536": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Hyderabad (1989 Lok Sabha — HYDERABAD): Won by SULTAN SALAHUDDIN OWAISI (MIM), margin 133,078.",
+      "tags": [
+        "MIM",
+        "Hyderabad",
+        "HYDERABAD"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha",
+        "primeMinister": "V. P. Singh",
+        "constituency": "HYDERABAD",
+        "winner": "SULTAN SALAHUDDIN OWAISI",
+        "winningParty": "MIM",
+        "margin": "133078"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1989 Lok Sabha (HYDERABAD)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-229": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Patna (1989 Lok Sabha — PATNA): Won by SHAILENDRA NATH SRIVASTAVA (BJP), margin 21,593.",
+      "tags": [
+        "BJP",
+        "Patna",
+        "PATNA"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha",
+        "primeMinister": "V. P. Singh",
+        "constituency": "PATNA",
+        "winner": "SHAILENDRA NATH SRIVASTAVA",
+        "winningParty": "BJP",
+        "margin": "21593"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1989 Lok Sabha (PATNA)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-601": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Thiruvananthapuram (1989 Lok Sabha — TRIVANDRUM): Won by A. CHARLES (INC), margin 50,913.",
+      "tags": [
+        "INC",
+        "Thiruvananthapuram",
+        "TRIVANDRUM"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha",
+        "primeMinister": "V. P. Singh",
+        "constituency": "TRIVANDRUM",
+        "winner": "A. CHARLES",
+        "winningParty": "INC",
+        "margin": "50913"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1989 Lok Sabha (TRIVANDRUM)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-110": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Jaipur (1989 Lok Sabha — JAIPUR): Won by GIRDHARI LAL BHARGAVA (BJP), margin 84,487.",
+      "tags": [
+        "BJP",
+        "Jaipur",
+        "JAIPUR"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha",
+        "primeMinister": "V. P. Singh",
+        "constituency": "JAIPUR",
+        "winner": "GIRDHARI LAL BHARGAVA",
+        "winningParty": "BJP",
+        "margin": "84487"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1989 Lok Sabha (JAIPUR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-439": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Indore (1989 Lok Sabha — INDORE): Won by SUMITRA MAHAJAN (BJP), margin 111,614.",
+      "tags": [
+        "BJP",
+        "Indore",
+        "INDORE"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha",
+        "primeMinister": "V. P. Singh",
+        "constituency": "INDORE",
+        "winner": "SUMITRA MAHAJAN",
+        "winningParty": "BJP",
+        "margin": "111614"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1989 Lok Sabha (INDORE)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-385": {
+      "primaryCategoryId": "regional-north",
+      "summary": "Puri (1989 Lok Sabha — PURI): Won by NILAMANI ROUTRAY (JD), margin 139,572.",
+      "tags": [
+        "JD",
+        "Puri",
+        "PURI"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha",
+        "primeMinister": "V. P. Singh",
+        "constituency": "PURI",
+        "winner": "NILAMANI ROUTRAY",
+        "winningParty": "JD",
+        "margin": "139572"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1989 Lok Sabha (PURI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03-048": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Patiala (1989 Lok Sabha — PATIALA): Won by ATINDERPAL SINGH (IND), margin 81,260.",
+      "tags": [
+        "IND",
+        "Patiala",
+        "PATIALA"
+      ],
+      "details": {
+        "lokSabha": "9th Lok Sabha",
+        "primeMinister": "V. P. Singh",
+        "constituency": "PATIALA",
+        "winner": "ATINDERPAL SINGH",
+        "winningParty": "IND",
+        "margin": "81260"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1989 Lok Sabha (PATIALA)",
           "confidence": "high"
         }
       ]

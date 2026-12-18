@@ -589,7 +589,7 @@
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
-        "rajyaSabha": "1 seats from Sikkim",
+        "rajyaSabha": "1 seat from Sikkim",
         "keyNationalConstituenciesByParty": {
           "INC (414 seats)": [
             "Amethi",
@@ -638,7 +638,7 @@
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
-        "rajyaSabha": "1 seats from Arunachal Pradesh",
+        "rajyaSabha": "1 seat from Arunachal Pradesh",
         "keyNationalConstituenciesByParty": {
           "INC (414 seats)": [
             "Amethi",
@@ -687,7 +687,7 @@
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
-        "rajyaSabha": "1 seats from Nagaland",
+        "rajyaSabha": "1 seat from Nagaland",
         "keyNationalConstituenciesByParty": {
           "INC (414 seats)": [
             "Amethi",
@@ -736,7 +736,7 @@
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
-        "rajyaSabha": "1 seats from Manipur",
+        "rajyaSabha": "1 seat from Manipur",
         "keyNationalConstituenciesByParty": {
           "INC (414 seats)": [
             "Amethi",
@@ -785,7 +785,7 @@
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
-        "rajyaSabha": "1 seats from Mizoram",
+        "rajyaSabha": "1 seat from Mizoram",
         "keyNationalConstituenciesByParty": {
           "INC (414 seats)": [
             "Amethi",
@@ -834,7 +834,7 @@
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
-        "rajyaSabha": "1 seats from Tripura",
+        "rajyaSabha": "1 seat from Tripura",
         "keyNationalConstituenciesByParty": {
           "INC (414 seats)": [
             "Amethi",
@@ -883,7 +883,7 @@
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
-        "rajyaSabha": "1 seats from Meghalaya",
+        "rajyaSabha": "1 seat from Meghalaya",
         "keyNationalConstituenciesByParty": {
           "INC (414 seats)": [
             "Amethi",
@@ -1520,7 +1520,7 @@
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
-        "rajyaSabha": "1 seats from Goa",
+        "rajyaSabha": "1 seat from Goa",
         "keyNationalConstituenciesByParty": {
           "INC (414 seats)": [
             "Amethi",
@@ -1716,7 +1716,7 @@
       ],
       "details": {
         "lokSabha": "8th Lok Sabha — PM Rajiv Gandhi",
-        "rajyaSabha": "1 seats from Puducherry",
+        "rajyaSabha": "1 seat from Puducherry",
         "keyNationalConstituenciesByParty": {
           "INC (414 seats)": [
             "Amethi",
@@ -1808,50 +1808,384 @@
   "records": {
     "IN-07-094": {
       "primaryCategoryId": "inc-upa",
-      "summary": "New Delhi (1984): 8th Lok Sabha — Indian National Congress forms the Union Government with Rajiv Gandhi as Prime Minister.",
+      "summary": "New Delhi (1984 Lok Sabha — NEW DELHI): Won by KRSIHAN CHANDRA PANT (INC), margin 72,886.",
       "tags": [
-        "8th Lok Sabha",
-        "Rajiv Gandhi",
-        "Indian National Congress"
+        "INC",
+        "New Delhi",
+        "NEW DELHI"
       ],
       "details": {
         "lokSabha": "8th Lok Sabha",
         "primeMinister": "Rajiv Gandhi",
-        "coalition": "Indian National Congress",
-        "constituenciesByParty": {
-          "INC (414 seats)": [
-            "Amethi",
-            "Rae Bareli",
-            "Allahabad",
-            "New Delhi",
-            "Chhindwara",
-            "Gwalior",
-            "Baramati",
-            "Bangalore North"
-          ],
-          "TDP (30 seats)": [
-            "Vijayawada",
-            "Guntur",
-            "Tenali",
-            "Srikakulam",
-            "Nizamabad"
-          ],
-          "CPI(M) (22 seats)": [
-            "Diamond Harbour",
-            "Bolpur",
-            "Bankura",
-            "Alappuzha"
-          ],
-          "BJP (2 seats)": [
-            "Mehsana",
-            "Hanamkonda"
-          ]
-        },
-        "winningParty": "INC"
+        "constituency": "NEW DELHI",
+        "winner": "KRSIHAN CHANDRA PANT",
+        "winningParty": "INC",
+        "margin": "72886"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "pageOrSection": "1984 Lok Sabha (NEW DELHI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-197": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Varanasi (1984 Lok Sabha — VARANASI): Won by SHYAM LAL YADAVA (INC), margin 94,430.",
+      "tags": [
+        "INC",
+        "Varanasi",
+        "VARANASI"
+      ],
+      "details": {
+        "lokSabha": "8th Lok Sabha",
+        "primeMinister": "Rajiv Gandhi",
+        "constituency": "VARANASI",
+        "winner": "SHYAM LAL YADAVA",
+        "winningParty": "INC",
+        "margin": "94430"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1984 Lok Sabha (VARANASI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-157": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Lucknow (1984 Lok Sabha — LUCKNOW): Won by SHEILA KAUL (INC), margin 122,120.",
+      "tags": [
+        "INC",
+        "Lucknow",
+        "LUCKNOW"
+      ],
+      "details": {
+        "lokSabha": "8th Lok Sabha",
+        "primeMinister": "Rajiv Gandhi",
+        "constituency": "LUCKNOW",
+        "winner": "SHEILA KAUL",
+        "winningParty": "INC",
+        "margin": "122120"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1984 Lok Sabha (LUCKNOW)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-158": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Rae Bareli (1984 Lok Sabha — RAE BARELI): Won by ARUN KUMAR NEHRU (INC), margin 257,553.",
+      "tags": [
+        "INC",
+        "Rae Bareli",
+        "RAE BARELI"
+      ],
+      "details": {
+        "lokSabha": "8th Lok Sabha",
+        "primeMinister": "Rajiv Gandhi",
+        "constituency": "RAE BARELI",
+        "winner": "ARUN KUMAR NEHRU",
+        "winningParty": "INC",
+        "margin": "257553"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1984 Lok Sabha (RAE BARELI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-473": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Ahmedabad (1984 Lok Sabha — GANDHINAGAR): Won by G.I.PATEL (INC), margin 2,754.",
+      "tags": [
+        "INC",
+        "Ahmedabad",
+        "GANDHINAGAR"
+      ],
+      "details": {
+        "lokSabha": "8th Lok Sabha",
+        "primeMinister": "Rajiv Gandhi",
+        "constituency": "GANDHINAGAR",
+        "winner": "G.I.PATEL",
+        "winningParty": "INC",
+        "margin": "2754"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1984 Lok Sabha (GANDHINAGAR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-505": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Nagpur (1984 Lok Sabha — NAGPUR): Won by BANWARILAL BHAGWANDAS PUROHIT (INC), margin 130,683.",
+      "tags": [
+        "INC",
+        "Nagpur",
+        "NAGPUR"
+      ],
+      "details": {
+        "lokSabha": "8th Lok Sabha",
+        "primeMinister": "Rajiv Gandhi",
+        "constituency": "NAGPUR",
+        "winner": "BANWARILAL BHAGWANDAS PUROHIT",
+        "winningParty": "INC",
+        "margin": "130683"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1984 Lok Sabha (NAGPUR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-519": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Mumbai (1984 Lok Sabha — BOMBAY SOUTH): Won by DEORA MURLI (INC), margin 105,278.",
+      "tags": [
+        "INC",
+        "Mumbai",
+        "BOMBAY SOUTH"
+      ],
+      "details": {
+        "lokSabha": "8th Lok Sabha",
+        "primeMinister": "Rajiv Gandhi",
+        "constituency": "BOMBAY SOUTH",
+        "winner": "DEORA MURLI",
+        "winningParty": "INC",
+        "margin": "105278"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1984 Lok Sabha (BOMBAY SOUTH)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-572": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Bengaluru (1984 Lok Sabha — BANGALORE NORTH): Won by C. K. JAFFER SHARIEF (INC), margin 41,546.",
+      "tags": [
+        "INC",
+        "Bengaluru",
+        "BANGALORE NORTH"
+      ],
+      "details": {
+        "lokSabha": "8th Lok Sabha",
+        "primeMinister": "Rajiv Gandhi",
+        "constituency": "BANGALORE NORTH",
+        "winner": "C. K. JAFFER SHARIEF",
+        "winningParty": "INC",
+        "margin": "41546"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1984 Lok Sabha (BANGALORE NORTH)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-603": {
+      "primaryCategoryId": "regional-south",
+      "summary": "Chennai (1984 Lok Sabha — MADRAS NORTH): Won by N.V.N.SOMU (DMK), margin 36,450.",
+      "tags": [
+        "DMK",
+        "Chennai",
+        "MADRAS NORTH"
+      ],
+      "details": {
+        "lokSabha": "8th Lok Sabha",
+        "primeMinister": "Rajiv Gandhi",
+        "constituency": "MADRAS NORTH",
+        "winner": "N.V.N.SOMU",
+        "winningParty": "DMK",
+        "margin": "36450"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1984 Lok Sabha (MADRAS NORTH)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-342": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Kolkata (1984 Lok Sabha — CALCUTTA NORTH WEST): Won by ASHOK KUMAR SEN (INC), margin 132,422.",
+      "tags": [
+        "INC",
+        "Kolkata",
+        "CALCUTTA NORTH WEST"
+      ],
+      "details": {
+        "lokSabha": "8th Lok Sabha",
+        "primeMinister": "Rajiv Gandhi",
+        "constituency": "CALCUTTA NORTH WEST",
+        "winner": "ASHOK KUMAR SEN",
+        "winningParty": "INC",
+        "margin": "132422"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1984 Lok Sabha (CALCUTTA NORTH WEST)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-536": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Hyderabad (1984 Lok Sabha — HYDERABAD): Won by SULTAN SALAHUDDIN OWAISE (IND), margin 3,481.",
+      "tags": [
+        "IND",
+        "Hyderabad",
+        "HYDERABAD"
+      ],
+      "details": {
+        "lokSabha": "8th Lok Sabha",
+        "primeMinister": "Rajiv Gandhi",
+        "constituency": "HYDERABAD",
+        "winner": "SULTAN SALAHUDDIN OWAISE",
+        "winningParty": "IND",
+        "margin": "3481"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1984 Lok Sabha (HYDERABAD)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-229": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Patna (1984 Lok Sabha — PATNA): Won by C. P. THAKUR (INC), margin 72,181.",
+      "tags": [
+        "INC",
+        "Patna",
+        "PATNA"
+      ],
+      "details": {
+        "lokSabha": "8th Lok Sabha",
+        "primeMinister": "Rajiv Gandhi",
+        "constituency": "PATNA",
+        "winner": "C. P. THAKUR",
+        "winningParty": "INC",
+        "margin": "72181"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1984 Lok Sabha (PATNA)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-601": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Thiruvananthapuram (1984 Lok Sabha — TRIVANDRUM): Won by A. CHARLES (INC), margin 53,438.",
+      "tags": [
+        "INC",
+        "Thiruvananthapuram",
+        "TRIVANDRUM"
+      ],
+      "details": {
+        "lokSabha": "8th Lok Sabha",
+        "primeMinister": "Rajiv Gandhi",
+        "constituency": "TRIVANDRUM",
+        "winner": "A. CHARLES",
+        "winningParty": "INC",
+        "margin": "53438"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1984 Lok Sabha (TRIVANDRUM)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-110": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Jaipur (1984 Lok Sabha — JAIPUR): Won by NAWAL KISHORE SHARMA (INC), margin 83,857.",
+      "tags": [
+        "INC",
+        "Jaipur",
+        "JAIPUR"
+      ],
+      "details": {
+        "lokSabha": "8th Lok Sabha",
+        "primeMinister": "Rajiv Gandhi",
+        "constituency": "JAIPUR",
+        "winner": "NAWAL KISHORE SHARMA",
+        "winningParty": "INC",
+        "margin": "83857"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1984 Lok Sabha (JAIPUR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-439": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Indore (1984 Lok Sabha — INDORE): Won by PRAKASH CHAND SETHI (INC), margin 90,826.",
+      "tags": [
+        "INC",
+        "Indore",
+        "INDORE"
+      ],
+      "details": {
+        "lokSabha": "8th Lok Sabha",
+        "primeMinister": "Rajiv Gandhi",
+        "constituency": "INDORE",
+        "winner": "PRAKASH CHAND SETHI",
+        "winningParty": "INC",
+        "margin": "90826"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1984 Lok Sabha (INDORE)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-385": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Puri (1984 Lok Sabha — PURI): Won by BRAJAMOHAN MOHENTY (INC), margin 104,440.",
+      "tags": [
+        "INC",
+        "Puri",
+        "PURI"
+      ],
+      "details": {
+        "lokSabha": "8th Lok Sabha",
+        "primeMinister": "Rajiv Gandhi",
+        "constituency": "PURI",
+        "winner": "BRAJAMOHAN MOHENTY",
+        "winningParty": "INC",
+        "margin": "104440"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1984 Lok Sabha (PURI)",
           "confidence": "high"
         }
       ]

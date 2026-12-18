@@ -53,7 +53,8 @@ export function DynamicLegend({
       </div>
 
       {!isCollapsed && (
-        <ul className="mt-2 max-h-40 space-y-1 overflow-y-auto pr-1">
+        <div className="relative mt-2">
+          <ul className="max-h-40 space-y-1 overflow-y-auto pr-1">
         {items.map((item) => {
           const isSelected = activeFilterIds.has(item.id);
           const isDimmed = activeFilterIds.size > 0 && !isSelected;
@@ -82,6 +83,13 @@ export function DynamicLegend({
           );
         })}
         </ul>
+        {items.length > 5 && (
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute right-0 bottom-0 left-0 h-5 bg-gradient-to-t from-surface to-transparent"
+          />
+        )}
+        </div>
       )}
     </aside>
   );

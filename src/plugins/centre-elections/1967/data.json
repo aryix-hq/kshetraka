@@ -666,7 +666,7 @@
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
-        "rajyaSabha": "1 seats from Sikkim",
+        "rajyaSabha": "1 seat from Sikkim",
         "keyNationalConstituenciesByParty": {
           "INC (283 seats)": [
             "Rae Bareli",
@@ -722,7 +722,7 @@
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
-        "rajyaSabha": "1 seats from Arunachal Pradesh",
+        "rajyaSabha": "1 seat from Arunachal Pradesh",
         "keyNationalConstituenciesByParty": {
           "INC (283 seats)": [
             "Rae Bareli",
@@ -778,7 +778,7 @@
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
-        "rajyaSabha": "1 seats from Nagaland",
+        "rajyaSabha": "1 seat from Nagaland",
         "keyNationalConstituenciesByParty": {
           "INC (283 seats)": [
             "Rae Bareli",
@@ -834,7 +834,7 @@
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
-        "rajyaSabha": "1 seats from Manipur",
+        "rajyaSabha": "1 seat from Manipur",
         "keyNationalConstituenciesByParty": {
           "INC (283 seats)": [
             "Rae Bareli",
@@ -890,7 +890,7 @@
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
-        "rajyaSabha": "1 seats from Mizoram",
+        "rajyaSabha": "1 seat from Mizoram",
         "keyNationalConstituenciesByParty": {
           "INC (283 seats)": [
             "Rae Bareli",
@@ -946,7 +946,7 @@
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
-        "rajyaSabha": "1 seats from Tripura",
+        "rajyaSabha": "1 seat from Tripura",
         "keyNationalConstituenciesByParty": {
           "INC (283 seats)": [
             "Rae Bareli",
@@ -1002,7 +1002,7 @@
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
-        "rajyaSabha": "1 seats from Meghalaya",
+        "rajyaSabha": "1 seat from Meghalaya",
         "keyNationalConstituenciesByParty": {
           "INC (283 seats)": [
             "Rae Bareli",
@@ -1730,7 +1730,7 @@
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
-        "rajyaSabha": "1 seats from Goa",
+        "rajyaSabha": "1 seat from Goa",
         "keyNationalConstituenciesByParty": {
           "INC (283 seats)": [
             "Rae Bareli",
@@ -1954,7 +1954,7 @@
       ],
       "details": {
         "lokSabha": "4th Lok Sabha — PM Indira Gandhi",
-        "rajyaSabha": "1 seats from Puducherry",
+        "rajyaSabha": "1 seat from Puducherry",
         "keyNationalConstituenciesByParty": {
           "INC (283 seats)": [
             "Rae Bareli",
@@ -2111,6 +2111,414 @@
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-197": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Varanasi (1967 Lok Sabha — VARANASI): Won by S. N. SINGH (CPM), margin 18,167.",
+      "tags": [
+        "CPM",
+        "Varanasi",
+        "VARANASI"
+      ],
+      "details": {
+        "lokSabha": "4th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "VARANASI",
+        "winner": "S. N. SINGH",
+        "winningParty": "CPM",
+        "margin": "18167"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1967 Lok Sabha (VARANASI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-157": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Lucknow (1967 Lok Sabha — LUCKNOW): Won by A. N. MULLA (IND), margin 20,972.",
+      "tags": [
+        "IND",
+        "Lucknow",
+        "LUCKNOW"
+      ],
+      "details": {
+        "lokSabha": "4th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "LUCKNOW",
+        "winner": "A. N. MULLA",
+        "winningParty": "IND",
+        "margin": "20972"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1967 Lok Sabha (LUCKNOW)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-158": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Rae Bareli (1967 Lok Sabha — RAE BARELI): Won by I. N. GANDHI (INC), margin 91,703.",
+      "tags": [
+        "INC",
+        "Rae Bareli",
+        "RAE BARELI"
+      ],
+      "details": {
+        "lokSabha": "4th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "RAE BARELI",
+        "winner": "I. N. GANDHI",
+        "winningParty": "INC",
+        "margin": "91703"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1967 Lok Sabha (RAE BARELI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-473": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Ahmedabad (1967 Lok Sabha — GANDHINAGAR (SC)): Won by S.M. SOLANKI (INC), margin 29,840.",
+      "tags": [
+        "INC",
+        "Ahmedabad",
+        "GANDHINAGAR (SC)"
+      ],
+      "details": {
+        "lokSabha": "4th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "GANDHINAGAR (SC)",
+        "winner": "S.M. SOLANKI",
+        "winningParty": "INC",
+        "margin": "29840"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1967 Lok Sabha (GANDHINAGAR (SC))",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-505": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Nagpur (1967 Lok Sabha — NAGPUR): Won by N. R. DEOGHARE (INC), margin 31,969.",
+      "tags": [
+        "INC",
+        "Nagpur",
+        "NAGPUR"
+      ],
+      "details": {
+        "lokSabha": "4th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "NAGPUR",
+        "winner": "N. R. DEOGHARE",
+        "winningParty": "INC",
+        "margin": "31969"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1967 Lok Sabha (NAGPUR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-519": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Mumbai (1967 Lok Sabha — BOMBAY SOUTH): Won by G. FERNANDES (SSP), margin 29,434.",
+      "tags": [
+        "SSP",
+        "Mumbai",
+        "BOMBAY SOUTH"
+      ],
+      "details": {
+        "lokSabha": "4th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "BOMBAY SOUTH",
+        "winner": "G. FERNANDES",
+        "winningParty": "SSP",
+        "margin": "29434"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1967 Lok Sabha (BOMBAY SOUTH)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-572": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Bengaluru (1967 Lok Sabha — BANGALORE): Won by K. HANUMANTHIAH (INC), margin 50,620.",
+      "tags": [
+        "INC",
+        "Bengaluru",
+        "BANGALORE"
+      ],
+      "details": {
+        "lokSabha": "4th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "BANGALORE",
+        "winner": "K. HANUMANTHIAH",
+        "winningParty": "INC",
+        "margin": "50620"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1967 Lok Sabha (BANGALORE)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-603": {
+      "primaryCategoryId": "regional-south",
+      "summary": "Chennai (1967 Lok Sabha — MADRAS NORTH): Won by K. MANOHARAN (DMK), margin 61,334.",
+      "tags": [
+        "DMK",
+        "Chennai",
+        "MADRAS NORTH"
+      ],
+      "details": {
+        "lokSabha": "4th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "MADRAS NORTH",
+        "winner": "K. MANOHARAN",
+        "winningParty": "DMK",
+        "margin": "61334"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1967 Lok Sabha (MADRAS NORTH)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-342": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Kolkata (1967 Lok Sabha — CALCUTTA NORTH WEST): Won by A. K. SEN (INC), margin 64,826.",
+      "tags": [
+        "INC",
+        "Kolkata",
+        "CALCUTTA NORTH WEST"
+      ],
+      "details": {
+        "lokSabha": "4th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "CALCUTTA NORTH WEST",
+        "winner": "A. K. SEN",
+        "winningParty": "INC",
+        "margin": "64826"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1967 Lok Sabha (CALCUTTA NORTH WEST)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-536": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Hyderabad (1967 Lok Sabha — HYDERABAD): Won by G. S. MELKOTE (INC), margin 45,585.",
+      "tags": [
+        "INC",
+        "Hyderabad",
+        "HYDERABAD"
+      ],
+      "details": {
+        "lokSabha": "4th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "HYDERABAD",
+        "winner": "G. S. MELKOTE",
+        "winningParty": "INC",
+        "margin": "45585"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1967 Lok Sabha (HYDERABAD)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-229": {
+      "primaryCategoryId": "left-front",
+      "summary": "Patna (1967 Lok Sabha — PATNA): Won by R. A. SHASTRI (CPI), margin 82,141.",
+      "tags": [
+        "CPI",
+        "Patna",
+        "PATNA"
+      ],
+      "details": {
+        "lokSabha": "4th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "PATNA",
+        "winner": "R. A. SHASTRI",
+        "winningParty": "CPI",
+        "margin": "82141"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1967 Lok Sabha (PATNA)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-601": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Thiruvananthapuram (1967 Lok Sabha — TRIVANDRUM): Won by P. VISWAMBHARAN (SSP), margin 4,478.",
+      "tags": [
+        "SSP",
+        "Thiruvananthapuram",
+        "TRIVANDRUM"
+      ],
+      "details": {
+        "lokSabha": "4th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "TRIVANDRUM",
+        "winner": "P. VISWAMBHARAN",
+        "winningParty": "SSP",
+        "margin": "4478"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1967 Lok Sabha (TRIVANDRUM)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-110": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Jaipur (1967 Lok Sabha — JAIPUR): Won by G. DEVI (SWA), margin 94,251.",
+      "tags": [
+        "SWA",
+        "Jaipur",
+        "JAIPUR"
+      ],
+      "details": {
+        "lokSabha": "4th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "JAIPUR",
+        "winner": "G. DEVI",
+        "winningParty": "SWA",
+        "margin": "94251"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1967 Lok Sabha (JAIPUR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-439": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Indore (1967 Lok Sabha — INDORE): Won by P.C. SETHI (INC), margin 34,118.",
+      "tags": [
+        "INC",
+        "Indore",
+        "INDORE"
+      ],
+      "details": {
+        "lokSabha": "4th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "INDORE",
+        "winner": "P.C. SETHI",
+        "winningParty": "INC",
+        "margin": "34118"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1967 Lok Sabha (INDORE)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-385": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Puri (1967 Lok Sabha — PURI): Won by R. RAY (SSP), margin 59,258.",
+      "tags": [
+        "SSP",
+        "Puri",
+        "PURI"
+      ],
+      "details": {
+        "lokSabha": "4th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "PURI",
+        "winner": "R. RAY",
+        "winningParty": "SSP",
+        "margin": "59258"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1967 Lok Sabha (PURI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03-048": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Patiala (1967 Lok Sabha — PATIALA): Won by M. KAUR (INC), margin 110,210.",
+      "tags": [
+        "INC",
+        "Patiala",
+        "PATIALA"
+      ],
+      "details": {
+        "lokSabha": "4th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "PATIALA",
+        "winner": "M. KAUR",
+        "winningParty": "INC",
+        "margin": "110210"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1967 Lok Sabha (PATIALA)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18-312": {
+      "primaryCategoryId": "left-front",
+      "summary": "Guwahati (1967 Lok Sabha — GAUHATI): Won by D. KALITA (CPI), margin 1,550.",
+      "tags": [
+        "CPI",
+        "Guwahati",
+        "GAUHATI"
+      ],
+      "details": {
+        "lokSabha": "4th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "GAUHATI",
+        "winner": "D. KALITA",
+        "winningParty": "CPI",
+        "margin": "1550"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1967 Lok Sabha (GAUHATI)",
           "confidence": "high"
         }
       ]

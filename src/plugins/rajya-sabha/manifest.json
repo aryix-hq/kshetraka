@@ -1,0 +1,34 @@
+{
+  "id": "rajya-sabha",
+  "domain": "rajya-sabha",
+  "temporalMode": "evergreen",
+  "name": "Rajya Sabha: Council of States (1952–2026)",
+  "description": "Upper House of the Indian Parliament: 233 elected state/UT seats across Fourth Schedule allocations plus 12 nominated members, tracked across biennial cycles from 1952 to 2026.",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "rajya sabha",
+    "council of states",
+    "upper house",
+    "parliament",
+    "biennial",
+    "fourth schedule"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "ECI / Rajya Sabha / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "eci-india",
+      "pageOrSection": "Council of States (Rajya Sabha)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "wikipedia-elections",
+      "pageOrSection": "List of current members of the Rajya Sabha",
+      "confidence": "high"
+    }
+  ]
+}

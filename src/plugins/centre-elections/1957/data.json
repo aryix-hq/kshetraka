@@ -545,7 +545,7 @@
       ],
       "details": {
         "lokSabha": "2nd Lok Sabha — PM Jawaharlal Nehru",
-        "rajyaSabha": "1 seats from Sikkim",
+        "rajyaSabha": "1 seat from Sikkim",
         "keyNationalConstituenciesByParty": {
           "INC (371 seats)": [
             "Phulpur",
@@ -590,7 +590,7 @@
       ],
       "details": {
         "lokSabha": "2nd Lok Sabha — PM Jawaharlal Nehru",
-        "rajyaSabha": "1 seats from Arunachal Pradesh",
+        "rajyaSabha": "1 seat from Arunachal Pradesh",
         "keyNationalConstituenciesByParty": {
           "INC (371 seats)": [
             "Phulpur",
@@ -635,7 +635,7 @@
       ],
       "details": {
         "lokSabha": "2nd Lok Sabha — PM Jawaharlal Nehru",
-        "rajyaSabha": "1 seats from Nagaland",
+        "rajyaSabha": "1 seat from Nagaland",
         "keyNationalConstituenciesByParty": {
           "INC (371 seats)": [
             "Phulpur",
@@ -680,7 +680,7 @@
       ],
       "details": {
         "lokSabha": "2nd Lok Sabha — PM Jawaharlal Nehru",
-        "rajyaSabha": "1 seats from Manipur",
+        "rajyaSabha": "1 seat from Manipur",
         "keyNationalConstituenciesByParty": {
           "INC (371 seats)": [
             "Phulpur",
@@ -725,7 +725,7 @@
       ],
       "details": {
         "lokSabha": "2nd Lok Sabha — PM Jawaharlal Nehru",
-        "rajyaSabha": "1 seats from Mizoram",
+        "rajyaSabha": "1 seat from Mizoram",
         "keyNationalConstituenciesByParty": {
           "INC (371 seats)": [
             "Phulpur",
@@ -770,7 +770,7 @@
       ],
       "details": {
         "lokSabha": "2nd Lok Sabha — PM Jawaharlal Nehru",
-        "rajyaSabha": "1 seats from Tripura",
+        "rajyaSabha": "1 seat from Tripura",
         "keyNationalConstituenciesByParty": {
           "INC (371 seats)": [
             "Phulpur",
@@ -815,7 +815,7 @@
       ],
       "details": {
         "lokSabha": "2nd Lok Sabha — PM Jawaharlal Nehru",
-        "rajyaSabha": "1 seats from Meghalaya",
+        "rajyaSabha": "1 seat from Meghalaya",
         "keyNationalConstituenciesByParty": {
           "INC (371 seats)": [
             "Phulpur",
@@ -1400,7 +1400,7 @@
       ],
       "details": {
         "lokSabha": "2nd Lok Sabha — PM Jawaharlal Nehru",
-        "rajyaSabha": "1 seats from Goa",
+        "rajyaSabha": "1 seat from Goa",
         "keyNationalConstituenciesByParty": {
           "INC (371 seats)": [
             "Phulpur",
@@ -1580,7 +1580,7 @@
       ],
       "details": {
         "lokSabha": "2nd Lok Sabha — PM Jawaharlal Nehru",
-        "rajyaSabha": "1 seats from Puducherry",
+        "rajyaSabha": "1 seat from Puducherry",
         "keyNationalConstituenciesByParty": {
           "INC (371 seats)": [
             "Phulpur",
@@ -1704,6 +1704,390 @@
       "sources": [
         {
           "sourceId": "eci-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-197": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Varanasi (1957 Lok Sabha — VARANASI): Won by RAGHUNATH SINGH (INC), margin 71,926.",
+      "tags": [
+        "INC",
+        "Varanasi",
+        "VARANASI"
+      ],
+      "details": {
+        "lokSabha": "2nd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "VARANASI",
+        "winner": "RAGHUNATH SINGH",
+        "winningParty": "INC",
+        "margin": "71926"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1957 Lok Sabha (VARANASI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-157": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Lucknow (1957 Lok Sabha — LUCKNOW): Won by PULIN BEHARI BANERJI (INC), margin 12,485.",
+      "tags": [
+        "INC",
+        "Lucknow",
+        "LUCKNOW"
+      ],
+      "details": {
+        "lokSabha": "2nd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "LUCKNOW",
+        "winner": "PULIN BEHARI BANERJI",
+        "winningParty": "INC",
+        "margin": "12485"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1957 Lok Sabha (LUCKNOW)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-158": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Rae Bareli (1957 Lok Sabha — RAE BARELI): Won by FEROZE GANDHI (INC), margin 29,253.",
+      "tags": [
+        "INC",
+        "Rae Bareli",
+        "RAE BARELI"
+      ],
+      "details": {
+        "lokSabha": "2nd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "RAE BARELI",
+        "winner": "FEROZE GANDHI",
+        "winningParty": "INC",
+        "margin": "29253"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1957 Lok Sabha (RAE BARELI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-473": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Ahmedabad (1957 Lok Sabha — AHMEDABAD): Won by YAGNIK INDULAL KANAIYALAL (IND), margin 10,456.",
+      "tags": [
+        "IND",
+        "Ahmedabad",
+        "AHMEDABAD"
+      ],
+      "details": {
+        "lokSabha": "2nd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "AHMEDABAD",
+        "winner": "YAGNIK INDULAL KANAIYALAL",
+        "winningParty": "IND",
+        "margin": "10456"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1957 Lok Sabha (AHMEDABAD)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-505": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Nagpur (1957 Lok Sabha — NAGPUR): Won by KALE ANASUYABAI PURUSHOTTAM (INC), margin 40,303.",
+      "tags": [
+        "INC",
+        "Nagpur",
+        "NAGPUR"
+      ],
+      "details": {
+        "lokSabha": "2nd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "NAGPUR",
+        "winner": "KALE ANASUYABAI PURUSHOTTAM",
+        "winningParty": "INC",
+        "margin": "40303"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1957 Lok Sabha (NAGPUR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-572": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Bengaluru (1957 Lok Sabha — BANGALORE CITY): Won by KESHAVA IYENGAR ALIAS N. KESHAVA (INC), margin 42,663.",
+      "tags": [
+        "INC",
+        "Bengaluru",
+        "BANGALORE CITY"
+      ],
+      "details": {
+        "lokSabha": "2nd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "BANGALORE CITY",
+        "winner": "KESHAVA IYENGAR ALIAS N. KESHAVA",
+        "winningParty": "INC",
+        "margin": "42663"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1957 Lok Sabha (BANGALORE CITY)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-603": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Chennai (1957 Lok Sabha — MADRAS NORTH): Won by S. C. C. ANTHONY PILLAI (IND), margin 9,998.",
+      "tags": [
+        "IND",
+        "Chennai",
+        "MADRAS NORTH"
+      ],
+      "details": {
+        "lokSabha": "2nd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "MADRAS NORTH",
+        "winner": "S. C. C. ANTHONY PILLAI",
+        "winningParty": "IND",
+        "margin": "9998"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1957 Lok Sabha (MADRAS NORTH)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-342": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Kolkata (1957 Lok Sabha — CALCUTTA NORTH WEST): Won by ASOKE KUMAR SEN (INC), margin 5,927.",
+      "tags": [
+        "INC",
+        "Kolkata",
+        "CALCUTTA NORTH WEST"
+      ],
+      "details": {
+        "lokSabha": "2nd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "CALCUTTA NORTH WEST",
+        "winner": "ASOKE KUMAR SEN",
+        "winningParty": "INC",
+        "margin": "5927"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1957 Lok Sabha (CALCUTTA NORTH WEST)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-536": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Hyderabad (1957 Lok Sabha — HYDERABAD): Won by VINAYAK RAO (INC), margin 57,358.",
+      "tags": [
+        "INC",
+        "Hyderabad",
+        "HYDERABAD"
+      ],
+      "details": {
+        "lokSabha": "2nd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "HYDERABAD",
+        "winner": "VINAYAK RAO",
+        "winningParty": "INC",
+        "margin": "57358"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1957 Lok Sabha (HYDERABAD)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-229": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Patna (1957 Lok Sabha — PATNA): Won by SARANGDHAR SINHA (INC), margin 8,682.",
+      "tags": [
+        "INC",
+        "Patna",
+        "PATNA"
+      ],
+      "details": {
+        "lokSabha": "2nd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "PATNA",
+        "winner": "SARANGDHAR SINHA",
+        "winningParty": "INC",
+        "margin": "8682"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1957 Lok Sabha (PATNA)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-601": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Thiruvananthapuram (1957 Lok Sabha — TRIVANDRUM): Won by EASWARA IYER (IND), margin 10,944.",
+      "tags": [
+        "IND",
+        "Thiruvananthapuram",
+        "TRIVANDRUM"
+      ],
+      "details": {
+        "lokSabha": "2nd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "TRIVANDRUM",
+        "winner": "EASWARA IYER",
+        "winningParty": "IND",
+        "margin": "10944"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1957 Lok Sabha (TRIVANDRUM)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-110": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Jaipur (1957 Lok Sabha — JAIPUR): Won by HARISH CHANDRA (IND), margin 4,504.",
+      "tags": [
+        "IND",
+        "Jaipur",
+        "JAIPUR"
+      ],
+      "details": {
+        "lokSabha": "2nd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "JAIPUR",
+        "winner": "HARISH CHANDRA",
+        "winningParty": "IND",
+        "margin": "4504"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1957 Lok Sabha (JAIPUR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-439": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Indore (1957 Lok Sabha — INDORE): Won by KHADIWALA KANHAIYALAL (INC), margin 60,579.",
+      "tags": [
+        "INC",
+        "Indore",
+        "INDORE"
+      ],
+      "details": {
+        "lokSabha": "2nd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "INDORE",
+        "winner": "KHADIWALA KANHAIYALAL",
+        "winningParty": "INC",
+        "margin": "60579"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1957 Lok Sabha (INDORE)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-385": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Puri (1957 Lok Sabha — BHUBANESWAR): Won by NRUSINHA CHARAN SAMANTASINHAR (INC), margin 27,348.",
+      "tags": [
+        "INC",
+        "Puri",
+        "BHUBANESWAR"
+      ],
+      "details": {
+        "lokSabha": "2nd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "BHUBANESWAR",
+        "winner": "NRUSINHA CHARAN SAMANTASINHAR",
+        "winningParty": "INC",
+        "margin": "27348"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1957 Lok Sabha (BHUBANESWAR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03-048": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Patiala (1957 Lok Sabha — PATIALA): Won by ACHINT RAM (INC), margin 44,433.",
+      "tags": [
+        "INC",
+        "Patiala",
+        "PATIALA"
+      ],
+      "details": {
+        "lokSabha": "2nd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "PATIALA",
+        "winner": "ACHINT RAM",
+        "winningParty": "INC",
+        "margin": "44433"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1957 Lok Sabha (PATIALA)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18-312": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Guwahati (1957 Lok Sabha — GAUHATI): Won by BARUA, HEM (PSP), margin 46,873.",
+      "tags": [
+        "PSP",
+        "Guwahati",
+        "GAUHATI"
+      ],
+      "details": {
+        "lokSabha": "2nd Lok Sabha",
+        "primeMinister": "Jawaharlal Nehru",
+        "constituency": "GAUHATI",
+        "winner": "BARUA, HEM",
+        "winningParty": "PSP",
+        "margin": "46873"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1957 Lok Sabha (GAUHATI)",
           "confidence": "high"
         }
       ]

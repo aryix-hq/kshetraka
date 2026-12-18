@@ -611,7 +611,7 @@
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
-        "rajyaSabha": "1 seats from Sikkim",
+        "rajyaSabha": "1 seat from Sikkim",
         "keyNationalConstituenciesByParty": {
           "INC (244 seats)": [
             "Nandyal",
@@ -662,7 +662,7 @@
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
-        "rajyaSabha": "1 seats from Arunachal Pradesh",
+        "rajyaSabha": "1 seat from Arunachal Pradesh",
         "keyNationalConstituenciesByParty": {
           "INC (244 seats)": [
             "Nandyal",
@@ -713,7 +713,7 @@
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
-        "rajyaSabha": "1 seats from Nagaland",
+        "rajyaSabha": "1 seat from Nagaland",
         "keyNationalConstituenciesByParty": {
           "INC (244 seats)": [
             "Nandyal",
@@ -764,7 +764,7 @@
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
-        "rajyaSabha": "1 seats from Manipur",
+        "rajyaSabha": "1 seat from Manipur",
         "keyNationalConstituenciesByParty": {
           "INC (244 seats)": [
             "Nandyal",
@@ -815,7 +815,7 @@
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
-        "rajyaSabha": "1 seats from Mizoram",
+        "rajyaSabha": "1 seat from Mizoram",
         "keyNationalConstituenciesByParty": {
           "INC (244 seats)": [
             "Nandyal",
@@ -866,7 +866,7 @@
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
-        "rajyaSabha": "1 seats from Tripura",
+        "rajyaSabha": "1 seat from Tripura",
         "keyNationalConstituenciesByParty": {
           "INC (244 seats)": [
             "Nandyal",
@@ -917,7 +917,7 @@
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
-        "rajyaSabha": "1 seats from Meghalaya",
+        "rajyaSabha": "1 seat from Meghalaya",
         "keyNationalConstituenciesByParty": {
           "INC (244 seats)": [
             "Nandyal",
@@ -1580,7 +1580,7 @@
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
-        "rajyaSabha": "1 seats from Goa",
+        "rajyaSabha": "1 seat from Goa",
         "keyNationalConstituenciesByParty": {
           "INC (244 seats)": [
             "Nandyal",
@@ -1784,7 +1784,7 @@
       ],
       "details": {
         "lokSabha": "10th Lok Sabha — PM P. V. Narasimha Rao",
-        "rajyaSabha": "1 seats from Puducherry",
+        "rajyaSabha": "1 seat from Puducherry",
         "keyNationalConstituenciesByParty": {
           "INC (244 seats)": [
             "Nandyal",
@@ -1880,52 +1880,384 @@
   "records": {
     "IN-07-094": {
       "primaryCategoryId": "bjp-nda",
-      "summary": "New Delhi (1991): 10th Lok Sabha — Indian National Congress forms the Union Government with P. V. Narasimha Rao as Prime Minister.",
+      "summary": "New Delhi (1991 Lok Sabha — NEW DELHI): Won by LAL KRISHAN ADVANI (BJP), margin 1,589.",
       "tags": [
-        "10th Lok Sabha",
-        "P. V. Narasimha Rao",
-        "Indian National Congress"
+        "BJP",
+        "New Delhi",
+        "NEW DELHI"
       ],
       "details": {
         "lokSabha": "10th Lok Sabha",
         "primeMinister": "P. V. Narasimha Rao",
-        "coalition": "Indian National Congress",
-        "constituenciesByParty": {
-          "INC (244 seats)": [
-            "Nandyal",
-            "Amethi",
-            "Rae Bareli",
-            "Baramati",
-            "Chhindwara",
-            "Bangalore North"
-          ],
-          "BJP (120 seats)": [
-            "Lucknow",
-            "Gandhinagar",
-            "New Delhi",
-            "Indore",
-            "Bhopal",
-            "Varanasi",
-            "Patna"
-          ],
-          "Janata Dal (59 seats)": [
-            "Hajipur",
-            "Madhepura",
-            "Kendrapara",
-            "Baghpat"
-          ],
-          "CPI(M) (35 seats)": [
-            "Diamond Harbour",
-            "Bolpur",
-            "Palakkad",
-            "Kannur"
-          ]
-        },
-        "winningParty": "BJP"
+        "constituency": "NEW DELHI",
+        "winner": "LAL KRISHAN ADVANI",
+        "winningParty": "BJP",
+        "margin": "1589"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "pageOrSection": "1991 Lok Sabha (NEW DELHI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-197": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Varanasi (1991 Lok Sabha — VARANASI): Won by SHEESH CHANDRA DIXIT (BJP), margin 40,439.",
+      "tags": [
+        "BJP",
+        "Varanasi",
+        "VARANASI"
+      ],
+      "details": {
+        "lokSabha": "10th Lok Sabha",
+        "primeMinister": "P. V. Narasimha Rao",
+        "constituency": "VARANASI",
+        "winner": "SHEESH CHANDRA DIXIT",
+        "winningParty": "BJP",
+        "margin": "40439"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1991 Lok Sabha (VARANASI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-157": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Lucknow (1991 Lok Sabha — LUCKNOW): Won by ATAL BEHARI BAJPAI (BJP), margin 117,303.",
+      "tags": [
+        "BJP",
+        "Lucknow",
+        "LUCKNOW"
+      ],
+      "details": {
+        "lokSabha": "10th Lok Sabha",
+        "primeMinister": "P. V. Narasimha Rao",
+        "constituency": "LUCKNOW",
+        "winner": "ATAL BEHARI BAJPAI",
+        "winningParty": "BJP",
+        "margin": "117303"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1991 Lok Sabha (LUCKNOW)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-158": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Rae Bareli (1991 Lok Sabha — RAE BARELI): Won by SHEILA KAUL (W) (INC), margin 3,917.",
+      "tags": [
+        "INC",
+        "Rae Bareli",
+        "RAE BARELI"
+      ],
+      "details": {
+        "lokSabha": "10th Lok Sabha",
+        "primeMinister": "P. V. Narasimha Rao",
+        "constituency": "RAE BARELI",
+        "winner": "SHEILA KAUL (W)",
+        "winningParty": "INC",
+        "margin": "3917"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1991 Lok Sabha (RAE BARELI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-473": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Ahmedabad (1991 Lok Sabha — GANDHINAGAR): Won by LAL KRISHNA ADVANI (BJP), margin 125,679.",
+      "tags": [
+        "BJP",
+        "Ahmedabad",
+        "GANDHINAGAR"
+      ],
+      "details": {
+        "lokSabha": "10th Lok Sabha",
+        "primeMinister": "P. V. Narasimha Rao",
+        "constituency": "GANDHINAGAR",
+        "winner": "LAL KRISHNA ADVANI",
+        "winningParty": "BJP",
+        "margin": "125679"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1991 Lok Sabha (GANDHINAGAR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-505": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Nagpur (1991 Lok Sabha — NAGPUR): Won by MEGHE DATTAJI RAGHOBAJI (INC), margin 74,720.",
+      "tags": [
+        "INC",
+        "Nagpur",
+        "NAGPUR"
+      ],
+      "details": {
+        "lokSabha": "10th Lok Sabha",
+        "primeMinister": "P. V. Narasimha Rao",
+        "constituency": "NAGPUR",
+        "winner": "MEGHE DATTAJI RAGHOBAJI",
+        "winningParty": "INC",
+        "margin": "74720"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1991 Lok Sabha (NAGPUR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-519": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Mumbai (1991 Lok Sabha — BOMBAY SOUTH): Won by DEORA MURLI (INC), margin 25,756.",
+      "tags": [
+        "INC",
+        "Mumbai",
+        "BOMBAY SOUTH"
+      ],
+      "details": {
+        "lokSabha": "10th Lok Sabha",
+        "primeMinister": "P. V. Narasimha Rao",
+        "constituency": "BOMBAY SOUTH",
+        "winner": "DEORA MURLI",
+        "winningParty": "INC",
+        "margin": "25756"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1991 Lok Sabha (BOMBAY SOUTH)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-572": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Bengaluru (1991 Lok Sabha — BANGALORE NORTH): Won by C.K. JAFFER SHARIEF (INC), margin 60,317.",
+      "tags": [
+        "INC",
+        "Bengaluru",
+        "BANGALORE NORTH"
+      ],
+      "details": {
+        "lokSabha": "10th Lok Sabha",
+        "primeMinister": "P. V. Narasimha Rao",
+        "constituency": "BANGALORE NORTH",
+        "winner": "C.K. JAFFER SHARIEF",
+        "winningParty": "INC",
+        "margin": "60317"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1991 Lok Sabha (BANGALORE NORTH)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-603": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Chennai (1991 Lok Sabha — MADRAS NORTH): Won by D. PANDIAN (INC), margin 118,518.",
+      "tags": [
+        "INC",
+        "Chennai",
+        "MADRAS NORTH"
+      ],
+      "details": {
+        "lokSabha": "10th Lok Sabha",
+        "primeMinister": "P. V. Narasimha Rao",
+        "constituency": "MADRAS NORTH",
+        "winner": "D. PANDIAN",
+        "winningParty": "INC",
+        "margin": "118518"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1991 Lok Sabha (MADRAS NORTH)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-342": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Kolkata (1991 Lok Sabha — CALCUTTA NORTH WEST): Won by DEBI PROSAD PAL (INC), margin 31,819.",
+      "tags": [
+        "INC",
+        "Kolkata",
+        "CALCUTTA NORTH WEST"
+      ],
+      "details": {
+        "lokSabha": "10th Lok Sabha",
+        "primeMinister": "P. V. Narasimha Rao",
+        "constituency": "CALCUTTA NORTH WEST",
+        "winner": "DEBI PROSAD PAL",
+        "winningParty": "INC",
+        "margin": "31819"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1991 Lok Sabha (CALCUTTA NORTH WEST)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-536": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Hyderabad (1991 Lok Sabha — HYDERABAD): Won by SULTAN SALAHUDDIN OWAISI (MIM), margin 39,524.",
+      "tags": [
+        "MIM",
+        "Hyderabad",
+        "HYDERABAD"
+      ],
+      "details": {
+        "lokSabha": "10th Lok Sabha",
+        "primeMinister": "P. V. Narasimha Rao",
+        "constituency": "HYDERABAD",
+        "winner": "SULTAN SALAHUDDIN OWAISI",
+        "winningParty": "MIM",
+        "margin": "39524"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1991 Lok Sabha (HYDERABAD)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-601": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Thiruvananthapuram (1991 Lok Sabha — TRIVANDRUM): Won by A. CHARLES (INC), margin 43,670.",
+      "tags": [
+        "INC",
+        "Thiruvananthapuram",
+        "TRIVANDRUM"
+      ],
+      "details": {
+        "lokSabha": "10th Lok Sabha",
+        "primeMinister": "P. V. Narasimha Rao",
+        "constituency": "TRIVANDRUM",
+        "winner": "A. CHARLES",
+        "winningParty": "INC",
+        "margin": "43670"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1991 Lok Sabha (TRIVANDRUM)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-110": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Jaipur (1991 Lok Sabha — JAIPUR): Won by GIRDHARI LAL BHARGAVA (BJP), margin 125,927.",
+      "tags": [
+        "BJP",
+        "Jaipur",
+        "JAIPUR"
+      ],
+      "details": {
+        "lokSabha": "10th Lok Sabha",
+        "primeMinister": "P. V. Narasimha Rao",
+        "constituency": "JAIPUR",
+        "winner": "GIRDHARI LAL BHARGAVA",
+        "winningParty": "BJP",
+        "margin": "125927"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1991 Lok Sabha (JAIPUR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-439": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Indore (1991 Lok Sabha — INDORE): Won by SUMITRA MAHAJAN (W) (BJP), margin 80,594.",
+      "tags": [
+        "BJP",
+        "Indore",
+        "INDORE"
+      ],
+      "details": {
+        "lokSabha": "10th Lok Sabha",
+        "primeMinister": "P. V. Narasimha Rao",
+        "constituency": "INDORE",
+        "winner": "SUMITRA MAHAJAN (W)",
+        "winningParty": "BJP",
+        "margin": "80594"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1991 Lok Sabha (INDORE)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-385": {
+      "primaryCategoryId": "regional-north",
+      "summary": "Puri (1991 Lok Sabha — PURI): Won by BRAJA KISHORE TRIPATHY (JD), margin 38,957.",
+      "tags": [
+        "JD",
+        "Puri",
+        "PURI"
+      ],
+      "details": {
+        "lokSabha": "10th Lok Sabha",
+        "primeMinister": "P. V. Narasimha Rao",
+        "constituency": "PURI",
+        "winner": "BRAJA KISHORE TRIPATHY",
+        "winningParty": "JD",
+        "margin": "38957"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1991 Lok Sabha (PURI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18-312": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Guwahati (1991 Lok Sabha — GAUHATI): Won by KIRIP CHALIHA (INC), margin 44,805.",
+      "tags": [
+        "INC",
+        "Guwahati",
+        "GAUHATI"
+      ],
+      "details": {
+        "lokSabha": "10th Lok Sabha",
+        "primeMinister": "P. V. Narasimha Rao",
+        "constituency": "GAUHATI",
+        "winner": "KIRIP CHALIHA",
+        "winningParty": "INC",
+        "margin": "44805"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1991 Lok Sabha (GAUHATI)",
           "confidence": "high"
         }
       ]

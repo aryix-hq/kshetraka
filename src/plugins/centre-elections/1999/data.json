@@ -666,7 +666,7 @@
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
-        "rajyaSabha": "1 seats from Sikkim",
+        "rajyaSabha": "1 seat from Sikkim",
         "keyNationalConstituenciesByParty": {
           "BJP (182 seats)": [
             "Lucknow",
@@ -722,7 +722,7 @@
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
-        "rajyaSabha": "1 seats from Arunachal Pradesh",
+        "rajyaSabha": "1 seat from Arunachal Pradesh",
         "keyNationalConstituenciesByParty": {
           "BJP (182 seats)": [
             "Lucknow",
@@ -778,7 +778,7 @@
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
-        "rajyaSabha": "1 seats from Nagaland",
+        "rajyaSabha": "1 seat from Nagaland",
         "keyNationalConstituenciesByParty": {
           "BJP (182 seats)": [
             "Lucknow",
@@ -834,7 +834,7 @@
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
-        "rajyaSabha": "1 seats from Manipur",
+        "rajyaSabha": "1 seat from Manipur",
         "keyNationalConstituenciesByParty": {
           "BJP (182 seats)": [
             "Lucknow",
@@ -890,7 +890,7 @@
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
-        "rajyaSabha": "1 seats from Mizoram",
+        "rajyaSabha": "1 seat from Mizoram",
         "keyNationalConstituenciesByParty": {
           "BJP (182 seats)": [
             "Lucknow",
@@ -946,7 +946,7 @@
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
-        "rajyaSabha": "1 seats from Tripura",
+        "rajyaSabha": "1 seat from Tripura",
         "keyNationalConstituenciesByParty": {
           "BJP (182 seats)": [
             "Lucknow",
@@ -1002,7 +1002,7 @@
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
-        "rajyaSabha": "1 seats from Meghalaya",
+        "rajyaSabha": "1 seat from Meghalaya",
         "keyNationalConstituenciesByParty": {
           "BJP (182 seats)": [
             "Lucknow",
@@ -1730,7 +1730,7 @@
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
-        "rajyaSabha": "1 seats from Goa",
+        "rajyaSabha": "1 seat from Goa",
         "keyNationalConstituenciesByParty": {
           "BJP (182 seats)": [
             "Lucknow",
@@ -1954,7 +1954,7 @@
       ],
       "details": {
         "lokSabha": "13th Lok Sabha — PM Atal Bihari Vajpayee",
-        "rajyaSabha": "1 seats from Puducherry",
+        "rajyaSabha": "1 seat from Puducherry",
         "keyNationalConstituenciesByParty": {
           "BJP (182 seats)": [
             "Lucknow",
@@ -2060,57 +2060,432 @@
   "records": {
     "IN-07-094": {
       "primaryCategoryId": "bjp-nda",
-      "summary": "New Delhi (1999): 13th Lok Sabha — National Democratic Alliance (NDA) forms the Union Government with Atal Bihari Vajpayee as Prime Minister.",
+      "summary": "New Delhi (1999 Lok Sabha — NEW DELHI): Won by JAG MOHAN (BJP), margin 27,893.",
       "tags": [
-        "13th Lok Sabha",
-        "Atal Bihari Vajpayee",
-        "National Democratic Alliance (NDA)"
+        "BJP",
+        "New Delhi",
+        "NEW DELHI"
       ],
       "details": {
         "lokSabha": "13th Lok Sabha",
         "primeMinister": "Atal Bihari Vajpayee",
-        "coalition": "National Democratic Alliance (NDA)",
-        "constituenciesByParty": {
-          "BJP (182 seats)": [
-            "Lucknow",
-            "Gandhinagar",
-            "New Delhi",
-            "Bangalore South",
-            "Indore",
-            "Bhopal",
-            "Varanasi"
-          ],
-          "INC (114 seats)": [
-            "Amethi",
-            "Bellary",
-            "Chhindwara",
-            "Gulbarga",
-            "Jorhat"
-          ],
-          "CPI(M) (33 seats)": [
-            "Diamond Harbour",
-            "Bolpur",
-            "Palakkad",
-            "Kasaragod"
-          ],
-          "TDP (29 seats)": [
-            "Vijayawada",
-            "Guntur",
-            "Srikakulam",
-            "Secunderabad (allied)"
-          ],
-          "SP (26 seats)": [
-            "Kannauj",
-            "Sambhal",
-            "Mainpuri",
-            "Azamgarh"
-          ]
-        },
-        "winningParty": "BJP / NDA"
+        "constituency": "NEW DELHI",
+        "winner": "JAG MOHAN",
+        "winningParty": "BJP",
+        "margin": "27893"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "pageOrSection": "1999 Lok Sabha (NEW DELHI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-197": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Varanasi (1999 Lok Sabha — VARANASI): Won by SHANKAR PRASAD JAISWAL (BJP), margin 52,859.",
+      "tags": [
+        "BJP",
+        "Varanasi",
+        "VARANASI"
+      ],
+      "details": {
+        "lokSabha": "13th Lok Sabha",
+        "primeMinister": "Atal Bihari Vajpayee",
+        "constituency": "VARANASI",
+        "winner": "SHANKAR PRASAD JAISWAL",
+        "winningParty": "BJP",
+        "margin": "52859"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1999 Lok Sabha (VARANASI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-157": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Lucknow (1999 Lok Sabha — LUCKNOW): Won by ATAL BIHARI VAJPAYEE (BJP), margin 123,624.",
+      "tags": [
+        "BJP",
+        "Lucknow",
+        "LUCKNOW"
+      ],
+      "details": {
+        "lokSabha": "13th Lok Sabha",
+        "primeMinister": "Atal Bihari Vajpayee",
+        "constituency": "LUCKNOW",
+        "winner": "ATAL BIHARI VAJPAYEE",
+        "winningParty": "BJP",
+        "margin": "123624"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1999 Lok Sabha (LUCKNOW)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-158": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Rae Bareli (1999 Lok Sabha — RAE BARELI): Won by CAPTAIN SATISH SHARMA (INC), margin 73,549.",
+      "tags": [
+        "INC",
+        "Rae Bareli",
+        "RAE BARELI"
+      ],
+      "details": {
+        "lokSabha": "13th Lok Sabha",
+        "primeMinister": "Atal Bihari Vajpayee",
+        "constituency": "RAE BARELI",
+        "winner": "CAPTAIN SATISH SHARMA",
+        "winningParty": "INC",
+        "margin": "73549"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1999 Lok Sabha (RAE BARELI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-473": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Ahmedabad (1999 Lok Sabha — GANDHINAGAR): Won by LAL KRISHNA ADVANI (L K ADVANI) (BJP), margin 188,944.",
+      "tags": [
+        "BJP",
+        "Ahmedabad",
+        "GANDHINAGAR"
+      ],
+      "details": {
+        "lokSabha": "13th Lok Sabha",
+        "primeMinister": "Atal Bihari Vajpayee",
+        "constituency": "GANDHINAGAR",
+        "winner": "LAL KRISHNA ADVANI (L K ADVANI)",
+        "winningParty": "BJP",
+        "margin": "188944"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1999 Lok Sabha (GANDHINAGAR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-505": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Nagpur (1999 Lok Sabha — NAGPUR): Won by VILAS MUTTEMWAR (INC), margin 72,695.",
+      "tags": [
+        "INC",
+        "Nagpur",
+        "NAGPUR"
+      ],
+      "details": {
+        "lokSabha": "13th Lok Sabha",
+        "primeMinister": "Atal Bihari Vajpayee",
+        "constituency": "NAGPUR",
+        "winner": "VILAS MUTTEMWAR",
+        "winningParty": "INC",
+        "margin": "72695"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1999 Lok Sabha (NAGPUR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-519": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Mumbai (1999 Lok Sabha — MUMBAI SOUTH): Won by JAYAWANTI MEHTA (BJP), margin 10,243.",
+      "tags": [
+        "BJP",
+        "Mumbai",
+        "MUMBAI SOUTH"
+      ],
+      "details": {
+        "lokSabha": "13th Lok Sabha",
+        "primeMinister": "Atal Bihari Vajpayee",
+        "constituency": "MUMBAI SOUTH",
+        "winner": "JAYAWANTI MEHTA",
+        "winningParty": "BJP",
+        "margin": "10243"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1999 Lok Sabha (MUMBAI SOUTH)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-572": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Bengaluru (1999 Lok Sabha — BANGALORE NORTH): Won by C.K JAFFAR SHARIEF (INC), margin 175,605.",
+      "tags": [
+        "INC",
+        "Bengaluru",
+        "BANGALORE NORTH"
+      ],
+      "details": {
+        "lokSabha": "13th Lok Sabha",
+        "primeMinister": "Atal Bihari Vajpayee",
+        "constituency": "BANGALORE NORTH",
+        "winner": "C.K JAFFAR SHARIEF",
+        "winningParty": "INC",
+        "margin": "175605"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1999 Lok Sabha (BANGALORE NORTH)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-603": {
+      "primaryCategoryId": "regional-south",
+      "summary": "Chennai (1999 Lok Sabha — MADRAS NORTH): Won by KUPPUSAMY, C. (DMK), margin 159,789.",
+      "tags": [
+        "DMK",
+        "Chennai",
+        "MADRAS NORTH"
+      ],
+      "details": {
+        "lokSabha": "13th Lok Sabha",
+        "primeMinister": "Atal Bihari Vajpayee",
+        "constituency": "MADRAS NORTH",
+        "winner": "KUPPUSAMY, C.",
+        "winningParty": "DMK",
+        "margin": "159789"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1999 Lok Sabha (MADRAS NORTH)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-342": {
+      "primaryCategoryId": "regional-east",
+      "summary": "Kolkata (1999 Lok Sabha — CALCUTTA NORTH WEST): Won by SUDIP BANDYOPADHYAY (AITC), margin 94,170.",
+      "tags": [
+        "AITC",
+        "Kolkata",
+        "CALCUTTA NORTH WEST"
+      ],
+      "details": {
+        "lokSabha": "13th Lok Sabha",
+        "primeMinister": "Atal Bihari Vajpayee",
+        "constituency": "CALCUTTA NORTH WEST",
+        "winner": "SUDIP BANDYOPADHYAY",
+        "winningParty": "AITC",
+        "margin": "94170"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1999 Lok Sabha (CALCUTTA NORTH WEST)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-536": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Hyderabad (1999 Lok Sabha — HYDERABAD): Won by SULTAN SALAHUDDIN OWAISI (AIMIM), margin 60,821.",
+      "tags": [
+        "AIMIM",
+        "Hyderabad",
+        "HYDERABAD"
+      ],
+      "details": {
+        "lokSabha": "13th Lok Sabha",
+        "primeMinister": "Atal Bihari Vajpayee",
+        "constituency": "HYDERABAD",
+        "winner": "SULTAN SALAHUDDIN OWAISI",
+        "winningParty": "AIMIM",
+        "margin": "60821"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1999 Lok Sabha (HYDERABAD)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-229": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Patna (1999 Lok Sabha — PATNA): Won by C P THAKUR (BJP), margin 46,892.",
+      "tags": [
+        "BJP",
+        "Patna",
+        "PATNA"
+      ],
+      "details": {
+        "lokSabha": "13th Lok Sabha",
+        "primeMinister": "Atal Bihari Vajpayee",
+        "constituency": "PATNA",
+        "winner": "C P THAKUR",
+        "winningParty": "BJP",
+        "margin": "46892"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1999 Lok Sabha (PATNA)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-601": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Thiruvananthapuram (1999 Lok Sabha — TRIVANDRUM): Won by ADVOCATE V.S. SIVAKUMAR (INC), margin 14,485.",
+      "tags": [
+        "INC",
+        "Thiruvananthapuram",
+        "TRIVANDRUM"
+      ],
+      "details": {
+        "lokSabha": "13th Lok Sabha",
+        "primeMinister": "Atal Bihari Vajpayee",
+        "constituency": "TRIVANDRUM",
+        "winner": "ADVOCATE V.S. SIVAKUMAR",
+        "winningParty": "INC",
+        "margin": "14485"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1999 Lok Sabha (TRIVANDRUM)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-110": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Jaipur (1999 Lok Sabha — JAIPUR): Won by GIRDHARI LAL BHARGAVA (BJP), margin 141,790.",
+      "tags": [
+        "BJP",
+        "Jaipur",
+        "JAIPUR"
+      ],
+      "details": {
+        "lokSabha": "13th Lok Sabha",
+        "primeMinister": "Atal Bihari Vajpayee",
+        "constituency": "JAIPUR",
+        "winner": "GIRDHARI LAL BHARGAVA",
+        "winningParty": "BJP",
+        "margin": "141790"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1999 Lok Sabha (JAIPUR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-439": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Indore (1999 Lok Sabha — INDORE): Won by SUMITRA MAHAJAN (BJP), margin 131,315.",
+      "tags": [
+        "BJP",
+        "Indore",
+        "INDORE"
+      ],
+      "details": {
+        "lokSabha": "13th Lok Sabha",
+        "primeMinister": "Atal Bihari Vajpayee",
+        "constituency": "INDORE",
+        "winner": "SUMITRA MAHAJAN",
+        "winningParty": "BJP",
+        "margin": "131315"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1999 Lok Sabha (INDORE)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-385": {
+      "primaryCategoryId": "regional-east",
+      "summary": "Puri (1999 Lok Sabha — PURI): Won by BRAJA KISHORE TRIPATHY (BJD), margin 131,745.",
+      "tags": [
+        "BJD",
+        "Puri",
+        "PURI"
+      ],
+      "details": {
+        "lokSabha": "13th Lok Sabha",
+        "primeMinister": "Atal Bihari Vajpayee",
+        "constituency": "PURI",
+        "winner": "BRAJA KISHORE TRIPATHY",
+        "winningParty": "BJD",
+        "margin": "131745"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1999 Lok Sabha (PURI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03-048": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Patiala (1999 Lok Sabha — PATIALA): Won by PRENEET KAUR (INC), margin 78,908.",
+      "tags": [
+        "INC",
+        "Patiala",
+        "PATIALA"
+      ],
+      "details": {
+        "lokSabha": "13th Lok Sabha",
+        "primeMinister": "Atal Bihari Vajpayee",
+        "constituency": "PATIALA",
+        "winner": "PRENEET KAUR",
+        "winningParty": "INC",
+        "margin": "78908"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1999 Lok Sabha (PATIALA)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18-312": {
+      "primaryCategoryId": "bjp-nda",
+      "summary": "Guwahati (1999 Lok Sabha — GAUHATI): Won by BIJOYA CHAKRAVARTY (BJP), margin 75,238.",
+      "tags": [
+        "BJP",
+        "Guwahati",
+        "GAUHATI"
+      ],
+      "details": {
+        "lokSabha": "13th Lok Sabha",
+        "primeMinister": "Atal Bihari Vajpayee",
+        "constituency": "GAUHATI",
+        "winner": "BIJOYA CHAKRAVARTY",
+        "winningParty": "BJP",
+        "margin": "75238"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1999 Lok Sabha (GAUHATI)",
           "confidence": "high"
         }
       ]

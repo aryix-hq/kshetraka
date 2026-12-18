@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import type { AudioTrack } from "../types/plugin";
+import { AUDIO_STOP_EVENT, notifyAudioStarted } from "./audioUrl";
 
 interface AudioTrackWithInline extends AudioTrack {
   inlineText?: string;
@@ -17,6 +18,7 @@ export function AudioListenBar({ defaultLocale, tracks, regionKey }: AudioListen
   );
   const [playing, setPlaying] = useState(false);
   const [speed, setSpeed] = useState<1 | 1.25 | 1.5>(1);
+  const [voiceSource, setVoiceSource] = useState<"studio" | "browser" | "unavailable">("studio");
   const [statusMsg, setStatusMsg] = useState<string | null>(null);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const playingRef = useRef(false);
@@ -42,7 +44,14 @@ export function AudioListenBar({ defaultLocale, tracks, regionKey }: AudioListen
   }, [regionKey, selectedLocale]);
 
   useEffect(() => {
+    const onOtherAudio = (e: Event) => {
+      if ((e as CustomEvent<string>).detail !== "listen-bar") {
+        stopPlayback();
+      }
+    };
+    window.addEventListener(AUDIO_STOP_EVENT, onOtherAudio);
     return () => {
+      window.removeEventListener(AUDIO_STOP_EVENT, onOtherAudio);
       stopPlayback();
     };
   }, []);
@@ -64,6 +73,7 @@ export function AudioListenBar({ defaultLocale, tracks, regionKey }: AudioListen
     }
 
     setStatusMsg(null);
+    notifyAudioStarted("listen-bar");
     if (activeTrack.audioUrl || activeTrack.fallbackAudioUrl) {
       const src = activeTrack.audioUrl ?? activeTrack.fallbackAudioUrl;
       if (src) {
@@ -81,12 +91,14 @@ export function AudioListenBar({ defaultLocale, tracks, regionKey }: AudioListen
           if (activeTrack.inlineText && typeof window !== "undefined" && "speechSynthesis" in window) {
             void startSpeechFallback();
           } else {
+            setVoiceSource("unavailable");
             setStatusMsg("Audio stream unavailable.");
           }
         };
         try {
           await el.play();
           playingRef.current = true;
+          setVoiceSource("studio");
           setPlaying(true);
           return;
         } catch {
@@ -94,6 +106,7 @@ export function AudioListenBar({ defaultLocale, tracks, regionKey }: AudioListen
             await startSpeechFallback();
             return;
           }
+          setVoiceSource("unavailable");
           setStatusMsg("Playback blocked or unavailable.");
         }
       }
@@ -101,6 +114,7 @@ export function AudioListenBar({ defaultLocale, tracks, regionKey }: AudioListen
 
     async function startSpeechFallback() {
       if (!(activeTrack.transcriptUrl || activeTrack.inlineText) || typeof window === "undefined" || !("speechSynthesis" in window)) {
+        setVoiceSource("unavailable");
         setStatusMsg("Audio coming soon for this language.");
         return;
       }
@@ -133,8 +147,11 @@ export function AudioListenBar({ defaultLocale, tracks, regionKey }: AudioListen
         window.speechSynthesis.cancel();
         window.speechSynthesis.speak(utter);
         playingRef.current = true;
+        setVoiceSource("browser");
+        setStatusMsg("Using browser voice fallback.");
         setPlaying(true);
       } catch {
+        setVoiceSource("unavailable");
         setStatusMsg("Narration script unavailable.");
       }
     }
@@ -156,7 +173,12 @@ export function AudioListenBar({ defaultLocale, tracks, regionKey }: AudioListen
 
         {tracks.length <= 1 ? (
           <span className="flex min-h-11 flex-1 items-center rounded-lg border border-[var(--border-subtle)] bg-surface px-2.5 text-xs text-secondary">
-            {activeTrack.languageLabel} • Kokoro Voice
+            {activeTrack.languageLabel} •{" "}
+            {voiceSource === "browser"
+              ? "Browser Voice"
+              : voiceSource === "unavailable"
+                ? "Unavailable"
+                : "Studio Audio"}
           </span>
         ) : (
           <>
@@ -171,7 +193,8 @@ export function AudioListenBar({ defaultLocale, tracks, regionKey }: AudioListen
             >
               {tracks.map((t) => (
                 <option key={t.locale} value={t.locale}>
-                  {t.languageLabel} • Kokoro Voice
+                  {t.languageLabel} •{" "}
+                  {voiceSource === "browser" ? "Browser Voice" : "Studio Audio"}
                 </option>
               ))}
             </select>
@@ -187,7 +210,11 @@ export function AudioListenBar({ defaultLocale, tracks, regionKey }: AudioListen
           {speed}x
         </button>
       </div>
-      {statusMsg && <p className="mt-1.5 text-[11px] text-muted">{statusMsg}</p>}
+      {statusMsg && (
+        <p role="status" aria-live="polite" className="mt-1.5 text-xs text-muted">
+          {statusMsg}
+        </p>
+      )}
     </div>
   );
 }

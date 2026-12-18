@@ -791,5 +791,230 @@
       }
     ]
   },
-  "records": {}
+  "records": {
+    "IN-07-094": [
+      {
+        "polityId": "entity-union-territory-of-delhi",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Union Territory of Delhi",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "North-Eastern Areas (Reorganisation) Act (Jan 21, 1972)",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "New Delhi administered under Union Territory of Delhi (1972)."
+      }
+    ],
+    "IN-27-519": [
+      {
+        "polityId": "entity-state-of-maharashtra-formed-may-1-1960",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Maharashtra (Formed May 1, 1960)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "North-Eastern Areas (Reorganisation) Act (Jan 21, 1972)",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Mumbai administered under State of Maharashtra (Formed May 1, 1960) (1972)."
+      }
+    ],
+    "IN-19-342": [
+      {
+        "polityId": "entity-state-of-west-bengal",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of West Bengal",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "North-Eastern Areas (Reorganisation) Act (Jan 21, 1972)",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Kolkata administered under State of West Bengal (1972)."
+      }
+    ],
+    "IN-33-603": [
+      {
+        "polityId": "entity-state-of-tamil-nadu",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Tamil Nadu",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "North-Eastern Areas (Reorganisation) Act (Jan 21, 1972)",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Chennai administered under State of Tamil Nadu (1972)."
+      }
+    ],
+    "IN-29-572": [
+      {
+        "polityId": "entity-state-of-mysore",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Mysore",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "North-Eastern Areas (Reorganisation) Act (Jan 21, 1972)",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Bengaluru administered under State of Mysore (1972)."
+      }
+    ],
+    "IN-28-536": [
+      {
+        "polityId": "entity-state-of-andhra-pradesh",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Andhra Pradesh",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "North-Eastern Areas (Reorganisation) Act (Jan 21, 1972)",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Hyderabad administered under State of Andhra Pradesh (1972)."
+      }
+    ],
+    "IN-24-473": [
+      {
+        "polityId": "entity-state-of-gujarat-formed-may-1-1960",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Gujarat (Formed May 1, 1960)",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "North-Eastern Areas (Reorganisation) Act (Jan 21, 1972)",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Ahmedabad administered under State of Gujarat (Formed May 1, 1960) (1972)."
+      }
+    ],
+    "IN-08-110": [
+      {
+        "polityId": "entity-state-of-rajasthan",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Rajasthan",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "North-Eastern Areas (Reorganisation) Act (Jan 21, 1972)",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Jaipur administered under State of Rajasthan (1972)."
+      }
+    ],
+    "IN-09-157": [
+      {
+        "polityId": "entity-state-of-uttar-pradesh",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Uttar Pradesh",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "North-Eastern Areas (Reorganisation) Act (Jan 21, 1972)",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Lucknow administered under State of Uttar Pradesh (1972)."
+      }
+    ],
+    "IN-10-229": [
+      {
+        "polityId": "entity-state-of-bihar",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Bihar",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "North-Eastern Areas (Reorganisation) Act (Jan 21, 1972)",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Patna administered under State of Bihar (1972)."
+      }
+    ],
+    "IN-32-601": [
+      {
+        "polityId": "entity-state-of-kerala",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Kerala",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "North-Eastern Areas (Reorganisation) Act (Jan 21, 1972)",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Thiruvananthapuram administered under State of Kerala (1972)."
+      }
+    ],
+    "IN-18-312": [
+      {
+        "polityId": "entity-state-of-assam",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Assam",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "North-Eastern Areas (Reorganisation) Act (Jan 21, 1972)",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Guwahati administered under State of Assam (1972)."
+      }
+    ],
+    "IN-01-010": [
+      {
+        "polityId": "entity-state-of-jammu-kashmir",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Jammu & Kashmir",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "North-Eastern Areas (Reorganisation) Act (Jan 21, 1972)",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Srinagar administered under State of Jammu & Kashmir (1972)."
+      }
+    ],
+    "IN-03-048": [
+      {
+        "polityId": "entity-state-of-punjab",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "State of Punjab",
+        "areaShareBps": 10000,
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "North-Eastern Areas (Reorganisation) Act (Jan 21, 1972)",
+            "confidence": "high"
+          }
+        ],
+        "transitionNote": "Patiala administered under State of Punjab (1972)."
+      }
+    ]
+  }
 }

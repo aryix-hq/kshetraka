@@ -600,7 +600,7 @@
       ],
       "details": {
         "lokSabha": "7th Lok Sabha — PM Indira Gandhi",
-        "rajyaSabha": "1 seats from Sikkim",
+        "rajyaSabha": "1 seat from Sikkim",
         "keyNationalConstituenciesByParty": {
           "INC(I) (353 seats)": [
             "Rae Bareli",
@@ -650,7 +650,7 @@
       ],
       "details": {
         "lokSabha": "7th Lok Sabha — PM Indira Gandhi",
-        "rajyaSabha": "1 seats from Arunachal Pradesh",
+        "rajyaSabha": "1 seat from Arunachal Pradesh",
         "keyNationalConstituenciesByParty": {
           "INC(I) (353 seats)": [
             "Rae Bareli",
@@ -700,7 +700,7 @@
       ],
       "details": {
         "lokSabha": "7th Lok Sabha — PM Indira Gandhi",
-        "rajyaSabha": "1 seats from Nagaland",
+        "rajyaSabha": "1 seat from Nagaland",
         "keyNationalConstituenciesByParty": {
           "INC(I) (353 seats)": [
             "Rae Bareli",
@@ -750,7 +750,7 @@
       ],
       "details": {
         "lokSabha": "7th Lok Sabha — PM Indira Gandhi",
-        "rajyaSabha": "1 seats from Manipur",
+        "rajyaSabha": "1 seat from Manipur",
         "keyNationalConstituenciesByParty": {
           "INC(I) (353 seats)": [
             "Rae Bareli",
@@ -800,7 +800,7 @@
       ],
       "details": {
         "lokSabha": "7th Lok Sabha — PM Indira Gandhi",
-        "rajyaSabha": "1 seats from Mizoram",
+        "rajyaSabha": "1 seat from Mizoram",
         "keyNationalConstituenciesByParty": {
           "INC(I) (353 seats)": [
             "Rae Bareli",
@@ -850,7 +850,7 @@
       ],
       "details": {
         "lokSabha": "7th Lok Sabha — PM Indira Gandhi",
-        "rajyaSabha": "1 seats from Tripura",
+        "rajyaSabha": "1 seat from Tripura",
         "keyNationalConstituenciesByParty": {
           "INC(I) (353 seats)": [
             "Rae Bareli",
@@ -900,7 +900,7 @@
       ],
       "details": {
         "lokSabha": "7th Lok Sabha — PM Indira Gandhi",
-        "rajyaSabha": "1 seats from Meghalaya",
+        "rajyaSabha": "1 seat from Meghalaya",
         "keyNationalConstituenciesByParty": {
           "INC(I) (353 seats)": [
             "Rae Bareli",
@@ -1550,7 +1550,7 @@
       ],
       "details": {
         "lokSabha": "7th Lok Sabha — PM Indira Gandhi",
-        "rajyaSabha": "1 seats from Goa",
+        "rajyaSabha": "1 seat from Goa",
         "keyNationalConstituenciesByParty": {
           "INC(I) (353 seats)": [
             "Rae Bareli",
@@ -1750,7 +1750,7 @@
       ],
       "details": {
         "lokSabha": "7th Lok Sabha — PM Indira Gandhi",
-        "rajyaSabha": "1 seats from Puducherry",
+        "rajyaSabha": "1 seat from Puducherry",
         "keyNationalConstituenciesByParty": {
           "INC(I) (353 seats)": [
             "Rae Bareli",
@@ -1843,52 +1843,409 @@
   },
   "records": {
     "IN-07-094": {
-      "primaryCategoryId": "inc-upa",
-      "summary": "New Delhi (1980): 7th Lok Sabha — Indian National Congress (I) forms the Union Government with Indira Gandhi as Prime Minister.",
+      "primaryCategoryId": "regional-north",
+      "summary": "New Delhi (1980 Lok Sabha — NEW DELHI): Won by ATAL BIHARI VAJPAYEE (JNP), margin 5,045.",
       "tags": [
-        "7th Lok Sabha",
-        "Indira Gandhi",
-        "Indian National Congress (I)"
+        "JNP",
+        "New Delhi",
+        "NEW DELHI"
       ],
       "details": {
         "lokSabha": "7th Lok Sabha",
         "primeMinister": "Indira Gandhi",
-        "coalition": "Indian National Congress (I)",
-        "constituenciesByParty": {
-          "INC(I) (353 seats)": [
-            "Rae Bareli",
-            "Medak",
-            "Amethi",
-            "New Delhi",
-            "Bombay South",
-            "Bangalore South",
-            "Baramati"
-          ],
-          "Janata Party (Secular) (41 seats)": [
-            "Baghpat",
-            "Mainpuri",
-            "Sambhal",
-            "Muzaffarnagar"
-          ],
-          "CPI(M) (37 seats)": [
-            "Jadavpur",
-            "Diamond Harbour",
-            "Burdwan",
-            "Palakkad",
-            "Tripura West"
-          ],
-          "Janata Party (31 seats)": [
-            "Gwalior",
-            "Bombay North East",
-            "Jaipur",
-            "Patna"
-          ]
-        },
-        "winningParty": "INC(I)"
+        "constituency": "NEW DELHI",
+        "winner": "ATAL BIHARI VAJPAYEE",
+        "winningParty": "JNP",
+        "margin": "5045"
       },
       "sources": [
         {
           "sourceId": "eci-india",
+          "pageOrSection": "1980 Lok Sabha (NEW DELHI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-197": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Varanasi (1980 Lok Sabha — VARANASI): Won by KAMALAPATI (INC), margin 24,735.",
+      "tags": [
+        "INC",
+        "Varanasi",
+        "VARANASI"
+      ],
+      "details": {
+        "lokSabha": "7th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "VARANASI",
+        "winner": "KAMALAPATI",
+        "winningParty": "INC",
+        "margin": "24735"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1980 Lok Sabha (VARANASI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-157": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Lucknow (1980 Lok Sabha — LUCKNOW): Won by SHEILA KAUL (INC), margin 30,382.",
+      "tags": [
+        "INC",
+        "Lucknow",
+        "LUCKNOW"
+      ],
+      "details": {
+        "lokSabha": "7th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "LUCKNOW",
+        "winner": "SHEILA KAUL",
+        "winningParty": "INC",
+        "margin": "30382"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1980 Lok Sabha (LUCKNOW)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-158": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Rae Bareli (1980 Lok Sabha — RAE BARELI): Won by INDIRA GANDHI (INC), margin 173,654.",
+      "tags": [
+        "INC",
+        "Rae Bareli",
+        "RAE BARELI"
+      ],
+      "details": {
+        "lokSabha": "7th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "RAE BARELI",
+        "winner": "INDIRA GANDHI",
+        "winningParty": "INC",
+        "margin": "173654"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1980 Lok Sabha (RAE BARELI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-473": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Ahmedabad (1980 Lok Sabha — GANDHINAGAR): Won by AMRIT MOHANAL PATEL (INC), margin 49,217.",
+      "tags": [
+        "INC",
+        "Ahmedabad",
+        "GANDHINAGAR"
+      ],
+      "details": {
+        "lokSabha": "7th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "GANDHINAGAR",
+        "winner": "AMRIT MOHANAL PATEL",
+        "winningParty": "INC",
+        "margin": "49217"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1980 Lok Sabha (GANDHINAGAR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-505": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Nagpur (1980 Lok Sabha — NAGPUR): Won by DHOTE JAMBUWANT BAPURAO (INC), margin 126,443.",
+      "tags": [
+        "INC",
+        "Nagpur",
+        "NAGPUR"
+      ],
+      "details": {
+        "lokSabha": "7th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "NAGPUR",
+        "winner": "DHOTE JAMBUWANT BAPURAO",
+        "winningParty": "INC",
+        "margin": "126443"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1980 Lok Sabha (NAGPUR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-519": {
+      "primaryCategoryId": "regional-north",
+      "summary": "Mumbai (1980 Lok Sabha — BOMBAY SOUTH): Won by RAJDA RATASINH GOKULDAS (JNP), margin 15,170.",
+      "tags": [
+        "JNP",
+        "Mumbai",
+        "BOMBAY SOUTH"
+      ],
+      "details": {
+        "lokSabha": "7th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "BOMBAY SOUTH",
+        "winner": "RAJDA RATASINH GOKULDAS",
+        "winningParty": "JNP",
+        "margin": "15170"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1980 Lok Sabha (BOMBAY SOUTH)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-572": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Bengaluru (1980 Lok Sabha — BANGALORE NORTH): Won by C.K. JAFFAR SHARIEF (INC), margin 116,535.",
+      "tags": [
+        "INC",
+        "Bengaluru",
+        "BANGALORE NORTH"
+      ],
+      "details": {
+        "lokSabha": "7th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "BANGALORE NORTH",
+        "winner": "C.K. JAFFAR SHARIEF",
+        "winningParty": "INC",
+        "margin": "116535"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1980 Lok Sabha (BANGALORE NORTH)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-603": {
+      "primaryCategoryId": "regional-south",
+      "summary": "Chennai (1980 Lok Sabha — MADRAS NORTH): Won by LAKSHMANAN G. (DMK), margin 99,318.",
+      "tags": [
+        "DMK",
+        "Chennai",
+        "MADRAS NORTH"
+      ],
+      "details": {
+        "lokSabha": "7th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "MADRAS NORTH",
+        "winner": "LAKSHMANAN G.",
+        "winningParty": "DMK",
+        "margin": "99318"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1980 Lok Sabha (MADRAS NORTH)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-342": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Kolkata (1980 Lok Sabha — CALCUTTA NORTH WEST): Won by ASHOKE KUMAR SEN (INC), margin 43,833.",
+      "tags": [
+        "INC",
+        "Kolkata",
+        "CALCUTTA NORTH WEST"
+      ],
+      "details": {
+        "lokSabha": "7th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "CALCUTTA NORTH WEST",
+        "winner": "ASHOKE KUMAR SEN",
+        "winningParty": "INC",
+        "margin": "43833"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1980 Lok Sabha (CALCUTTA NORTH WEST)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-536": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Hyderabad (1980 Lok Sabha — HYDERABAD): Won by K.S. NARAYANA (INC), margin 31,564.",
+      "tags": [
+        "INC",
+        "Hyderabad",
+        "HYDERABAD"
+      ],
+      "details": {
+        "lokSabha": "7th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "HYDERABAD",
+        "winner": "K.S. NARAYANA",
+        "winningParty": "INC",
+        "margin": "31564"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1980 Lok Sabha (HYDERABAD)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-229": {
+      "primaryCategoryId": "left-front",
+      "summary": "Patna (1980 Lok Sabha — PATNA): Won by RAMAVATAR SHASTRI (CPI), margin 20,413.",
+      "tags": [
+        "CPI",
+        "Patna",
+        "PATNA"
+      ],
+      "details": {
+        "lokSabha": "7th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "PATNA",
+        "winner": "RAMAVATAR SHASTRI",
+        "winningParty": "CPI",
+        "margin": "20413"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1980 Lok Sabha (PATNA)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-601": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Thiruvananthapuram (1980 Lok Sabha — TRIVANDRUM): Won by A. NEELALOHITHADASAN NADAR (INC), margin 107,057.",
+      "tags": [
+        "INC",
+        "Thiruvananthapuram",
+        "TRIVANDRUM"
+      ],
+      "details": {
+        "lokSabha": "7th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "TRIVANDRUM",
+        "winner": "A. NEELALOHITHADASAN NADAR",
+        "winningParty": "INC",
+        "margin": "107057"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1980 Lok Sabha (TRIVANDRUM)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-110": {
+      "primaryCategoryId": "regional-north",
+      "summary": "Jaipur (1980 Lok Sabha — JAIPUR): Won by SATISH CHANDRA AGARWAL (JNP), margin 4,684.",
+      "tags": [
+        "JNP",
+        "Jaipur",
+        "JAIPUR"
+      ],
+      "details": {
+        "lokSabha": "7th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "JAIPUR",
+        "winner": "SATISH CHANDRA AGARWAL",
+        "winningParty": "JNP",
+        "margin": "4684"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1980 Lok Sabha (JAIPUR)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-439": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Indore (1980 Lok Sabha — INDORE): Won by PRAKASH CHAND SETHI (INC), margin 64,733.",
+      "tags": [
+        "INC",
+        "Indore",
+        "INDORE"
+      ],
+      "details": {
+        "lokSabha": "7th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "INDORE",
+        "winner": "PRAKASH CHAND SETHI",
+        "winningParty": "INC",
+        "margin": "64733"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1980 Lok Sabha (INDORE)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-385": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Puri (1980 Lok Sabha — PURI): Won by BRAJAMOHAN MOHANTY (INC), margin 121,803.",
+      "tags": [
+        "INC",
+        "Puri",
+        "PURI"
+      ],
+      "details": {
+        "lokSabha": "7th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "PURI",
+        "winner": "BRAJAMOHAN MOHANTY",
+        "winningParty": "INC",
+        "margin": "121803"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1980 Lok Sabha (PURI)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03-048": {
+      "primaryCategoryId": "inc-upa",
+      "summary": "Patiala (1980 Lok Sabha — PATIALA): Won by AMARENDER SINGH (INC), margin 78,979.",
+      "tags": [
+        "INC",
+        "Patiala",
+        "PATIALA"
+      ],
+      "details": {
+        "lokSabha": "7th Lok Sabha",
+        "primeMinister": "Indira Gandhi",
+        "constituency": "PATIALA",
+        "winner": "AMARENDER SINGH",
+        "winningParty": "INC",
+        "margin": "78979"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "1980 Lok Sabha (PATIALA)",
           "confidence": "high"
         }
       ]

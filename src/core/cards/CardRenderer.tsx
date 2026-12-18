@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import type {
   CulturalDataset,
   CulturalRegionRecord,
@@ -81,6 +82,10 @@ interface CulturalCardProps {
 export function CulturalDetailCard({ dataset, record }: CulturalCardProps) {
   const category = dataset.categories[record.primaryCategoryId];
   const heroMedia = record.media?.[0];
+  const [failedImgUrl, setFailedImgUrl] = useState<string | null>(null);
+  useEffect(() => {
+    setFailedImgUrl(null);
+  }, [heroMedia?.url]);
 
   return (
     <div className="space-y-3 rounded-lg border border-[var(--border-subtle)] bg-elevated p-3">
@@ -89,17 +94,22 @@ export function CulturalDetailCard({ dataset, record }: CulturalCardProps) {
           key={heroMedia.url}
           className="overflow-hidden rounded-lg border border-[var(--border-subtle)] bg-surface"
         >
-          <img
-            src={heroMedia.url}
-            alt={heroMedia.caption}
-            loading="lazy"
-            referrerPolicy="no-referrer"
-            className="h-36 w-full object-cover"
-            onError={(e) => {
-              (e.currentTarget.parentElement as HTMLElement).style.display = "none";
-            }}
-          />
-          <figcaption className="flex items-center justify-between gap-2 px-2.5 py-1.5 text-[10px] text-muted">
+          {failedImgUrl === heroMedia.url ? (
+            <div className="flex h-36 w-full flex-col items-center justify-center gap-1 bg-subtle px-3 text-center text-xs text-muted">
+              <span>Image preview unavailable</span>
+              <span className="max-w-full truncate text-secondary">{heroMedia.caption}</span>
+            </div>
+          ) : (
+            <img
+              src={heroMedia.url}
+              alt={heroMedia.caption}
+              loading="lazy"
+              referrerPolicy="no-referrer"
+              className="h-36 w-full object-cover"
+              onError={() => setFailedImgUrl(heroMedia.url)}
+            />
+          )}
+          <figcaption className="flex items-center justify-between gap-2 px-2.5 py-1.5 text-xs text-muted">
             <span className="truncate">{heroMedia.caption}</span>
             <a
               href={heroMedia.sourceUrl}
