@@ -3,6 +3,15 @@ import path from "node:path";
 import type { PluginsCatalogFile } from "../src/types/plugin";
 import { readJson, ROOT } from "./shared";
 
+function escapeHtml(str: string): string {
+  return str
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
 function escapeJsonLd(obj: unknown): string {
   return JSON.stringify(obj)
     .replace(/</g, "\\u003c")
@@ -14,24 +23,27 @@ function buildShell(
   templateHtml: string,
   opts: { title: string; description: string; canonicalPath: string; jsonLd: unknown; gscToken?: string }
 ): string {
-  const canonicalUrl = `https://www.kshetraka.in${opts.canonicalPath}`;
+  const safeTitle = escapeHtml(opts.title);
+  const safeDesc = escapeHtml(opts.description);
+  const canonicalUrl = escapeHtml(`https://www.kshetraka.in${opts.canonicalPath}`);
   const gscMeta = opts.gscToken
-    ? `<meta name="google-site-verification" content="${opts.gscToken}" />`
+    ? `<meta name="google-site-verification" content="${escapeHtml(opts.gscToken)}" />`
     : "";
   const extraHead = `
     <link rel="canonical" href="${canonicalUrl}" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="${opts.title}" />
-    <meta property="og:description" content="${opts.description}" />
+    <meta property="og:title" content="${safeTitle}" />
+    <meta property="og:description" content="${safeDesc}" />
     <meta property="og:url" content="${canonicalUrl}" />
     ${gscMeta}
     <script type="application/ld+json">${escapeJsonLd(opts.jsonLd)}</script>
   `;
 
   return templateHtml
-    .replace(/<title>.*?<\/title>/, `<title>${opts.title}</title>`)
-    .replace(/<meta\s+name="description"[^>]*>/, `<meta name="description" content="${opts.description}" />`)
-    .replace("</head>", `${extraHead}\n  </head>`);
+    .replace(/<link\s+rel="canonical"[^>]*>\s*/i, "")
+    .replace(/<title>.*?<\/title>/, () => `<title>${safeTitle}</title>`)
+    .replace(/<meta\s+name="description"[^>]*>/, () => `<meta name="description" content="${safeDesc}" />`)
+    .replace("</head>", () => `${extraHead}\n  </head>`);
 }
 
 function main() {

@@ -148,7 +148,7 @@ export function MapCanvas({
 
     for (const feat of fc.features) {
       const props = (feat.properties ?? {}) as Record<string, unknown>;
-      const regionId = String(feat.id ?? props.regionId ?? "");
+      const regionId = String(props.regionId ?? feat.id ?? "");
       if (!regionId) continue;
       const svgPath = strGen(feat) ?? "";
       const p2d = new Path2D(svgPath);

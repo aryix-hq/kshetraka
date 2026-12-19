@@ -14,10 +14,20 @@ function main() {
   let checkedPlugins = 0;
   let totalRecords = 0;
   let totalMedia = 0;
+  let totalCitations = 0;
 
   for (const dir of findPluginDirs()) {
     const manifest = readJson<PluginManifest>(path.join(dir, "manifest.json"));
     if (manifest.domain === "polities") continue;
+
+    if (!manifest.licenseMetadata?.licenseCode) {
+      errors.push(`${manifest.id}: missing manifest licenseCode`);
+    }
+    if (!manifest.sources || manifest.sources.length === 0) {
+      errors.push(`${manifest.id}: missing manifest sources`);
+    } else {
+      totalCitations += manifest.sources.length;
+    }
 
     const data = readJson<CulturalDataset>(path.join(dir, "data.json"));
     checkedPlugins += 1;
@@ -87,7 +97,7 @@ function main() {
   }
 
   console.log(
-    `qa:themes PASSED (${checkedPlugins} active non-polity themes, ${totalRecords} district records, ${totalMedia} verified CC images, 100% audio coverage)`
+    `qa:themes PASSED (${checkedPlugins} active non-polity themes, ${totalRecords} district records, ${totalCitations} manifest citations, ${totalMedia} verified CC images, 100% audio coverage)`
   );
 }
 

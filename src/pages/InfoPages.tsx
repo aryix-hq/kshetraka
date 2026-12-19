@@ -277,7 +277,11 @@ export function InfoPages({ route, onClose }: InfoPagesProps) {
                   release it under CC BY 4.0 to Project Kshetraka Atlas.
                 </span>
               </label>
-              {corrError && <p className="text-xs text-[#F28474]">{corrError}</p>}
+              {corrError && (
+                <p role="alert" className="text-xs font-medium text-red-500">
+                  {corrError}
+                </p>
+              )}
               <button
                 type="submit"
                 className="min-h-11 rounded-lg bg-[var(--accent-primary)] px-4 text-xs font-semibold text-[var(--text-inverse)] hover:bg-[var(--accent-primary-hover)]"

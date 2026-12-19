@@ -137,7 +137,8 @@ export function ElectionsPanel({
         const res = await fetch("/geo/india-pc-2008.topo.json");
         if (res.ok && !cancelled) setPcTopo(await res.json());
       }
-      const shardRes = await fetch(`/data/elections/ls/${lsYear}.json`);
+      const lsTargetYr = lsYear === 1952 ? 1951 : lsYear;
+      const shardRes = await fetch(`/data/elections/ls/${lsTargetYr}.json`);
       if (shardRes.ok && !cancelled) {
         setLsShard(await shardRes.json());
         setPartyFilter(null);
@@ -228,18 +229,28 @@ export function ElectionsPanel({
       }
       onMapOverlayChange({ topology: acTopos[topoKey], fills, meta });
     } else if (mode === "rajya-sabha" && rsShard && regionsIndex) {
+      const TELANGANA_DISTS = new Set([
+        "IN-28-532", "IN-28-533", "IN-28-534", "IN-28-535", "IN-28-536",
+        "IN-28-537", "IN-28-538", "IN-28-539", "IN-28-540", "IN-28-541"
+      ]);
       const fills: Record<string, string> = {};
       const meta: Record<string, { name: string; stateName: string; stateCode?: string }> = {};
       for (const [rid, reg] of Object.entries(regionsIndex.regions)) {
-        const sc = reg.stateCode === "IN-99" ? "IN-01" : reg.stateCode;
+        const sc =
+          rsShard.year >= 2014 && TELANGANA_DISTS.has(rid)
+            ? "IN-36"
+            : reg.stateCode === "IN-99"
+              ? "IN-01"
+              : reg.stateCode;
         const st = rsShard.states[sc];
+        const dispState = sc === "IN-36" ? "Telangana" : reg.stateName;
         if (st) {
           fills[rid] =
             partyFilter && st.dominantParty !== partyFilter ? "rgba(120,110,96,0.2)" : st.color;
           meta[rid] = {
-            name: `${reg.stateName} (${st.dominantParty} · ${st.totalStateSeats} RS seats)`,
+            name: `${dispState} (${st.dominantParty} · ${st.totalStateSeats} RS seats)`,
             stateName: reg.name,
-            stateCode: reg.stateCode
+            stateCode: sc
           };
         }
       }
@@ -285,7 +296,16 @@ export function ElectionsPanel({
     if (mode !== "rajya-sabha" || !rsShard || !selectedRegionId || !regionsIndex) return null;
     const reg = regionsIndex.regions[selectedRegionId];
     if (!reg) return null;
-    const sc = reg.stateCode === "IN-99" ? "IN-01" : reg.stateCode;
+    const TELANGANA_DISTS = new Set([
+      "IN-28-532", "IN-28-533", "IN-28-534", "IN-28-535", "IN-28-536",
+      "IN-28-537", "IN-28-538", "IN-28-539", "IN-28-540", "IN-28-541"
+    ]);
+    const sc =
+      rsShard.year >= 2014 && TELANGANA_DISTS.has(selectedRegionId)
+        ? "IN-36"
+        : reg.stateCode === "IN-99"
+          ? "IN-01"
+          : reg.stateCode;
     return rsShard.states[sc] ?? null;
   }, [mode, rsShard, selectedRegionId, regionsIndex]);
 

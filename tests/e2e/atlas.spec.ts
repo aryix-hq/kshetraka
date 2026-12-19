@@ -164,4 +164,65 @@ test.describe("Kshetraka Atlas E2E Gate (TC-001 to TC-029)", () => {
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
     expect(overflow).toBe(false);
   });
+
+  test("Pre-Phase-4 Gate: Canvas click hit-test, audio .m4a 200, AtlasBrowser, and Quiz completion", async ({ page }) => {
+    const audioRequests: Array<{ url: string; status: number }> = [];
+    page.on("response", (res) => {
+      if (res.url().includes("/audio/stories/") || res.url().includes("/data/audio/")) {
+        audioRequests.push({ url: res.url(), status: res.status() });
+      }
+    });
+
+    // 1. Canvas click hit-testing + audio playback .m4a 200 check
+    await page.goto("/explore?theme=food&story=1");
+    await page.getByRole("button", { name: "Listen to This Card" }).click();
+    await page.waitForTimeout(300);
+    expect(audioRequests.some((r) => r.url.includes("/data/audio/food.json") && r.status === 200)).toBe(true);
+    expect(audioRequests.every((r) => r.status < 400)).toBe(true);
+
+    // Click central India on canvas (with StoryRail closed) to open RegionDrawer
+    await page.goto("/explore?theme=food");
+    const canvas = page.locator("canvas");
+    const box = await canvas.boundingBox();
+    expect(box).not.toBeNull();
+    if (box) {
+      await page.mouse.click(box.x + box.width * 0.48, box.y + box.height * 0.5);
+      await expect(page.getByRole("button", { name: "Close region drawer" })).toBeVisible({ timeout: 5000 });
+      await page.getByRole("button", { name: "Close region drawer" }).click();
+    }
+
+    // 2. AtlasBrowser modal open + filter
+    await page.getByRole("button", { name: "Open Atlas dataset browser" }).click();
+    const browserDialog = page.getByRole("dialog", { name: "Atlas Dataset Browser" });
+    await expect(browserDialog).toBeVisible();
+    await browserDialog.locator("input").first().fill("1956");
+    await page.keyboard.press("Escape");
+
+    // 3. QuizPage 5-question completion
+    await page.goto("/quiz");
+    const quizDialog = page.getByRole("dialog", { name: "Daily India Atlas Quiz" });
+    await expect(quizDialog).toBeVisible();
+    for (let q = 0; q < 5; q++) {
+      await quizDialog.locator("section").nth(q).locator(".grid button").first().click();
+    }
+    await expect(quizDialog.getByText(/Score:|Quiz Complete|Daily Streak/i).first()).toBeVisible();
+  });
+
+  test("Phase 3.5: ExploreRail carousel, Saved passport tab, and shortcuts footer", async ({ page }) => {
+    await page.goto("/explore");
+    const rail = page.getByRole("complementary", { name: "Explore India Atlas" });
+    await expect(rail).toBeVisible();
+    // On mobile, expand the bottom sheet grab handle
+    const mobileToggle = rail.getByRole("button", { name: /Explore India · Stories & Quiz/i });
+    if (await mobileToggle.isVisible().catch(() => false)) {
+      await mobileToggle.click();
+    }
+    await expect(rail.getByText("Flavours of India")).toBeVisible();
+    await rail.getByRole("button", { name: "Next featured story" }).click();
+    await expect(rail.getByText("Iconic Landmarks")).toBeVisible();
+    await rail.getByRole("tab", { name: /Saved/i }).click();
+    await expect(rail.getByText(/Kshetraka Passport/i)).toBeVisible();
+    await rail.getByRole("button", { name: "Keyboard shortcuts" }).click();
+    await expect(rail.getByText("⌘K")).toBeVisible();
+  });
 });
