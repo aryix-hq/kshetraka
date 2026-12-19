@@ -119,10 +119,12 @@ export function AudioListenBar({ defaultLocale, tracks, regionKey }: AudioListen
         return;
       }
       const voices = window.speechSynthesis.getVoices();
-      const baseLang = activeTrack.locale.split("-")[0].toLowerCase();
+      const targetLocale = activeTrack.locale.toLowerCase();
+      const baseLang = targetLocale.split("-")[0];
       const matchVoice =
-        voices.find((v) => v.lang.toLowerCase().startsWith("en-in")) ??
-        voices.find((v) => v.lang.toLowerCase().startsWith(baseLang));
+        voices.find((v) => v.lang.toLowerCase() === targetLocale) ??
+        voices.find((v) => v.lang.toLowerCase().startsWith(baseLang)) ??
+        (baseLang === "en" ? voices.find((v) => v.lang.toLowerCase().startsWith("en-in")) : undefined);
 
       try {
         let text = activeTrack.inlineText ?? "";

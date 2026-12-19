@@ -13,6 +13,7 @@ interface DynamicLegendProps {
   onToggleFilter: (id: string) => void;
   onClearFilters: () => void;
   collapsed?: boolean;
+  variant?: "panel" | "pill";
 }
 
 export function DynamicLegend({
@@ -20,11 +21,57 @@ export function DynamicLegend({
   activeFilterIds,
   onToggleFilter,
   onClearFilters,
-  collapsed = false
+  collapsed = false,
+  variant = "panel"
 }: DynamicLegendProps) {
   const [isCollapsed, setIsCollapsed] = useState(collapsed);
 
   if (items.length === 0) return null;
+
+  if (variant === "pill") {
+    return (
+      <aside
+        aria-label="Map Legend"
+        className="pointer-events-auto flex max-w-full items-center gap-1 overflow-x-auto rounded-full border border-[var(--border-subtle)] bg-surface/95 px-2.5 py-1 shadow-lg"
+      >
+        {items.map((item) => {
+          const isSelected = activeFilterIds.has(item.id);
+          const isDimmed = activeFilterIds.size > 0 && !isSelected;
+          return (
+            <button
+              key={item.id}
+              type="button"
+              onClick={() => onToggleFilter(item.id)}
+              aria-pressed={isSelected}
+              className={`flex min-h-9 shrink-0 items-center gap-1.5 rounded-full px-2.5 text-xs font-medium transition ${
+                isSelected
+                  ? "bg-subtle text-primary ring-1 ring-[var(--accent-primary)]"
+                  : isDimmed
+                    ? "text-muted opacity-55 hover:bg-subtle/60"
+                    : "text-secondary hover:bg-subtle hover:text-primary"
+              }`}
+            >
+              <span
+                aria-hidden="true"
+                className="h-2.5 w-2.5 shrink-0 rounded-full border border-[var(--border-strong)]"
+                style={{ backgroundColor: item.color }}
+              />
+              <span className="whitespace-nowrap">{item.label}</span>
+            </button>
+          );
+        })}
+        {activeFilterIds.size > 0 && (
+          <button
+            type="button"
+            onClick={onClearFilters}
+            className="min-h-9 shrink-0 rounded-full px-2.5 text-xs font-semibold text-accent hover:bg-subtle"
+          >
+            Clear
+          </button>
+        )}
+      </aside>
+    );
+  }
 
   return (
     <aside

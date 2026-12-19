@@ -4,6 +4,7 @@ import { AttributionBar } from "./core/AttributionBar";
 import { preloadDomainAudio } from "./core/audioUrl";
 import { DynamicLegend } from "./core/DynamicLegend";
 import { ElectionsPanel } from "./core/ElectionsPanel";
+import { ExploreRail } from "./core/ExploreRail";
 import { AtlasBrowser } from "./core/AtlasBrowser";
 import { MapCanvas } from "./core/MapCanvas";
 import { resolvePaletteHex, type ThemeMode } from "./core/palettes";
@@ -66,7 +67,7 @@ export function App() {
     if (themeParam) return themeParam;
     const matchLayer = window.location.pathname.match(/^\/layer\/([a-z0-9-]+)/);
     if (matchLayer) return matchLayer[1];
-    const matchYear = window.location.pathname.match(/^\/year\/(\d{3,4})/);
+    const matchYear = window.location.pathname.match(/^\/year\/(-?\d{1,4}|[0-9]+bce)/i);
     if (matchYear) return `polities-${matchYear[1]}`;
     return null;
   });
@@ -335,10 +336,10 @@ export function App() {
     return { topology: domainGeo.topology, fills, meta: domainGeo.meta };
   }, [domainGeo, activeManifest?.id, legendItems, activeFilterIds]);
 
-  const HISTORIC_POLITY_YEARS = new Set([1947, 1950, 1953, 1954, 1956, 1960, 1962, 1963, 1966, 1971, 1972]);
   const isHistoricPolity =
     activeManifest?.domain === "polities" &&
-    Boolean(activeManifest.year && HISTORIC_POLITY_YEARS.has(activeManifest.year));
+    typeof activeManifest.year === "number" &&
+    activeManifest.year <= 1972;
 
   useEffect(() => {
     if (!isHistoricPolity || !activeManifest) {
@@ -434,15 +435,6 @@ export function App() {
   const pluginsList = catalog?.plugins ?? [];
   const timeSeriesPlugins = pluginsList.filter((p) => p.temporalMode === "time-series");
 
-  // Group quick-start pills by domain (1 pill per dataset domain instead of listing every year)
-  const quickStartPlugins = useMemo(() => {
-    const byDomain = new Map<string, (typeof pluginsList)[number]>();
-    for (const p of pluginsList) {
-      byDomain.set(p.domain, p);
-    }
-    return Array.from(byDomain.values());
-  }, [pluginsList]);
-
   const enterExplore = (pluginId?: string, openStory = false) => {
     setInMapView(true);
     setInitialStoryOpen(openStory);
@@ -464,6 +456,12 @@ export function App() {
     activeManifest?.domain === "centre-elections" ||
     activeManifest?.domain === "state-elections" ||
     activeManifest?.domain === "rajya-sabha";
+
+  const usePillLegend =
+    !isElectionDomain &&
+    activeManifest?.temporalMode !== "time-series" &&
+    legendItems.length > 0 &&
+    legendItems.length <= 8;
 
   useEffect(() => {
     if (activeManifest?.domain) {
@@ -717,29 +715,18 @@ export function App() {
         </nav>
       </header>
 
-      {!activePluginId && quickStartPlugins.length > 0 && (
-        <div
-          aria-label="Quick-Start Datasets"
-          className="pointer-events-none fixed right-4 bottom-14 left-4 z-20 flex flex-wrap justify-center gap-2"
-        >
-          {quickStartPlugins.map((p) => (
-            <button
-              key={p.id}
-              type="button"
-              onClick={() => handleSelectPlugin(p.id)}
-              className="pointer-events-auto min-h-11 rounded-full border border-[var(--border-strong)] bg-surface/95 px-4 text-xs font-medium text-primary shadow-md hover:border-[var(--accent-primary)]"
-            >
-              {p.domain === "polities" ? "Polities & States (1947–2026)" : p.name}
-            </button>
-          ))}
-          <button
-            type="button"
-            onClick={handleSurpriseMe}
-            className="pointer-events-auto min-h-11 rounded-full bg-[var(--accent-primary)] px-4 text-xs font-semibold text-[var(--text-inverse)] shadow-md hover:bg-[var(--accent-primary-hover)]"
-          >
-            Surprise Me
-          </button>
-        </div>
+      {!activePluginId && !selectedRegion && (
+        <ExploreRail
+          pluginCount={pluginsList.length}
+          regionsIndex={regionsIndex}
+          onSelectPlugin={(id, openStory) => enterExplore(id, Boolean(openStory))}
+          onJumpRegion={(rid) => {
+            handleSelectRegion(rid);
+            setFlyToRegionId(rid);
+          }}
+          onOpenQuiz={() => setQuizOpen(true)}
+          onSurpriseMe={handleSurpriseMe}
+        />
       )}
 
       <div
@@ -786,15 +773,33 @@ export function App() {
                 setFlyToRegionId(rid);
               }}
             />
-            <DynamicLegend
-              items={legendItems}
-              activeFilterIds={activeFilterIds}
-              onToggleFilter={toggleFilter}
-              onClearFilters={() => setActiveFilterIds(new Set())}
-            />
+            {!usePillLegend && (
+              <DynamicLegend
+                items={legendItems}
+                activeFilterIds={activeFilterIds}
+                onToggleFilter={toggleFilter}
+                onClearFilters={() => setActiveFilterIds(new Set())}
+              />
+            )}
           </>
         )}
       </div>
+
+      {usePillLegend && (
+        <div
+          className={`pointer-events-none fixed right-3 bottom-12 left-3 z-20 flex justify-center md:left-[380px] ${
+            selectedRegion ? "md:right-[400px]" : "md:right-20"
+          }`}
+        >
+          <DynamicLegend
+            variant="pill"
+            items={legendItems}
+            activeFilterIds={activeFilterIds}
+            onToggleFilter={toggleFilter}
+            onClearFilters={() => setActiveFilterIds(new Set())}
+          />
+        </div>
+      )}
 
       {!isElectionDomain && (
         <div

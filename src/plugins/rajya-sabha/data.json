@@ -615,6 +615,279 @@
         }
       ],
       "primaryCategoryId": "Regional / Other"
+    },
+    "IN-27-519": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "Mumbai (Maharashtra Rajya Sabha Delegation): 19 elected seats. MPs include Vinod Tawde (IND), Maya Ivnate (IND), Ashok Chavan (IND).",
+      "tags": [
+        "rajya sabha",
+        "Mumbai",
+        "Maharashtra"
+      ],
+      "details": {
+        "totalStateSeats": "19",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States — Maharashtra",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-342": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "Kolkata (West Bengal Rajya Sabha Delegation): 16 elected seats. MPs include Babul Supriyo (IND), Menaka Guruswamy (IND), Rajeev Kumar (IND).",
+      "tags": [
+        "rajya sabha",
+        "Kolkata",
+        "West Bengal"
+      ],
+      "details": {
+        "totalStateSeats": "16",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States — West Bengal",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-603": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "Chennai (Tamil Nadu Rajya Sabha Delegation): 18 elected seats. MPs include Tiruchi Siva (IND), Constandine Ravindran (IND), Rajathi (IND).",
+      "tags": [
+        "rajya sabha",
+        "Chennai",
+        "Tamil Nadu"
+      ],
+      "details": {
+        "totalStateSeats": "18",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States — Tamil Nadu",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-572": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "Bengaluru (Karnataka Rajya Sabha Delegation): 12 elected seats. MPs include Mallikarjun Kharge (IND), Pawan Khera (IND), Mansoor Ali Khan (IND).",
+      "tags": [
+        "rajya sabha",
+        "Bengaluru",
+        "Karnataka"
+      ],
+      "details": {
+        "totalStateSeats": "12",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States — Karnataka",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-536": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "Hyderabad (Telangana Rajya Sabha Delegation): 7 elected seats. MPs include Vem Narender Reddy (IND), Abhishek Singhvi (IND), M. Anil Kumar Yadav (IND).",
+      "tags": [
+        "rajya sabha",
+        "Hyderabad",
+        "Telangana"
+      ],
+      "details": {
+        "totalStateSeats": "7",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States — Telangana",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-473": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "Ahmedabad (Gujarat Rajya Sabha Delegation): 11 elected seats. MPs include Rajesh Shukla (IND), Mukesh Rathwa (IND), Mansingh Parmar (IND).",
+      "tags": [
+        "rajya sabha",
+        "Ahmedabad",
+        "Gujarat"
+      ],
+      "details": {
+        "totalStateSeats": "11",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States — Gujarat",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-110": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "Jaipur (Rajasthan Rajya Sabha Delegation): 10 elected seats. MPs include Satish Poonia (IND), Alka Gurjar (IND), Chunnilal Garasiya (IND).",
+      "tags": [
+        "rajya sabha",
+        "Jaipur",
+        "Rajasthan"
+      ],
+      "details": {
+        "totalStateSeats": "10",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States — Rajasthan",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-157": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "Lucknow (Uttar Pradesh Rajya Sabha Delegation): 31 elected seats. MPs include Dharmpal Singh (IND), Radha Kant Ojha (IND), Prakash Pal (IND).",
+      "tags": [
+        "rajya sabha",
+        "Lucknow",
+        "Uttar Pradesh"
+      ],
+      "details": {
+        "totalStateSeats": "31",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States — Uttar Pradesh",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-229": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "Patna (Bihar Rajya Sabha Delegation): 16 elected seats. MPs include Nitin Nabin (IND), Shivesh Kumar (IND), Dharamshila Gupta (IND).",
+      "tags": [
+        "rajya sabha",
+        "Patna",
+        "Bihar"
+      ],
+      "details": {
+        "totalStateSeats": "16",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States — Bihar",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-601": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "Thiruvananthapuram (Kerala Rajya Sabha Delegation): 9 elected seats. MPs include A. A. Rahim (IND), V. Sivadasan (IND), John Brittas (IND).",
+      "tags": [
+        "rajya sabha",
+        "Thiruvananthapuram",
+        "Kerala"
+      ],
+      "details": {
+        "totalStateSeats": "9",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States — Kerala",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18-312": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "Guwahati (Assam Rajya Sabha Delegation): 7 elected seats. MPs include Jogen Mohan (IND), Terash Gowalla (IND), Kanad Purkayastha (IND).",
+      "tags": [
+        "rajya sabha",
+        "Guwahati",
+        "Assam"
+      ],
+      "details": {
+        "totalStateSeats": "7",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States — Assam",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-01-010": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "Srinagar (Jammu & Kashmir Rajya Sabha Delegation): 4 elected seats. MPs include Sajjad Ahmad Kichloo (IND), Chowdry Mohammad Ramzan (IND), Gurwinder Singh Oberoi (IND).",
+      "tags": [
+        "rajya sabha",
+        "Srinagar",
+        "Jammu & Kashmir"
+      ],
+      "details": {
+        "totalStateSeats": "4",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States — Jammu & Kashmir",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03-048": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "Patiala (Punjab Rajya Sabha Delegation): 7 elected seats. MPs include Vikramjit Singh Sahney (IND), Ashok Mittal (IND), Raghav Chadha (IND).",
+      "tags": [
+        "rajya sabha",
+        "Patiala",
+        "Punjab"
+      ],
+      "details": {
+        "totalStateSeats": "7",
+        "dominantParty": "IND",
+        "cycle": "2026"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States — Punjab",
+          "confidence": "high"
+        }
+      ]
     }
   }
 }
