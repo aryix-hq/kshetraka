@@ -3,7 +3,7 @@ import { BRAND } from "../config/brand";
 import sourcesJson from "../data/sources.json";
 import type { SourceWork } from "../types/plugin";
 
-export type InfoRoute = "sources" | "privacy" | "support" | "correct-data";
+export type InfoRoute = "sources" | "privacy" | "support" | "correct-data" | "mcp";
 
 interface InfoPagesProps {
   route: InfoRoute;
@@ -57,7 +57,9 @@ export function InfoPages({ route, onClose }: InfoPagesProps) {
                 ? "Privacy, DPDP 2023 & Grievance Redressal"
                 : route === "correct-data"
                   ? "Request a Data Correction"
-                  : "Commercial Support & Sponsorships"}
+                  : route === "mcp"
+                    ? "MCP Server & Usage Guide"
+                    : "Commercial Support & Sponsorships"}
           </h1>
           <button
             type="button"
@@ -203,6 +205,128 @@ export function InfoPages({ route, onClose }: InfoPagesProps) {
                   Star &amp; Sponsor on GitHub →
                 </a>
               </div>
+            </>
+          )}
+
+          {route === "mcp" && (
+            <>
+              <section className="space-y-2">
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="rounded bg-subtle px-2 py-0.5 font-mono text-[11px] font-semibold text-accent">
+                    JSON-RPC 2.0 · MCP 2024-11-05
+                  </span>
+                  <span className="rounded border border-[var(--border-subtle)] bg-elevated px-2 py-0.5 font-mono text-[11px] text-secondary">
+                    Stateless HTTP · CC BY 4.0
+                  </span>
+                </div>
+                <p>
+                  Connect AI agents, notebooks, and developer tools directly to Kshetraka
+                  Atlas&apos;s open Indian datasets (culture, polities, rivers, elections, and earth
+                  sciences) via the Cloudflare remote MCP endpoint.
+                </p>
+                <div className="rounded-lg border border-[var(--border-subtle)] bg-elevated p-3">
+                  <p className="text-[11px] font-semibold uppercase tracking-wide text-muted">
+                    Endpoint URL
+                  </p>
+                  <code className="mt-1 block break-all font-mono text-xs text-primary">
+                    https://www.kshetraka.in/api/mcp
+                  </code>
+                </div>
+                <p className="rounded-lg border border-[var(--border-strong)] bg-elevated p-3 text-xs text-secondary">
+                  <strong className="text-primary">Hosting Status:</strong> Routed at{" "}
+                  <code className="font-mono">/api/mcp</code> via{" "}
+                  <code className="font-mono">functions/worker.ts</code> and{" "}
+                  <code className="font-mono">wrangler.toml</code> (
+                  <code className="font-mono">run_worker_first = [&quot;/api/*&quot;]</code>), with{" "}
+                  <code className="font-mono">functions/api/mcp.ts</code> also compatible with
+                  Cloudflare Pages Functions. A standalone{" "}
+                  <code className="font-mono">stdio</code> npm package is planned next.
+                </p>
+              </section>
+
+              <section className="space-y-2 border-t border-[var(--border-subtle)] pt-3">
+                <h2 className="text-base font-semibold text-primary">Available Tools (3)</h2>
+                <ul className="space-y-2">
+                  <li className="rounded-lg border border-[var(--border-subtle)] bg-elevated p-3">
+                    <code className="font-mono text-xs font-semibold text-accent">list_layers</code>
+                    <p className="mt-1 text-xs text-secondary">
+                      Returns the full <code className="font-mono">plugins-catalog.json</code> with
+                      active layer IDs, domains, titles, licenses, and temporal modes. No arguments
+                      required.
+                    </p>
+                  </li>
+                  <li className="rounded-lg border border-[var(--border-subtle)] bg-elevated p-3">
+                    <code className="font-mono text-xs font-semibold text-accent">
+                      search_india_atlas
+                    </code>
+                    <p className="mt-1 text-xs text-secondary">
+                      Searches districts, states, and core layers via{" "}
+                      <code className="font-mono">search-core.json</code>. Parameters:{" "}
+                      <code className="font-mono">query</code> (string, required),{" "}
+                      <code className="font-mono">limit</code> (number, 1–25, default 10).
+                    </p>
+                  </li>
+                  <li className="rounded-lg border border-[var(--border-subtle)] bg-elevated p-3">
+                    <code className="font-mono text-xs font-semibold text-accent">
+                      get_region_record
+                    </code>
+                    <p className="mt-1 text-xs text-secondary">
+                      Returns a dataset record (or state default) for a canonical region.
+                      Parameters: <code className="font-mono">pluginId</code> (e.g.{" "}
+                      <code className="font-mono">food</code>,{" "}
+                      <code className="font-mono">landmarks</code>),{" "}
+                      <code className="font-mono">regionId</code> (regex{" "}
+                      <code className="font-mono">IN-XX</code> or{" "}
+                      <code className="font-mono">IN-XX-XXX</code>).
+                    </p>
+                  </li>
+                </ul>
+              </section>
+
+              <section className="space-y-2 border-t border-[var(--border-subtle)] pt-3">
+                <h2 className="text-base font-semibold text-primary">Usage Guide</h2>
+                <div className="space-y-2">
+                  <p className="text-xs font-medium text-primary">1. Inspect server metadata</p>
+                  <pre className="overflow-x-auto rounded-lg border border-[var(--border-subtle)] bg-elevated p-3 font-mono text-[11px] leading-relaxed text-primary">
+{`curl -s https://www.kshetraka.in/api/mcp`}
+                  </pre>
+                </div>
+                <div className="space-y-2">
+                  <p className="text-xs font-medium text-primary">
+                    2. Search districts &amp; fetch a record
+                  </p>
+                  <pre className="overflow-x-auto rounded-lg border border-[var(--border-subtle)] bg-elevated p-3 font-mono text-[11px] leading-relaxed text-primary">
+{`curl -s -X POST https://www.kshetraka.in/api/mcp \\
+  -H "Content-Type: application/json" \\
+  -d '{
+    "jsonrpc": "2.0",
+    "id": 1,
+    "method": "tools/call",
+    "params": {
+      "name": "get_region_record",
+      "arguments": {
+        "pluginId": "food",
+        "regionId": "IN-29-572"
+      }
+    }
+  }'`}
+                  </pre>
+                </div>
+                <div className="space-y-2">
+                  <p className="text-xs font-medium text-primary">3. Limits &amp; Security</p>
+                  <ul className="list-disc space-y-1 pl-5 text-xs text-secondary">
+                    <li>Read-only public datasets; zero authentication or user PII required.</li>
+                    <li>
+                      Max request payload: <code className="font-mono">8 KB</code>. JSON-RPC batch
+                      arrays are rejected (<code className="font-mono">400</code>).
+                    </li>
+                    <li>
+                      CORS enabled (<code className="font-mono">Access-Control-Allow-Origin: *</code>
+                      ) for browser and notebook clients.
+                    </li>
+                  </ul>
+                </div>
+              </section>
             </>
           )}
 

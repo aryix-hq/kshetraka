@@ -36,6 +36,7 @@ function detectInitialInfoRoute(): InfoRoute | null {
   if (p === "/privacy") return "privacy";
   if (p === "/support") return "support";
   if (p === "/correct-data") return "correct-data";
+  if (p === "/mcp") return "mcp";
   return null;
 }
 
@@ -607,6 +608,13 @@ export function App() {
           </button>
           <button
             type="button"
+            onClick={() => setInfoRoute("mcp")}
+            className="hidden min-h-11 rounded-lg px-2.5 text-xs font-medium text-secondary hover:bg-subtle hover:text-primary lg:inline-flex lg:items-center"
+          >
+            MCP
+          </button>
+          <button
+            type="button"
             onClick={() => setInfoRoute("support")}
             className="hidden min-h-11 rounded-lg px-2.5 text-xs font-medium text-secondary hover:bg-subtle hover:text-primary md:inline-flex md:items-center"
           >
@@ -683,6 +691,16 @@ export function App() {
                 className="flex min-h-11 items-center rounded-lg px-3 text-xs font-medium text-secondary hover:bg-subtle"
               >
                 Sources
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  setInfoRoute("mcp");
+                }}
+                className="flex min-h-11 items-center rounded-lg px-3 text-xs font-medium text-secondary hover:bg-subtle"
+              >
+                MCP
               </button>
               <button
                 type="button"

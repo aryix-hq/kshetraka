@@ -9,6 +9,7 @@
 - [Support & Sponsorships](https://www.kshetraka.in/support): Commercial sponsorships and patron tiers via ARYIX.
 - [Privacy & DPDP 2023](https://www.kshetraka.in/privacy): Zero-PII architecture and Grievance Officer / DMCA contact.
 - [Request a Data Correction](https://www.kshetraka.in/correct-data): Submit factual corrections or missing district records.
+- [MCP Server & Usage Guide](https://www.kshetraka.in/mcp): Stateless JSON-RPC 2.0 Model Context Protocol endpoint (`https://www.kshetraka.in/api/mcp`) and tool reference (`CC BY 4.0`).
 
 ## Datasets
 - [Regional Art Forms & Performing Arts](https://www.kshetraka.in/layer/art-forms): Evergreen cultural layer (`CC BY 4.0`).

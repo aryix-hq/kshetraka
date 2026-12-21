@@ -106,6 +106,13 @@ function main() {
       jsonLd: { "@context": "https://schema.org", "@type": "WebPage", name: "Daily Quiz — Kshetraka Atlas" }
     },
     {
+      file: "mcp.html",
+      canonicalPath: "/mcp",
+      title: "MCP Server & Usage Guide — Kshetraka Atlas",
+      description: "Connect AI agents and developer tools to Kshetraka Atlas via the stateless JSON-RPC 2.0 MCP endpoint (/api/mcp).",
+      jsonLd: { "@context": "https://schema.org", "@type": "WebAPI", name: "Kshetraka Atlas MCP Server", url: "https://www.kshetraka.in/api/mcp" }
+    },
+    {
       file: "404.html",
       canonicalPath: "/404",
       title: "Page Not Found — Kshetraka Atlas",
