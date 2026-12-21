@@ -1,0 +1,37 @@
+{
+  "id": "polities-1025",
+  "domain": "polities",
+  "temporalMode": "time-series",
+  "name": "Polities & States: 1025 CE",
+  "description": "1025 CE Snapshot: Chola maritime zenith under Rajendra I, Western Chalukyas, Paramaras of Malwa, Chandellas of Khajuraho, and Palas.",
+  "year": 1025,
+  "snapshotDate": "1025-01-01",
+  "cardLayout": "temporal-polity",
+  "keywords": [
+    "1025 ce",
+    "chola",
+    "rajendra chola",
+    "paramara",
+    "chandella",
+    "chalukya",
+    "pala"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Schwartzberg Atlas / Majumdar HCIP / NCERT / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "schwartzberg-1992",
+      "pageOrSection": "Imperial Cholas, Paramaras & Chandellas (1025 CE)",
+      "confidence": "medium"
+    },
+    {
+      "sourceId": "majumdar-hcip",
+      "pageOrSection": "Imperial Cholas, Paramaras & Chandellas (1025 CE)",
+      "confidence": "medium"
+    }
+  ]
+}

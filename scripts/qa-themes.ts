@@ -18,7 +18,19 @@ function main() {
 
   for (const dir of findPluginDirs()) {
     const manifest = readJson<PluginManifest>(path.join(dir, "manifest.json"));
-    if (manifest.domain === "polities") continue;
+    if (manifest.domain === "polities") {
+      const audioKey = manifest.id;
+      const audioRel = audio[audioKey];
+      if (!audioRel) {
+        errors.push(`${manifest.id}: missing polity audioManifest entry ${audioKey}`);
+      } else {
+        const audioAbs = path.join(ROOT, "public", audioRel);
+        if (!fs.existsSync(audioAbs) || fs.statSync(audioAbs).size <= 1024) {
+          errors.push(`${manifest.id}: polity audio file missing or empty (${audioRel})`);
+        }
+      }
+      continue;
+    }
 
     if (!manifest.licenseMetadata?.licenseCode) {
       errors.push(`${manifest.id}: missing manifest licenseCode`);

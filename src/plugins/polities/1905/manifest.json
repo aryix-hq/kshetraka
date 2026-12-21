@@ -1,0 +1,35 @@
+{
+  "id": "polities-1905",
+  "domain": "polities",
+  "temporalMode": "time-series",
+  "name": "Polities & States: 1905 CE",
+  "description": "1905 CE Snapshot: British Indian Provinces at the height of the Raj, the 1905 Partition of Bengal sparking the Swadeshi movement, and over 560 Princely States.",
+  "year": 1905,
+  "snapshotDate": "1905-10-16",
+  "cardLayout": "temporal-polity",
+  "keywords": [
+    "1905",
+    "british raj",
+    "partition of bengal",
+    "swadeshi",
+    "princely states"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Schwartzberg Atlas / Majumdar HCIP / NCERT / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "schwartzberg-1992",
+      "pageOrSection": "British Raj, Partition of Bengal & Swadeshi Era (1905 CE)",
+      "confidence": "medium"
+    },
+    {
+      "sourceId": "majumdar-hcip",
+      "pageOrSection": "British Raj, Partition of Bengal & Swadeshi Era (1905 CE)",
+      "confidence": "medium"
+    }
+  ]
+}

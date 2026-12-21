@@ -25,7 +25,9 @@
       "tags": [
         "Taj Mahal",
         "Agra Fort",
-        "Fatehpur Sikri"
+        "Fatehpur Sikri",
+        "UNESCO World Heritage",
+        "Cultural"
       ],
       "keywords": [
         "agra",
@@ -39,7 +41,9 @@
         "coordinates": [
           78.0421,
           27.1751
-        ]
+        ],
+        "unescoYear": "1983",
+        "unescoType": "Cultural"
       },
       "sources": [
         {
@@ -71,7 +75,9 @@
       "tags": [
         "Ellora Caves",
         "Ajanta Caves",
-        "Rock-Cut"
+        "Rock-Cut",
+        "UNESCO World Heritage",
+        "Cultural"
       ],
       "keywords": [
         "aurangabad",
@@ -86,7 +92,9 @@
         "coordinates": [
           75.179,
           20.0268
-        ]
+        ],
+        "unescoYear": "1983",
+        "unescoType": "Cultural"
       },
       "sources": [
         {
@@ -114,11 +122,13 @@
     "IN-33-620": {
       "regionId": "IN-33-620",
       "primaryCategoryId": "unesco",
-      "summary": "The Great Living Chola Temple of Brihadisvara at Thanjavur (1010 CE) is a landmark of Dravida granite architecture.",
+      "summary": "Great Living Chola Temples (UNESCO 1987 & 2004) — Brihadisvara, Gangaikondacholapuram & Airavatesvara. The Great Living Chola Temple of Brihadisvara at Thanjavur (1010 CE) is a landmark of Dravida granite architecture.",
       "tags": [
         "Brihadisvara",
         "Chola Temple",
-        "UNESCO"
+        "UNESCO",
+        "UNESCO World Heritage",
+        "Cultural"
       ],
       "keywords": [
         "thanjavur",
@@ -132,7 +142,9 @@
         "coordinates": [
           79.1318,
           10.7828
-        ]
+        ],
+        "unescoYear": "1987",
+        "unescoType": "Cultural"
       },
       "sources": [
         {
@@ -256,11 +268,13 @@
     "IN-08-110": {
       "regionId": "IN-08-110",
       "primaryCategoryId": "unesco",
-      "summary": "Jaipur's walled Pink City and Amber Fort combine Rajput defensive engineering with astronomical precision at Jantar Mantar.",
+      "summary": "Jantar Mantar (UNESCO 2010), Amber Fort (2013) & Walled Jaipur City (UNESCO 2019). Jaipur's walled Pink City and Amber Fort combine Rajput defensive engineering with astronomical precision at Jantar Mantar.",
       "tags": [
         "Amber Fort",
         "Jantar Mantar",
-        "Pink City"
+        "Pink City",
+        "UNESCO World Heritage",
+        "Cultural"
       ],
       "keywords": [
         "jaipur",
@@ -278,7 +292,9 @@
         "coordinates": [
           75.8513,
           26.9855
-        ]
+        ],
+        "unescoYear": "2010",
+        "unescoType": "Cultural"
       },
       "sources": [
         {
@@ -417,12 +433,14 @@
     },
     "IN-09-197": {
       "regionId": "IN-09-197",
-      "primaryCategoryId": "temple",
-      "summary": "Varanasi, also known as Kashi, is a city on the Ganges river, famous for its ancient temples, ghats, and spiritual significance.",
+      "primaryCategoryId": "unesco",
+      "summary": "Ancient Buddhist Site of Sarnath (UNESCO 2026) — site of Buddha’s first sermon. Varanasi, also known as Kashi, is a city on the Ganges river, famous for its ancient temples, ghats, and spiritual significance.",
       "tags": [
         "Kashi Ghats",
         "Sarnath",
-        "Dhamek Stupa"
+        "Dhamek Stupa",
+        "UNESCO World Heritage",
+        "Cultural"
       ],
       "keywords": [
         "varanasi",
@@ -440,7 +458,9 @@
         "coordinates": [
           83.0104,
           25.3176
-        ]
+        ],
+        "unescoYear": "2026",
+        "unescoType": "Cultural"
       },
       "sources": [
         {
@@ -452,16 +472,32 @@
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ancient_Buddhist_monasteries_near_Dhamekh_Stupa_Monument_Site%2C_Sarnath.jpg/330px-Ancient_Buddhist_monasteries_near_Dhamekh_Stupa_Monument_Site%2C_Sarnath.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_Buddhist_monasteries_near_Dhamekh_Stupa_Monument_Site,_Sarnath.jpg",
+          "creator": "Yusuke Kawasaki",
+          "caption": "Ancient Buddhist Site of Sarnath",
+          "license": {
+            "licenseCode": "CC-BY-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Wikimedia Commons (CC BY 4.0)",
+            "shareAlikeRequired": false
+          }
+        }
       ]
     },
     "IN-30-585": {
       "regionId": "IN-30-585",
       "primaryCategoryId": "unesco",
-      "summary": "North Goa is bordered by Maharashtra and Karnataka, with the Arabian Sea to the west.",
+      "summary": "Churches and Convents of Goa (UNESCO 1986) — Basilica of Bom Jesus & Baroque monuments of Old Goa. North Goa is bordered by Maharashtra and Karnataka, with the Arabian Sea to the west.",
       "tags": [
         "Basilica of Bom Jesus",
         "Old Goa",
-        "UNESCO"
+        "UNESCO",
+        "UNESCO World Heritage",
+        "Cultural"
       ],
       "keywords": [
         "goa",
@@ -479,7 +515,9 @@
         "coordinates": [
           73.9116,
           15.5009
-        ]
+        ],
+        "unescoYear": "1986",
+        "unescoType": "Cultural"
       },
       "sources": [
         {
@@ -527,17 +565,21 @@
     "IN-02-033": {
       "regionId": "IN-02-033",
       "primaryCategoryId": "unesco",
-      "summary": "The Kalka–Shimla Railway is a narrow-gauge railway in North India known for its scenic mountain views and historic significance.",
+      "summary": "Mountain Railways of India — Kalka–Shimla Railway (UNESCO 2008). The Kalka–Shimla Railway is a narrow-gauge railway in North India known for its scenic mountain views and historic significance.",
       "tags": [
         "railway",
         "heritage",
         "mountains",
-        "Shimla"
+        "Shimla",
+        "UNESCO World Heritage",
+        "Cultural"
       ],
       "details": {
         "built_by": "Herbert Septimus Harington",
         "years_built": "1898-1903",
-        "gauge": "2 ft 6 in"
+        "gauge": "2 ft 6 in",
+        "unescoYear": "2008",
+        "unescoType": "Cultural"
       },
       "sources": [
         {
@@ -679,16 +721,20 @@
     "IN-23-425": {
       "regionId": "IN-23-425",
       "primaryCategoryId": "unesco",
-      "summary": "Khajuraho Group of Monuments, Hindu and Jain temples in Madhya Pradesh, India, known for Nagara-style architecture and erotic sculptures.",
+      "summary": "Khajuraho Group of Monuments (UNESCO 1986) — Chandella sandstone temples with exquisite sculptures. Khajuraho Group of Monuments, Hindu and Jain temples in Madhya Pradesh, India, known for Nagara-style architecture and erotic sculptures.",
       "tags": [
         "Hindu temples",
         "Jain temples",
         "Nagara architecture",
-        "Madhya Pradesh"
+        "Madhya Pradesh",
+        "UNESCO World Heritage",
+        "Cultural"
       ],
       "details": {
         "Location": "Chhatarpur district, Madhya Pradesh, India",
-        "UNESCO Status": "World Heritage Site"
+        "UNESCO Status": "World Heritage Site",
+        "unescoYear": "1986",
+        "unescoType": "Cultural"
       },
       "sources": [
         {
@@ -719,11 +765,15 @@
       "tags": [
         "UNESCO",
         "Karnataka",
-        "Historic Site"
+        "Historic Site",
+        "UNESCO World Heritage",
+        "Cultural"
       ],
       "details": {
         "location": "Vijayanagara district, east-central Karnataka, India",
-        "description": "Predates the Vijayanagara Empire; mentioned in Ramayana and Puranas."
+        "description": "Predates the Vijayanagara Empire; mentioned in Ramayana and Puranas.",
+        "unescoYear": "1986",
+        "unescoType": "Cultural"
       },
       "sources": [
         {
@@ -750,16 +800,20 @@
     "IN-23-446": {
       "regionId": "IN-23-446",
       "primaryCategoryId": "unesco",
-      "summary": "Buddhist complex in Madhya Pradesh, India, famous for its Great Stupa.",
+      "summary": "Buddhist Monuments at Sanchi (UNESCO 1989) & Rock Shelters of Bhimbetka (UNESCO 2003). Buddhist complex in Madhya Pradesh, India, famous for its Great Stupa.",
       "tags": [
         "Buddhist",
         "UNESCO",
         "Madhya Pradesh",
-        "Historical Site"
+        "Historical Site",
+        "UNESCO World Heritage",
+        "Cultural"
       ],
       "details": {
         "Location": "Sanchi Town, Raisen District",
-        "Coordinates": "23.479223, 77.739683"
+        "Coordinates": "23.479223, 77.739683",
+        "unescoYear": "1989",
+        "unescoType": "Cultural"
       },
       "sources": [
         {
@@ -791,11 +845,15 @@
         "Buddhist",
         "UNESCO",
         "Pilgrimage",
-        "Enlightenment"
+        "Enlightenment",
+        "UNESCO World Heritage",
+        "Cultural"
       ],
       "details": {
         "Location": "Bodh Gaya, Bihar, India",
-        "Significance": "Holiest Buddhist pilgrimage site"
+        "Significance": "Holiest Buddhist pilgrimage site",
+        "unescoYear": "2002",
+        "unescoType": "Cultural"
       },
       "sources": [
         {
@@ -863,12 +921,16 @@
         "UNESCO",
         "stepwell",
         "Patan",
-        "Gujarat"
+        "Gujarat",
+        "UNESCO World Heritage",
+        "Cultural"
       ],
       "details": {
         "Location": "Patan, Gujarat, India",
         "Year of Construction": "11th century",
-        "Architectural Style": "Inverted temple design"
+        "Architectural Style": "Inverted temple design",
+        "unescoYear": "2014",
+        "unescoType": "Cultural"
       },
       "sources": [
         {
@@ -936,11 +998,15 @@
         "National Park",
         "UNESCO",
         "Wildlife",
-        "Tiger Reserve"
+        "Tiger Reserve",
+        "UNESCO World Heritage",
+        "Natural"
       ],
       "details": {
         "Location": "Golaghat, Sonitpur, Biswanath and Nagaon districts, Assam, India",
-        "Habitat": "Dense tropical moist broadleaf forests, elephant grass, marshland, and beels"
+        "Habitat": "Dense tropical moist broadleaf forests, elephant grass, marshland, and beels",
+        "unescoYear": "1985",
+        "unescoType": "Natural"
       },
       "sources": [
         {
@@ -1008,11 +1074,15 @@
         "UNESCO",
         "World Heritage",
         "Religious Monuments",
-        "Tamil Nadu"
+        "Tamil Nadu",
+        "UNESCO World Heritage",
+        "Cultural"
       ],
       "details": {
         "Location": "Mahabalipuram, Tamil Nadu, India",
-        "Coordinates": "12.6167 N, 80.1917 E"
+        "Coordinates": "12.6167 N, 80.1917 E",
+        "unescoYear": "1984",
+        "unescoType": "Cultural"
       },
       "sources": [
         {
@@ -1288,16 +1358,20 @@
       ]
     },
     "IN-27-519": {
-      "primaryCategoryId": "fort",
-      "summary": "Mumbai is a vibrant metropolis with iconic landmarks such as the Gateway of India, Chhatrapati Shivaji Maharaj Vastu Sangrahalaya, and the Elephanta Caves.",
+      "primaryCategoryId": "unesco",
+      "summary": "Elephanta Caves (1987), Chhatrapati Shivaji Terminus (2004) & Victorian Gothic/Art Deco Mumbai (2018). Mumbai is a vibrant metropolis with iconic landmarks such as the Gateway of India, Chhatrapati Shivaji Maharaj Vastu Sangrahalaya, and the Elephanta Caves.",
       "tags": [
         "Mumbai",
         "culinary",
         "diverse",
-        "Gateway of India"
+        "Gateway of India",
+        "UNESCO World Heritage",
+        "Cultural"
       ],
       "details": {
-        "location": "Mumbai"
+        "location": "Mumbai",
+        "unescoYear": "1987",
+        "unescoType": "Cultural"
       },
       "sources": [
         {
@@ -1648,16 +1722,20 @@
       ]
     },
     "IN-04-055": {
-      "primaryCategoryId": "fort",
-      "summary": "Chandigarh is renowned for its well-planned architecture and modernist landmarks, including the Capitol Complex and the Rock Garden.",
+      "primaryCategoryId": "unesco",
+      "summary": "The Architectural Work of Le Corbusier — Chandigarh Capitol Complex (UNESCO 2016). Chandigarh is renowned for its well-planned architecture and modernist landmarks, including the Capitol Complex and the Rock Garden.",
       "tags": [
         "Punjabi cuisine",
         "architectural marvel",
         "cultural hub",
-        "foodie destination"
+        "foodie destination",
+        "UNESCO World Heritage",
+        "Cultural"
       ],
       "details": {
-        "location": "Chandigarh"
+        "location": "Chandigarh",
+        "unescoYear": "2016",
+        "unescoType": "Cultural"
       },
       "sources": [
         {
@@ -2220,10 +2298,13 @@
         "Rajasthan",
         "Chittaurgarh Fort",
         "Rajasthani Cuisine",
-        "UNESCO World Heritage"
+        "UNESCO World Heritage",
+        "Cultural"
       ],
       "details": {
-        "location": "Chittaurgarh"
+        "location": "Chittaurgarh",
+        "unescoYear": "2013",
+        "unescoType": "Cultural"
       },
       "sources": [
         {
@@ -2298,10 +2379,14 @@
         "Rajasthan",
         "Bharatpur Bird Sanctuary",
         "Mughal Architecture",
-        "Rajasthani Cuisine"
+        "Rajasthani Cuisine",
+        "UNESCO World Heritage",
+        "Natural"
       ],
       "details": {
-        "location": "Bharatpur"
+        "location": "Bharatpur",
+        "unescoYear": "1985",
+        "unescoType": "Natural"
       },
       "sources": [
         {
@@ -2315,6 +2400,538 @@
         "Cultural heritage",
         "Birdwatching",
         "Forts and temples"
+      ]
+    },
+    "IN-27-520": {
+      "primaryCategoryId": "unesco",
+      "summary": "Maratha Military Landscapes of India (UNESCO 2025) — historic Raigad, Pratapgad & Konkan forts.",
+      "tags": [
+        "UNESCO World Heritage",
+        "Cultural",
+        "Raigarh"
+      ],
+      "details": {
+        "unescoYear": "2025",
+        "unescoType": "Cultural",
+        "state": "Maharashtra"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "UNESCO World Heritage List (2025)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-556": {
+      "primaryCategoryId": "unesco",
+      "summary": "Group of Monuments at Pattadakal (UNESCO 1987) — Chalukyan fusion of Nagara and Dravidian temples.",
+      "tags": [
+        "UNESCO World Heritage",
+        "Cultural",
+        "Bagalkot"
+      ],
+      "details": {
+        "unescoYear": "1987",
+        "unescoType": "Cultural",
+        "state": "Karnataka"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "UNESCO World Heritage List (1987)",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Pattadakal_000.JPG/330px-Pattadakal_000.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pattadakal_000.JPG",
+          "creator": "Nithin bolar k",
+          "caption": "Monuments at Pattadakal",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Wikimedia Commons (CC BY-SA 4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-29-574": {
+      "primaryCategoryId": "unesco",
+      "summary": "Sacred Ensembles of the Hoysalas (UNESCO 2023) — Belur, Halebidu, and Somanathapura temples.",
+      "tags": [
+        "UNESCO World Heritage",
+        "Cultural",
+        "Hassan"
+      ],
+      "details": {
+        "unescoYear": "2023",
+        "unescoType": "Cultural",
+        "state": "Karnataka"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "UNESCO World Heritage List (2023)",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/The_Courtyard_of_Chennakesava_Temple_-_Belur.jpg/330px-The_Courtyard_of_Chennakesava_Temple_-_Belur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Courtyard_of_Chennakesava_Temple_-_Belur.jpg",
+          "creator": "Bikashrd",
+          "caption": "Hoysala Temple, Belur",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Wikimedia Commons (CC BY-SA 4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-33-611": {
+      "primaryCategoryId": "unesco",
+      "summary": "Mountain Railways of India — Nilgiri Mountain Railway (UNESCO 2005) & Western Ghats (2012).",
+      "tags": [
+        "UNESCO World Heritage",
+        "Cultural",
+        "The Nilgiris"
+      ],
+      "details": {
+        "unescoYear": "2005",
+        "unescoType": "Cultural",
+        "state": "Tamil Nadu"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "UNESCO World Heritage List (2005)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-484": {
+      "primaryCategoryId": "unesco",
+      "summary": "Champaner-Pavagadh Archaeological Park (UNESCO 2004) — historic hilltop fortress and Indo-Islamic city.",
+      "tags": [
+        "UNESCO World Heritage",
+        "Cultural",
+        "Panch Mahals"
+      ],
+      "details": {
+        "unescoYear": "2004",
+        "unescoType": "Cultural",
+        "state": "Gujarat"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "UNESCO World Heritage List (2004)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-473": {
+      "primaryCategoryId": "unesco",
+      "summary": "Historic City of Ahmedabad (UNESCO 2017) — India’s first UNESCO World Heritage City.",
+      "tags": [
+        "UNESCO World Heritage",
+        "Cultural",
+        "Gandhinagar"
+      ],
+      "details": {
+        "unescoYear": "2017",
+        "unescoType": "Cultural",
+        "state": "Gujarat"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "UNESCO World Heritage List (2017)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-468": {
+      "primaryCategoryId": "unesco",
+      "summary": "Dholavira: A Harappan City (UNESCO 2021) — Indus Valley water-conservation metropolis in Kutch.",
+      "tags": [
+        "UNESCO World Heritage",
+        "Cultural",
+        "Kachchh"
+      ],
+      "details": {
+        "unescoYear": "2021",
+        "unescoType": "Cultural",
+        "state": "Gujarat"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "UNESCO World Heritage List (2021)",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/DHOLAVIRA_SITE_%2824%29.jpg/330px-DHOLAVIRA_SITE_%2824%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:DHOLAVIRA_SITE_(24).jpg",
+          "creator": "Lalit Gajjer",
+          "caption": "Dholavira Harappan City",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Wikimedia Commons (CC BY-SA 4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-07-098": {
+      "primaryCategoryId": "unesco",
+      "summary": "Qutb Minar (1993), Humayun’s Tomb (1993) & Red Fort Complex (2007) — Delhi’s UNESCO heritage trio.",
+      "tags": [
+        "UNESCO World Heritage",
+        "Cultural",
+        "South"
+      ],
+      "details": {
+        "unescoYear": "1993",
+        "unescoType": "Cultural",
+        "state": "NCT of Delhi"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "UNESCO World Heritage List (1993)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18-303": {
+      "primaryCategoryId": "unesco",
+      "summary": "Manas Wildlife Sanctuary (UNESCO 1985) — Eastern Himalayan biodiverse tiger and elephant reserve.",
+      "tags": [
+        "UNESCO World Heritage",
+        "Natural",
+        "Barpeta"
+      ],
+      "details": {
+        "unescoYear": "1985",
+        "unescoType": "Natural",
+        "state": "Assam"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "UNESCO World Heritage List (1985)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18-320": {
+      "primaryCategoryId": "unesco",
+      "summary": "Moidams — Mound-Burial System of the Ahom Dynasty, Charaideo (UNESCO 2024).",
+      "tags": [
+        "UNESCO World Heritage",
+        "Cultural",
+        "Chirang"
+      ],
+      "details": {
+        "unescoYear": "2024",
+        "unescoType": "Cultural",
+        "state": "Assam"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "UNESCO World Heritage List (2024)",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Sam2.JPG/330px-Sam2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sam2.JPG",
+          "creator": "Samiran Kumar Das",
+          "caption": "Ahom Moidams, Charaideo",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Wikimedia Commons (CC BY-SA 4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-19-343": {
+      "primaryCategoryId": "unesco",
+      "summary": "Sundarbans National Park (UNESCO 1987) — world’s largest mangrove delta and tiger habitat.",
+      "tags": [
+        "UNESCO World Heritage",
+        "Natural",
+        "South 24 Parganas"
+      ],
+      "details": {
+        "unescoYear": "1987",
+        "unescoType": "Natural",
+        "state": "West Bengal"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "UNESCO World Heritage List (1987)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-327": {
+      "primaryCategoryId": "unesco",
+      "summary": "Mountain Railways of India — Darjeeling Himalayan Railway (UNESCO 1999).",
+      "tags": [
+        "UNESCO World Heritage",
+        "Cultural",
+        "Darjiling"
+      ],
+      "details": {
+        "unescoYear": "1999",
+        "unescoType": "Cultural",
+        "state": "West Bengal"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "UNESCO World Heritage List (1999)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-334": {
+      "primaryCategoryId": "unesco",
+      "summary": "Santiniketan (UNESCO 2023) — Rabindranath Tagore’s cultural and educational sanctuary (Visva-Bharati).",
+      "tags": [
+        "UNESCO World Heritage",
+        "Cultural",
+        "Birbhum"
+      ],
+      "details": {
+        "unescoYear": "2023",
+        "unescoType": "Cultural",
+        "state": "West Bengal"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "UNESCO World Heritage List (2023)",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Shantiniketan_Bari_of_Rabindranath_Tagore.jpg/330px-Shantiniketan_Bari_of_Rabindranath_Tagore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shantiniketan_Bari_of_Rabindranath_Tagore.jpg",
+          "creator": "Billjones94",
+          "caption": "Santiniketan",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Wikimedia Commons (CC BY-SA 4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-21-385": {
+      "primaryCategoryId": "unesco",
+      "summary": "Sun Temple, Konark (UNESCO 1984) — monumental 13th-century Eastern Ganga stone chariot temple.",
+      "tags": [
+        "UNESCO World Heritage",
+        "Cultural",
+        "Nayagarh"
+      ],
+      "details": {
+        "unescoYear": "1984",
+        "unescoType": "Cultural",
+        "state": "Odisha"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "UNESCO World Heritage List (1984)",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Konarka_Temple.jpg/330px-Konarka_Temple.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Konarka_Temple.jpg",
+          "creator": "Subham9423",
+          "caption": "Sun Temple, Konark",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Wikimedia Commons (CC BY-SA 4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-10-227": {
+      "primaryCategoryId": "unesco",
+      "summary": "Nalanda Mahavihara (UNESCO 2016) — archaeological remains of the ancient monastic university.",
+      "tags": [
+        "UNESCO World Heritage",
+        "Cultural",
+        "Lakhisarai"
+      ],
+      "details": {
+        "unescoYear": "2016",
+        "unescoType": "Cultural",
+        "state": "Bihar"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "UNESCO World Heritage List (2016)",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Temple_No.-_3%2C_Nalanda_Archaeological_Site.jpg/330px-Temple_No.-_3%2C_Nalanda_Archaeological_Site.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Temple_No.-_3,_Nalanda_Archaeological_Site.jpg",
+          "creator": "Odantapuribs",
+          "caption": "Nalanda Mahavihara",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Wikimedia Commons (CC BY-SA 4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-05-057": {
+      "primaryCategoryId": "unesco",
+      "summary": "Nanda Devi and Valley of Flowers National Parks (UNESCO 1988, 2005) — high-altitude Himalayan flora.",
+      "tags": [
+        "UNESCO World Heritage",
+        "Natural",
+        "Chamoli"
+      ],
+      "details": {
+        "unescoYear": "1988",
+        "unescoType": "Natural",
+        "state": "Uttarakhand"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "UNESCO World Heritage List (1988)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-02-026": {
+      "primaryCategoryId": "unesco",
+      "summary": "Great Himalayan National Park Conservation Area (UNESCO 2014) — western Himalayan biodiversity.",
+      "tags": [
+        "UNESCO World Heritage",
+        "Natural",
+        "Kullu"
+      ],
+      "details": {
+        "unescoYear": "2014",
+        "unescoType": "Natural",
+        "state": "Himachal Pradesh"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "UNESCO World Heritage List (2014)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-11-241": {
+      "primaryCategoryId": "unesco",
+      "summary": "Khangchendzonga National Park (UNESCO 2016) — India’s only Mixed (Natural + Cultural) World Heritage Site.",
+      "tags": [
+        "UNESCO World Heritage",
+        "Mixed",
+        "North"
+      ],
+      "details": {
+        "unescoYear": "2016",
+        "unescoType": "Mixed",
+        "state": "Sikkim"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "UNESCO World Heritage List (2016)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-540": {
+      "primaryCategoryId": "unesco",
+      "summary": "Kakatiya Rudreshwara (Ramappa) Temple, Mulugu (UNESCO 2021) — floating-brick sandstone masterpiece.",
+      "tags": [
+        "UNESCO World Heritage",
+        "Cultural",
+        "Warangal"
+      ],
+      "details": {
+        "unescoYear": "2021",
+        "unescoType": "Cultural",
+        "state": "Andhra Pradesh"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "UNESCO World Heritage List (2021)",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Ramappa_Temple_%28Human_Scale%29.jpg/330px-Ramappa_Temple_%28Human_Scale%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramappa_Temple_(Human_Scale).jpg",
+          "creator": "Nirav Lad",
+          "caption": "Ramappa Temple, Telangana",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Wikimedia Commons (CC BY-SA 4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-32-593": {
+      "primaryCategoryId": "unesco",
+      "summary": "Western Ghats Cluster (UNESCO 2012) — global biodiversity hotspot spanning KL, TN, KA, and MH.",
+      "tags": [
+        "UNESCO World Heritage",
+        "Natural",
+        "Palakkad"
+      ],
+      "details": {
+        "unescoYear": "2012",
+        "unescoType": "Natural",
+        "state": "Kerala"
+      },
+      "sources": [
+        {
+          "sourceId": "majumdar-hcip",
+          "pageOrSection": "UNESCO World Heritage List (2012)",
+          "confidence": "high"
+        }
       ]
     }
   },

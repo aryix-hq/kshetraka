@@ -1,0 +1,37 @@
+{
+  "id": "polities-500",
+  "domain": "polities",
+  "temporalMode": "time-series",
+  "name": "Polities & States: 500 CE",
+  "description": "500 CE Snapshot: Late Gupta Empire, Vakatakas of the Deccan, Maitrakas of Vallabhi, Pallavas, Kadambas, and Kamarupa.",
+  "year": 500,
+  "snapshotDate": "0500-01-01",
+  "cardLayout": "temporal-polity",
+  "keywords": [
+    "500 ce",
+    "gupta",
+    "vakataka",
+    "maitraka",
+    "pallava",
+    "kadamba",
+    "kamarupa"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Schwartzberg Atlas / Majumdar HCIP / NCERT / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "schwartzberg-1992",
+      "pageOrSection": "Gupta Golden Age & Regional Kingdoms (500 CE)",
+      "confidence": "medium"
+    },
+    {
+      "sourceId": "majumdar-hcip",
+      "pageOrSection": "Gupta Golden Age & Regional Kingdoms (500 CE)",
+      "confidence": "medium"
+    }
+  ]
+}

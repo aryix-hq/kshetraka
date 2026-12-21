@@ -1,0 +1,39 @@
+{
+  "id": "polities-300",
+  "domain": "polities",
+  "temporalMode": "time-series",
+  "name": "Polities & States: 300 CE",
+  "description": "300 CE Snapshot: Threshold of India’s Classical Age — early Guptas of Magadha, Vakatakas of the Deccan, Western Kshatrapas, Pallavas, and Sangam kingdoms.",
+  "year": 300,
+  "snapshotDate": "0300-01-01",
+  "cardLayout": "temporal-polity",
+  "keywords": [
+    "300 ce",
+    "classical india",
+    "gupta",
+    "vakataka",
+    "pallava",
+    "sangam",
+    "chola",
+    "chera",
+    "pandya"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Schwartzberg Atlas / Majumdar HCIP / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "schwartzberg-1992",
+      "pageOrSection": "Plate III.D (c. 300 CE)",
+      "confidence": "medium"
+    },
+    {
+      "sourceId": "majumdar-hcip",
+      "pageOrSection": "Vol. III: The Classical Age",
+      "confidence": "medium"
+    }
+  ]
+}

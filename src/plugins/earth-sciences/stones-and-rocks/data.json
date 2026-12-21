@@ -1097,6 +1097,447 @@
           "confidence": "high"
         }
       ]
+    },
+    "IN-09-146": {
+      "primaryCategoryId": "alluvial-coastal",
+      "summary": "Agra (Uttar Pradesh): Deep Gangetic alluvium in the north; Bundelkhand Granite and Vindhyan Sandstone in the south.",
+      "tags": [
+        "Vindhyan Sandstone",
+        "Bundelkhand Granite",
+        "Agra"
+      ],
+      "details": {
+        "formation": "Gangetic Alluvium & Vindhyan",
+        "keyStone": "Chunar & Mirzapur Sandstone",
+        "district": "Agra"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-15-283": {
+      "primaryCategoryId": "sedimentary-basin",
+      "summary": "Aizawl (Mizoram): Surma and Tipam Tertiary sedimentary sandstones and siltstones.",
+      "tags": [
+        "Surma Sandstone",
+        "Siltstone",
+        "Aizawl"
+      ],
+      "details": {
+        "formation": "Mizoram Fold Belt",
+        "keyStone": "Sandstone",
+        "district": "Aizawl"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06-070": {
+      "primaryCategoryId": "alluvial-coastal",
+      "summary": "Ambala (Haryana): Gangetic-Yamuna alluvium with Aravalli Delhi Supergroup quartzite outcrops in the south.",
+      "tags": [
+        "Aravalli Quartzite",
+        "Alluvium",
+        "Ambala"
+      ],
+      "details": {
+        "formation": "Alluvial Plain & Aravalli",
+        "keyStone": "Tosham Granite & Quartzite",
+        "district": "Ambala"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03-049": {
+      "primaryCategoryId": "alluvial-coastal",
+      "summary": "Amritsar (Punjab): Quaternary Indo-Gangetic alluvial plains bordered by Shivalik foothill conglomerates.",
+      "tags": [
+        "Alluvium",
+        "Shivalik",
+        "Amritsar"
+      ],
+      "details": {
+        "formation": "Indo-Gangetic Foredeep",
+        "keyStone": "Alluvial Sand & Gravel",
+        "district": "Amritsar"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-01-014": {
+      "primaryCategoryId": "himalayan-metamorphic",
+      "summary": "Anantnag (Jammu & Kashmir): Himalayan crystalline gneisses, Panjal Traps, and Karewa lacustrine sediments.",
+      "tags": [
+        "Panjal Traps",
+        "Karewa",
+        "Gneiss",
+        "Anantnag"
+      ],
+      "details": {
+        "formation": "Himalayan Orogenic Belt",
+        "keyStone": "Slate & Limestone",
+        "district": "Anantnag"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-12-260": {
+      "primaryCategoryId": "himalayan-metamorphic",
+      "summary": "Anjaw (Arunanchal Pradesh): Eastern Himalayan Siang-Lohit granitoids, quartzites, and Gondwana coal-bearing shales.",
+      "tags": [
+        "Siang Granitoids",
+        "Dolomite",
+        "Anjaw"
+      ],
+      "details": {
+        "formation": "Eastern Syntaxis",
+        "keyStone": "Granite Gneiss & Dolomite",
+        "district": "Anjaw"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-209": {
+      "primaryCategoryId": "alluvial-coastal",
+      "summary": "Araria (Bihar): Thick Gangetic alluvial plains with Vindhyan Rohtas limestones and Rajgir quartzites.",
+      "tags": [
+        "Rohtas Limestone",
+        "Quartzite",
+        "Araria"
+      ],
+      "details": {
+        "formation": "Gangetic Basin & Vindhyan",
+        "keyStone": "Limestone & Quartzite",
+        "district": "Araria"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22-414": {
+      "primaryCategoryId": "sedimentary-basin",
+      "summary": "Bastar (Chhattisgarh): Chhattisgarh Proterozoic limestone-dolomite basin and Bastar Archaean craton.",
+      "tags": [
+        "Bastar Craton",
+        "Dolomite",
+        "Bastar"
+      ],
+      "details": {
+        "formation": "Chhattisgarh Basin & Bastar",
+        "keyStone": "Limestone, Dolomite & Granite",
+        "district": "Bastar"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14-275": {
+      "primaryCategoryId": "himalayan-metamorphic",
+      "summary": "Bishnupur (Manipur): Barail and Disang Tertiary sandstones and eastern Manipur ophiolites.",
+      "tags": [
+        "Barail Sandstone",
+        "Ophiolite",
+        "Bishnupur"
+      ],
+      "details": {
+        "formation": "Manipur Fold Belt",
+        "keyStone": "Sandstone & Limestone",
+        "district": "Bishnupur"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07-095": {
+      "primaryCategoryId": "archaean-craton",
+      "summary": "Central (NCT of Delhi): Delhi Ridge Proterozoic quartzites of the northernmost Aravalli Range.",
+      "tags": [
+        "Delhi Ridge",
+        "Quartzite",
+        "Central"
+      ],
+      "details": {
+        "formation": "Delhi Supergroup",
+        "keyStone": "Alwar Quartzite",
+        "district": "Central"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04-055": {
+      "primaryCategoryId": "alluvial-coastal",
+      "summary": "Chandigarh (Chandigarh): Shivalik piedmont alluvial fan deposits.",
+      "tags": [
+        "Piedmont",
+        "Alluvium",
+        "Chandigarh"
+      ],
+      "details": {
+        "formation": "Shivalik Foothills",
+        "keyStone": "Sandstone & Silt",
+        "district": "Chandigarh"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-26-496": {
+      "primaryCategoryId": "deccan-basalt",
+      "summary": "Dadra & Nagar Haveli (Dadara & Nagar Havelli): Sahyadri Deccan Trap basaltic flows.",
+      "tags": [
+        "Deccan Basalt",
+        "Dadra & Nagar Haveli"
+      ],
+      "details": {
+        "formation": "Deccan Volcanic Province",
+        "keyStone": "Basalt",
+        "district": "Dadra & Nagar Haveli"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25-495": {
+      "primaryCategoryId": "deccan-basalt",
+      "summary": "Daman (Daman & Diu): Coastal Deccan basaltic headlands and estuarine alluvium.",
+      "tags": [
+        "Deccan Basalt",
+        "Coastal",
+        "Daman"
+      ],
+      "details": {
+        "formation": "Western Deccan Margin",
+        "keyStone": "Basalt",
+        "district": "Daman"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-99-000": {
+      "primaryCategoryId": "himalayan-metamorphic",
+      "summary": "Data Not Available (Jammu & Kashmir): Trans-Himalayan Karakoram batholiths, ophiolites, and Ladakh granitoids.",
+      "tags": [
+        "Ladakh Batholith",
+        "Ophiolite",
+        "Data Not Available"
+      ],
+      "details": {
+        "formation": "Trans-Himalayan Belt",
+        "keyStone": "Granitoid & Slate",
+        "district": "Data Not Available"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-16-291": {
+      "primaryCategoryId": "sedimentary-basin",
+      "summary": "Dhalai (Tripura): Dupitila and Tipam Tertiary sandstones across anticline valleys.",
+      "tags": [
+        "Tipam Sandstone",
+        "Shale",
+        "Dhalai"
+      ],
+      "details": {
+        "formation": "Tripura-Mizoram Basin",
+        "keyStone": "Sandstone",
+        "district": "Dhalai"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13-265": {
+      "primaryCategoryId": "himalayan-metamorphic",
+      "summary": "Dimapur (Nagaland): Naga-Patkai Tertiary flysch sandstones, Disang shales, and ophiolite belt.",
+      "tags": [
+        "Ophiolite",
+        "Disang Shale",
+        "Dimapur"
+      ],
+      "details": {
+        "formation": "Indo-Myanmar Ranges",
+        "keyStone": "Sandstone & Serpentinite",
+        "district": "Dimapur"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-11-244": {
+      "primaryCategoryId": "himalayan-metamorphic",
+      "summary": "East (Sikkim): Darjeeling-Sikkim Himalayan Darjeeling Gneiss, Daling phyllites, and Rangit Gondwana.",
+      "tags": [
+        "Darjeeling Gneiss",
+        "Phyllite",
+        "East"
+      ],
+      "details": {
+        "formation": "Eastern Himalayan Belt",
+        "keyStone": "Gneiss & Schist",
+        "district": "East"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17-294": {
+      "primaryCategoryId": "archaean-craton",
+      "summary": "East Garo Hills (Meghalaya): Meghalaya Plateau Precambrian gneissic complex capped by Sylhet Limestone and Cherrapunji sandstone.",
+      "tags": [
+        "Shillong Plateau",
+        "Sylhet Limestone",
+        "East Garo Hills"
+      ],
+      "details": {
+        "formation": "Meghalaya Craton",
+        "keyStone": "Granite & Sylhet Limestone",
+        "district": "East Garo Hills"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34-636": {
+      "primaryCategoryId": "alluvial-coastal",
+      "summary": "Mahe (Puducherry): Cretaceous-Tertiary coastal sedimentary formations and fossiliferous Pondicherry limestones.",
+      "tags": [
+        "Fossil Limestone",
+        "Coastal",
+        "Mahe"
+      ],
+      "details": {
+        "formation": "Ariyalur-Pondicherry Basin",
+        "keyStone": "Fossiliferous Limestone",
+        "district": "Mahe"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30-585": {
+      "primaryCategoryId": "archaean-craton",
+      "summary": "North Goa (Goa): Dharwar Supergroup metasediments capped by thick Konkan iron-rich laterite.",
+      "tags": [
+        "Laterite",
+        "Dharwar Schist",
+        "North Goa"
+      ],
+      "details": {
+        "formation": "Western Dharwar",
+        "keyStone": "Laterite & Phyllite",
+        "district": "North Goa"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-35-638": {
+      "primaryCategoryId": "himalayan-metamorphic",
+      "summary": "Nicobar (Andaman & Nicobar Island): Andaman-Nicobar subduction-zone flysch sandstones, ophiolites, and Barren Island volcanics.",
+      "tags": [
+        "Barren Island",
+        "Ophiolite",
+        "Flysch",
+        "Nicobar"
+      ],
+      "details": {
+        "formation": "Andaman Subduction Arc",
+        "keyStone": "Andesite & Flysch Sandstone",
+        "district": "Nicobar"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-31-587": {
+      "primaryCategoryId": "alluvial-coastal",
+      "summary": "Lakshadweep (Lakshadweep): Quaternary coral reef limestones and calcareous atoll sands.",
+      "tags": [
+        "Coral Limestone",
+        "Atoll",
+        "Lakshadweep"
+      ],
+      "details": {
+        "formation": "Lakshadweep Coral Ridge",
+        "keyStone": "Coral Limestone",
+        "district": "Lakshadweep"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
     }
   }
 }

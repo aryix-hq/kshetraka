@@ -1364,6 +1364,374 @@
           "confidence": "high"
         }
       ]
+    },
+    "IN-15-283": {
+      "primaryCategoryId": "mizo",
+      "summary": "Aizawl (Mizoram): Mizo (Duhlian) is the primary language across Mizoram.",
+      "tags": [
+        "Mizo",
+        "Aizawl"
+      ],
+      "details": {
+        "primaryLanguage": "Mizo",
+        "scripts": [
+          "Latin"
+        ],
+        "district": "Aizawl"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-119": {
+      "primaryCategoryId": "hindi",
+      "summary": "Ajmer (Rajasthan): Hindi and Rajasthani varieties (Marwari, Mewari, Dhundhari, Hadoti).",
+      "tags": [
+        "Rajasthani",
+        "Marwari",
+        "Hindi",
+        "Ajmer"
+      ],
+      "details": {
+        "primaryLanguage": "Rajasthani / Hindi",
+        "scripts": [
+          "Devanagari"
+        ],
+        "district": "Ajmer"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-465": {
+      "primaryCategoryId": "hindi",
+      "summary": "Alirajpur (Madhya Pradesh): Hindi alongside Malwi, Bundeli, Bagheli, and Bhili.",
+      "tags": [
+        "Hindi",
+        "Malwi",
+        "Bhili",
+        "Alirajpur"
+      ],
+      "details": {
+        "primaryLanguage": "Hindi",
+        "scripts": [
+          "Devanagari"
+        ],
+        "district": "Alirajpur"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05-064": {
+      "primaryCategoryId": "hindi",
+      "summary": "Almora (Uttarakhand): Hindi, Garhwali, and Kumaoni across Uttarakhand.",
+      "tags": [
+        "Hindi",
+        "Garhwali",
+        "Kumaoni",
+        "Almora"
+      ],
+      "details": {
+        "primaryLanguage": "Hindi / Garhwali / Kumaoni",
+        "scripts": [
+          "Devanagari"
+        ],
+        "district": "Almora"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06-070": {
+      "primaryCategoryId": "hindi",
+      "summary": "Ambala (Haryana): Hindi and Haryanvi alongside Punjabi in northern districts.",
+      "tags": [
+        "Hindi",
+        "Haryanvi",
+        "Ambala"
+      ],
+      "details": {
+        "primaryLanguage": "Hindi / Haryanvi",
+        "scripts": [
+          "Devanagari"
+        ],
+        "district": "Ambala"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-12-260": {
+      "primaryCategoryId": "nyishi-adi",
+      "summary": "Anjaw (Arunanchal Pradesh): Nyishi, Adi, Apatani, Monpa, and Mishmi across Arunachal Pradesh.",
+      "tags": [
+        "Nyishi",
+        "Adi",
+        "Apatani",
+        "Anjaw"
+      ],
+      "details": {
+        "primaryLanguage": "Nyishi / Adi / Regional",
+        "scripts": [
+          "Latin",
+          "Devanagari"
+        ],
+        "district": "Anjaw"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22-414": {
+      "primaryCategoryId": "hindi",
+      "summary": "Bastar (Chhattisgarh): Chhattisgarhi and Hindi alongside Gondi and Halbi in southern plateaus.",
+      "tags": [
+        "Chhattisgarhi",
+        "Hindi",
+        "Gondi",
+        "Bastar"
+      ],
+      "details": {
+        "primaryLanguage": "Chhattisgarhi / Hindi",
+        "scripts": [
+          "Devanagari"
+        ],
+        "district": "Bastar"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-02-030": {
+      "primaryCategoryId": "hindi",
+      "summary": "Bilaspur (Himachal Pradesh): Hindi and Western Pahari languages (Kangri, Mandiyali, Kulvi) across Himachal Pradesh.",
+      "tags": [
+        "Hindi",
+        "Pahari",
+        "Devanagari",
+        "Bilaspur"
+      ],
+      "details": {
+        "primaryLanguage": "Hindi / Pahari",
+        "scripts": [
+          "Devanagari"
+        ],
+        "district": "Bilaspur"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07-095": {
+      "primaryCategoryId": "hindi",
+      "summary": "Central (NCT of Delhi): Hindi is the primary language alongside Punjabi, Urdu, and English.",
+      "tags": [
+        "Hindi",
+        "Punjabi",
+        "Urdu",
+        "Central"
+      ],
+      "details": {
+        "primaryLanguage": "Hindi",
+        "scripts": [
+          "Devanagari"
+        ],
+        "district": "Central"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04-055": {
+      "primaryCategoryId": "punjabi",
+      "summary": "Chandigarh (Chandigarh): Hindi, Punjabi, and English serve as primary administrative and spoken languages.",
+      "tags": [
+        "Hindi",
+        "Punjabi",
+        "Chandigarh"
+      ],
+      "details": {
+        "primaryLanguage": "Hindi / Punjabi",
+        "scripts": [
+          "Devanagari",
+          "Gurmukhi"
+        ],
+        "district": "Chandigarh"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-26-496": {
+      "primaryCategoryId": "gujarati",
+      "summary": "Dadra & Nagar Haveli (Dadara & Nagar Havelli): Gujarati, Bhili, and Marathi across Dadra & Nagar Haveli.",
+      "tags": [
+        "Gujarati",
+        "Bhili",
+        "Marathi",
+        "Dadra & Nagar Haveli"
+      ],
+      "details": {
+        "primaryLanguage": "Gujarati / Bhili",
+        "scripts": [
+          "Gujarati",
+          "Devanagari"
+        ],
+        "district": "Dadra & Nagar Haveli"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25-495": {
+      "primaryCategoryId": "gujarati",
+      "summary": "Daman (Daman & Diu): Gujarati and English across Daman and Diu.",
+      "tags": [
+        "Gujarati",
+        "Daman"
+      ],
+      "details": {
+        "primaryLanguage": "Gujarati",
+        "scripts": [
+          "Gujarati"
+        ],
+        "district": "Daman"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-99-000": {
+      "primaryCategoryId": "kashmiri-dogri",
+      "summary": "Data Not Available (Jammu & Kashmir): Kashmiri, Dogri, and regional Himalayan languages.",
+      "tags": [
+        "Kashmiri",
+        "Dogri",
+        "Data Not Available"
+      ],
+      "details": {
+        "primaryLanguage": "Kashmiri / Dogri",
+        "scripts": [
+          "Perso-Arabic",
+          "Devanagari"
+        ],
+        "district": "Data Not Available"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34-636": {
+      "primaryCategoryId": "tamil",
+      "summary": "Mahe (Puducherry): Tamil (Puducherry/Karaikal), Malayalam (Mahe), Telugu (Yanam), and French.",
+      "tags": [
+        "Tamil",
+        "Malayalam",
+        "Telugu",
+        "Mahe"
+      ],
+      "details": {
+        "primaryLanguage": "Tamil / Malayalam / Telugu",
+        "scripts": [
+          "Tamil",
+          "Malayalam",
+          "Telugu"
+        ],
+        "district": "Mahe"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-35-638": {
+      "primaryCategoryId": "hindi",
+      "summary": "Nicobar (Andaman & Nicobar Island): Hindi, Bengali, Tamil, Telugu, and Nicobarese across the islands.",
+      "tags": [
+        "Hindi",
+        "Bengali",
+        "Nicobarese",
+        "Nicobar"
+      ],
+      "details": {
+        "primaryLanguage": "Hindi / Bengali / Nicobarese",
+        "scripts": [
+          "Devanagari",
+          "Bengali"
+        ],
+        "district": "Nicobar"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-31-587": {
+      "primaryCategoryId": "malayalam",
+      "summary": "Lakshadweep (Lakshadweep): Malayalam (Jeseri dialect) and Mahl (Divehi) on Minicoy.",
+      "tags": [
+        "Malayalam",
+        "Mahl",
+        "Lakshadweep"
+      ],
+      "details": {
+        "primaryLanguage": "Malayalam / Mahl",
+        "scripts": [
+          "Malayalam",
+          "Thaana"
+        ],
+        "district": "Lakshadweep"
+      },
+      "sources": [
+        {
+          "sourceId": "schwartzberg-1992",
+          "confidence": "high"
+        }
+      ]
     }
   }
 }

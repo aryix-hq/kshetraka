@@ -1,0 +1,880 @@
+{
+  "year": 750,
+  "snapshotDate": "0750-01-01",
+  "eraLabel": "Tripartite Struggle & Early Medieval India (750 CE)",
+  "geoScope": "india",
+  "coverageMode": "complete",
+  "polities": {
+    "pratihara": {
+      "polityId": "pratihara",
+      "name": "Gurjara-Pratihara Empire",
+      "category": "Imperial Dynasty",
+      "sovereignPower": "Pratiharas",
+      "paletteToken": "turmeric-gold"
+    },
+    "pala": {
+      "polityId": "pala",
+      "name": "Pala Empire (Bengal & Bihar)",
+      "category": "Imperial Dynasty",
+      "sovereignPower": "Pala Dynasty",
+      "paletteToken": "cardamom-sage"
+    },
+    "rashtrakuta": {
+      "polityId": "rashtrakuta",
+      "name": "Rashtrakuta Empire (Deccan)",
+      "category": "Imperial Dynasty",
+      "sovereignPower": "Rashtrakutas",
+      "paletteToken": "sandstone-rose"
+    },
+    "pallava": {
+      "polityId": "pallava",
+      "name": "Pallavas & Cheras/Pandyas",
+      "category": "Southern Kingdoms",
+      "sovereignPower": "Southern Dynasties",
+      "paletteToken": "peacock-teal"
+    },
+    "karkota": {
+      "polityId": "karkota",
+      "name": "Karkota Kashmir & Frontier States",
+      "category": "Northern Kingdom",
+      "sovereignPower": "Karkota Dynasty",
+      "paletteToken": "indus-cerulean"
+    }
+  },
+  "stateDefaults": {
+    "IN-01": [
+      {
+        "polityId": "karkota",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Karkota Kashmir & Frontier States",
+        "areaShareBps": 10000,
+        "transitionNote": "Jammu & Kashmir under Karkota Kashmir & Frontier States (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-02": [
+      {
+        "polityId": "karkota",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Karkota Kashmir & Frontier States",
+        "areaShareBps": 10000,
+        "transitionNote": "Himachal Pradesh under Karkota Kashmir & Frontier States (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-03": [
+      {
+        "polityId": "pratihara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Gurjara-Pratihara Empire",
+        "areaShareBps": 10000,
+        "transitionNote": "Punjab under Gurjara-Pratihara Empire (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-04": [
+      {
+        "polityId": "karkota",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Karkota Kashmir & Frontier States",
+        "areaShareBps": 10000,
+        "transitionNote": "Chandigarh under Karkota Kashmir & Frontier States (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-05": [
+      {
+        "polityId": "karkota",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Karkota Kashmir & Frontier States",
+        "areaShareBps": 10000,
+        "transitionNote": "Uttarakhand under Karkota Kashmir & Frontier States (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-06": [
+      {
+        "polityId": "pratihara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Gurjara-Pratihara Empire",
+        "areaShareBps": 10000,
+        "transitionNote": "Haryana under Gurjara-Pratihara Empire (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-07": [
+      {
+        "polityId": "pratihara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Gurjara-Pratihara Empire",
+        "areaShareBps": 10000,
+        "transitionNote": "NCT of Delhi under Gurjara-Pratihara Empire (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-08": [
+      {
+        "polityId": "pratihara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Gurjara-Pratihara Empire",
+        "areaShareBps": 10000,
+        "transitionNote": "Rajasthan under Gurjara-Pratihara Empire (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-09": [
+      {
+        "polityId": "pratihara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Gurjara-Pratihara Empire",
+        "areaShareBps": 10000,
+        "transitionNote": "Uttar Pradesh under Gurjara-Pratihara Empire (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-10": [
+      {
+        "polityId": "pala",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Pala Empire (Bengal & Bihar)",
+        "areaShareBps": 10000,
+        "transitionNote": "Bihar under Pala Empire (Bengal & Bihar) (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-11": [
+      {
+        "polityId": "karkota",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Karkota Kashmir & Frontier States",
+        "areaShareBps": 10000,
+        "transitionNote": "Sikkim under Karkota Kashmir & Frontier States (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-12": [
+      {
+        "polityId": "karkota",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Karkota Kashmir & Frontier States",
+        "areaShareBps": 10000,
+        "transitionNote": "Arunanchal Pradesh under Karkota Kashmir & Frontier States (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-13": [
+      {
+        "polityId": "karkota",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Karkota Kashmir & Frontier States",
+        "areaShareBps": 10000,
+        "transitionNote": "Nagaland under Karkota Kashmir & Frontier States (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-14": [
+      {
+        "polityId": "karkota",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Karkota Kashmir & Frontier States",
+        "areaShareBps": 10000,
+        "transitionNote": "Manipur under Karkota Kashmir & Frontier States (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-15": [
+      {
+        "polityId": "karkota",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Karkota Kashmir & Frontier States",
+        "areaShareBps": 10000,
+        "transitionNote": "Mizoram under Karkota Kashmir & Frontier States (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-16": [
+      {
+        "polityId": "karkota",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Karkota Kashmir & Frontier States",
+        "areaShareBps": 10000,
+        "transitionNote": "Tripura under Karkota Kashmir & Frontier States (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-17": [
+      {
+        "polityId": "karkota",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Karkota Kashmir & Frontier States",
+        "areaShareBps": 10000,
+        "transitionNote": "Meghalaya under Karkota Kashmir & Frontier States (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-18": [
+      {
+        "polityId": "pala",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Pala Empire (Bengal & Bihar)",
+        "areaShareBps": 10000,
+        "transitionNote": "Assam under Pala Empire (Bengal & Bihar) (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-19": [
+      {
+        "polityId": "pala",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Pala Empire (Bengal & Bihar)",
+        "areaShareBps": 10000,
+        "transitionNote": "West Bengal under Pala Empire (Bengal & Bihar) (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-20": [
+      {
+        "polityId": "pala",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Pala Empire (Bengal & Bihar)",
+        "areaShareBps": 10000,
+        "transitionNote": "Jharkhand under Pala Empire (Bengal & Bihar) (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-21": [
+      {
+        "polityId": "pala",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Pala Empire (Bengal & Bihar)",
+        "areaShareBps": 10000,
+        "transitionNote": "Odisha under Pala Empire (Bengal & Bihar) (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-22": [
+      {
+        "polityId": "rashtrakuta",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Rashtrakuta Empire (Deccan)",
+        "areaShareBps": 10000,
+        "transitionNote": "Chhattisgarh under Rashtrakuta Empire (Deccan) (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-23": [
+      {
+        "polityId": "pratihara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Gurjara-Pratihara Empire",
+        "areaShareBps": 10000,
+        "transitionNote": "Madhya Pradesh under Gurjara-Pratihara Empire (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-24": [
+      {
+        "polityId": "pratihara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Gurjara-Pratihara Empire",
+        "areaShareBps": 10000,
+        "transitionNote": "Gujarat under Gurjara-Pratihara Empire (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-25": [
+      {
+        "polityId": "karkota",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Karkota Kashmir & Frontier States",
+        "areaShareBps": 10000,
+        "transitionNote": "Daman & Diu under Karkota Kashmir & Frontier States (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-26": [
+      {
+        "polityId": "karkota",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Karkota Kashmir & Frontier States",
+        "areaShareBps": 10000,
+        "transitionNote": "Dadara & Nagar Havelli under Karkota Kashmir & Frontier States (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-27": [
+      {
+        "polityId": "rashtrakuta",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Rashtrakuta Empire (Deccan)",
+        "areaShareBps": 10000,
+        "transitionNote": "Maharashtra under Rashtrakuta Empire (Deccan) (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-28": [
+      {
+        "polityId": "rashtrakuta",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Rashtrakuta Empire (Deccan)",
+        "areaShareBps": 10000,
+        "transitionNote": "Andhra Pradesh under Rashtrakuta Empire (Deccan) (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-29": [
+      {
+        "polityId": "rashtrakuta",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Rashtrakuta Empire (Deccan)",
+        "areaShareBps": 10000,
+        "transitionNote": "Karnataka under Rashtrakuta Empire (Deccan) (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-30": [
+      {
+        "polityId": "karkota",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Karkota Kashmir & Frontier States",
+        "areaShareBps": 10000,
+        "transitionNote": "Goa under Karkota Kashmir & Frontier States (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-31": [
+      {
+        "polityId": "karkota",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Karkota Kashmir & Frontier States",
+        "areaShareBps": 10000,
+        "transitionNote": "Lakshadweep under Karkota Kashmir & Frontier States (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-32": [
+      {
+        "polityId": "pallava",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Pallavas & Cheras/Pandyas",
+        "areaShareBps": 10000,
+        "transitionNote": "Kerala under Pallavas & Cheras/Pandyas (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-33": [
+      {
+        "polityId": "pallava",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Pallavas & Cheras/Pandyas",
+        "areaShareBps": 10000,
+        "transitionNote": "Tamil Nadu under Pallavas & Cheras/Pandyas (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-34": [
+      {
+        "polityId": "pallava",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Pallavas & Cheras/Pandyas",
+        "areaShareBps": 10000,
+        "transitionNote": "Puducherry under Pallavas & Cheras/Pandyas (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-35": [
+      {
+        "polityId": "karkota",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Karkota Kashmir & Frontier States",
+        "areaShareBps": 10000,
+        "transitionNote": "Andaman & Nicobar Island under Karkota Kashmir & Frontier States (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-99": [
+      {
+        "polityId": "karkota",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Karkota Kashmir & Frontier States",
+        "areaShareBps": 10000,
+        "transitionNote": "Jammu & Kashmir under Karkota Kashmir & Frontier States (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ]
+  },
+  "records": {
+    "IN-01-010": [
+      {
+        "polityId": "karkota",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Karkota Kashmir & Frontier States",
+        "areaShareBps": 10000,
+        "transitionNote": "Kashmir (Karkota Dynasty): Martand Sun Temple era under Lalitaditya Muktapida.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-09-157": [
+      {
+        "polityId": "pratihara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Gurjara-Pratihara Empire",
+        "areaShareBps": 10000,
+        "transitionNote": "Kannauj / Ganga Plains: Contested imperial prize of the Tripartite Struggle.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-10-229": [
+      {
+        "polityId": "pala",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Pala Empire (Bengal & Bihar)",
+        "areaShareBps": 10000,
+        "transitionNote": "Bihar & Nalanda: Pala Empire patrons of Nalanda and Vikramashila universities.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-19-342": [
+      {
+        "polityId": "pala",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Pala Empire (Bengal & Bihar)",
+        "areaShareBps": 10000,
+        "transitionNote": "Bengal (Gaur / Paharpur): Heart of Pala Buddhist-literary renaissance and Bay of Bengal trade.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-27-505": [
+      {
+        "polityId": "rashtrakuta",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Rashtrakuta Empire (Deccan)",
+        "areaShareBps": 10000,
+        "transitionNote": "Manyakheta & Ellora: Rashtrakuta empire famous for the monolithic Kailasa temple at Ellora.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-33-604": [
+      {
+        "polityId": "pallava",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Pallavas & Cheras/Pandyas",
+        "areaShareBps": 10000,
+        "transitionNote": "Mahabalipuram & Kanchipuram: Pallava Shore Temple and Dravidian rock-cut architecture.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-29-572": [
+      {
+        "polityId": "rashtrakuta",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Rashtrakuta Empire (Deccan)",
+        "areaShareBps": 10000,
+        "transitionNote": "Deccan Plateau (Karnataka): Core region of Rashtrakuta power and Kannada literature.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-08-110": [
+      {
+        "polityId": "pratihara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Gurjara-Pratihara Empire",
+        "areaShareBps": 10000,
+        "transitionNote": "Rajputana (Pratihara Heartland): Western stronghold resisting early Arabian Sea raids.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-07-094": [
+      {
+        "polityId": "pratihara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Gurjara-Pratihara Empire",
+        "areaShareBps": 10000,
+        "transitionNote": "New Delhi (NCT of Delhi) under Gurjara-Pratihara Empire (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-27-519": [
+      {
+        "polityId": "rashtrakuta",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Rashtrakuta Empire (Deccan)",
+        "areaShareBps": 10000,
+        "transitionNote": "Mumbai (Maharashtra) under Rashtrakuta Empire (Deccan) (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-33-603": [
+      {
+        "polityId": "pallava",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Pallavas & Cheras/Pandyas",
+        "areaShareBps": 10000,
+        "transitionNote": "Chennai (Tamil Nadu) under Pallavas & Cheras/Pandyas (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-28-536": [
+      {
+        "polityId": "rashtrakuta",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Rashtrakuta Empire (Deccan)",
+        "areaShareBps": 10000,
+        "transitionNote": "Hyderabad (Andhra Pradesh) under Rashtrakuta Empire (Deccan) (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-24-473": [
+      {
+        "polityId": "pratihara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Gurjara-Pratihara Empire",
+        "areaShareBps": 10000,
+        "transitionNote": "Gandhinagar (Gujarat) under Gurjara-Pratihara Empire (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-32-601": [
+      {
+        "polityId": "pallava",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Pallavas & Cheras/Pandyas",
+        "areaShareBps": 10000,
+        "transitionNote": "Thiruvananthapuram (Kerala) under Pallavas & Cheras/Pandyas (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-18-312": [
+      {
+        "polityId": "pala",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Pala Empire (Bengal & Bihar)",
+        "areaShareBps": 10000,
+        "transitionNote": "Jorhat (Assam) under Pala Empire (Bengal & Bihar) (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-03-048": [
+      {
+        "polityId": "pratihara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Gurjara-Pratihara Empire",
+        "areaShareBps": 10000,
+        "transitionNote": "Patiala (Punjab) under Gurjara-Pratihara Empire (750 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "750 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ]
+  }
+}

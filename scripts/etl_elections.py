@@ -473,7 +473,8 @@ def fetch_rajya_sabha():
                     continue
                 headers = [h.lower() for h in grid[0]]
                 name_col = next((i for i, h in enumerate(headers) if "name" in h or "member" in h), None)
-                party_col = next((i for i, h in enumerate(headers) if "party" in h or "field" in h), None)
+                party_cols = [i for i, h in enumerate(headers) if "party" in h or "field" in h]
+                party_col = party_cols[-1] if party_cols else None
                 start_col = next((i for i, h in enumerate(headers) if "appointment" in h or "start" in h or "from" in h), None)
                 end_col = next((i for i, h in enumerate(headers) if "retirement" in h or "end" in h or "until" in h), None)
                 if name_col is None or party_col is None:

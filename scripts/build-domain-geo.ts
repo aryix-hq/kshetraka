@@ -160,6 +160,30 @@ function main() {
       regionsIdx,
       "src/plugins/earth-sciences/vegetation-and-forests/data.json",
       path.join(geoDir, "india-biomes.topo.json")
+    ),
+    crops: buildDissolvedDomainTopo(
+      baseTopo,
+      regionsIdx,
+      "src/plugins/themes/crops/data.json",
+      path.join(geoDir, "india-crops.topo.json")
+    ),
+    "mines-and-minerals": buildDissolvedDomainTopo(
+      baseTopo,
+      regionsIdx,
+      "src/plugins/earth-sciences/mines-and-minerals/data.json",
+      path.join(geoDir, "india-minerals.topo.json")
+    ),
+    "industries-of-india": buildDissolvedDomainTopo(
+      baseTopo,
+      regionsIdx,
+      "src/plugins/themes/industries-of-india/data.json",
+      path.join(geoDir, "india-industries.topo.json")
+    ),
+    "languages-2011": buildDissolvedDomainTopo(
+      baseTopo,
+      regionsIdx,
+      "src/plugins/languages/2011/data.json",
+      path.join(geoDir, "india-languages.topo.json")
     )
   };
 

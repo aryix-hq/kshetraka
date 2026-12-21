@@ -1064,6 +1064,468 @@
           "confidence": "high"
         }
       ]
+    },
+    "IN-28-532": {
+      "primaryCategoryId": "tiger-forests",
+      "summary": "Adilabad (Andhra Pradesh): Nagarjunasagar–Srisailam (India's largest Tiger Reserve), Kawal, and Coringa Fishing Cat.",
+      "tags": [
+        "Tiger",
+        "Fishing Cat",
+        "Blackbuck",
+        "Adilabad"
+      ],
+      "details": {
+        "keySpecies": "Bengal Tiger & Fishing Cat",
+        "reserve": "NSTR & Coringa",
+        "district": "Adilabad"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-146": {
+      "primaryCategoryId": "wetland-floodplain",
+      "summary": "Agra (Uttar Pradesh): Dudhwa Tiger, Swamp Deer (Barasingha), One-Horned Rhino, and Chambal Gharial.",
+      "tags": [
+        "Barasingha",
+        "Gharial",
+        "Tiger",
+        "Agra"
+      ],
+      "details": {
+        "keySpecies": "Barasingha & Gharial",
+        "reserve": "Dudhwa & Chambal",
+        "district": "Agra"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-15-283": {
+      "primaryCategoryId": "himalayan-alpine",
+      "summary": "Aizawl (Mizoram): Clouded Leopard, Serow, and Hoolock Gibbon across Dampa Tiger Reserve.",
+      "tags": [
+        "Clouded Leopard",
+        "Serow",
+        "Aizawl"
+      ],
+      "details": {
+        "keySpecies": "Clouded Leopard & Gibbon",
+        "reserve": "Dampa",
+        "district": "Aizawl"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06-070": {
+      "primaryCategoryId": "arid-grassland",
+      "summary": "Ambala (Haryana): Leopard, Nilgai, and Chinkara across Kalesar and Aravalli foothills.",
+      "tags": [
+        "Leopard",
+        "Nilgai",
+        "Ambala"
+      ],
+      "details": {
+        "keySpecies": "Leopard & Nilgai",
+        "reserve": "Kalesar",
+        "district": "Ambala"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03-049": {
+      "primaryCategoryId": "wetland-floodplain",
+      "summary": "Amritsar (Punjab): Indus River Dolphin in Beas, Blackbuck in Abohar, and wetland otters.",
+      "tags": [
+        "Indus Dolphin",
+        "Blackbuck",
+        "Amritsar"
+      ],
+      "details": {
+        "keySpecies": "Indus River Dolphin & Blackbuck",
+        "reserve": "Harike & Abohar",
+        "district": "Amritsar"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-12-260": {
+      "primaryCategoryId": "himalayan-alpine",
+      "summary": "Anjaw (Arunanchal Pradesh): Clouded Leopard, Red Panda, Mishmi Takin, and Hoolock Gibbon in Namdapha.",
+      "tags": [
+        "Clouded Leopard",
+        "Mishmi Takin",
+        "Anjaw"
+      ],
+      "details": {
+        "keySpecies": "Clouded Leopard & Takin",
+        "reserve": "Namdapha & Pakke",
+        "district": "Anjaw"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-209": {
+      "primaryCategoryId": "wetland-floodplain",
+      "summary": "Araria (Bihar): Valmiki Tiger Reserve and Gangetic River Dolphin (Vikramshila).",
+      "tags": [
+        "Gangetic Dolphin",
+        "Tiger",
+        "Araria"
+      ],
+      "details": {
+        "keySpecies": "Gangetic Dolphin & Tiger",
+        "reserve": "Valmiki & Vikramshila",
+        "district": "Araria"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-339": {
+      "primaryCategoryId": "wetland-floodplain",
+      "summary": "Bankura (West Bengal): Sundarbans Royal Bengal Tiger & Estuarine Crocodile; Jaldapara Rhino and Singalila Red Panda.",
+      "tags": [
+        "Sundarbans Tiger",
+        "Red Panda",
+        "Bankura"
+      ],
+      "details": {
+        "keySpecies": "Royal Bengal Tiger & Rhino",
+        "reserve": "Sundarbans & Jaldapara",
+        "district": "Bankura"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-02-030": {
+      "primaryCategoryId": "himalayan-alpine",
+      "summary": "Bilaspur (Himachal Pradesh): Snow Leopard, Himalayan Musk Deer, and Brown Bear in Great Himalayan National Park.",
+      "tags": [
+        "Snow Leopard",
+        "Musk Deer",
+        "Bilaspur"
+      ],
+      "details": {
+        "keySpecies": "Snow Leopard & Musk Deer",
+        "reserve": "GHNP",
+        "district": "Bilaspur"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20-355": {
+      "primaryCategoryId": "tiger-forests",
+      "summary": "Bokaro (Jharkhand): Palamau Tiger Reserve, Asian Elephants in Dalma, and Sloth Bear.",
+      "tags": [
+        "Tiger",
+        "Elephant",
+        "Sloth Bear",
+        "Bokaro"
+      ],
+      "details": {
+        "keySpecies": "Asian Elephant & Tiger",
+        "reserve": "Palamau & Dalma",
+        "district": "Bokaro"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07-095": {
+      "primaryCategoryId": "arid-grassland",
+      "summary": "Central (NCT of Delhi): Asola Bhatti Wildlife Sanctuary supporting Leopard, Nilgai, and Golden Jackal.",
+      "tags": [
+        "Nilgai",
+        "Jackal",
+        "Central"
+      ],
+      "details": {
+        "keySpecies": "Nilgai & Jackal",
+        "reserve": "Asola Bhatti",
+        "district": "Central"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04-055": {
+      "primaryCategoryId": "wetland-floodplain",
+      "summary": "Chandigarh (Chandigarh): Sukhna Wildlife Sanctuary hosting Sambar, Spotted Deer, and Leopard.",
+      "tags": [
+        "Sambar",
+        "Leopard",
+        "Chandigarh"
+      ],
+      "details": {
+        "keySpecies": "Sambar & Spotted Deer",
+        "reserve": "Sukhna Sanctuary",
+        "district": "Chandigarh"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-26-496": {
+      "primaryCategoryId": "western-ghats-endemic",
+      "summary": "Dadra & Nagar Haveli (Dadara & Nagar Havelli): Satmalia Deer Park and Sahyadri foothill Leopard and Gaur.",
+      "tags": [
+        "Chital",
+        "Leopard",
+        "Dadra & Nagar Haveli"
+      ],
+      "details": {
+        "keySpecies": "Leopard & Chital",
+        "reserve": "Dadra Sanctuary",
+        "district": "Dadra & Nagar Haveli"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25-495": {
+      "primaryCategoryId": "arid-grassland",
+      "summary": "Daman (Daman & Diu): Coastal marine fauna and estuarine crabs.",
+      "tags": [
+        "Marine Fauna",
+        "Daman"
+      ],
+      "details": {
+        "keySpecies": "Coastal Fauna",
+        "reserve": "Coastal Habitat",
+        "district": "Daman"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-99-000": {
+      "primaryCategoryId": "himalayan-alpine",
+      "summary": "Data Not Available (Jammu & Kashmir): Snow Leopard, Tibetan Wild Ass (Kiang), Ibex, and Himalayan Marmot in Hemis.",
+      "tags": [
+        "Snow Leopard",
+        "Kiang",
+        "Data Not Available"
+      ],
+      "details": {
+        "keySpecies": "Snow Leopard & Kiang",
+        "reserve": "Hemis National Park",
+        "district": "Data Not Available"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-16-291": {
+      "primaryCategoryId": "himalayan-alpine",
+      "summary": "Dhalai (Tripura): Phayre's Leaf Monkey, Clouded Leopard, and Spectacled Langur in Sepahijala & Trishna.",
+      "tags": [
+        "Phayre's Langur",
+        "Bison",
+        "Dhalai"
+      ],
+      "details": {
+        "keySpecies": "Phayre's Leaf Monkey",
+        "reserve": "Sepahijala",
+        "district": "Dhalai"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13-265": {
+      "primaryCategoryId": "himalayan-alpine",
+      "summary": "Dimapur (Nagaland): Mithun, Hoolock Gibbon, and Clouded Leopard in Intanki National Park.",
+      "tags": [
+        "Mithun",
+        "Hoolock Gibbon",
+        "Dimapur"
+      ],
+      "details": {
+        "keySpecies": "Mithun & Hoolock Gibbon",
+        "reserve": "Intanki",
+        "district": "Dimapur"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-11-244": {
+      "primaryCategoryId": "himalayan-alpine",
+      "summary": "East (Sikkim): Red Panda, Snow Leopard, and Himalayan Tahr in Khangchendzonga Biosphere Reserve.",
+      "tags": [
+        "Red Panda",
+        "Snow Leopard",
+        "East"
+      ],
+      "details": {
+        "keySpecies": "Red Panda & Snow Leopard",
+        "reserve": "Khangchendzonga",
+        "district": "East"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17-294": {
+      "primaryCategoryId": "himalayan-alpine",
+      "summary": "East Garo Hills (Meghalaya): Hoolock Gibbon, Clouded Leopard, and Red Panda in Balpakram & Nokrek.",
+      "tags": [
+        "Hoolock Gibbon",
+        "Clouded Leopard",
+        "East Garo Hills"
+      ],
+      "details": {
+        "keySpecies": "Hoolock Gibbon",
+        "reserve": "Nokrek & Balpakram",
+        "district": "East Garo Hills"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34-636": {
+      "primaryCategoryId": "wetland-floodplain",
+      "summary": "Mahe (Puducherry): Oussudu Wetland wildlife and coastal Olive Ridley nesting beaches.",
+      "tags": [
+        "Wetland Fauna",
+        "Sea Turtles",
+        "Mahe"
+      ],
+      "details": {
+        "keySpecies": "Olive Ridley & Otters",
+        "reserve": "Oussudu",
+        "district": "Mahe"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30-585": {
+      "primaryCategoryId": "western-ghats-endemic",
+      "summary": "North Goa (Goa): Bhagwan Mahaveer & Cotigao sanctuaries protecting Black Panther, Gaur, and Malabar Giant Squirrel.",
+      "tags": [
+        "Black Panther",
+        "Gaur",
+        "North Goa"
+      ],
+      "details": {
+        "keySpecies": "Gaur & Black Panther",
+        "reserve": "Mollem",
+        "district": "North Goa"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-35-638": {
+      "primaryCategoryId": "western-ghats-endemic",
+      "summary": "Nicobar (Andaman & Nicobar Island): Leatherback Sea Turtles, Dugong, Saltwater Crocodile, and Nicobar Long-tailed Macaque.",
+      "tags": [
+        "Dugong",
+        "Leatherback Turtle",
+        "Nicobar"
+      ],
+      "details": {
+        "keySpecies": "Dugong & Leatherback Turtle",
+        "reserve": "Campbell Bay",
+        "district": "Nicobar"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-31-587": {
+      "primaryCategoryId": "western-ghats-endemic",
+      "summary": "Lakshadweep (Lakshadweep): Green Sea Turtles, Hawksbill Turtles, and coral-reef marine fauna.",
+      "tags": [
+        "Sea Turtles",
+        "Coral Reefs",
+        "Lakshadweep"
+      ],
+      "details": {
+        "keySpecies": "Green & Hawksbill Turtles",
+        "reserve": "Pitti Marine Sanctuary",
+        "district": "Lakshadweep"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
     }
   }
 }

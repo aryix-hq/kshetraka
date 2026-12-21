@@ -1,0 +1,37 @@
+{
+  "id": "textiles",
+  "domain": "textiles",
+  "temporalMode": "evergreen",
+  "name": "Handloom, Silk & GI Textiles of India",
+  "description": "India’s living weaving traditions: Banarasi brocade, Kanchipuram silk, Pochampally Ikat, Patola, Muga golden silk, Pashmina, Chanderi, and 20+ GI-tagged craft clusters.",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "textiles",
+    "handloom",
+    "silk",
+    "saree",
+    "gi tag",
+    "banarasi",
+    "kanchipuram",
+    "pashmina",
+    "ikat"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Invest India ODOP / Vikaspedia / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "investindia-odop",
+      "pageOrSection": "GI Handloom & Textile Clusters",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "vikaspedia-odop",
+      "pageOrSection": "State Weaving Heritage",
+      "confidence": "high"
+    }
+  ]
+}

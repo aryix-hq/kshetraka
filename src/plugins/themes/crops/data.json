@@ -1061,6 +1061,390 @@
           "confidence": "high"
         }
       ]
+    },
+    "IN-15-283": {
+      "primaryCategoryId": "spices-plantation",
+      "summary": "Aizawl (Mizoram): Mizo Bird's Eye Chilli, Ginger, and Bamboo groves.",
+      "tags": [
+        "Chilli",
+        "Bamboo",
+        "Aizawl"
+      ],
+      "details": {
+        "primaryCrops": "Rice, Chilli, Ginger, Oil Palm",
+        "soilType": "Red Loamy Hill",
+        "district": "Aizawl"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06-070": {
+      "primaryCategoryId": "wheat-gangetic",
+      "summary": "Ambala (Haryana): Wheat, Basmati Rice, Mustard, and Bajra in southern arid belts.",
+      "tags": [
+        "Wheat",
+        "Mustard",
+        "Basmati",
+        "Ambala"
+      ],
+      "details": {
+        "primaryCrops": "Wheat, Rice, Mustard, Bajra",
+        "soilType": "Alluvial & Sandy Loam",
+        "district": "Ambala"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-12-260": {
+      "primaryCategoryId": "horticulture-mountain",
+      "summary": "Anjaw (Arunanchal Pradesh): Kiwi, Large Cardamom, Mandarin Oranges, and Jhum hill rice.",
+      "tags": [
+        "Kiwi",
+        "Oranges",
+        "Anjaw"
+      ],
+      "details": {
+        "primaryCrops": "Kiwi, Rice, Large Cardamom, Orange",
+        "soilType": "Mountain Forest",
+        "district": "Anjaw"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-384": {
+      "primaryCategoryId": "rice-alluvial",
+      "summary": "Anugul (Odisha): Coastal & Mahanadi Delta Rice, Kandhamal Haldi (GI), and Cashew.",
+      "tags": [
+        "Rice",
+        "Kandhamal Haldi",
+        "Anugul"
+      ],
+      "details": {
+        "primaryCrops": "Rice, Turmeric, Pulses, Groundnut",
+        "soilType": "Red, Yellow & Deltaic",
+        "district": "Anugul"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14-275": {
+      "primaryCategoryId": "rice-alluvial",
+      "summary": "Bishnupur (Manipur): Chak-hao Black Aromatic Rice (GI), Shirui Lily, and Ginger.",
+      "tags": [
+        "Chak-hao",
+        "Rice",
+        "Bishnupur"
+      ],
+      "details": {
+        "primaryCrops": "Chak-hao Black Rice, Pineapple",
+        "soilType": "Valley Alluvial & Red",
+        "district": "Bishnupur"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20-355": {
+      "primaryCategoryId": "rice-alluvial",
+      "summary": "Bokaro (Jharkhand): Paddy, Pulses, Lac resin cultivation, and Jackfruit.",
+      "tags": [
+        "Rice",
+        "Lac",
+        "Pulses",
+        "Bokaro"
+      ],
+      "details": {
+        "primaryCrops": "Rice, Maize, Pulses, Lac",
+        "soilType": "Red & Lateritic",
+        "district": "Bokaro"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07-095": {
+      "primaryCategoryId": "wheat-gangetic",
+      "summary": "Central (NCT of Delhi): Yamuna flood-plain vegetables, wheat, and floriculture.",
+      "tags": [
+        "Vegetables",
+        "Wheat",
+        "Central"
+      ],
+      "details": {
+        "primaryCrops": "Vegetables, Wheat",
+        "soilType": "Alluvial",
+        "district": "Central"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04-055": {
+      "primaryCategoryId": "wheat-gangetic",
+      "summary": "Chandigarh (Chandigarh): Peri-urban horticulture and Shivalik foothill grains.",
+      "tags": [
+        "Wheat",
+        "Horticulture",
+        "Chandigarh"
+      ],
+      "details": {
+        "primaryCrops": "Wheat, Vegetables",
+        "soilType": "Alluvial",
+        "district": "Chandigarh"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-26-496": {
+      "primaryCategoryId": "rice-alluvial",
+      "summary": "Dadra & Nagar Haveli (Dadara & Nagar Havelli): Paddy, Nagli (Finger Millet), and Pulses.",
+      "tags": [
+        "Paddy",
+        "Ragi",
+        "Dadra & Nagar Haveli"
+      ],
+      "details": {
+        "primaryCrops": "Rice, Ragi, Tur",
+        "soilType": "Red & Black",
+        "district": "Dadra & Nagar Haveli"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25-495": {
+      "primaryCategoryId": "rice-alluvial",
+      "summary": "Daman (Daman & Diu): Coastal Paddy, Coconut, and Sapota (Chikoo) orchards.",
+      "tags": [
+        "Coconut",
+        "Paddy",
+        "Daman"
+      ],
+      "details": {
+        "primaryCrops": "Rice, Coconut, Sapota",
+        "soilType": "Coastal Alluvial",
+        "district": "Daman"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-99-000": {
+      "primaryCategoryId": "horticulture-mountain",
+      "summary": "Data Not Available (Jammu & Kashmir): High-altitude Apricots, Sea Buckthorn, and Grim Barley.",
+      "tags": [
+        "Apricot",
+        "Barley",
+        "Data Not Available"
+      ],
+      "details": {
+        "primaryCrops": "Apricot, Barley, Sea Buckthorn",
+        "soilType": "Cold Arid Mountain",
+        "district": "Data Not Available"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-16-291": {
+      "primaryCategoryId": "spices-plantation",
+      "summary": "Dhalai (Tripura): Queen Pineapple (GI), Natural Rubber, and Paddy.",
+      "tags": [
+        "Queen Pineapple",
+        "Rubber",
+        "Dhalai"
+      ],
+      "details": {
+        "primaryCrops": "Rice, Rubber, Queen Pineapple",
+        "soilType": "Red & Lateritic",
+        "district": "Dhalai"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13-265": {
+      "primaryCategoryId": "horticulture-mountain",
+      "summary": "Dimapur (Nagaland): Naga King Chilli (Raja Mircha GI), Pineapple, and Terrace Rice.",
+      "tags": [
+        "Naga Chilli",
+        "Pineapple",
+        "Dimapur"
+      ],
+      "details": {
+        "primaryCrops": "Rice, Raja Mircha, Pineapple",
+        "soilType": "Hill Forest Loam",
+        "district": "Dimapur"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-11-244": {
+      "primaryCategoryId": "spices-plantation",
+      "summary": "East (Sikkim): India's first 100% Organic State: Large Cardamom, Ginger, and Temi Tea.",
+      "tags": [
+        "Organic",
+        "Large Cardamom",
+        "Tea",
+        "East"
+      ],
+      "details": {
+        "primaryCrops": "Large Cardamom, Organic Tea, Ginger",
+        "soilType": "Acidic Mountain Loam",
+        "district": "East"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17-294": {
+      "primaryCategoryId": "spices-plantation",
+      "summary": "East Garo Hills (Meghalaya): Lakadong Turmeric (high curcumin GI), Khasi Mandarin, and Areca Nut.",
+      "tags": [
+        "Lakadong Turmeric",
+        "Mandarin",
+        "East Garo Hills"
+      ],
+      "details": {
+        "primaryCrops": "Lakadong Turmeric, Ginger, Orange",
+        "soilType": "Red & Lateritic",
+        "district": "East Garo Hills"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34-636": {
+      "primaryCategoryId": "rice-alluvial",
+      "summary": "Mahe (Puducherry): Paddy, Sugarcane, Groundnut, and Coconut.",
+      "tags": [
+        "Rice",
+        "Sugarcane",
+        "Mahe"
+      ],
+      "details": {
+        "primaryCrops": "Rice, Sugarcane, Coconut",
+        "soilType": "Coastal Alluvial",
+        "district": "Mahe"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30-585": {
+      "primaryCategoryId": "spices-plantation",
+      "summary": "North Goa (Goa): Goan Cashew (Feni GI), Coconut, and Khazan salt-tolerant Paddy.",
+      "tags": [
+        "Cashew",
+        "Coconut",
+        "Khazan Rice",
+        "North Goa"
+      ],
+      "details": {
+        "primaryCrops": "Cashew, Coconut, Rice",
+        "soilType": "Lateritic Coastal",
+        "district": "North Goa"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-35-638": {
+      "primaryCategoryId": "spices-plantation",
+      "summary": "Nicobar (Andaman & Nicobar Island): Coconut, Areca Nut, Black Pepper, and Island Paddy.",
+      "tags": [
+        "Coconut",
+        "Spices",
+        "Nicobar"
+      ],
+      "details": {
+        "primaryCrops": "Coconut, Areca Nut, Spices",
+        "soilType": "Tropical Forest & Coastal",
+        "district": "Nicobar"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-31-587": {
+      "primaryCategoryId": "spices-plantation",
+      "summary": "Lakshadweep (Lakshadweep): Organic Coconut & Copra across coral atolls.",
+      "tags": [
+        "Coconut",
+        "Copra",
+        "Lakshadweep"
+      ],
+      "details": {
+        "primaryCrops": "Coconut",
+        "soilType": "Coral Sandy",
+        "district": "Lakshadweep"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
     }
   }
 }

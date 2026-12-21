@@ -1,0 +1,912 @@
+{
+  "year": 1025,
+  "snapshotDate": "1025-01-01",
+  "eraLabel": "Imperial Cholas, Paramaras & Chandellas (1025 CE)",
+  "geoScope": "india",
+  "coverageMode": "complete",
+  "polities": {
+    "chola": {
+      "polityId": "chola",
+      "name": "Chola Empire",
+      "category": "Maritime Empire",
+      "sovereignPower": "Chola Dynasty",
+      "paletteToken": "peacock-teal"
+    },
+    "chalukya": {
+      "polityId": "chalukya",
+      "name": "Western Chalukyas (Kalyani)",
+      "category": "Deccan Empire",
+      "sovereignPower": "Chalukyas",
+      "paletteToken": "sandstone-rose"
+    },
+    "paramara": {
+      "polityId": "paramara",
+      "name": "Paramaras, Chandellas & Solankis",
+      "category": "Rajput Kingdoms",
+      "sovereignPower": "Rajput Dynasties",
+      "paletteToken": "turmeric-gold"
+    },
+    "pala": {
+      "polityId": "pala",
+      "name": "Pala & Eastern Gangas",
+      "category": "Eastern Kingdoms",
+      "sovereignPower": "Pala / Ganga",
+      "paletteToken": "cardamom-sage"
+    },
+    "north": {
+      "polityId": "north",
+      "name": "Northwestern Frontier (Ghaznavid/Lohara)",
+      "category": "Frontier Zone",
+      "sovereignPower": "Regional Powers",
+      "paletteToken": "indus-cerulean"
+    }
+  },
+  "stateDefaults": {
+    "IN-01": [
+      {
+        "polityId": "north",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Northwestern Frontier (Ghaznavid/Lohara)",
+        "areaShareBps": 10000,
+        "transitionNote": "Jammu & Kashmir under Northwestern Frontier (Ghaznavid/Lohara) (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-02": [
+      {
+        "polityId": "north",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Northwestern Frontier (Ghaznavid/Lohara)",
+        "areaShareBps": 10000,
+        "transitionNote": "Himachal Pradesh under Northwestern Frontier (Ghaznavid/Lohara) (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-03": [
+      {
+        "polityId": "north",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Northwestern Frontier (Ghaznavid/Lohara)",
+        "areaShareBps": 10000,
+        "transitionNote": "Punjab under Northwestern Frontier (Ghaznavid/Lohara) (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-04": [
+      {
+        "polityId": "north",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Northwestern Frontier (Ghaznavid/Lohara)",
+        "areaShareBps": 10000,
+        "transitionNote": "Chandigarh under Northwestern Frontier (Ghaznavid/Lohara) (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-05": [
+      {
+        "polityId": "north",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Northwestern Frontier (Ghaznavid/Lohara)",
+        "areaShareBps": 10000,
+        "transitionNote": "Uttarakhand under Northwestern Frontier (Ghaznavid/Lohara) (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-06": [
+      {
+        "polityId": "north",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Northwestern Frontier (Ghaznavid/Lohara)",
+        "areaShareBps": 10000,
+        "transitionNote": "Haryana under Northwestern Frontier (Ghaznavid/Lohara) (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-07": [
+      {
+        "polityId": "north",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Northwestern Frontier (Ghaznavid/Lohara)",
+        "areaShareBps": 10000,
+        "transitionNote": "NCT of Delhi under Northwestern Frontier (Ghaznavid/Lohara) (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-08": [
+      {
+        "polityId": "paramara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Paramaras, Chandellas & Solankis",
+        "areaShareBps": 10000,
+        "transitionNote": "Rajasthan under Paramaras, Chandellas & Solankis (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-09": [
+      {
+        "polityId": "paramara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Paramaras, Chandellas & Solankis",
+        "areaShareBps": 10000,
+        "transitionNote": "Uttar Pradesh under Paramaras, Chandellas & Solankis (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-10": [
+      {
+        "polityId": "pala",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Pala & Eastern Gangas",
+        "areaShareBps": 10000,
+        "transitionNote": "Bihar under Pala & Eastern Gangas (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-11": [
+      {
+        "polityId": "north",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Northwestern Frontier (Ghaznavid/Lohara)",
+        "areaShareBps": 10000,
+        "transitionNote": "Sikkim under Northwestern Frontier (Ghaznavid/Lohara) (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-12": [
+      {
+        "polityId": "north",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Northwestern Frontier (Ghaznavid/Lohara)",
+        "areaShareBps": 10000,
+        "transitionNote": "Arunanchal Pradesh under Northwestern Frontier (Ghaznavid/Lohara) (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-13": [
+      {
+        "polityId": "north",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Northwestern Frontier (Ghaznavid/Lohara)",
+        "areaShareBps": 10000,
+        "transitionNote": "Nagaland under Northwestern Frontier (Ghaznavid/Lohara) (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-14": [
+      {
+        "polityId": "north",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Northwestern Frontier (Ghaznavid/Lohara)",
+        "areaShareBps": 10000,
+        "transitionNote": "Manipur under Northwestern Frontier (Ghaznavid/Lohara) (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-15": [
+      {
+        "polityId": "north",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Northwestern Frontier (Ghaznavid/Lohara)",
+        "areaShareBps": 10000,
+        "transitionNote": "Mizoram under Northwestern Frontier (Ghaznavid/Lohara) (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-16": [
+      {
+        "polityId": "north",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Northwestern Frontier (Ghaznavid/Lohara)",
+        "areaShareBps": 10000,
+        "transitionNote": "Tripura under Northwestern Frontier (Ghaznavid/Lohara) (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-17": [
+      {
+        "polityId": "north",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Northwestern Frontier (Ghaznavid/Lohara)",
+        "areaShareBps": 10000,
+        "transitionNote": "Meghalaya under Northwestern Frontier (Ghaznavid/Lohara) (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-18": [
+      {
+        "polityId": "pala",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Pala & Eastern Gangas",
+        "areaShareBps": 10000,
+        "transitionNote": "Assam under Pala & Eastern Gangas (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-19": [
+      {
+        "polityId": "pala",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Pala & Eastern Gangas",
+        "areaShareBps": 10000,
+        "transitionNote": "West Bengal under Pala & Eastern Gangas (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-20": [
+      {
+        "polityId": "pala",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Pala & Eastern Gangas",
+        "areaShareBps": 10000,
+        "transitionNote": "Jharkhand under Pala & Eastern Gangas (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-21": [
+      {
+        "polityId": "pala",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Pala & Eastern Gangas",
+        "areaShareBps": 10000,
+        "transitionNote": "Odisha under Pala & Eastern Gangas (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-22": [
+      {
+        "polityId": "paramara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Paramaras, Chandellas & Solankis",
+        "areaShareBps": 10000,
+        "transitionNote": "Chhattisgarh under Paramaras, Chandellas & Solankis (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-23": [
+      {
+        "polityId": "paramara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Paramaras, Chandellas & Solankis",
+        "areaShareBps": 10000,
+        "transitionNote": "Madhya Pradesh under Paramaras, Chandellas & Solankis (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-24": [
+      {
+        "polityId": "paramara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Paramaras, Chandellas & Solankis",
+        "areaShareBps": 10000,
+        "transitionNote": "Gujarat under Paramaras, Chandellas & Solankis (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-25": [
+      {
+        "polityId": "north",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Northwestern Frontier (Ghaznavid/Lohara)",
+        "areaShareBps": 10000,
+        "transitionNote": "Daman & Diu under Northwestern Frontier (Ghaznavid/Lohara) (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-26": [
+      {
+        "polityId": "north",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Northwestern Frontier (Ghaznavid/Lohara)",
+        "areaShareBps": 10000,
+        "transitionNote": "Dadara & Nagar Havelli under Northwestern Frontier (Ghaznavid/Lohara) (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-27": [
+      {
+        "polityId": "chalukya",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Western Chalukyas (Kalyani)",
+        "areaShareBps": 10000,
+        "transitionNote": "Maharashtra under Western Chalukyas (Kalyani) (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-28": [
+      {
+        "polityId": "chola",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Chola Empire",
+        "areaShareBps": 10000,
+        "transitionNote": "Andhra Pradesh under Chola Empire (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-29": [
+      {
+        "polityId": "chalukya",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Western Chalukyas (Kalyani)",
+        "areaShareBps": 10000,
+        "transitionNote": "Karnataka under Western Chalukyas (Kalyani) (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-30": [
+      {
+        "polityId": "north",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Northwestern Frontier (Ghaznavid/Lohara)",
+        "areaShareBps": 10000,
+        "transitionNote": "Goa under Northwestern Frontier (Ghaznavid/Lohara) (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-31": [
+      {
+        "polityId": "north",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Northwestern Frontier (Ghaznavid/Lohara)",
+        "areaShareBps": 10000,
+        "transitionNote": "Lakshadweep under Northwestern Frontier (Ghaznavid/Lohara) (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-32": [
+      {
+        "polityId": "chola",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Chola Empire",
+        "areaShareBps": 10000,
+        "transitionNote": "Kerala under Chola Empire (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-33": [
+      {
+        "polityId": "chola",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Chola Empire",
+        "areaShareBps": 10000,
+        "transitionNote": "Tamil Nadu under Chola Empire (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-34": [
+      {
+        "polityId": "chola",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Chola Empire",
+        "areaShareBps": 10000,
+        "transitionNote": "Puducherry under Chola Empire (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-35": [
+      {
+        "polityId": "north",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Northwestern Frontier (Ghaznavid/Lohara)",
+        "areaShareBps": 10000,
+        "transitionNote": "Andaman & Nicobar Island under Northwestern Frontier (Ghaznavid/Lohara) (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-99": [
+      {
+        "polityId": "north",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Northwestern Frontier (Ghaznavid/Lohara)",
+        "areaShareBps": 10000,
+        "transitionNote": "Jammu & Kashmir under Northwestern Frontier (Ghaznavid/Lohara) (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ]
+  },
+  "records": {
+    "IN-33-603": [
+      {
+        "polityId": "chola",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Chola Empire",
+        "areaShareBps": 10000,
+        "transitionNote": "Thanjavur & Gangaikondacholapuram: Peak of Chola bronze art, Brihadisvara temple, and Indian Ocean naval expeditions.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-29-572": [
+      {
+        "polityId": "chalukya",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Western Chalukyas (Kalyani)",
+        "areaShareBps": 10000,
+        "transitionNote": "Kalyani Chalukyas (Karnataka): Major Deccan rivals of the Cholas fostering temple architecture.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-23-439": [
+      {
+        "polityId": "paramara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Paramaras, Chandellas & Solankis",
+        "areaShareBps": 10000,
+        "transitionNote": "Malwa (Dhar / Ujjain): Paramara court of King Bhoja, celebrated patron of science and Sanskrit.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-24-470": [
+      {
+        "polityId": "paramara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Paramaras, Chandellas & Solankis",
+        "areaShareBps": 10000,
+        "transitionNote": "Patan (Solanki Chaulukyas): Wealthy maritime state building Modhera Sun Temple.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-19-342": [
+      {
+        "polityId": "pala",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Pala & Eastern Gangas",
+        "areaShareBps": 10000,
+        "transitionNote": "Bengal (Pala Kingdom): Engaged in trade and cultural exchange with Srivijaya and Tibet.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-21-385": [
+      {
+        "polityId": "pala",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Pala & Eastern Gangas",
+        "areaShareBps": 10000,
+        "transitionNote": "Kalinga (Odisha): Rising Eastern Ganga power shaping Odia temple architecture.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-03-048": [
+      {
+        "polityId": "north",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Northwestern Frontier (Ghaznavid/Lohara)",
+        "areaShareBps": 10000,
+        "transitionNote": "Punjab Frontier: Contested gateway between Ghaznavid Lahore and northern Indian kingdoms.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-09-197": [
+      {
+        "polityId": "paramara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Paramaras, Chandellas & Solankis",
+        "areaShareBps": 10000,
+        "transitionNote": "Ganga Plains (Varanasi/Khajuraho): Monumental Chandella Nagara temples at Khajuraho.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-07-094": [
+      {
+        "polityId": "north",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Northwestern Frontier (Ghaznavid/Lohara)",
+        "areaShareBps": 10000,
+        "transitionNote": "New Delhi (NCT of Delhi) under Northwestern Frontier (Ghaznavid/Lohara) (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-27-519": [
+      {
+        "polityId": "chalukya",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Western Chalukyas (Kalyani)",
+        "areaShareBps": 10000,
+        "transitionNote": "Mumbai (Maharashtra) under Western Chalukyas (Kalyani) (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-28-536": [
+      {
+        "polityId": "chola",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Chola Empire",
+        "areaShareBps": 10000,
+        "transitionNote": "Hyderabad (Andhra Pradesh) under Chola Empire (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-24-473": [
+      {
+        "polityId": "paramara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Paramaras, Chandellas & Solankis",
+        "areaShareBps": 10000,
+        "transitionNote": "Gandhinagar (Gujarat) under Paramaras, Chandellas & Solankis (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-08-110": [
+      {
+        "polityId": "paramara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Paramaras, Chandellas & Solankis",
+        "areaShareBps": 10000,
+        "transitionNote": "Jaipur (Rajasthan) under Paramaras, Chandellas & Solankis (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-09-157": [
+      {
+        "polityId": "paramara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Paramaras, Chandellas & Solankis",
+        "areaShareBps": 10000,
+        "transitionNote": "Lucknow (Uttar Pradesh) under Paramaras, Chandellas & Solankis (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-10-229": [
+      {
+        "polityId": "pala",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Pala & Eastern Gangas",
+        "areaShareBps": 10000,
+        "transitionNote": "Nalanda (Bihar) under Pala & Eastern Gangas (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-32-601": [
+      {
+        "polityId": "chola",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Chola Empire",
+        "areaShareBps": 10000,
+        "transitionNote": "Thiruvananthapuram (Kerala) under Chola Empire (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-18-312": [
+      {
+        "polityId": "pala",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Pala & Eastern Gangas",
+        "areaShareBps": 10000,
+        "transitionNote": "Jorhat (Assam) under Pala & Eastern Gangas (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-01-010": [
+      {
+        "polityId": "north",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Northwestern Frontier (Ghaznavid/Lohara)",
+        "areaShareBps": 10000,
+        "transitionNote": "Srinagar (Jammu & Kashmir) under Northwestern Frontier (Ghaznavid/Lohara) (1025 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1025 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ]
+  }
+}

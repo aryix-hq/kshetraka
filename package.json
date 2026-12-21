@@ -15,11 +15,12 @@
     "verify:licenses": "tsx scripts/verify-licenses.ts",
     "verify:sources": "tsx scripts/verify-sources.ts",
     "verify:geo": "tsx scripts/verify-geo.ts",
+    "verify:elections": "tsx scripts/verify-elections.ts",
     "verify:completeness": "tsx scripts/verify-completeness.ts",
     "verify:bundle": "tsx scripts/verify-bundle.ts",
     "qa:themes": "tsx scripts/qa-themes.ts",
     "test:e2e": "playwright test",
-    "verify:all": "npm run typecheck && npm run verify:schema && npm run verify:licenses && npm run verify:sources && npm run verify:geo && npm run verify:completeness && npm run build && npm run verify:bundle"
+    "verify:all": "npm run typecheck && npm run verify:schema && npm run verify:licenses && npm run verify:sources && npm run verify:geo && npm run verify:elections && npm run verify:completeness && npm run build && npm run verify:bundle"
   },
   "dependencies": {
     "d3-geo": "^3.1.1",

@@ -1,0 +1,36 @@
+{
+  "id": "polities-1800",
+  "domain": "polities",
+  "temporalMode": "time-series",
+  "name": "Polities & States: 1800 CE",
+  "description": "1800 CE Snapshot: Maratha Confederacy across central/western India, rising Sikh Empire under Ranjit Singh, post-1799 Mysore, and expanding EIC Presidencies.",
+  "year": 1800,
+  "snapshotDate": "1800-01-01",
+  "cardLayout": "temporal-polity",
+  "keywords": [
+    "1800",
+    "maratha confederacy",
+    "sikh empire",
+    "ranjit singh",
+    "eic",
+    "mysore"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Schwartzberg Atlas / Majumdar HCIP / NCERT / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "schwartzberg-1992",
+      "pageOrSection": "Maratha Confederacy, Sikh Empire & EIC Expansion (1800 CE)",
+      "confidence": "medium"
+    },
+    {
+      "sourceId": "majumdar-hcip",
+      "pageOrSection": "Maratha Confederacy, Sikh Empire & EIC Expansion (1800 CE)",
+      "confidence": "medium"
+    }
+  ]
+}

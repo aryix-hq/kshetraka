@@ -1,0 +1,36 @@
+{
+  "id": "polities-1526",
+  "domain": "polities",
+  "temporalMode": "time-series",
+  "name": "Polities & States: 1526 CE",
+  "description": "1526 CE Snapshot: Babur founds the Mughal Empire at Panipat; Vijayanagara Empire peaks under Krishnadevaraya; Deccan, Gujarat, and Bengal Sultanates.",
+  "year": 1526,
+  "snapshotDate": "1526-04-21",
+  "cardLayout": "temporal-polity",
+  "keywords": [
+    "1526",
+    "panipat",
+    "vijayanagara",
+    "krishnadevaraya",
+    "babur",
+    "deccan sultanates"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Schwartzberg Atlas / Majumdar HCIP / NCERT / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "schwartzberg-1992",
+      "pageOrSection": "Vijayanagara Zenith & First Battle of Panipat (1526 CE)",
+      "confidence": "medium"
+    },
+    {
+      "sourceId": "majumdar-hcip",
+      "pageOrSection": "Vijayanagara Zenith & First Battle of Panipat (1526 CE)",
+      "confidence": "medium"
+    }
+  ]
+}

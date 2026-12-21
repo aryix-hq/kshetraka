@@ -1797,6 +1797,411 @@
           "confidence": "high"
         }
       ]
+    },
+    "IN-15-283": {
+      "primaryCategoryId": "brahmaputra-basin",
+      "summary": "Aizawl (Mizoram): Chhimtuipui (Kolodyne) and Tlawng (Dhaleswari) mountain rivers.",
+      "tags": [
+        "Chhimtuipui",
+        "Tlawng",
+        "Aizawl"
+      ],
+      "details": {
+        "majorRivers": "Chhimtuipui, Tlawng, Tuirial",
+        "drainage": "Bay of Bengal",
+        "district": "Aizawl"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-119": {
+      "primaryCategoryId": "ganga-basin",
+      "summary": "Ajmer (Rajasthan): Chambal and Banas in the east; seasonal Luni flowing into the Rann of Kutch.",
+      "tags": [
+        "Chambal",
+        "Banas",
+        "Luni",
+        "Ajmer"
+      ],
+      "details": {
+        "majorRivers": "Chambal, Banas, Luni, Mahi",
+        "drainage": "Bay of Bengal & Inland",
+        "district": "Ajmer"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06-070": {
+      "primaryCategoryId": "ganga-basin",
+      "summary": "Ambala (Haryana): Yamuna forms the eastern boundary alongside the seasonal Ghaggar-Hakra.",
+      "tags": [
+        "Yamuna",
+        "Ghaggar",
+        "Ambala"
+      ],
+      "details": {
+        "majorRivers": "Yamuna, Ghaggar",
+        "drainage": "Bay of Bengal / Inland",
+        "district": "Ambala"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-616": {
+      "primaryCategoryId": "kaveri-basin",
+      "summary": "Ariyalur (Tamil Nadu): Kaveri delta, Vaigai, Palar, and Thamirabarani river basins.",
+      "tags": [
+        "Kaveri",
+        "Vaigai",
+        "Thamirabarani",
+        "Palar",
+        "Ariyalur"
+      ],
+      "details": {
+        "majorRivers": "Kaveri, Vaigai, Palar, Thamirabarani",
+        "drainage": "Bay of Bengal",
+        "district": "Ariyalur"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-02-030": {
+      "primaryCategoryId": "indus-basin",
+      "summary": "Bilaspur (Himachal Pradesh): Origin and upper courses of the Chenab, Ravi, Beas, and Sutlej rivers.",
+      "tags": [
+        "Sutlej",
+        "Beas",
+        "Ravi",
+        "Chenab",
+        "Bilaspur"
+      ],
+      "details": {
+        "majorRivers": "Sutlej, Beas, Ravi, Chenab",
+        "drainage": "Arabian Sea",
+        "district": "Bilaspur"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14-275": {
+      "primaryCategoryId": "brahmaputra-basin",
+      "summary": "Bishnupur (Manipur): Barak River in the west and Imphal/Manipur River feeding Loktak Lake.",
+      "tags": [
+        "Barak",
+        "Imphal",
+        "Bishnupur"
+      ],
+      "details": {
+        "majorRivers": "Barak, Imphal, Iril",
+        "drainage": "Bay of Bengal",
+        "district": "Bishnupur"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20-355": {
+      "primaryCategoryId": "ganga-basin",
+      "summary": "Bokaro (Jharkhand): Damodar, Subarnarekha, Barakar, and North Koel plateau rivers.",
+      "tags": [
+        "Damodar",
+        "Subarnarekha",
+        "Koel",
+        "Bokaro"
+      ],
+      "details": {
+        "majorRivers": "Damodar, Subarnarekha, Barakar",
+        "drainage": "Bay of Bengal",
+        "district": "Bokaro"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07-095": {
+      "primaryCategoryId": "ganga-basin",
+      "summary": "Central (NCT of Delhi): Yamuna River corridor flowing north-to-south through the capital region.",
+      "tags": [
+        "Yamuna",
+        "Central"
+      ],
+      "details": {
+        "majorRivers": "Yamuna",
+        "drainage": "Bay of Bengal",
+        "district": "Central"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04-055": {
+      "primaryCategoryId": "indus-basin",
+      "summary": "Chandigarh (Chandigarh): Seasonal Shivalik foothill streams feeding the Ghaggar-Sutlej plain.",
+      "tags": [
+        "Ghaggar",
+        "Sukhna",
+        "Chandigarh"
+      ],
+      "details": {
+        "majorRivers": "Ghaggar, Patiala Ki Rao",
+        "drainage": "Inland / Indus Plain",
+        "district": "Chandigarh"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-26-496": {
+      "primaryCategoryId": "west-flowing",
+      "summary": "Dadra & Nagar Haveli (Dadara & Nagar Havelli): Daman Ganga river basin traversing Dadra and Nagar Haveli.",
+      "tags": [
+        "Daman Ganga",
+        "Dadra & Nagar Haveli"
+      ],
+      "details": {
+        "majorRivers": "Daman Ganga",
+        "drainage": "Arabian Sea",
+        "district": "Dadra & Nagar Haveli"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25-495": {
+      "primaryCategoryId": "west-flowing",
+      "summary": "Daman (Daman & Diu): Daman Ganga and coastal Saurashtra streams.",
+      "tags": [
+        "Daman Ganga",
+        "Daman"
+      ],
+      "details": {
+        "majorRivers": "Daman Ganga",
+        "drainage": "Arabian Sea",
+        "district": "Daman"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-99-000": {
+      "primaryCategoryId": "indus-basin",
+      "summary": "Data Not Available (Jammu & Kashmir): Upper Indus and Shyok Himalayan drainage.",
+      "tags": [
+        "Indus",
+        "Shyok",
+        "Data Not Available"
+      ],
+      "details": {
+        "majorRivers": "Indus, Shyok",
+        "drainage": "Arabian Sea",
+        "district": "Data Not Available"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-16-291": {
+      "primaryCategoryId": "brahmaputra-basin",
+      "summary": "Dhalai (Tripura): Gomati, Manu, Khowai, and Feni rivers flowing into the Meghna system.",
+      "tags": [
+        "Gomati",
+        "Manu",
+        "Feni",
+        "Dhalai"
+      ],
+      "details": {
+        "majorRivers": "Gomati, Manu, Khowai, Feni",
+        "drainage": "Bay of Bengal",
+        "district": "Dhalai"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13-265": {
+      "primaryCategoryId": "brahmaputra-basin",
+      "summary": "Dimapur (Nagaland): Dhansiri, Doyang, and Dikhu tributaries of the Brahmaputra and Chindwin.",
+      "tags": [
+        "Dhansiri",
+        "Doyang",
+        "Dimapur"
+      ],
+      "details": {
+        "majorRivers": "Dhansiri, Doyang, Dikhu, Tizu",
+        "drainage": "Bay of Bengal",
+        "district": "Dimapur"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-11-244": {
+      "primaryCategoryId": "brahmaputra-basin",
+      "summary": "East (Sikkim): Teesta and Rangeet glacial rivers descending from Kangchenjunga.",
+      "tags": [
+        "Teesta",
+        "Rangeet",
+        "East"
+      ],
+      "details": {
+        "majorRivers": "Teesta, Rangeet",
+        "drainage": "Bay of Bengal",
+        "district": "East"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17-294": {
+      "primaryCategoryId": "brahmaputra-basin",
+      "summary": "East Garo Hills (Meghalaya): Umiam, Kopili, and Simsang plateau rivers.",
+      "tags": [
+        "Umiam",
+        "Simsang",
+        "Kopili",
+        "East Garo Hills"
+      ],
+      "details": {
+        "majorRivers": "Umiam, Kopili, Simsang",
+        "drainage": "Bay of Bengal",
+        "district": "East Garo Hills"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34-636": {
+      "primaryCategoryId": "kaveri-basin",
+      "summary": "Mahe (Puducherry): Gingee, Pennaiyar, Kaveri distributaries (Karaikal), and Godavari (Yanam).",
+      "tags": [
+        "Pennaiyar",
+        "Kaveri",
+        "Godavari",
+        "Mahe"
+      ],
+      "details": {
+        "majorRivers": "Pennaiyar, Gingee, Kaveri (Karaikal)",
+        "drainage": "Bay of Bengal",
+        "district": "Mahe"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30-585": {
+      "primaryCategoryId": "west-flowing",
+      "summary": "North Goa (Goa): Mandovi (Mahadayi) and Zuari tidal rivers of the Konkan coast.",
+      "tags": [
+        "Mandovi",
+        "Zuari",
+        "North Goa"
+      ],
+      "details": {
+        "majorRivers": "Mandovi, Zuari, Chapora",
+        "drainage": "Arabian Sea",
+        "district": "North Goa"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-35-638": {
+      "primaryCategoryId": "island-drainage",
+      "summary": "Nicobar (Andaman & Nicobar Island): Kalpong River on North Andaman and Galathea River on Great Nicobar.",
+      "tags": [
+        "Kalpong",
+        "Galathea",
+        "Nicobar"
+      ],
+      "details": {
+        "majorRivers": "Kalpong, Galathea",
+        "drainage": "Bay of Bengal & Andaman Sea",
+        "district": "Nicobar"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-31-587": {
+      "primaryCategoryId": "island-drainage",
+      "summary": "Lakshadweep (Lakshadweep): Coral atoll lagoons with no perennial surface rivers.",
+      "tags": [
+        "Lagoon Atolls",
+        "Lakshadweep"
+      ],
+      "details": {
+        "majorRivers": "No perennial surface rivers",
+        "drainage": "Arabian Sea",
+        "district": "Lakshadweep"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
     }
   }
 }

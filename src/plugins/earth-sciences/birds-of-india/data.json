@@ -1035,6 +1035,344 @@
           "confidence": "high"
         }
       ]
+    },
+    "IN-15-283": {
+      "primaryCategoryId": "himalayan-hornbill",
+      "summary": "Aizawl (Mizoram): Mrs. Hume's Pheasant, Great Hornbill, and Dark-rumped Swift in Blue Mountain.",
+      "tags": [
+        "Hornbill",
+        "Pheasant",
+        "Aizawl"
+      ],
+      "details": {
+        "keyBirds": "Mrs. Hume's Pheasant",
+        "iba": "Phawngpui",
+        "district": "Aizawl"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03-049": {
+      "primaryCategoryId": "wetland-flyway",
+      "summary": "Amritsar (Punjab): Harike Wetland Ramsar site hosting wintering Pochards, Pintails, and Sarus Cranes.",
+      "tags": [
+        "Harike Wetland",
+        "Migratory Ducks",
+        "Amritsar"
+      ],
+      "details": {
+        "keyBirds": "Ferruginous Pochard & Pintail",
+        "iba": "Harike & Ropar",
+        "district": "Amritsar"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-12-260": {
+      "primaryCategoryId": "himalayan-hornbill",
+      "summary": "Anjaw (Arunanchal Pradesh): Great Hornbill, Rufous-necked Hornbill, and Bugun Liocichla in Eaglenest & Pakke.",
+      "tags": [
+        "Great Hornbill",
+        "Bugun Liocichla",
+        "Anjaw"
+      ],
+      "details": {
+        "keyBirds": "Great Hornbill & Bugun Liocichla",
+        "iba": "Eaglenest & Pakke",
+        "district": "Anjaw"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-209": {
+      "primaryCategoryId": "wetland-flyway",
+      "summary": "Araria (Bihar): Kanwar Lake (Kabar Tal) Ramsar oxbow wetland and Greater Adjutant Storks near Bhagalpur.",
+      "tags": [
+        "Greater Adjutant",
+        "Kanwar Lake",
+        "Araria"
+      ],
+      "details": {
+        "keyBirds": "Greater Adjutant Stork",
+        "iba": "Kabar Tal & Nagi-Nakti",
+        "district": "Araria"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22-414": {
+      "primaryCategoryId": "himalayan-hornbill",
+      "summary": "Bastar (Chhattisgarh): Hill Myna (Bastar state bird) and Indian Vulture cliffs.",
+      "tags": [
+        "Bastar Hill Myna",
+        "Vultures",
+        "Bastar"
+      ],
+      "details": {
+        "keyBirds": "Bastar Hill Myna",
+        "iba": "Kanger Valley",
+        "district": "Bastar"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14-275": {
+      "primaryCategoryId": "himalayan-hornbill",
+      "summary": "Bishnupur (Manipur): Mrs. Hume's Pheasant (Nongin) and Loktak Lake migratory waterfowl.",
+      "tags": [
+        "Nongin Pheasant",
+        "Loktak",
+        "Bishnupur"
+      ],
+      "details": {
+        "keyBirds": "Mrs. Hume's Pheasant",
+        "iba": "Loktak & Shiroi",
+        "district": "Bishnupur"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20-355": {
+      "primaryCategoryId": "wetland-flyway",
+      "summary": "Bokaro (Jharkhand): Udhwa Lake Bird Sanctuary and Chota Nagpur dry-deciduous woodpeckers & rollers.",
+      "tags": [
+        "Udhwa Lake",
+        "Indian Roller",
+        "Bokaro"
+      ],
+      "details": {
+        "keyBirds": "Indian Roller & Waterfowl",
+        "iba": "Udhwa Lake",
+        "district": "Bokaro"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04-055": {
+      "primaryCategoryId": "wetland-flyway",
+      "summary": "Chandigarh (Chandigarh): Sukhna Lake wintering waterfowl and Pied Kingfishers.",
+      "tags": [
+        "Sukhna Lake",
+        "Waterfowl",
+        "Chandigarh"
+      ],
+      "details": {
+        "keyBirds": "Ruddy Shelduck & Cormorants",
+        "iba": "Sukhna Lake",
+        "district": "Chandigarh"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-26-496": {
+      "primaryCategoryId": "himalayan-hornbill",
+      "summary": "Dadra & Nagar Haveli (Dadara & Nagar Havelli): Malabar Whistling Thrush and Sahyadri forest sunbirds.",
+      "tags": [
+        "Whistling Thrush",
+        "Dadra & Nagar Haveli"
+      ],
+      "details": {
+        "keyBirds": "Malabar Whistling Thrush",
+        "iba": "Dadra Forests",
+        "district": "Dadra & Nagar Haveli"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25-495": {
+      "primaryCategoryId": "coastal-lagoon",
+      "summary": "Daman (Daman & Diu): Coastal waders, Plovers, and Little Terns.",
+      "tags": [
+        "Coastal Waders",
+        "Daman"
+      ],
+      "details": {
+        "keyBirds": "Plovers & Terns",
+        "iba": "Daman Coast",
+        "district": "Daman"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-99-000": {
+      "primaryCategoryId": "wetland-flyway",
+      "summary": "Data Not Available (Jammu & Kashmir): Black-necked Crane breeding grounds in Tso Kar and Pangong high-altitude marshes.",
+      "tags": [
+        "Black-necked Crane",
+        "Tso Kar",
+        "Data Not Available"
+      ],
+      "details": {
+        "keyBirds": "Black-necked Crane",
+        "iba": "Tso Kar & Changthang",
+        "district": "Data Not Available"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-16-291": {
+      "primaryCategoryId": "wetland-flyway",
+      "summary": "Dhalai (Tripura): Rudrasagar Lake waterfowl, Green Imperial Pigeon, and Fairy Bluebird.",
+      "tags": [
+        "Rudrasagar",
+        "Imperial Pigeon",
+        "Dhalai"
+      ],
+      "details": {
+        "keyBirds": "Green Imperial Pigeon",
+        "iba": "Rudrasagar & Gumti",
+        "district": "Dhalai"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-11-244": {
+      "primaryCategoryId": "himalayan-hornbill",
+      "summary": "East (Sikkim): Blood Pheasant (state bird), Fire-tailed Myzornis, and Satyr Tragopan.",
+      "tags": [
+        "Blood Pheasant",
+        "Satyr Tragopan",
+        "East"
+      ],
+      "details": {
+        "keyBirds": "Blood Pheasant & Tragopan",
+        "iba": "Khangchendzonga",
+        "district": "East"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17-294": {
+      "primaryCategoryId": "himalayan-hornbill",
+      "summary": "East Garo Hills (Meghalaya): Hill Myna, Rufous-necked Hornbill, and Khasi Hills forest songbirds.",
+      "tags": [
+        "Hill Myna",
+        "Hornbill",
+        "East Garo Hills"
+      ],
+      "details": {
+        "keyBirds": "Hill Myna & Hornbill",
+        "iba": "Nokrek",
+        "district": "East Garo Hills"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34-636": {
+      "primaryCategoryId": "wetland-flyway",
+      "summary": "Mahe (Puducherry): Oussudu Lake wintering waterfowl, Painted Storks, and Spoonbills.",
+      "tags": [
+        "Oussudu Lake",
+        "Spoonbill",
+        "Mahe"
+      ],
+      "details": {
+        "keyBirds": "Eurasian Spoonbill & Storks",
+        "iba": "Oussudu",
+        "district": "Mahe"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-35-638": {
+      "primaryCategoryId": "himalayan-hornbill",
+      "summary": "Nicobar (Andaman & Nicobar Island): Endemic Narcondam Hornbill, Nicobar Megapode, and Andaman Teal.",
+      "tags": [
+        "Narcondam Hornbill",
+        "Nicobar Megapode",
+        "Nicobar"
+      ],
+      "details": {
+        "keyBirds": "Narcondam Hornbill & Megapode",
+        "iba": "Narcondam & Great Nicobar",
+        "district": "Nicobar"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-31-587": {
+      "primaryCategoryId": "coastal-lagoon",
+      "summary": "Lakshadweep (Lakshadweep): Pelagic Sooty Terns and Brown Noddies nesting on Pitti Island.",
+      "tags": [
+        "Sooty Tern",
+        "Pitti Island",
+        "Lakshadweep"
+      ],
+      "details": {
+        "keyBirds": "Sooty Tern & Brown Noddy",
+        "iba": "Pitti Island",
+        "district": "Lakshadweep"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "confidence": "high"
+        }
+      ]
     }
   }
 }

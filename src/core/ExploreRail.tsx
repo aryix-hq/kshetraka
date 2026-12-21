@@ -31,8 +31,8 @@ const FEATURED_STORIES: FeaturedStory[] = [
     id: "polities",
     pluginId: "polities-1947",
     eyebrow: "CONSTITUTIONAL TIMELINE",
-    title: "India 1947 → 2026",
-    subtitle: "17 snapshots · princely states to modern federation",
+    title: "India 300 CE → 2026",
+    subtitle: "20 snapshots · classical kingdoms to modern federation",
     openStory: true
   },
   {

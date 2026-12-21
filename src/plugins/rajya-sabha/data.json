@@ -888,6 +888,440 @@
           "confidence": "high"
         }
       ]
+    },
+    "IN-15-283": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "Aizawl (Mizoram): 1 elected Rajya Sabha seat (dominant: IND). Members: Khiangte Laltluangkima (IND).",
+      "tags": [
+        "Aizawl"
+      ],
+      "details": {
+        "totalStateSeats": "1",
+        "dominantParty": "IND",
+        "cycle": "2026",
+        "district": "Aizawl"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-465": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "Alirajpur (Madhya Pradesh): 11 elected Rajya Sabha seats (dominant: IND). Members: Mahesh Kewat (IND), Rajneesh Agrawal (IND), Tarun Chugh (IND), Maya Naroliya (IND).",
+      "tags": [
+        "Alirajpur"
+      ],
+      "details": {
+        "totalStateSeats": "11",
+        "dominantParty": "IND",
+        "cycle": "2026",
+        "district": "Alirajpur"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05-064": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "Almora (Uttarakhand): 3 elected Rajya Sabha seats (dominant: IND). Members: Dinesh Arya (IND), Mahendra Bhatt (IND), Kalpana Saini (IND).",
+      "tags": [
+        "Almora"
+      ],
+      "details": {
+        "totalStateSeats": "3",
+        "dominantParty": "IND",
+        "cycle": "2026",
+        "district": "Almora"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06-070": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "Ambala (Haryana): 5 elected Rajya Sabha seats (dominant: IND). Members: Sanjay Bhatia (IND), Subhash Barala (IND), Rekha Sharma (IND), Karamvir Singh Boudh (IND).",
+      "tags": [
+        "Ambala"
+      ],
+      "details": {
+        "totalStateSeats": "5",
+        "dominantParty": "IND",
+        "cycle": "2026",
+        "district": "Ambala"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-12-260": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "Anjaw (Arunanchal Pradesh): 1 elected Rajya Sabha seat (dominant: IND). Members: Tai Tagak (IND).",
+      "tags": [
+        "Anjaw"
+      ],
+      "details": {
+        "totalStateSeats": "1",
+        "dominantParty": "IND",
+        "cycle": "2026",
+        "district": "Anjaw"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-384": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "Anugul (Odisha): 10 elected Rajya Sabha seats (dominant: IND). Members: Santrupt Misra (IND), Subhashish Khuntia (IND), Sasmit Patra (IND), Manas Mangaraj (IND).",
+      "tags": [
+        "Anugul"
+      ],
+      "details": {
+        "totalStateSeats": "10",
+        "dominantParty": "IND",
+        "cycle": "2026",
+        "district": "Anugul"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22-414": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "Bastar (Chhattisgarh): 5 elected Rajya Sabha seats (dominant: IND). Members: Phulo Devi Netam (IND), Ranjeet Ranjan (IND), Rajeev Shukla (IND), Laxmi Verma (IND).",
+      "tags": [
+        "Bastar"
+      ],
+      "details": {
+        "totalStateSeats": "5",
+        "dominantParty": "IND",
+        "cycle": "2026",
+        "district": "Bastar"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-02-030": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "Bilaspur (Himachal Pradesh): 3 elected Rajya Sabha seats (dominant: IND). Members: Harsh Mahajan (IND), Sikander Kumar (IND), Anurag Sharma (IND).",
+      "tags": [
+        "Bilaspur"
+      ],
+      "details": {
+        "totalStateSeats": "3",
+        "dominantParty": "IND",
+        "cycle": "2026",
+        "district": "Bilaspur"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14-275": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "Bishnupur (Manipur): 1 elected Rajya Sabha seat (dominant: IND). Members: Adhikarimayum Sharda Devi (IND).",
+      "tags": [
+        "Bishnupur"
+      ],
+      "details": {
+        "totalStateSeats": "1",
+        "dominantParty": "IND",
+        "cycle": "2026",
+        "district": "Bishnupur"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20-355": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "Bokaro (Jharkhand): 6 elected Rajya Sabha seats (dominant: IND). Members: Baidyanath Ram (IND), Sarfaraz Ahmad (IND), Mahua Maji (IND), Pradip Kumar Varma (IND).",
+      "tags": [
+        "Bokaro"
+      ],
+      "details": {
+        "totalStateSeats": "6",
+        "dominantParty": "IND",
+        "cycle": "2026",
+        "district": "Bokaro"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04-055": {
+      "primaryCategoryId": "No RS Allocation",
+      "summary": "Chandigarh (Chandigarh): IN-04: Union Territory without elected Rajya Sabha seats under the Fourth Schedule.",
+      "tags": [
+        "Chandigarh"
+      ],
+      "details": {
+        "totalStateSeats": "0",
+        "cycle": "2026",
+        "district": "Chandigarh"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Fourth Schedule",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-26-496": {
+      "primaryCategoryId": "No RS Allocation",
+      "summary": "Dadra & Nagar Haveli (Dadara & Nagar Havelli): IN-26: Union Territory without elected Rajya Sabha seats under the Fourth Schedule.",
+      "tags": [
+        "Dadra & Nagar Haveli"
+      ],
+      "details": {
+        "totalStateSeats": "0",
+        "cycle": "2026",
+        "district": "Dadra & Nagar Haveli"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Fourth Schedule",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25-495": {
+      "primaryCategoryId": "No RS Allocation",
+      "summary": "Daman (Daman & Diu): IN-25: Union Territory without elected Rajya Sabha seats under the Fourth Schedule.",
+      "tags": [
+        "Daman"
+      ],
+      "details": {
+        "totalStateSeats": "0",
+        "cycle": "2026",
+        "district": "Daman"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Fourth Schedule",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-99-000": {
+      "primaryCategoryId": "No RS Allocation",
+      "summary": "Data Not Available (Jammu & Kashmir): IN-99: Union Territory without elected Rajya Sabha seats under the Fourth Schedule.",
+      "tags": [
+        "Data Not Available"
+      ],
+      "details": {
+        "totalStateSeats": "0",
+        "cycle": "2026",
+        "district": "Data Not Available"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Fourth Schedule",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-16-291": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "Dhalai (Tripura): 1 elected Rajya Sabha seat (dominant: IND). Members: Rajib Bhattacharjee (IND).",
+      "tags": [
+        "Dhalai"
+      ],
+      "details": {
+        "totalStateSeats": "1",
+        "dominantParty": "IND",
+        "cycle": "2026",
+        "district": "Dhalai"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13-265": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "Dimapur (Nagaland): 1 elected Rajya Sabha seat (dominant: IND). Members: Phangnon Konyak (IND).",
+      "tags": [
+        "Dimapur"
+      ],
+      "details": {
+        "totalStateSeats": "1",
+        "dominantParty": "IND",
+        "cycle": "2026",
+        "district": "Dimapur"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-11-244": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "East (Sikkim): 1 elected Rajya Sabha seat (dominant: IND). Members: Dorjee Tshering Lepcha (IND).",
+      "tags": [
+        "East"
+      ],
+      "details": {
+        "totalStateSeats": "1",
+        "dominantParty": "IND",
+        "cycle": "2026",
+        "district": "East"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17-294": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "East Garo Hills (Meghalaya): 1 elected Rajya Sabha seat (dominant: IND). Members: James Sangma (IND).",
+      "tags": [
+        "East Garo Hills"
+      ],
+      "details": {
+        "totalStateSeats": "1",
+        "dominantParty": "IND",
+        "cycle": "2026",
+        "district": "East Garo Hills"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34-636": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "Mahe (Puducherry): 1 elected Rajya Sabha seat (dominant: IND). Members: S. Selvaganapathy (IND).",
+      "tags": [
+        "Mahe"
+      ],
+      "details": {
+        "totalStateSeats": "1",
+        "dominantParty": "IND",
+        "cycle": "2026",
+        "district": "Mahe"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30-585": {
+      "primaryCategoryId": "Regional / Other",
+      "summary": "North Goa (Goa): 1 elected Rajya Sabha seat (dominant: IND). Members: Sadanand Tanavade (IND).",
+      "tags": [
+        "North Goa"
+      ],
+      "details": {
+        "totalStateSeats": "1",
+        "dominantParty": "IND",
+        "cycle": "2026",
+        "district": "North Goa"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Council of States",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-35-638": {
+      "primaryCategoryId": "No RS Allocation",
+      "summary": "Nicobar (Andaman & Nicobar Island): IN-35: Union Territory without elected Rajya Sabha seats under the Fourth Schedule.",
+      "tags": [
+        "Nicobar"
+      ],
+      "details": {
+        "totalStateSeats": "0",
+        "cycle": "2026",
+        "district": "Nicobar"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Fourth Schedule",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-31-587": {
+      "primaryCategoryId": "No RS Allocation",
+      "summary": "Lakshadweep (Lakshadweep): IN-31: Union Territory without elected Rajya Sabha seats under the Fourth Schedule.",
+      "tags": [
+        "Lakshadweep"
+      ],
+      "details": {
+        "totalStateSeats": "0",
+        "cycle": "2026",
+        "district": "Lakshadweep"
+      },
+      "sources": [
+        {
+          "sourceId": "eci-india",
+          "pageOrSection": "Fourth Schedule",
+          "confidence": "high"
+        }
+      ]
     }
   }
 }
