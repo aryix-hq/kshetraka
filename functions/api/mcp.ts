@@ -1,4 +1,4 @@
-interface Env {
+export interface Env {
   ASSETS: {
     fetch(input: Request | string): Promise<Response>;
   };
@@ -11,6 +11,18 @@ interface JsonRpcRequest {
   params?: Record<string, unknown>;
 }
 
+interface SearchEntry {
+  id?: string;
+  kind?: string;
+  title: string;
+  subtitle?: string;
+  keywords?: string[];
+  targetRegionId?: string;
+  targetPluginId?: string;
+}
+
+const MAX_BODY_BYTES = 8192;
+
 function rpcOk(id: string | number | null | undefined, result: unknown): Response {
   return new Response(JSON.stringify({ jsonrpc: "2.0", id: id ?? null, result }), {
     status: 200,
@@ -21,11 +33,16 @@ function rpcOk(id: string | number | null | undefined, result: unknown): Respons
   });
 }
 
-function rpcErr(id: string | number | null | undefined, code: number, message: string): Response {
+function rpcErr(
+  id: string | number | null | undefined,
+  code: number,
+  message: string,
+  status = 200
+): Response {
   return new Response(
     JSON.stringify({ jsonrpc: "2.0", id: id ?? null, error: { code, message } }),
     {
-      status: 200,
+      status,
       headers: {
         "Content-Type": "application/json; charset=utf-8",
         "Access-Control-Allow-Origin": "*"
@@ -54,9 +71,16 @@ export async function onRequest(context: { request: Request; env: Env }): Promis
         name: "kshetraka-atlas-mcp",
         version: "1.0.0",
         protocol: "2024-11-05",
+        transport: "streamable-http",
+        license: "CC BY 4.0",
         tools: ["list_layers", "search_india_atlas", "get_region_record"]
       }),
-      { headers: { "Content-Type": "application/json; charset=utf-8" } }
+      {
+        headers: {
+          "Content-Type": "application/json; charset=utf-8",
+          "Access-Control-Allow-Origin": "*"
+        }
+      }
     );
   }
 
@@ -64,11 +88,36 @@ export async function onRequest(context: { request: Request; env: Env }): Promis
     return new Response("Method Not Allowed", { status: 405 });
   }
 
-  let body: JsonRpcRequest;
+  const contentLength = Number(request.headers.get("content-length") ?? "0");
+  if (contentLength > MAX_BODY_BYTES) {
+    return rpcErr(null, -32600, "Payload exceeds 8 KB limit", 413);
+  }
+
+  let rawText: string;
   try {
-    body = (await request.json()) as JsonRpcRequest;
+    rawText = await request.text();
   } catch {
-    return rpcErr(null, -32700, "Parse error");
+    return rpcErr(null, -32700, "Unable to read request body", 400);
+  }
+  if (new TextEncoder().encode(rawText).byteLength > MAX_BODY_BYTES) {
+    return rpcErr(null, -32600, "Payload exceeds 8 KB limit", 413);
+  }
+
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(rawText);
+  } catch {
+    return rpcErr(null, -32700, "Parse error", 400);
+  }
+
+  // Reject JSON-RPC batch arrays to keep Worker CPU bounded
+  if (Array.isArray(parsed) || typeof parsed !== "object" || parsed === null) {
+    return rpcErr(null, -32600, "Invalid Request: expected a single JSON-RPC object", 400);
+  }
+
+  const body = parsed as JsonRpcRequest;
+  if (body.jsonrpc !== "2.0" || typeof body.method !== "string") {
+    return rpcErr(body.id, -32600, "Invalid Request: jsonrpc 2.0 and method required", 400);
   }
 
   const origin = new URL(request.url).origin;
@@ -86,24 +135,33 @@ export async function onRequest(context: { request: Request; env: Env }): Promis
       tools: [
         {
           name: "list_layers",
-          description: "List all active Kshetraka Atlas dataset plugins (culture, polities, rivers, earth sciences).",
+          description:
+            "List all active Kshetraka Atlas dataset plugins (culture, polities, rivers, elections, earth sciences).",
           inputSchema: { type: "object", properties: {} }
         },
         {
           name: "search_india_atlas",
-          description: "Search districts, states, layers, and cultural/earth-science topics across India.",
+          description:
+            "Search districts, states, layers, and cultural/earth-science topics across India using the core atlas search index.",
           inputSchema: {
             type: "object",
-            properties: { query: { type: "string" }, limit: { type: "number" } },
+            properties: {
+              query: { type: "string", description: "Search keywords (e.g. 'Karnataka', 'Mysore', 'food')" },
+              limit: { type: "number", description: "Max results to return (1–25, default 10)" }
+            },
             required: ["query"]
           }
         },
         {
           name: "get_region_record",
-          description: "Retrieve a dataset summary and district/state record for a specific plugin and regionId.",
+          description:
+            "Retrieve a dataset summary and district/state record for a specific pluginId and canonical regionId.",
           inputSchema: {
             type: "object",
-            properties: { pluginId: { type: "string" }, regionId: { type: "string" } },
+            properties: {
+              pluginId: { type: "string", description: "Plugin ID from list_layers (e.g. 'food', 'landmarks')" },
+              regionId: { type: "string", description: "Canonical region ID (e.g. 'IN-29-572' for Bangalore)" }
+            },
             required: ["pluginId", "regionId"]
           }
         }
@@ -117,19 +175,24 @@ export async function onRequest(context: { request: Request; env: Env }): Promis
 
     if (name === "list_layers") {
       const res = await env.ASSETS.fetch(new Request(`${origin}/data/plugins-catalog.json`));
+      if (!res.ok) return rpcErr(body.id, -32603, "Catalog asset unavailable");
       const data = await res.json();
       return rpcOk(body.id, { content: [{ type: "text", text: JSON.stringify(data) }] });
     }
 
     if (name === "search_india_atlas") {
       const q = String(args.query ?? "").toLowerCase().trim();
-      const limit = Math.min(Number(args.limit ?? 10), 25);
-      const res = await env.ASSETS.fetch(new Request(`${origin}/data/search/atlas-index.json`));
-      const entries = (await res.json()) as Array<{ title: string; subtitle?: string; keywords?: string[] }>;
+      if (!q) return rpcErr(body.id, -32602, "query is required");
+      const rawLimit = Number(args.limit ?? 10);
+      const limit = Number.isFinite(rawLimit) ? Math.min(Math.max(Math.trunc(rawLimit), 1), 25) : 10;
+      const res = await env.ASSETS.fetch(new Request(`${origin}/data/search-core.json`));
+      if (!res.ok) return rpcErr(body.id, -32603, "Search index asset unavailable");
+      const entries = (await res.json()) as SearchEntry[];
+      const tokens = q.split(/\s+/).filter(Boolean);
       const hits = entries
         .filter((e) => {
           const hay = `${e.title} ${e.subtitle ?? ""} ${(e.keywords ?? []).join(" ")}`.toLowerCase();
-          return q.split(/\s+/).every((tok) => hay.includes(tok));
+          return tokens.every((tok) => hay.includes(tok));
         })
         .slice(0, limit);
       return rpcOk(body.id, { content: [{ type: "text", text: JSON.stringify(hits) }] });
@@ -137,7 +200,13 @@ export async function onRequest(context: { request: Request; env: Env }): Promis
 
     if (name === "get_region_record") {
       const pluginId = String(args.pluginId ?? "").replace(/[^a-z0-9-]/g, "");
-      const regionId = String(args.regionId ?? "");
+      const regionId = String(args.regionId ?? "").trim();
+      if (!pluginId || !regionId) {
+        return rpcErr(body.id, -32602, "pluginId and regionId are required");
+      }
+      if (!/^[A-Z]{2}-\d{2}(?:-\d{3})?$/.test(regionId)) {
+        return rpcErr(body.id, -32602, "regionId must match IN-XX or IN-XX-XXX");
+      }
       const res = await env.ASSETS.fetch(new Request(`${origin}/data/plugins/${pluginId}.json`));
       if (!res.ok) return rpcErr(body.id, -32602, `Unknown pluginId: ${pluginId}`);
       const dataset = (await res.json()) as {
@@ -146,7 +215,9 @@ export async function onRequest(context: { request: Request; env: Env }): Promis
       };
       const stateCode = regionId.split("-").slice(0, 2).join("-");
       const record = dataset.records?.[regionId] ?? dataset.stateDefaults?.[stateCode] ?? null;
-      return rpcOk(body.id, { content: [{ type: "text", text: JSON.stringify({ pluginId, regionId, record }) }] });
+      return rpcOk(body.id, {
+        content: [{ type: "text", text: JSON.stringify({ pluginId, regionId, record }) }]
+      });
     }
 
     return rpcErr(body.id, -32601, `Unknown tool: ${name}`);
