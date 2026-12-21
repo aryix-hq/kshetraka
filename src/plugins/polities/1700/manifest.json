@@ -1,0 +1,37 @@
+{
+  "id": "polities-1700",
+  "domain": "polities",
+  "temporalMode": "time-series",
+  "name": "Polities & States: 1700",
+  "description": "1700 Snapshot: Late Mughal Empire under Aurangzeb, Maratha Swarajya in the Deccan, Rajput states, Ahom Kingdom, and coastal European factories.",
+  "year": 1700,
+  "snapshotDate": "1700-01-01",
+  "cardLayout": "temporal-polity",
+  "keywords": [
+    "1700",
+    "mughal empire",
+    "maratha",
+    "rajput",
+    "ahom",
+    "mysore",
+    "history"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Schwartzberg Atlas / Majumdar HCIP / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "schwartzberg-1992",
+      "pageOrSection": "Plate VI.A (c. 1700)",
+      "confidence": "medium"
+    },
+    {
+      "sourceId": "majumdar-hcip",
+      "pageOrSection": "Vol. VII: The Mughal Empire",
+      "confidence": "medium"
+    }
+  ]
+}

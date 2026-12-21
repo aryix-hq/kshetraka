@@ -285,7 +285,11 @@ export function App() {
     rivers: "/geo/india-basins.topo.json",
     "soils-of-india": "/geo/india-soils.topo.json",
     "stones-and-rocks": "/geo/india-geology.topo.json",
-    "vegetation-and-forests": "/geo/india-biomes.topo.json"
+    "vegetation-and-forests": "/geo/india-biomes.topo.json",
+    crops: "/geo/india-crops.topo.json",
+    "mines-and-minerals": "/geo/india-minerals.topo.json",
+    "industries-of-india": "/geo/india-industries.topo.json",
+    "languages-2011": "/geo/india-languages.topo.json"
   };
 
   const activeDomainGeoUrl = activeManifest ? DOMAIN_GEO_URLS[activeManifest.id] : undefined;

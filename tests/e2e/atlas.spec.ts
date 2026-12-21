@@ -225,4 +225,24 @@ test.describe("Kshetraka Atlas E2E Gate (TC-001 to TC-029)", () => {
     await rail.getByRole("button", { name: "Keyboard shortcuts" }).click();
     await expect(rail.getByText("⌘K")).toBeVisible();
   });
+
+  test("HUD non-overlap: 20-year TimelineScrubber does not overlap Fit button on desktop", async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 800 });
+    await page.goto("/explore?theme=polities-1700");
+    const scrubber = page.getByRole("region", { name: "Time-Series Timeline Scrubber" });
+    const fitBtn = page.getByRole("button", { name: "Reset map view" });
+    await expect(scrubber).toBeVisible();
+    await expect(fitBtn).toBeVisible();
+    const sBox = await scrubber.boundingBox();
+    const fBox = await fitBtn.boundingBox();
+    expect(sBox && fBox).toBeTruthy();
+    if (sBox && fBox) {
+      const overlaps =
+        sBox.x < fBox.x + fBox.width &&
+        sBox.x + sBox.width > fBox.x &&
+        sBox.y < fBox.y + fBox.height &&
+        sBox.y + sBox.height > fBox.y;
+      expect(overlaps).toBe(false);
+    }
+  });
 });

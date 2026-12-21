@@ -1,0 +1,880 @@
+{
+  "year": 1800,
+  "snapshotDate": "1800-01-01",
+  "eraLabel": "Maratha Confederacy, Sikh Empire & EIC Expansion (1800 CE)",
+  "geoScope": "india",
+  "coverageMode": "complete",
+  "polities": {
+    "maratha": {
+      "polityId": "maratha",
+      "name": "Maratha Confederacy",
+      "category": "Confederacy",
+      "sovereignPower": "Maratha Houses",
+      "paletteToken": "sandstone-rose"
+    },
+    "eic": {
+      "polityId": "eic",
+      "name": "East India Company Presidencies",
+      "category": "Company Rule",
+      "sovereignPower": "East India Company",
+      "paletteToken": "ochre-saffron"
+    },
+    "sikh": {
+      "polityId": "sikh",
+      "name": "Sikh Empire (Ranjit Singh)",
+      "category": "Empire",
+      "sovereignPower": "Sikh Empire",
+      "paletteToken": "turmeric-gold"
+    },
+    "princely": {
+      "polityId": "princely",
+      "name": "Hyderabad, Mysore & Travancore",
+      "category": "Princely States",
+      "sovereignPower": "Subsidiary Allies",
+      "paletteToken": "peacock-teal"
+    },
+    "ahom": {
+      "polityId": "ahom",
+      "name": "Ahom & NE Kingdoms",
+      "category": "Independent Kingdom",
+      "sovereignPower": "Ahom Kingdom",
+      "paletteToken": "cardamom-sage"
+    }
+  },
+  "stateDefaults": {
+    "IN-01": [
+      {
+        "polityId": "sikh",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Sikh Empire (Ranjit Singh)",
+        "areaShareBps": 10000,
+        "transitionNote": "Jammu & Kashmir under Sikh Empire (Ranjit Singh) (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-02": [
+      {
+        "polityId": "sikh",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Sikh Empire (Ranjit Singh)",
+        "areaShareBps": 10000,
+        "transitionNote": "Himachal Pradesh under Sikh Empire (Ranjit Singh) (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-03": [
+      {
+        "polityId": "sikh",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Sikh Empire (Ranjit Singh)",
+        "areaShareBps": 10000,
+        "transitionNote": "Punjab under Sikh Empire (Ranjit Singh) (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-04": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Chandigarh under Ahom & NE Kingdoms (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-05": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Uttarakhand under Ahom & NE Kingdoms (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-06": [
+      {
+        "polityId": "sikh",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Sikh Empire (Ranjit Singh)",
+        "areaShareBps": 10000,
+        "transitionNote": "Haryana under Sikh Empire (Ranjit Singh) (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-07": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "NCT of Delhi under Ahom & NE Kingdoms (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-08": [
+      {
+        "polityId": "princely",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Hyderabad, Mysore & Travancore",
+        "areaShareBps": 10000,
+        "transitionNote": "Rajasthan under Hyderabad, Mysore & Travancore (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-09": [
+      {
+        "polityId": "eic",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "East India Company Presidencies",
+        "areaShareBps": 10000,
+        "transitionNote": "Uttar Pradesh under East India Company Presidencies (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-10": [
+      {
+        "polityId": "eic",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "East India Company Presidencies",
+        "areaShareBps": 10000,
+        "transitionNote": "Bihar under East India Company Presidencies (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-11": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Sikkim under Ahom & NE Kingdoms (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-12": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Arunanchal Pradesh under Ahom & NE Kingdoms (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-13": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Nagaland under Ahom & NE Kingdoms (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-14": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Manipur under Ahom & NE Kingdoms (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-15": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Mizoram under Ahom & NE Kingdoms (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-16": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Tripura under Ahom & NE Kingdoms (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-17": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Meghalaya under Ahom & NE Kingdoms (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-18": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Assam under Ahom & NE Kingdoms (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-19": [
+      {
+        "polityId": "eic",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "East India Company Presidencies",
+        "areaShareBps": 10000,
+        "transitionNote": "West Bengal under East India Company Presidencies (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-20": [
+      {
+        "polityId": "eic",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "East India Company Presidencies",
+        "areaShareBps": 10000,
+        "transitionNote": "Jharkhand under East India Company Presidencies (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-21": [
+      {
+        "polityId": "maratha",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Maratha Confederacy",
+        "areaShareBps": 10000,
+        "transitionNote": "Odisha under Maratha Confederacy (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-22": [
+      {
+        "polityId": "maratha",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Maratha Confederacy",
+        "areaShareBps": 10000,
+        "transitionNote": "Chhattisgarh under Maratha Confederacy (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-23": [
+      {
+        "polityId": "maratha",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Maratha Confederacy",
+        "areaShareBps": 10000,
+        "transitionNote": "Madhya Pradesh under Maratha Confederacy (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-24": [
+      {
+        "polityId": "maratha",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Maratha Confederacy",
+        "areaShareBps": 10000,
+        "transitionNote": "Gujarat under Maratha Confederacy (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-25": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Daman & Diu under Ahom & NE Kingdoms (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-26": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Dadara & Nagar Havelli under Ahom & NE Kingdoms (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-27": [
+      {
+        "polityId": "maratha",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Maratha Confederacy",
+        "areaShareBps": 10000,
+        "transitionNote": "Maharashtra under Maratha Confederacy (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-28": [
+      {
+        "polityId": "princely",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Hyderabad, Mysore & Travancore",
+        "areaShareBps": 10000,
+        "transitionNote": "Andhra Pradesh under Hyderabad, Mysore & Travancore (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-29": [
+      {
+        "polityId": "princely",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Hyderabad, Mysore & Travancore",
+        "areaShareBps": 10000,
+        "transitionNote": "Karnataka under Hyderabad, Mysore & Travancore (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-30": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Goa under Ahom & NE Kingdoms (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-31": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Lakshadweep under Ahom & NE Kingdoms (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-32": [
+      {
+        "polityId": "princely",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Hyderabad, Mysore & Travancore",
+        "areaShareBps": 10000,
+        "transitionNote": "Kerala under Hyderabad, Mysore & Travancore (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-33": [
+      {
+        "polityId": "eic",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "East India Company Presidencies",
+        "areaShareBps": 10000,
+        "transitionNote": "Tamil Nadu under East India Company Presidencies (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-34": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Puducherry under Ahom & NE Kingdoms (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-35": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Andaman & Nicobar Island under Ahom & NE Kingdoms (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-99": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Jammu & Kashmir under Ahom & NE Kingdoms (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ]
+  },
+  "records": {
+    "IN-27-521": [
+      {
+        "polityId": "maratha",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Maratha Confederacy",
+        "areaShareBps": 10000,
+        "transitionNote": "Pune (Peshwa Seat): Diplomatic centre of the Maratha Confederacy spanning Scindias, Holkars, Gaekwads, and Bhonsles.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-03-048": [
+      {
+        "polityId": "sikh",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Sikh Empire (Ranjit Singh)",
+        "areaShareBps": 10000,
+        "transitionNote": "Punjab (Sikh Empire): Maharaja Ranjit Singh unifies the Sikh Misls (Lahore captured 1799).",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-19-342": [
+      {
+        "polityId": "eic",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "East India Company Presidencies",
+        "areaShareBps": 10000,
+        "transitionNote": "Calcutta (Bengal Presidency): Expanding administrative headquarters of the East India Company.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-33-603": [
+      {
+        "polityId": "eic",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "East India Company Presidencies",
+        "areaShareBps": 10000,
+        "transitionNote": "Madras Presidency: Consolidated across South India after the Fourth Anglo-Mysore War (1799).",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-29-572": [
+      {
+        "polityId": "princely",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Hyderabad, Mysore & Travancore",
+        "areaShareBps": 10000,
+        "transitionNote": "Kingdom of Mysore (post-1799): Restored Wodeyar state under British subsidiary alliance.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-28-536": [
+      {
+        "polityId": "princely",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Hyderabad, Mysore & Travancore",
+        "areaShareBps": 10000,
+        "transitionNote": "Hyderabad State (Nizam): Entered the Subsidiary Alliance in 1798.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-23-439": [
+      {
+        "polityId": "maratha",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Maratha Confederacy",
+        "areaShareBps": 10000,
+        "transitionNote": "Indore (Holkar State): Prominent Malwa Maratha house.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-07-094": [
+      {
+        "polityId": "maratha",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Maratha Confederacy",
+        "areaShareBps": 10000,
+        "transitionNote": "Delhi: Mughal court under Maratha protection prior to the 1803 British capture.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-27-519": [
+      {
+        "polityId": "maratha",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Maratha Confederacy",
+        "areaShareBps": 10000,
+        "transitionNote": "Mumbai (Maharashtra) under Maratha Confederacy (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-24-473": [
+      {
+        "polityId": "maratha",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Maratha Confederacy",
+        "areaShareBps": 10000,
+        "transitionNote": "Gandhinagar (Gujarat) under Maratha Confederacy (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-08-110": [
+      {
+        "polityId": "princely",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Hyderabad, Mysore & Travancore",
+        "areaShareBps": 10000,
+        "transitionNote": "Jaipur (Rajasthan) under Hyderabad, Mysore & Travancore (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-09-157": [
+      {
+        "polityId": "eic",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "East India Company Presidencies",
+        "areaShareBps": 10000,
+        "transitionNote": "Lucknow (Uttar Pradesh) under East India Company Presidencies (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-10-229": [
+      {
+        "polityId": "eic",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "East India Company Presidencies",
+        "areaShareBps": 10000,
+        "transitionNote": "Nalanda (Bihar) under East India Company Presidencies (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-32-601": [
+      {
+        "polityId": "princely",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Hyderabad, Mysore & Travancore",
+        "areaShareBps": 10000,
+        "transitionNote": "Thiruvananthapuram (Kerala) under Hyderabad, Mysore & Travancore (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-18-312": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Jorhat (Assam) under Ahom & NE Kingdoms (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-01-010": [
+      {
+        "polityId": "sikh",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Sikh Empire (Ranjit Singh)",
+        "areaShareBps": 10000,
+        "transitionNote": "Srinagar (Jammu & Kashmir) under Sikh Empire (Ranjit Singh) (1800 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1800 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ]
+  }
+}

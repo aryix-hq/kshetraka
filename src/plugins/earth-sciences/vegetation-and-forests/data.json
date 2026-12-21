@@ -1053,6 +1053,388 @@
           "confidence": "high"
         }
       ]
+    },
+    "IN-09-146": {
+      "primaryCategoryId": "tropical-deciduous",
+      "summary": "Agra (Uttar Pradesh): Tarai Moist Sal forests in the north and Bundelkhand dry deciduous Teak, Tendu, and Palash.",
+      "tags": [
+        "Tarai Sal",
+        "Palash",
+        "Deciduous",
+        "Agra"
+      ],
+      "details": {
+        "forestType": "Moist & Dry Deciduous",
+        "keySpecies": "Sal & Shisham",
+        "district": "Agra"
+      },
+      "sources": [
+        {
+          "sourceId": "fsi-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-522": {
+      "primaryCategoryId": "tropical-deciduous",
+      "summary": "Ahmadnagar (Maharashtra): Vidarbha-Satpura Teak & Bamboo deciduous forests, Western Ghats semi-evergreen, and Konkan mangroves.",
+      "tags": [
+        "Teak",
+        "Western Ghats",
+        "Mangrove",
+        "Ahmadnagar"
+      ],
+      "details": {
+        "forestType": "Dry & Moist Deciduous",
+        "keySpecies": "Teak, Ain & Bamboo",
+        "district": "Ahmadnagar"
+      },
+      "sources": [
+        {
+          "sourceId": "fsi-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-15-283": {
+      "primaryCategoryId": "tropical-evergreen",
+      "summary": "Aizawl (Mizoram): Dense tropical wet evergreen and bamboo forests covering over 84% of geographical area.",
+      "tags": [
+        "Bamboo",
+        "Wet Evergreen",
+        "Aizawl"
+      ],
+      "details": {
+        "forestType": "Tropical Wet Evergreen",
+        "keySpecies": "Bamboo & Dipterocarpus",
+        "district": "Aizawl"
+      },
+      "sources": [
+        {
+          "sourceId": "fsi-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06-070": {
+      "primaryCategoryId": "thorn-scrub",
+      "summary": "Ambala (Haryana): Kalesar Sal belts in the north-east and Aravalli-Thar Acacia-Dhok thorn scrub in the south-west.",
+      "tags": [
+        "Aravalli Dhok",
+        "Acacia",
+        "Ambala"
+      ],
+      "details": {
+        "forestType": "Thorn & Dry Deciduous",
+        "keySpecies": "Acacia & Dhok",
+        "district": "Ambala"
+      },
+      "sources": [
+        {
+          "sourceId": "fsi-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03-049": {
+      "primaryCategoryId": "thorn-scrub",
+      "summary": "Amritsar (Punjab): Shivalik dry deciduous strips, Kikar (Acacia), Shisham, and riverine grasslands.",
+      "tags": [
+        "Shisham",
+        "Kikar",
+        "Amritsar"
+      ],
+      "details": {
+        "forestType": "Dry Deciduous & Thorn",
+        "keySpecies": "Shisham & Acacia",
+        "district": "Amritsar"
+      },
+      "sources": [
+        {
+          "sourceId": "fsi-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-12-260": {
+      "primaryCategoryId": "tropical-evergreen",
+      "summary": "Anjaw (Arunanchal Pradesh): Lush tropical rainforests (Hollong, Nahar, 600+ orchids) grading into temperate Oak and alpine firs.",
+      "tags": [
+        "Hollong Rainforest",
+        "Orchids",
+        "Anjaw"
+      ],
+      "details": {
+        "forestType": "Tropical Evergreen to Alpine",
+        "keySpecies": "Hollong & Bamboo",
+        "district": "Anjaw"
+      },
+      "sources": [
+        {
+          "sourceId": "fsi-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-384": {
+      "primaryCategoryId": "tropical-deciduous",
+      "summary": "Anugul (Odisha): Similipal moist Sal & Teak forests alongside Bhitarkanika coastal mangroves.",
+      "tags": [
+        "Moist Sal",
+        "Bhitarkanika Mangrove",
+        "Anugul"
+      ],
+      "details": {
+        "forestType": "Moist Deciduous & Mangrove",
+        "keySpecies": "Sal & Avicennia",
+        "district": "Anugul"
+      },
+      "sources": [
+        {
+          "sourceId": "fsi-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-209": {
+      "primaryCategoryId": "tropical-deciduous",
+      "summary": "Araria (Bihar): Valmiki moist Sal and cane brakes along the Himalayan foothills, plus Gangetic wetlands.",
+      "tags": [
+        "Moist Sal",
+        "Riverine",
+        "Araria"
+      ],
+      "details": {
+        "forestType": "Tropical Moist Deciduous",
+        "keySpecies": "Sal & Bamboo",
+        "district": "Araria"
+      },
+      "sources": [
+        {
+          "sourceId": "fsi-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14-275": {
+      "primaryCategoryId": "tropical-evergreen",
+      "summary": "Bishnupur (Manipur): Semi-evergreen hill forests, Shiroi Lily montane grasslands, and Loktak floating phumdis.",
+      "tags": [
+        "Shiroi Lily",
+        "Evergreen",
+        "Bishnupur"
+      ],
+      "details": {
+        "forestType": "Sub-Tropical & Wet Temperate",
+        "keySpecies": "Pine, Oak & Bamboo",
+        "district": "Bishnupur"
+      },
+      "sources": [
+        {
+          "sourceId": "fsi-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04-055": {
+      "primaryCategoryId": "tropical-deciduous",
+      "summary": "Chandigarh (Chandigarh): Shivalik foothill dry deciduous Sal, Khair, and urban avenue greens.",
+      "tags": [
+        "Khair",
+        "Deciduous",
+        "Chandigarh"
+      ],
+      "details": {
+        "forestType": "Dry Deciduous",
+        "keySpecies": "Khair & Shisham",
+        "district": "Chandigarh"
+      },
+      "sources": [
+        {
+          "sourceId": "fsi-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-26-496": {
+      "primaryCategoryId": "tropical-deciduous",
+      "summary": "Dadra & Nagar Haveli (Dadara & Nagar Havelli): Sahyadri foothill moist deciduous Teak and Khair forests.",
+      "tags": [
+        "Teak",
+        "Khair",
+        "Dadra & Nagar Haveli"
+      ],
+      "details": {
+        "forestType": "Tropical Moist Deciduous",
+        "keySpecies": "Teak & Bamboo",
+        "district": "Dadra & Nagar Haveli"
+      },
+      "sources": [
+        {
+          "sourceId": "fsi-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25-495": {
+      "primaryCategoryId": "mangrove-littoral",
+      "summary": "Daman (Daman & Diu): Estuarine coastal mangroves and Casuarina shelterbelts.",
+      "tags": [
+        "Coastal Mangrove",
+        "Daman"
+      ],
+      "details": {
+        "forestType": "Littoral & Swamp",
+        "keySpecies": "Mangrove & Casuarina",
+        "district": "Daman"
+      },
+      "sources": [
+        {
+          "sourceId": "fsi-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-99-000": {
+      "primaryCategoryId": "montane-alpine",
+      "summary": "Data Not Available (Jammu & Kashmir): Cold-desert alpine scrub, Seabuckthorn, and riverside Willow-Poplar groves.",
+      "tags": [
+        "Seabuckthorn",
+        "Cold Alpine",
+        "Data Not Available"
+      ],
+      "details": {
+        "forestType": "Dry Alpine Scrub",
+        "keySpecies": "Seabuckthorn & Willow",
+        "district": "Data Not Available"
+      },
+      "sources": [
+        {
+          "sourceId": "fsi-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-16-291": {
+      "primaryCategoryId": "tropical-evergreen",
+      "summary": "Dhalai (Tripura): Moist deciduous Sal, Garjan semi-evergreen forests, and extensive Bamboo tracts.",
+      "tags": [
+        "Sal",
+        "Bamboo",
+        "Garjan",
+        "Dhalai"
+      ],
+      "details": {
+        "forestType": "Semi-Evergreen & Sal",
+        "keySpecies": "Sal & Bamboo",
+        "district": "Dhalai"
+      },
+      "sources": [
+        {
+          "sourceId": "fsi-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13-265": {
+      "primaryCategoryId": "tropical-evergreen",
+      "summary": "Dimapur (Nagaland): Semi-evergreen tropical forests, sub-tropical Pine, and dense Bamboo groves.",
+      "tags": [
+        "Semi-Evergreen",
+        "Bamboo",
+        "Dimapur"
+      ],
+      "details": {
+        "forestType": "Sub-Tropical & Evergreen",
+        "keySpecies": "Bamboo & Alder",
+        "district": "Dimapur"
+      },
+      "sources": [
+        {
+          "sourceId": "fsi-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-11-244": {
+      "primaryCategoryId": "montane-alpine",
+      "summary": "East (Sikkim): Orchid-rich subtropical valleys ascending through Rhododendron, Silver Fir, and alpine tundra.",
+      "tags": [
+        "Rhododendron",
+        "Orchids",
+        "East"
+      ],
+      "details": {
+        "forestType": "Eastern Himalayan Montane",
+        "keySpecies": "Rhododendron & Fir",
+        "district": "East"
+      },
+      "sources": [
+        {
+          "sourceId": "fsi-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34-636": {
+      "primaryCategoryId": "mangrove-littoral",
+      "summary": "Mahe (Puducherry): Tropical Dry Evergreen coastal scrub and estuarine mangroves.",
+      "tags": [
+        "Dry Evergreen",
+        "Mangrove",
+        "Mahe"
+      ],
+      "details": {
+        "forestType": "Tropical Dry Evergreen",
+        "keySpecies": "Casuarina & Mangrove",
+        "district": "Mahe"
+      },
+      "sources": [
+        {
+          "sourceId": "fsi-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30-585": {
+      "primaryCategoryId": "tropical-evergreen",
+      "summary": "North Goa (Goa): Western Ghats tropical evergreen and semi-evergreen forests with coastal mangroves.",
+      "tags": [
+        "Evergreen",
+        "Mangrove",
+        "North Goa"
+      ],
+      "details": {
+        "forestType": "Tropical Wet & Semi-Evergreen",
+        "keySpecies": "Terminalia & Bamboo",
+        "district": "North Goa"
+      },
+      "sources": [
+        {
+          "sourceId": "fsi-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-31-587": {
+      "primaryCategoryId": "mangrove-littoral",
+      "summary": "Lakshadweep (Lakshadweep): Coral-atoll littoral Coconut, Pandanus, and coastal Scaevola scrub.",
+      "tags": [
+        "Littoral",
+        "Coconut",
+        "Lakshadweep"
+      ],
+      "details": {
+        "forestType": "Littoral Coastal",
+        "keySpecies": "Coconut & Pandanus",
+        "district": "Lakshadweep"
+      },
+      "sources": [
+        {
+          "sourceId": "fsi-india",
+          "confidence": "high"
+        }
+      ]
     }
   }
 }

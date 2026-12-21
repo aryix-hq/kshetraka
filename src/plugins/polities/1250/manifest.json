@@ -1,0 +1,37 @@
+{
+  "id": "polities-1250",
+  "domain": "polities",
+  "temporalMode": "time-series",
+  "name": "Polities & States: 1250 CE",
+  "description": "1250 CE Snapshot: Mamluk Delhi Sultanate in the north, Kakatiyas of Warangal, Hoysalas of Mysore, Eastern Gangas (Konark), and early Ahom Kingdom.",
+  "year": 1250,
+  "snapshotDate": "1250-01-01",
+  "cardLayout": "temporal-polity",
+  "keywords": [
+    "1250 ce",
+    "delhi sultanate",
+    "mamluk",
+    "kakatiya",
+    "hoysala",
+    "eastern ganga",
+    "ahom"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Schwartzberg Atlas / Majumdar HCIP / NCERT / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "schwartzberg-1992",
+      "pageOrSection": "Delhi Sultanate, Kakatiyas, Hoysalas & Ahoms (1250 CE)",
+      "confidence": "medium"
+    },
+    {
+      "sourceId": "majumdar-hcip",
+      "pageOrSection": "Delhi Sultanate, Kakatiyas, Hoysalas & Ahoms (1250 CE)",
+      "confidence": "medium"
+    }
+  ]
+}

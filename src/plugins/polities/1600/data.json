@@ -1,0 +1,864 @@
+{
+  "year": 1600,
+  "snapshotDate": "1600-01-01",
+  "eraLabel": "Akbar’s Mughal Empire & Deccan Sultanates (1600 CE)",
+  "geoScope": "india",
+  "coverageMode": "complete",
+  "polities": {
+    "mughal": {
+      "polityId": "mughal",
+      "name": "Mughal Empire (Akbar)",
+      "category": "Imperial Dynasty",
+      "sovereignPower": "Mughal Empire",
+      "paletteToken": "ochre-saffron"
+    },
+    "deccan": {
+      "polityId": "deccan",
+      "name": "Deccan Sultanates",
+      "category": "Sultanate",
+      "sovereignPower": "Bijapur / Golconda",
+      "paletteToken": "sandstone-rose"
+    },
+    "south": {
+      "polityId": "south",
+      "name": "Nayaks, Mysore & Vijayanagara Successors",
+      "category": "Southern Kingdoms",
+      "sovereignPower": "Southern Dynasties",
+      "paletteToken": "peacock-teal"
+    },
+    "rajput": {
+      "polityId": "rajput",
+      "name": "Rajputana (Allied & Independent)",
+      "category": "Regional Kingdoms",
+      "sovereignPower": "Rajput Houses",
+      "paletteToken": "turmeric-gold"
+    },
+    "ahom": {
+      "polityId": "ahom",
+      "name": "Ahom & NE Kingdoms",
+      "category": "Independent Kingdom",
+      "sovereignPower": "Ahom Kingdom",
+      "paletteToken": "cardamom-sage"
+    }
+  },
+  "stateDefaults": {
+    "IN-01": [
+      {
+        "polityId": "mughal",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mughal Empire (Akbar)",
+        "areaShareBps": 10000,
+        "transitionNote": "Jammu & Kashmir under Mughal Empire (Akbar) (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-02": [
+      {
+        "polityId": "mughal",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mughal Empire (Akbar)",
+        "areaShareBps": 10000,
+        "transitionNote": "Himachal Pradesh under Mughal Empire (Akbar) (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-03": [
+      {
+        "polityId": "mughal",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mughal Empire (Akbar)",
+        "areaShareBps": 10000,
+        "transitionNote": "Punjab under Mughal Empire (Akbar) (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-04": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Chandigarh under Ahom & NE Kingdoms (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-05": [
+      {
+        "polityId": "mughal",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mughal Empire (Akbar)",
+        "areaShareBps": 10000,
+        "transitionNote": "Uttarakhand under Mughal Empire (Akbar) (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-06": [
+      {
+        "polityId": "mughal",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mughal Empire (Akbar)",
+        "areaShareBps": 10000,
+        "transitionNote": "Haryana under Mughal Empire (Akbar) (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-07": [
+      {
+        "polityId": "mughal",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mughal Empire (Akbar)",
+        "areaShareBps": 10000,
+        "transitionNote": "NCT of Delhi under Mughal Empire (Akbar) (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-08": [
+      {
+        "polityId": "rajput",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Rajputana (Allied & Independent)",
+        "areaShareBps": 10000,
+        "transitionNote": "Rajasthan under Rajputana (Allied & Independent) (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-09": [
+      {
+        "polityId": "mughal",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mughal Empire (Akbar)",
+        "areaShareBps": 10000,
+        "transitionNote": "Uttar Pradesh under Mughal Empire (Akbar) (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-10": [
+      {
+        "polityId": "mughal",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mughal Empire (Akbar)",
+        "areaShareBps": 10000,
+        "transitionNote": "Bihar under Mughal Empire (Akbar) (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-11": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Sikkim under Ahom & NE Kingdoms (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-12": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Arunanchal Pradesh under Ahom & NE Kingdoms (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-13": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Nagaland under Ahom & NE Kingdoms (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-14": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Manipur under Ahom & NE Kingdoms (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-15": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Mizoram under Ahom & NE Kingdoms (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-16": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Tripura under Ahom & NE Kingdoms (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-17": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Meghalaya under Ahom & NE Kingdoms (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-18": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Assam under Ahom & NE Kingdoms (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-19": [
+      {
+        "polityId": "mughal",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mughal Empire (Akbar)",
+        "areaShareBps": 10000,
+        "transitionNote": "West Bengal under Mughal Empire (Akbar) (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-20": [
+      {
+        "polityId": "mughal",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mughal Empire (Akbar)",
+        "areaShareBps": 10000,
+        "transitionNote": "Jharkhand under Mughal Empire (Akbar) (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-21": [
+      {
+        "polityId": "mughal",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mughal Empire (Akbar)",
+        "areaShareBps": 10000,
+        "transitionNote": "Odisha under Mughal Empire (Akbar) (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-22": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Chhattisgarh under Ahom & NE Kingdoms (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-23": [
+      {
+        "polityId": "mughal",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mughal Empire (Akbar)",
+        "areaShareBps": 10000,
+        "transitionNote": "Madhya Pradesh under Mughal Empire (Akbar) (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-24": [
+      {
+        "polityId": "mughal",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mughal Empire (Akbar)",
+        "areaShareBps": 10000,
+        "transitionNote": "Gujarat under Mughal Empire (Akbar) (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-25": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Daman & Diu under Ahom & NE Kingdoms (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-26": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Dadara & Nagar Havelli under Ahom & NE Kingdoms (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-27": [
+      {
+        "polityId": "deccan",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Deccan Sultanates",
+        "areaShareBps": 10000,
+        "transitionNote": "Maharashtra under Deccan Sultanates (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-28": [
+      {
+        "polityId": "deccan",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Deccan Sultanates",
+        "areaShareBps": 10000,
+        "transitionNote": "Andhra Pradesh under Deccan Sultanates (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-29": [
+      {
+        "polityId": "south",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Nayaks, Mysore & Vijayanagara Successors",
+        "areaShareBps": 10000,
+        "transitionNote": "Karnataka under Nayaks, Mysore & Vijayanagara Successors (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-30": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Goa under Ahom & NE Kingdoms (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-31": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Lakshadweep under Ahom & NE Kingdoms (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-32": [
+      {
+        "polityId": "south",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Nayaks, Mysore & Vijayanagara Successors",
+        "areaShareBps": 10000,
+        "transitionNote": "Kerala under Nayaks, Mysore & Vijayanagara Successors (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-33": [
+      {
+        "polityId": "south",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Nayaks, Mysore & Vijayanagara Successors",
+        "areaShareBps": 10000,
+        "transitionNote": "Tamil Nadu under Nayaks, Mysore & Vijayanagara Successors (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-34": [
+      {
+        "polityId": "south",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Nayaks, Mysore & Vijayanagara Successors",
+        "areaShareBps": 10000,
+        "transitionNote": "Puducherry under Nayaks, Mysore & Vijayanagara Successors (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-35": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Andaman & Nicobar Island under Ahom & NE Kingdoms (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-99": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Jammu & Kashmir under Ahom & NE Kingdoms (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ]
+  },
+  "records": {
+    "IN-09-146": [
+      {
+        "polityId": "mughal",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mughal Empire (Akbar)",
+        "areaShareBps": 10000,
+        "transitionNote": "Agra & Fatehpur Sikri: Imperial heartland of Akbar’s administrative subah system and revenue reforms (Zabt).",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-07-094": [
+      {
+        "polityId": "mughal",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mughal Empire (Akbar)",
+        "areaShareBps": 10000,
+        "transitionNote": "Delhi (Akbar’s Subah): Historic seat alongside Agra and Lahore.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-28-536": [
+      {
+        "polityId": "deccan",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Deccan Sultanates",
+        "areaShareBps": 10000,
+        "transitionNote": "Hyderabad (founded 1591): New Qutb Shahi capital anchored by Charminar.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-27-519": [
+      {
+        "polityId": "deccan",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Deccan Sultanates",
+        "areaShareBps": 10000,
+        "transitionNote": "Ahmadnagar & Konkan: Defended by Chand Bibi against Mughal campaigns.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-29-572": [
+      {
+        "polityId": "south",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Nayaks, Mysore & Vijayanagara Successors",
+        "areaShareBps": 10000,
+        "transitionNote": "Mysore & Nayak Kingdoms: Post-Talikota regional kingdoms consolidating southern India.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-33-603": [
+      {
+        "polityId": "south",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Nayaks, Mysore & Vijayanagara Successors",
+        "areaShareBps": 10000,
+        "transitionNote": "Madurai, Thanjavur & Gingee Nayaks: Great age of temple corridors and Telugu-Tamil literature.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-24-473": [
+      {
+        "polityId": "mughal",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mughal Empire (Akbar)",
+        "areaShareBps": 10000,
+        "transitionNote": "Gujarat Subah (Surat): Major Mughal seaport hosting first English East India Company charter era (1600).",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-18-312": [
+      {
+        "polityId": "ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Ahom & NE Kingdoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Assam (Ahom Kingdom): Independent Brahmaputra state maintaining Buranji royal chronicles.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-19-342": [
+      {
+        "polityId": "mughal",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mughal Empire (Akbar)",
+        "areaShareBps": 10000,
+        "transitionNote": "Kolkata (West Bengal) under Mughal Empire (Akbar) (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-08-110": [
+      {
+        "polityId": "rajput",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Rajputana (Allied & Independent)",
+        "areaShareBps": 10000,
+        "transitionNote": "Jaipur (Rajasthan) under Rajputana (Allied & Independent) (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-09-157": [
+      {
+        "polityId": "mughal",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mughal Empire (Akbar)",
+        "areaShareBps": 10000,
+        "transitionNote": "Lucknow (Uttar Pradesh) under Mughal Empire (Akbar) (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-10-229": [
+      {
+        "polityId": "mughal",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mughal Empire (Akbar)",
+        "areaShareBps": 10000,
+        "transitionNote": "Nalanda (Bihar) under Mughal Empire (Akbar) (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-32-601": [
+      {
+        "polityId": "south",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Nayaks, Mysore & Vijayanagara Successors",
+        "areaShareBps": 10000,
+        "transitionNote": "Thiruvananthapuram (Kerala) under Nayaks, Mysore & Vijayanagara Successors (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-01-010": [
+      {
+        "polityId": "mughal",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mughal Empire (Akbar)",
+        "areaShareBps": 10000,
+        "transitionNote": "Srinagar (Jammu & Kashmir) under Mughal Empire (Akbar) (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-03-048": [
+      {
+        "polityId": "mughal",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mughal Empire (Akbar)",
+        "areaShareBps": 10000,
+        "transitionNote": "Patiala (Punjab) under Mughal Empire (Akbar) (1600 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1600 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ]
+  }
+}

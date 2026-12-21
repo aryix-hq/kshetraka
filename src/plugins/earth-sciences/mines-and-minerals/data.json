@@ -1056,6 +1056,447 @@
           "confidence": "high"
         }
       ]
+    },
+    "IN-15-283": {
+      "primaryCategoryId": "industrial-limestone",
+      "summary": "Aizawl (Mizoram): Shell Limestone and Natural Gas prospects.",
+      "tags": [
+        "Limestone",
+        "Natural Gas",
+        "Aizawl"
+      ],
+      "details": {
+        "minerals": "Limestone, Natural Gas",
+        "belt": "Surma Basin",
+        "district": "Aizawl"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05-064": {
+      "primaryCategoryId": "industrial-limestone",
+      "summary": "Almora (Uttarakhand): Magnesite (Almora/Pithoragarh), Limestone, Soapstone, and Rock Phosphate.",
+      "tags": [
+        "Magnesite",
+        "Soapstone",
+        "Almora"
+      ],
+      "details": {
+        "minerals": "Magnesite, Limestone, Soapstone",
+        "belt": "Kumaon-Garhwal",
+        "district": "Almora"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06-070": {
+      "primaryCategoryId": "industrial-limestone",
+      "summary": "Ambala (Haryana): Tosham Tin-Tungsten, Quartzite, and Limestone.",
+      "tags": [
+        "Tin",
+        "Quartzite",
+        "Ambala"
+      ],
+      "details": {
+        "minerals": "Quartzite, Tin, China Clay",
+        "belt": "Northern Aravalli",
+        "district": "Ambala"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03-049": {
+      "primaryCategoryId": "industrial-limestone",
+      "summary": "Amritsar (Punjab): Silica sand, Quartzite, and Potash evaporite prospects.",
+      "tags": [
+        "Silica Sand",
+        "Potash",
+        "Amritsar"
+      ],
+      "details": {
+        "minerals": "Silica Sand, Quartzite",
+        "belt": "Indo-Gangetic Basin",
+        "district": "Amritsar"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-01-014": {
+      "primaryCategoryId": "industrial-limestone",
+      "summary": "Anantnag (Jammu & Kashmir): Sapphire (Paddar), Gypsum, Limestone, and Lithium-bearing bauxite prospects (Reasi).",
+      "tags": [
+        "Gypsum",
+        "Limestone",
+        "Lithium",
+        "Anantnag"
+      ],
+      "details": {
+        "minerals": "Gypsum, Limestone, Sapphire, Lithium",
+        "belt": "Himalayan Mineral Belt",
+        "district": "Anantnag"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-12-260": {
+      "primaryCategoryId": "coal-lignite",
+      "summary": "Anjaw (Arunanchal Pradesh): Namchik-Namphuk Coal, Dolomite, and Graphite.",
+      "tags": [
+        "Coal",
+        "Graphite",
+        "Dolomite",
+        "Anjaw"
+      ],
+      "details": {
+        "minerals": "Coal, Dolomite, Graphite",
+        "belt": "Eastern Himalaya",
+        "district": "Anjaw"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-209": {
+      "primaryCategoryId": "industrial-limestone",
+      "summary": "Araria (Bihar): Pyrite (Amjhore), Limestone (Rohtas), and Mica-Quartzite (Nawada/Gaya).",
+      "tags": [
+        "Pyrite",
+        "Limestone",
+        "Mica",
+        "Araria"
+      ],
+      "details": {
+        "minerals": "Pyrite, Limestone, Mica",
+        "belt": "Rohtas & Southern Bihar",
+        "district": "Araria"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-02-030": {
+      "primaryCategoryId": "industrial-limestone",
+      "summary": "Bilaspur (Himachal Pradesh): Rock Salt (Mandi), Limestone, Barytes, and Slate.",
+      "tags": [
+        "Rock Salt",
+        "Limestone",
+        "Bilaspur"
+      ],
+      "details": {
+        "minerals": "Rock Salt, Limestone, Barytes",
+        "belt": "Lesser Himalaya",
+        "district": "Bilaspur"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14-275": {
+      "primaryCategoryId": "industrial-limestone",
+      "summary": "Bishnupur (Manipur): Limestone (Ukhrul) and Ophiolite Chromite.",
+      "tags": [
+        "Limestone",
+        "Chromite",
+        "Bishnupur"
+      ],
+      "details": {
+        "minerals": "Limestone, Chromite",
+        "belt": "Eastern Manipur",
+        "district": "Bishnupur"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07-095": {
+      "primaryCategoryId": "industrial-limestone",
+      "summary": "Central (NCT of Delhi): Badarpur Quartzite and Kaolin (China Clay).",
+      "tags": [
+        "Quartzite",
+        "Kaolin",
+        "Central"
+      ],
+      "details": {
+        "minerals": "Quartzite, China Clay",
+        "belt": "Delhi Ridge",
+        "district": "Central"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04-055": {
+      "primaryCategoryId": "industrial-limestone",
+      "summary": "Chandigarh (Chandigarh): Construction aggregates and Shivalik sand.",
+      "tags": [
+        "Aggregates",
+        "Chandigarh"
+      ],
+      "details": {
+        "minerals": "Sand & Gravel",
+        "belt": "Shivalik Piedmont",
+        "district": "Chandigarh"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-26-496": {
+      "primaryCategoryId": "industrial-limestone",
+      "summary": "Dadra & Nagar Haveli (Dadara & Nagar Havelli): Basalt stone aggregates.",
+      "tags": [
+        "Basalt",
+        "Dadra & Nagar Haveli"
+      ],
+      "details": {
+        "minerals": "Basalt",
+        "belt": "Western Ghats Margin",
+        "district": "Dadra & Nagar Haveli"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25-495": {
+      "primaryCategoryId": "industrial-limestone",
+      "summary": "Daman (Daman & Diu): Coastal basalt aggregate and sea salt.",
+      "tags": [
+        "Salt",
+        "Daman"
+      ],
+      "details": {
+        "minerals": "Salt & Basalt",
+        "belt": "Arabian Sea Coast",
+        "district": "Daman"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-99-000": {
+      "primaryCategoryId": "industrial-limestone",
+      "summary": "Data Not Available (Jammu & Kashmir): Borax, Sulphur (Puga Valley), and Granite.",
+      "tags": [
+        "Borax",
+        "Sulphur",
+        "Data Not Available"
+      ],
+      "details": {
+        "minerals": "Borax, Sulphur, Geothermal",
+        "belt": "Trans-Himalayan",
+        "district": "Data Not Available"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-16-291": {
+      "primaryCategoryId": "coal-lignite",
+      "summary": "Dhalai (Tripura): Natural Gas fields, Glass Sand, and Plastic Clay.",
+      "tags": [
+        "Natural Gas",
+        "Glass Sand",
+        "Dhalai"
+      ],
+      "details": {
+        "minerals": "Natural Gas, Silica Sand",
+        "belt": "Tripura Gas Basin",
+        "district": "Dhalai"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13-265": {
+      "primaryCategoryId": "coal-lignite",
+      "summary": "Dimapur (Nagaland): Borjan Coal, Limestone, Petroleum, and Ophiolite Nickel-Chromite.",
+      "tags": [
+        "Coal",
+        "Nickel",
+        "Petroleum",
+        "Dimapur"
+      ],
+      "details": {
+        "minerals": "Coal, Limestone, Nickel-Chromite",
+        "belt": "Naga-Patkai",
+        "district": "Dimapur"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-11-244": {
+      "primaryCategoryId": "precious-base-metals",
+      "summary": "East (Sikkim): Rangpo Copper-Lead-Zinc polymetallic deposits and Dolomite.",
+      "tags": [
+        "Copper",
+        "Dolomite",
+        "East"
+      ],
+      "details": {
+        "minerals": "Copper, Lead, Zinc, Dolomite",
+        "belt": "Rangpo Belt",
+        "district": "East"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17-294": {
+      "primaryCategoryId": "coal-lignite",
+      "summary": "East Garo Hills (Meghalaya): Sub-bituminous Coal, high-grade Limestone, and Sillimanite.",
+      "tags": [
+        "Coal",
+        "Limestone",
+        "Sillimanite",
+        "East Garo Hills"
+      ],
+      "details": {
+        "minerals": "Coal, Limestone, Sillimanite, Uranium",
+        "belt": "Meghalaya Plateau",
+        "district": "East Garo Hills"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34-636": {
+      "primaryCategoryId": "industrial-limestone",
+      "summary": "Mahe (Puducherry): Lignite prospects (Bahour) and Clay.",
+      "tags": [
+        "Lignite",
+        "Clay",
+        "Mahe"
+      ],
+      "details": {
+        "minerals": "Lignite, Clay",
+        "belt": "Coromandel Coast",
+        "district": "Mahe"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30-585": {
+      "primaryCategoryId": "iron-manganese",
+      "summary": "North Goa (Goa): Iron Ore and Ferro-Manganese belts of Bicholim and Sanguem.",
+      "tags": [
+        "Iron Ore",
+        "Manganese",
+        "North Goa"
+      ],
+      "details": {
+        "minerals": "Iron Ore, Manganese, Bauxite",
+        "belt": "Goa Iron Belt",
+        "district": "North Goa"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-35-638": {
+      "primaryCategoryId": "industrial-limestone",
+      "summary": "Nicobar (Andaman & Nicobar Island): Limestone and offshore Andaman Basin hydrocarbon prospects.",
+      "tags": [
+        "Limestone",
+        "Gas",
+        "Nicobar"
+      ],
+      "details": {
+        "minerals": "Limestone",
+        "belt": "Andaman Forearc",
+        "district": "Nicobar"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-31-587": {
+      "primaryCategoryId": "industrial-limestone",
+      "summary": "Lakshadweep (Lakshadweep): Calcareous coral sand (protected marine ecosystem).",
+      "tags": [
+        "Calcareous Sand",
+        "Lakshadweep"
+      ],
+      "details": {
+        "minerals": "Calcareous Sand",
+        "belt": "Lakshadweep Atolls",
+        "district": "Lakshadweep"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "confidence": "high"
+        }
+      ]
     }
   }
 }

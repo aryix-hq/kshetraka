@@ -1,0 +1,848 @@
+{
+  "year": 1526,
+  "snapshotDate": "1526-04-21",
+  "eraLabel": "Vijayanagara Zenith & First Battle of Panipat (1526 CE)",
+  "geoScope": "india",
+  "coverageMode": "complete",
+  "polities": {
+    "mughal-early": {
+      "polityId": "mughal-early",
+      "name": "Early Mughal / Lodi Transition",
+      "category": "Northern Empire",
+      "sovereignPower": "Mughal Empire",
+      "paletteToken": "ochre-saffron"
+    },
+    "vijayanagara": {
+      "polityId": "vijayanagara",
+      "name": "Vijayanagara Empire",
+      "category": "Southern Empire",
+      "sovereignPower": "Vijayanagara",
+      "paletteToken": "peacock-teal"
+    },
+    "deccan": {
+      "polityId": "deccan",
+      "name": "Deccan Sultanates (Bahmani Successors)",
+      "category": "Sultanate",
+      "sovereignPower": "Deccan Sultanates",
+      "paletteToken": "sandstone-rose"
+    },
+    "regional-sult": {
+      "polityId": "regional-sult",
+      "name": "Gujarat, Malwa & Bengal Sultanates",
+      "category": "Regional Sultanates",
+      "sovereignPower": "Regional Sultans",
+      "paletteToken": "turmeric-gold"
+    },
+    "rajput-ahom": {
+      "polityId": "rajput-ahom",
+      "name": "Mewar/Rajputana, Gajapatis & Ahoms",
+      "category": "Independent Kingdoms",
+      "sovereignPower": "Regional Houses",
+      "paletteToken": "cardamom-sage"
+    }
+  },
+  "stateDefaults": {
+    "IN-01": [
+      {
+        "polityId": "mughal-early",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Early Mughal / Lodi Transition",
+        "areaShareBps": 10000,
+        "transitionNote": "Jammu & Kashmir under Early Mughal / Lodi Transition (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-02": [
+      {
+        "polityId": "mughal-early",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Early Mughal / Lodi Transition",
+        "areaShareBps": 10000,
+        "transitionNote": "Himachal Pradesh under Early Mughal / Lodi Transition (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-03": [
+      {
+        "polityId": "mughal-early",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Early Mughal / Lodi Transition",
+        "areaShareBps": 10000,
+        "transitionNote": "Punjab under Early Mughal / Lodi Transition (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-04": [
+      {
+        "polityId": "rajput-ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mewar/Rajputana, Gajapatis & Ahoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Chandigarh under Mewar/Rajputana, Gajapatis & Ahoms (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-05": [
+      {
+        "polityId": "mughal-early",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Early Mughal / Lodi Transition",
+        "areaShareBps": 10000,
+        "transitionNote": "Uttarakhand under Early Mughal / Lodi Transition (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-06": [
+      {
+        "polityId": "mughal-early",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Early Mughal / Lodi Transition",
+        "areaShareBps": 10000,
+        "transitionNote": "Haryana under Early Mughal / Lodi Transition (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-07": [
+      {
+        "polityId": "mughal-early",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Early Mughal / Lodi Transition",
+        "areaShareBps": 10000,
+        "transitionNote": "NCT of Delhi under Early Mughal / Lodi Transition (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-08": [
+      {
+        "polityId": "rajput-ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mewar/Rajputana, Gajapatis & Ahoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Rajasthan under Mewar/Rajputana, Gajapatis & Ahoms (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-09": [
+      {
+        "polityId": "mughal-early",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Early Mughal / Lodi Transition",
+        "areaShareBps": 10000,
+        "transitionNote": "Uttar Pradesh under Early Mughal / Lodi Transition (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-10": [
+      {
+        "polityId": "regional-sult",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Gujarat, Malwa & Bengal Sultanates",
+        "areaShareBps": 10000,
+        "transitionNote": "Bihar under Gujarat, Malwa & Bengal Sultanates (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-11": [
+      {
+        "polityId": "rajput-ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mewar/Rajputana, Gajapatis & Ahoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Sikkim under Mewar/Rajputana, Gajapatis & Ahoms (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-12": [
+      {
+        "polityId": "rajput-ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mewar/Rajputana, Gajapatis & Ahoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Arunanchal Pradesh under Mewar/Rajputana, Gajapatis & Ahoms (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-13": [
+      {
+        "polityId": "rajput-ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mewar/Rajputana, Gajapatis & Ahoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Nagaland under Mewar/Rajputana, Gajapatis & Ahoms (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-14": [
+      {
+        "polityId": "rajput-ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mewar/Rajputana, Gajapatis & Ahoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Manipur under Mewar/Rajputana, Gajapatis & Ahoms (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-15": [
+      {
+        "polityId": "rajput-ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mewar/Rajputana, Gajapatis & Ahoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Mizoram under Mewar/Rajputana, Gajapatis & Ahoms (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-16": [
+      {
+        "polityId": "rajput-ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mewar/Rajputana, Gajapatis & Ahoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Tripura under Mewar/Rajputana, Gajapatis & Ahoms (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-17": [
+      {
+        "polityId": "rajput-ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mewar/Rajputana, Gajapatis & Ahoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Meghalaya under Mewar/Rajputana, Gajapatis & Ahoms (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-18": [
+      {
+        "polityId": "rajput-ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mewar/Rajputana, Gajapatis & Ahoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Assam under Mewar/Rajputana, Gajapatis & Ahoms (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-19": [
+      {
+        "polityId": "regional-sult",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Gujarat, Malwa & Bengal Sultanates",
+        "areaShareBps": 10000,
+        "transitionNote": "West Bengal under Gujarat, Malwa & Bengal Sultanates (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-20": [
+      {
+        "polityId": "regional-sult",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Gujarat, Malwa & Bengal Sultanates",
+        "areaShareBps": 10000,
+        "transitionNote": "Jharkhand under Gujarat, Malwa & Bengal Sultanates (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-21": [
+      {
+        "polityId": "rajput-ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mewar/Rajputana, Gajapatis & Ahoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Odisha under Mewar/Rajputana, Gajapatis & Ahoms (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-22": [
+      {
+        "polityId": "rajput-ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mewar/Rajputana, Gajapatis & Ahoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Chhattisgarh under Mewar/Rajputana, Gajapatis & Ahoms (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-23": [
+      {
+        "polityId": "regional-sult",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Gujarat, Malwa & Bengal Sultanates",
+        "areaShareBps": 10000,
+        "transitionNote": "Madhya Pradesh under Gujarat, Malwa & Bengal Sultanates (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-24": [
+      {
+        "polityId": "regional-sult",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Gujarat, Malwa & Bengal Sultanates",
+        "areaShareBps": 10000,
+        "transitionNote": "Gujarat under Gujarat, Malwa & Bengal Sultanates (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-25": [
+      {
+        "polityId": "rajput-ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mewar/Rajputana, Gajapatis & Ahoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Daman & Diu under Mewar/Rajputana, Gajapatis & Ahoms (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-26": [
+      {
+        "polityId": "rajput-ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mewar/Rajputana, Gajapatis & Ahoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Dadara & Nagar Havelli under Mewar/Rajputana, Gajapatis & Ahoms (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-27": [
+      {
+        "polityId": "deccan",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Deccan Sultanates (Bahmani Successors)",
+        "areaShareBps": 10000,
+        "transitionNote": "Maharashtra under Deccan Sultanates (Bahmani Successors) (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-28": [
+      {
+        "polityId": "deccan",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Deccan Sultanates (Bahmani Successors)",
+        "areaShareBps": 10000,
+        "transitionNote": "Andhra Pradesh under Deccan Sultanates (Bahmani Successors) (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-29": [
+      {
+        "polityId": "vijayanagara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Vijayanagara Empire",
+        "areaShareBps": 10000,
+        "transitionNote": "Karnataka under Vijayanagara Empire (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-30": [
+      {
+        "polityId": "rajput-ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mewar/Rajputana, Gajapatis & Ahoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Goa under Mewar/Rajputana, Gajapatis & Ahoms (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-31": [
+      {
+        "polityId": "rajput-ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mewar/Rajputana, Gajapatis & Ahoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Lakshadweep under Mewar/Rajputana, Gajapatis & Ahoms (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-32": [
+      {
+        "polityId": "vijayanagara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Vijayanagara Empire",
+        "areaShareBps": 10000,
+        "transitionNote": "Kerala under Vijayanagara Empire (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-33": [
+      {
+        "polityId": "vijayanagara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Vijayanagara Empire",
+        "areaShareBps": 10000,
+        "transitionNote": "Tamil Nadu under Vijayanagara Empire (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-34": [
+      {
+        "polityId": "vijayanagara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Vijayanagara Empire",
+        "areaShareBps": 10000,
+        "transitionNote": "Puducherry under Vijayanagara Empire (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-35": [
+      {
+        "polityId": "rajput-ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mewar/Rajputana, Gajapatis & Ahoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Andaman & Nicobar Island under Mewar/Rajputana, Gajapatis & Ahoms (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-99": [
+      {
+        "polityId": "rajput-ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mewar/Rajputana, Gajapatis & Ahoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Jammu & Kashmir under Mewar/Rajputana, Gajapatis & Ahoms (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ]
+  },
+  "records": {
+    "IN-07-094": [
+      {
+        "polityId": "mughal-early",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Early Mughal / Lodi Transition",
+        "areaShareBps": 10000,
+        "transitionNote": "Delhi & Panipat (1526): Babur defeats Ibrahim Lodi at the First Battle of Panipat, founding Mughal rule.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-29-572": [
+      {
+        "polityId": "vijayanagara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Vijayanagara Empire",
+        "areaShareBps": 10000,
+        "transitionNote": "Hampi & Southern India (Vijayanagara): Golden age under Sri Krishnadevaraya (Tuluva dynasty).",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-28-536": [
+      {
+        "polityId": "deccan",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Deccan Sultanates (Bahmani Successors)",
+        "areaShareBps": 10000,
+        "transitionNote": "Golconda (Qutb Shahi Sultanate): Emerging diamond-trading capital of the Deccan.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-27-519": [
+      {
+        "polityId": "deccan",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Deccan Sultanates (Bahmani Successors)",
+        "areaShareBps": 10000,
+        "transitionNote": "Konkan & Bijapur/Ahmadnagar: Deccan sultanates alongside Portuguese coastal enclaves (Goa, 1510).",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-24-473": [
+      {
+        "polityId": "regional-sult",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Gujarat, Malwa & Bengal Sultanates",
+        "areaShareBps": 10000,
+        "transitionNote": "Ahmedabad (Gujarat Sultanate): Flourishing western port kingdom controlling Khambhat trade.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-19-342": [
+      {
+        "polityId": "regional-sult",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Gujarat, Malwa & Bengal Sultanates",
+        "areaShareBps": 10000,
+        "transitionNote": "Gaur (Bengal Sultanate): Prosperous eastern kingdom patronizing Bengali literature.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-08-110": [
+      {
+        "polityId": "rajput-ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mewar/Rajputana, Gajapatis & Ahoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Rajputana (Mewar under Rana Sanga): Powerful Rajput confederacy contesting northern India.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-18-312": [
+      {
+        "polityId": "rajput-ahom",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Mewar/Rajputana, Gajapatis & Ahoms",
+        "areaShareBps": 10000,
+        "transitionNote": "Assam (Ahom Kingdom): Expanding across the Brahmaputra valley.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-33-603": [
+      {
+        "polityId": "vijayanagara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Vijayanagara Empire",
+        "areaShareBps": 10000,
+        "transitionNote": "Chennai (Tamil Nadu) under Vijayanagara Empire (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-09-157": [
+      {
+        "polityId": "mughal-early",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Early Mughal / Lodi Transition",
+        "areaShareBps": 10000,
+        "transitionNote": "Lucknow (Uttar Pradesh) under Early Mughal / Lodi Transition (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-10-229": [
+      {
+        "polityId": "regional-sult",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Gujarat, Malwa & Bengal Sultanates",
+        "areaShareBps": 10000,
+        "transitionNote": "Nalanda (Bihar) under Gujarat, Malwa & Bengal Sultanates (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-32-601": [
+      {
+        "polityId": "vijayanagara",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Vijayanagara Empire",
+        "areaShareBps": 10000,
+        "transitionNote": "Thiruvananthapuram (Kerala) under Vijayanagara Empire (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-01-010": [
+      {
+        "polityId": "mughal-early",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Early Mughal / Lodi Transition",
+        "areaShareBps": 10000,
+        "transitionNote": "Srinagar (Jammu & Kashmir) under Early Mughal / Lodi Transition (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-03-048": [
+      {
+        "polityId": "mughal-early",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Early Mughal / Lodi Transition",
+        "areaShareBps": 10000,
+        "transitionNote": "Patiala (Punjab) under Early Mughal / Lodi Transition (1526 CE).",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "1526 CE",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ]
+  }
+}

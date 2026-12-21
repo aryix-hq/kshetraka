@@ -69,7 +69,7 @@ def extract_narrations() -> dict[str, str]:
         )
         if block_m:
             for m in re.finditer(
-                r"(\d{4}):\s*\{[^}]*?narrationText:\s*\"([^\"]+)\"",
+                r"(\d{3,4}):\s*\{[^}]*?narrationText:\s*\"([^\"]+)\"",
                 block_m.group(1),
                 re.DOTALL,
             ):

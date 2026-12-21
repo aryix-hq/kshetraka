@@ -60,7 +60,7 @@ export function TimelineScrubber({
     <div
       role="region"
       aria-label="Time-Series Timeline Scrubber"
-      className="pointer-events-auto z-30 flex min-h-11 max-w-[calc(100vw-1.5rem)] items-center gap-2 rounded-full border border-[var(--border-subtle)] bg-elevated/95 px-3 py-1 shadow-lg"
+      className="pointer-events-auto z-30 flex min-h-11 max-w-full items-center gap-2 rounded-full border border-[var(--border-subtle)] bg-elevated/95 px-3 py-1 shadow-lg"
     >
       {sameDomain.length > 1 && (
         <button

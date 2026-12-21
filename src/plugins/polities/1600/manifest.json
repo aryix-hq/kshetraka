@@ -1,0 +1,37 @@
+{
+  "id": "polities-1600",
+  "domain": "polities",
+  "temporalMode": "time-series",
+  "name": "Polities & States: 1600 CE",
+  "description": "1600 CE Snapshot: Mughal Empire consolidated under Akbar, Rajput alliances, Deccan Sultanates (Bijapur, Golconda, Ahmadnagar), and independent southern kingdoms.",
+  "year": 1600,
+  "snapshotDate": "1600-01-01",
+  "cardLayout": "temporal-polity",
+  "keywords": [
+    "1600",
+    "akbar",
+    "mughal",
+    "fatehpur sikri",
+    "bijapur",
+    "golconda",
+    "ahom"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Schwartzberg Atlas / Majumdar HCIP / NCERT / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "schwartzberg-1992",
+      "pageOrSection": "Akbar’s Mughal Empire & Deccan Sultanates (1600 CE)",
+      "confidence": "medium"
+    },
+    {
+      "sourceId": "majumdar-hcip",
+      "pageOrSection": "Akbar’s Mughal Empire & Deccan Sultanates (1600 CE)",
+      "confidence": "medium"
+    }
+  ]
+}

@@ -1114,6 +1114,324 @@
           "confidence": "high"
         }
       ]
+    },
+    "IN-15-283": {
+      "primaryCategoryId": "forest-mountain",
+      "summary": "Aizawl (Mizoram): Leached acidic red-yellow hill soils on steep Mizo ridges.",
+      "tags": [
+        "Leached Hill",
+        "Acidic",
+        "Aizawl"
+      ],
+      "details": {
+        "soilOrder": "Ultisols",
+        "keyCrop": "Bamboo & Ginger",
+        "district": "Aizawl"
+      },
+      "sources": [
+        {
+          "sourceId": "icar-nbsslup",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06-070": {
+      "primaryCategoryId": "alluvial",
+      "summary": "Ambala (Haryana): Calcareous alluvial plains in the east transitioning to sandy loam in the western Thar fringe.",
+      "tags": [
+        "Alluvial",
+        "Calcareous",
+        "Ambala"
+      ],
+      "details": {
+        "soilOrder": "Inceptisols / Aridisols",
+        "keyCrop": "Wheat & Mustard",
+        "district": "Ambala"
+      },
+      "sources": [
+        {
+          "sourceId": "icar-nbsslup",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-12-260": {
+      "primaryCategoryId": "forest-mountain",
+      "summary": "Anjaw (Arunanchal Pradesh): High-organic-matter mountain forest soils across steep eastern Himalayan ridges.",
+      "tags": [
+        "Mountain Forest",
+        "Humic",
+        "Anjaw"
+      ],
+      "details": {
+        "soilOrder": "Inceptisols / Ultisols",
+        "keyCrop": "Kiwi, Oranges & Jhum",
+        "district": "Anjaw"
+      },
+      "sources": [
+        {
+          "sourceId": "icar-nbsslup",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14-275": {
+      "primaryCategoryId": "forest-mountain",
+      "summary": "Bishnupur (Manipur): Alluvial Imphal valley clay loams ringed by acidic red-brown hill soils.",
+      "tags": [
+        "Valley Alluvium",
+        "Hill Red",
+        "Bishnupur"
+      ],
+      "details": {
+        "soilOrder": "Inceptisols / Ultisols",
+        "keyCrop": "Black Rice & Pineapple",
+        "district": "Bishnupur"
+      },
+      "sources": [
+        {
+          "sourceId": "icar-nbsslup",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07-095": {
+      "primaryCategoryId": "alluvial",
+      "summary": "Central (NCT of Delhi): Yamuna floodplain alluvium flanked by rocky Aravalli quartzite loams.",
+      "tags": [
+        "Yamuna Alluvium",
+        "Sandy Loam",
+        "Central"
+      ],
+      "details": {
+        "soilOrder": "Inceptisols",
+        "keyCrop": "Vegetables & Wheat",
+        "district": "Central"
+      },
+      "sources": [
+        {
+          "sourceId": "icar-nbsslup",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04-055": {
+      "primaryCategoryId": "alluvial",
+      "summary": "Chandigarh (Chandigarh): Piedmont sandy loam alluvium of the Shivalik foothills.",
+      "tags": [
+        "Alluvial",
+        "Piedmont",
+        "Chandigarh"
+      ],
+      "details": {
+        "soilOrder": "Inceptisols",
+        "keyCrop": "Urban & Horticulture",
+        "district": "Chandigarh"
+      },
+      "sources": [
+        {
+          "sourceId": "icar-nbsslup",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-26-496": {
+      "primaryCategoryId": "laterite",
+      "summary": "Dadra & Nagar Haveli (Dadara & Nagar Havelli): Sahyadri foothill lateritic and dark basalt-derived clay loams.",
+      "tags": [
+        "Lateritic",
+        "Basalt Clay",
+        "Dadra & Nagar Haveli"
+      ],
+      "details": {
+        "soilOrder": "Inceptisols / Alfisols",
+        "keyCrop": "Rice & Finger Millet",
+        "district": "Dadra & Nagar Haveli"
+      },
+      "sources": [
+        {
+          "sourceId": "icar-nbsslup",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25-495": {
+      "primaryCategoryId": "alluvial",
+      "summary": "Daman (Daman & Diu): Coastal estuarine alluvium and sandy littoral soils.",
+      "tags": [
+        "Coastal Alluvial",
+        "Daman"
+      ],
+      "details": {
+        "soilOrder": "Inceptisols",
+        "keyCrop": "Coconut & Rice",
+        "district": "Daman"
+      },
+      "sources": [
+        {
+          "sourceId": "icar-nbsslup",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-99-000": {
+      "primaryCategoryId": "arid-desert",
+      "summary": "Data Not Available (Jammu & Kashmir): Cold-desert skeletal sandy soils along glacial valleys and high-altitude plateaus.",
+      "tags": [
+        "Cold Arid",
+        "Skeletal",
+        "Data Not Available"
+      ],
+      "details": {
+        "soilOrder": "Entisols / Aridisols",
+        "keyCrop": "Barley & Apricot",
+        "district": "Data Not Available"
+      },
+      "sources": [
+        {
+          "sourceId": "icar-nbsslup",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-16-291": {
+      "primaryCategoryId": "red-yellow",
+      "summary": "Dhalai (Tripura): Red-yellow alluvial-lateritic soils across tillas and fertile river valleys.",
+      "tags": [
+        "Red-Yellow",
+        "Tilla Loam",
+        "Dhalai"
+      ],
+      "details": {
+        "soilOrder": "Inceptisols / Ultisols",
+        "keyCrop": "Rubber & Pineapple",
+        "district": "Dhalai"
+      },
+      "sources": [
+        {
+          "sourceId": "icar-nbsslup",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13-265": {
+      "primaryCategoryId": "forest-mountain",
+      "summary": "Dimapur (Nagaland): Acidic hill-forest clay loams with rich surface humus.",
+      "tags": [
+        "Hill Forest",
+        "Clay Loam",
+        "Dimapur"
+      ],
+      "details": {
+        "soilOrder": "Ultisols / Inceptisols",
+        "keyCrop": "Rice & Naga Chilli",
+        "district": "Dimapur"
+      },
+      "sources": [
+        {
+          "sourceId": "icar-nbsslup",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-11-244": {
+      "primaryCategoryId": "forest-mountain",
+      "summary": "East (Sikkim): Acidic humic Himalayan forest soils supporting large cardamom and terraced tea.",
+      "tags": [
+        "Humic Montane",
+        "Acidic",
+        "East"
+      ],
+      "details": {
+        "soilOrder": "Inceptisols / Entisols",
+        "keyCrop": "Large Cardamom & Tea",
+        "district": "East"
+      },
+      "sources": [
+        {
+          "sourceId": "icar-nbsslup",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17-294": {
+      "primaryCategoryId": "laterite",
+      "summary": "East Garo Hills (Meghalaya): Heavily leached acidic lateritic and red plateau soils shaped by extreme monsoon rainfall.",
+      "tags": [
+        "Acidic Laterite",
+        "Plateau",
+        "East Garo Hills"
+      ],
+      "details": {
+        "soilOrder": "Ultisols / Oxisols",
+        "keyCrop": "Lakadong Turmeric & Citrus",
+        "district": "East Garo Hills"
+      },
+      "sources": [
+        {
+          "sourceId": "icar-nbsslup",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34-636": {
+      "primaryCategoryId": "alluvial",
+      "summary": "Mahe (Puducherry): Coastal deltaic alluvium and red ferralitic sandy soils.",
+      "tags": [
+        "Coastal Alluvial",
+        "Red Ferralitic",
+        "Mahe"
+      ],
+      "details": {
+        "soilOrder": "Inceptisols / Alfisols",
+        "keyCrop": "Rice & Sugarcane",
+        "district": "Mahe"
+      },
+      "sources": [
+        {
+          "sourceId": "icar-nbsslup",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30-585": {
+      "primaryCategoryId": "laterite",
+      "summary": "North Goa (Goa): Iron-rich Konkan-Goa lateritic soils ideal for cashew and coconut plantations.",
+      "tags": [
+        "Laterite",
+        "Coastal",
+        "North Goa"
+      ],
+      "details": {
+        "soilOrder": "Inceptisols / Ultisols",
+        "keyCrop": "Cashew & Coconut",
+        "district": "North Goa"
+      },
+      "sources": [
+        {
+          "sourceId": "icar-nbsslup",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-31-587": {
+      "primaryCategoryId": "alluvial",
+      "summary": "Lakshadweep (Lakshadweep): Calcareous coral-sand littoral soils across Lakshadweep atolls.",
+      "tags": [
+        "Calcareous Coral",
+        "Lakshadweep"
+      ],
+      "details": {
+        "soilOrder": "Entisols",
+        "keyCrop": "Coconut",
+        "district": "Lakshadweep"
+      },
+      "sources": [
+        {
+          "sourceId": "icar-nbsslup",
+          "confidence": "high"
+        }
+      ]
     }
   }
 }

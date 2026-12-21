@@ -1062,6 +1062,449 @@
           "confidence": "high"
         }
       ]
+    },
+    "IN-09-146": {
+      "primaryCategoryId": "it-electronics",
+      "summary": "Agra (Uttar Pradesh): Noida electronics & mobile manufacturing, Kanpur leather-textiles, and Firozabad glass.",
+      "tags": [
+        "Noida Electronics",
+        "Kanpur Leather",
+        "Agra"
+      ],
+      "details": {
+        "cluster": "Noida–Kanpur–Agra",
+        "sector": "Electronics & MSMEs",
+        "district": "Agra"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-15-283": {
+      "primaryCategoryId": "agro-food-tourism",
+      "summary": "Aizawl (Mizoram): Bamboo-based industries, handloom, and spice processing.",
+      "tags": [
+        "Bamboo",
+        "Handloom",
+        "Aizawl"
+      ],
+      "details": {
+        "cluster": "Aizawl",
+        "sector": "Bamboo & Agro",
+        "district": "Aizawl"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05-064": {
+      "primaryCategoryId": "auto-aerospace",
+      "summary": "Almora (Uttarakhand): Pantnagar–Haridwar automobile, FMCG, and electrical equipment industrial estates.",
+      "tags": [
+        "Pantnagar Auto",
+        "Haridwar BHEL",
+        "Almora"
+      ],
+      "details": {
+        "cluster": "Pantnagar–Haridwar",
+        "sector": "Auto & Electricals",
+        "district": "Almora"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-01-014": {
+      "primaryCategoryId": "agro-food-tourism",
+      "summary": "Anantnag (Jammu & Kashmir): Horticulture processing, Pashmina-walnut handicrafts, and hydro-power.",
+      "tags": [
+        "Handicrafts",
+        "Horticulture",
+        "Anantnag"
+      ],
+      "details": {
+        "cluster": "Srinagar & Jammu",
+        "sector": "Agro & Craft",
+        "district": "Anantnag"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-12-260": {
+      "primaryCategoryId": "agro-food-tourism",
+      "summary": "Anjaw (Arunanchal Pradesh): Forest-based bamboo, fruit processing, and Himalayan hydro-power.",
+      "tags": [
+        "Bamboo",
+        "Hydro Power",
+        "Anjaw"
+      ],
+      "details": {
+        "cluster": "Itanagar–Pasighat",
+        "sector": "Agro & Hydro",
+        "district": "Anjaw"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-209": {
+      "primaryCategoryId": "agro-food-tourism",
+      "summary": "Araria (Bihar): Sugar, dairy, makhana agro-processing, Barauni refinery, and Bhagalpur silk.",
+      "tags": [
+        "Barauni Refinery",
+        "Bhagalpur Silk",
+        "Agro",
+        "Araria"
+      ],
+      "details": {
+        "cluster": "Patna–Begusarai–Bhagalpur",
+        "sector": "Agro & Refining",
+        "district": "Araria"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18-324": {
+      "primaryCategoryId": "petrochem-pharma",
+      "summary": "Baksa (Assam): Digboi–Numaligarh oil refining, Upper Assam tea processing, and Muga silk.",
+      "tags": [
+        "Numaligarh Refinery",
+        "Tea",
+        "Muga Silk",
+        "Baksa"
+      ],
+      "details": {
+        "cluster": "Guwahati–Dibrugarh",
+        "sector": "Refining & Tea",
+        "district": "Baksa"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22-414": {
+      "primaryCategoryId": "iron-steel-heavy",
+      "summary": "Bastar (Chhattisgarh): Bhilai Steel Plant, Korba aluminium & thermal power, and Raipur cement-sponge iron.",
+      "tags": [
+        "Bhilai Steel",
+        "Korba Power",
+        "Cement",
+        "Bastar"
+      ],
+      "details": {
+        "cluster": "Bhilai–Raipur–Korba",
+        "sector": "Steel & Power",
+        "district": "Bastar"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-02-030": {
+      "primaryCategoryId": "petrochem-pharma",
+      "summary": "Bilaspur (Himachal Pradesh): Baddi–Barotiwala–Nalagarh pharmaceutical manufacturing hub alongside hydro-power and fruit processing.",
+      "tags": [
+        "Baddi Pharma",
+        "Hydro Power",
+        "Bilaspur"
+      ],
+      "details": {
+        "cluster": "Baddi–Solan",
+        "sector": "Pharmaceuticals",
+        "district": "Bilaspur"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14-275": {
+      "primaryCategoryId": "textiles-apparel",
+      "summary": "Bishnupur (Manipur): Traditional handloom weaving, bamboo crafts, and food processing.",
+      "tags": [
+        "Handloom",
+        "Food Processing",
+        "Bishnupur"
+      ],
+      "details": {
+        "cluster": "Imphal",
+        "sector": "Handloom & Agro",
+        "district": "Bishnupur"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04-055": {
+      "primaryCategoryId": "it-electronics",
+      "summary": "Chandigarh (Chandigarh): IT services park, precision instruments, and regional administrative hub.",
+      "tags": [
+        "IT Park",
+        "Services",
+        "Chandigarh"
+      ],
+      "details": {
+        "cluster": "Chandigarh IT Park",
+        "sector": "IT & Services",
+        "district": "Chandigarh"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-26-496": {
+      "primaryCategoryId": "textiles-apparel",
+      "summary": "Dadra & Nagar Haveli (Dadara & Nagar Havelli): Silvassa synthetic yarn, textiles, and electrical cables manufacturing.",
+      "tags": [
+        "Silvassa Yarn",
+        "Electricals",
+        "Dadra & Nagar Haveli"
+      ],
+      "details": {
+        "cluster": "Silvassa",
+        "sector": "Textiles & Cables",
+        "district": "Dadra & Nagar Haveli"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25-495": {
+      "primaryCategoryId": "textiles-apparel",
+      "summary": "Daman (Daman & Diu): Daman plastics, textiles, and pharmaceutical packaging cluster.",
+      "tags": [
+        "Plastics",
+        "Textiles",
+        "Daman"
+      ],
+      "details": {
+        "cluster": "Daman",
+        "sector": "Light Manufacturing",
+        "district": "Daman"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-99-000": {
+      "primaryCategoryId": "agro-food-tourism",
+      "summary": "Data Not Available (Jammu & Kashmir): Apricot processing, Pashmina wool, and geothermal-solar clean energy.",
+      "tags": [
+        "Pashmina",
+        "Clean Energy",
+        "Data Not Available"
+      ],
+      "details": {
+        "cluster": "Leh",
+        "sector": "Agro & Renewables",
+        "district": "Data Not Available"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-16-291": {
+      "primaryCategoryId": "agro-food-tourism",
+      "summary": "Dhalai (Tripura): Natural rubber processing, bamboo products, and gas-based power.",
+      "tags": [
+        "Rubber",
+        "Natural Gas",
+        "Dhalai"
+      ],
+      "details": {
+        "cluster": "Agartala",
+        "sector": "Rubber & Agro",
+        "district": "Dhalai"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13-265": {
+      "primaryCategoryId": "agro-food-tourism",
+      "summary": "Dimapur (Nagaland): Bamboo craft, handloom weaving, and agro-horticulture processing.",
+      "tags": [
+        "Handloom",
+        "Bamboo",
+        "Dimapur"
+      ],
+      "details": {
+        "cluster": "Dimapur–Kohima",
+        "sector": "Handloom & Agro",
+        "district": "Dimapur"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-11-244": {
+      "primaryCategoryId": "petrochem-pharma",
+      "summary": "East (Sikkim): Rangpo pharmaceutical cluster, organic spice processing, and hydro-power.",
+      "tags": [
+        "Sikkim Pharma",
+        "Organic Agro",
+        "East"
+      ],
+      "details": {
+        "cluster": "Rangpo–Singtam",
+        "sector": "Pharma & Hydro",
+        "district": "East"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17-294": {
+      "primaryCategoryId": "agro-food-tourism",
+      "summary": "East Garo Hills (Meghalaya): Cement, turmeric/horticulture processing, and handloom crafts.",
+      "tags": [
+        "Cement",
+        "Agro Processing",
+        "East Garo Hills"
+      ],
+      "details": {
+        "cluster": "Byrnihat–Shillong",
+        "sector": "Cement & Agro",
+        "district": "East Garo Hills"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34-636": {
+      "primaryCategoryId": "agro-food-tourism",
+      "summary": "Mahe (Puducherry): Light engineering, textiles, and coastal agro-processing.",
+      "tags": [
+        "Engineering",
+        "Textiles",
+        "Mahe"
+      ],
+      "details": {
+        "cluster": "Mettupalayam",
+        "sector": "Light Manufacturing",
+        "district": "Mahe"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30-585": {
+      "primaryCategoryId": "petrochem-pharma",
+      "summary": "North Goa (Goa): Verna pharmaceutical manufacturing, shipbuilding, and coastal tourism.",
+      "tags": [
+        "Verna Pharma",
+        "Shipbuilding",
+        "North Goa"
+      ],
+      "details": {
+        "cluster": "Verna–Vasco",
+        "sector": "Pharma & Marine",
+        "district": "North Goa"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-35-638": {
+      "primaryCategoryId": "agro-food-tourism",
+      "summary": "Nicobar (Andaman & Nicobar Island): Marine fisheries, coconut processing, and island eco-tourism.",
+      "tags": [
+        "Marine",
+        "Eco-Tourism",
+        "Nicobar"
+      ],
+      "details": {
+        "cluster": "Sri Vijaya Puram",
+        "sector": "Marine & Tourism",
+        "district": "Nicobar"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-31-587": {
+      "primaryCategoryId": "agro-food-tourism",
+      "summary": "Lakshadweep (Lakshadweep): Tuna fisheries processing, coir, and sustainable island eco-tourism.",
+      "tags": [
+        "Fisheries",
+        "Coir",
+        "Lakshadweep"
+      ],
+      "details": {
+        "cluster": "Kavaratti",
+        "sector": "Marine & Agro",
+        "district": "Lakshadweep"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "confidence": "high"
+        }
+      ]
     }
   }
 }

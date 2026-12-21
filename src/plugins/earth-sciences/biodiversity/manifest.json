@@ -1,0 +1,36 @@
+{
+  "id": "biodiversity",
+  "domain": "biodiversity",
+  "temporalMode": "evergreen",
+  "name": "Biosphere Reserves & Ramsar Wetlands",
+  "description": "India’s ecological crown jewels: UNESCO Biosphere Reserves, Western Ghats and Eastern Himalaya hotspots, mangrove deltas, and Ramsar wetlands.",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "biodiversity",
+    "biosphere reserve",
+    "ramsar",
+    "wetland",
+    "hotspot",
+    "ecology",
+    "sundarbans",
+    "nilgiri"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "MoEFCC / WII / FSI / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "moefcc-wii",
+      "pageOrSection": "Biosphere Reserves & Ramsar Sites",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "fsi-india",
+      "pageOrSection": "India State of Forest Report",
+      "confidence": "high"
+    }
+  ]
+}

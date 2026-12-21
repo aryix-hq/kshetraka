@@ -1,0 +1,1655 @@
+{
+  "coverageMode": "complete",
+  "categories": {
+    "silk": {
+      "categoryId": "silk",
+      "label": "Silk & Brocade",
+      "paletteToken": "ochre-saffron"
+    },
+    "cotton": {
+      "categoryId": "cotton",
+      "label": "Handloom Cotton & Muslin",
+      "paletteToken": "indus-cerulean"
+    },
+    "ikat": {
+      "categoryId": "ikat",
+      "label": "Ikat, Resist & Tie-Dye",
+      "paletteToken": "peacock-teal"
+    },
+    "wool": {
+      "categoryId": "wool",
+      "label": "Wool, Shawl & Felts",
+      "paletteToken": "sandstone-rose"
+    },
+    "embroidery": {
+      "categoryId": "embroidery",
+      "label": "Embroidery & Tribal Weaves",
+      "paletteToken": "cardamom-sage"
+    }
+  },
+  "stateDefaults": {
+    "IN-01": {
+      "primaryCategoryId": "wool",
+      "summary": "Jammu & Kashmir: Regional wool, shawl & felts traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Wool, Shawl & Felts",
+        "Jammu & Kashmir"
+      ],
+      "details": {
+        "tradition": "Wool, Shawl & Felts",
+        "state": "Jammu & Kashmir"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Jammu & Kashmir",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-02": {
+      "primaryCategoryId": "wool",
+      "summary": "Himachal Pradesh: Regional wool, shawl & felts traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Wool, Shawl & Felts",
+        "Himachal Pradesh"
+      ],
+      "details": {
+        "tradition": "Wool, Shawl & Felts",
+        "state": "Himachal Pradesh"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Himachal Pradesh",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03": {
+      "primaryCategoryId": "embroidery",
+      "summary": "Punjab: Regional embroidery & tribal weaves traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Embroidery & Tribal Weaves",
+        "Punjab"
+      ],
+      "details": {
+        "tradition": "Embroidery & Tribal Weaves",
+        "state": "Punjab"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Punjab",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04": {
+      "primaryCategoryId": "cotton",
+      "summary": "Chandigarh: Regional handloom cotton & muslin traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Handloom Cotton & Muslin",
+        "Chandigarh"
+      ],
+      "details": {
+        "tradition": "Handloom Cotton & Muslin",
+        "state": "Chandigarh"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Chandigarh",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05": {
+      "primaryCategoryId": "wool",
+      "summary": "Uttarakhand: Regional wool, shawl & felts traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Wool, Shawl & Felts",
+        "Uttarakhand"
+      ],
+      "details": {
+        "tradition": "Wool, Shawl & Felts",
+        "state": "Uttarakhand"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Uttarakhand",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06": {
+      "primaryCategoryId": "cotton",
+      "summary": "Haryana: Regional handloom cotton & muslin traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Handloom Cotton & Muslin",
+        "Haryana"
+      ],
+      "details": {
+        "tradition": "Handloom Cotton & Muslin",
+        "state": "Haryana"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Haryana",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07": {
+      "primaryCategoryId": "embroidery",
+      "summary": "NCT of Delhi: Regional embroidery & tribal weaves traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Embroidery & Tribal Weaves",
+        "NCT of Delhi"
+      ],
+      "details": {
+        "tradition": "Embroidery & Tribal Weaves",
+        "state": "NCT of Delhi"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "NCT of Delhi",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08": {
+      "primaryCategoryId": "ikat",
+      "summary": "Rajasthan: Regional ikat, resist & tie-dye traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Ikat, Resist & Tie-Dye",
+        "Rajasthan"
+      ],
+      "details": {
+        "tradition": "Ikat, Resist & Tie-Dye",
+        "state": "Rajasthan"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Rajasthan",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09": {
+      "primaryCategoryId": "silk",
+      "summary": "Uttar Pradesh: Regional silk & brocade traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Silk & Brocade",
+        "Uttar Pradesh"
+      ],
+      "details": {
+        "tradition": "Silk & Brocade",
+        "state": "Uttar Pradesh"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Uttar Pradesh",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10": {
+      "primaryCategoryId": "silk",
+      "summary": "Bihar: Regional silk & brocade traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Silk & Brocade",
+        "Bihar"
+      ],
+      "details": {
+        "tradition": "Silk & Brocade",
+        "state": "Bihar"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Bihar",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-11": {
+      "primaryCategoryId": "embroidery",
+      "summary": "Sikkim: Regional embroidery & tribal weaves traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Embroidery & Tribal Weaves",
+        "Sikkim"
+      ],
+      "details": {
+        "tradition": "Embroidery & Tribal Weaves",
+        "state": "Sikkim"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Sikkim",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-12": {
+      "primaryCategoryId": "embroidery",
+      "summary": "Arunanchal Pradesh: Regional embroidery & tribal weaves traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Embroidery & Tribal Weaves",
+        "Arunanchal Pradesh"
+      ],
+      "details": {
+        "tradition": "Embroidery & Tribal Weaves",
+        "state": "Arunanchal Pradesh"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Arunanchal Pradesh",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13": {
+      "primaryCategoryId": "embroidery",
+      "summary": "Nagaland: Regional embroidery & tribal weaves traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Embroidery & Tribal Weaves",
+        "Nagaland"
+      ],
+      "details": {
+        "tradition": "Embroidery & Tribal Weaves",
+        "state": "Nagaland"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Nagaland",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14": {
+      "primaryCategoryId": "embroidery",
+      "summary": "Manipur: Regional embroidery & tribal weaves traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Embroidery & Tribal Weaves",
+        "Manipur"
+      ],
+      "details": {
+        "tradition": "Embroidery & Tribal Weaves",
+        "state": "Manipur"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Manipur",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-15": {
+      "primaryCategoryId": "embroidery",
+      "summary": "Mizoram: Regional embroidery & tribal weaves traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Embroidery & Tribal Weaves",
+        "Mizoram"
+      ],
+      "details": {
+        "tradition": "Embroidery & Tribal Weaves",
+        "state": "Mizoram"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Mizoram",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-16": {
+      "primaryCategoryId": "embroidery",
+      "summary": "Tripura: Regional embroidery & tribal weaves traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Embroidery & Tribal Weaves",
+        "Tripura"
+      ],
+      "details": {
+        "tradition": "Embroidery & Tribal Weaves",
+        "state": "Tripura"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Tripura",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17": {
+      "primaryCategoryId": "silk",
+      "summary": "Meghalaya: Regional silk & brocade traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Silk & Brocade",
+        "Meghalaya"
+      ],
+      "details": {
+        "tradition": "Silk & Brocade",
+        "state": "Meghalaya"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Meghalaya",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18": {
+      "primaryCategoryId": "silk",
+      "summary": "Assam: Regional silk & brocade traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Silk & Brocade",
+        "Assam"
+      ],
+      "details": {
+        "tradition": "Silk & Brocade",
+        "state": "Assam"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Assam",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19": {
+      "primaryCategoryId": "cotton",
+      "summary": "West Bengal: Regional handloom cotton & muslin traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Handloom Cotton & Muslin",
+        "West Bengal"
+      ],
+      "details": {
+        "tradition": "Handloom Cotton & Muslin",
+        "state": "West Bengal"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "West Bengal",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20": {
+      "primaryCategoryId": "silk",
+      "summary": "Jharkhand: Regional silk & brocade traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Silk & Brocade",
+        "Jharkhand"
+      ],
+      "details": {
+        "tradition": "Silk & Brocade",
+        "state": "Jharkhand"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Jharkhand",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21": {
+      "primaryCategoryId": "ikat",
+      "summary": "Odisha: Regional ikat, resist & tie-dye traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Ikat, Resist & Tie-Dye",
+        "Odisha"
+      ],
+      "details": {
+        "tradition": "Ikat, Resist & Tie-Dye",
+        "state": "Odisha"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Odisha",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22": {
+      "primaryCategoryId": "silk",
+      "summary": "Chhattisgarh: Regional silk & brocade traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Silk & Brocade",
+        "Chhattisgarh"
+      ],
+      "details": {
+        "tradition": "Silk & Brocade",
+        "state": "Chhattisgarh"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Chhattisgarh",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23": {
+      "primaryCategoryId": "silk",
+      "summary": "Madhya Pradesh: Regional silk & brocade traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Silk & Brocade",
+        "Madhya Pradesh"
+      ],
+      "details": {
+        "tradition": "Silk & Brocade",
+        "state": "Madhya Pradesh"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Madhya Pradesh",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24": {
+      "primaryCategoryId": "ikat",
+      "summary": "Gujarat: Regional ikat, resist & tie-dye traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Ikat, Resist & Tie-Dye",
+        "Gujarat"
+      ],
+      "details": {
+        "tradition": "Ikat, Resist & Tie-Dye",
+        "state": "Gujarat"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Gujarat",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25": {
+      "primaryCategoryId": "cotton",
+      "summary": "Daman & Diu: Regional handloom cotton & muslin traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Handloom Cotton & Muslin",
+        "Daman & Diu"
+      ],
+      "details": {
+        "tradition": "Handloom Cotton & Muslin",
+        "state": "Daman & Diu"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Daman & Diu",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-26": {
+      "primaryCategoryId": "cotton",
+      "summary": "Dadara & Nagar Havelli: Regional handloom cotton & muslin traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Handloom Cotton & Muslin",
+        "Dadara & Nagar Havelli"
+      ],
+      "details": {
+        "tradition": "Handloom Cotton & Muslin",
+        "state": "Dadara & Nagar Havelli"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Dadara & Nagar Havelli",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27": {
+      "primaryCategoryId": "silk",
+      "summary": "Maharashtra: Regional silk & brocade traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Silk & Brocade",
+        "Maharashtra"
+      ],
+      "details": {
+        "tradition": "Silk & Brocade",
+        "state": "Maharashtra"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Maharashtra",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28": {
+      "primaryCategoryId": "ikat",
+      "summary": "Andhra Pradesh: Regional ikat, resist & tie-dye traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Ikat, Resist & Tie-Dye",
+        "Andhra Pradesh"
+      ],
+      "details": {
+        "tradition": "Ikat, Resist & Tie-Dye",
+        "state": "Andhra Pradesh"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Andhra Pradesh",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29": {
+      "primaryCategoryId": "silk",
+      "summary": "Karnataka: Regional silk & brocade traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Silk & Brocade",
+        "Karnataka"
+      ],
+      "details": {
+        "tradition": "Silk & Brocade",
+        "state": "Karnataka"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Karnataka",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30": {
+      "primaryCategoryId": "cotton",
+      "summary": "Goa: Regional handloom cotton & muslin traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Handloom Cotton & Muslin",
+        "Goa"
+      ],
+      "details": {
+        "tradition": "Handloom Cotton & Muslin",
+        "state": "Goa"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Goa",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-31": {
+      "primaryCategoryId": "cotton",
+      "summary": "Lakshadweep: Regional handloom cotton & muslin traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Handloom Cotton & Muslin",
+        "Lakshadweep"
+      ],
+      "details": {
+        "tradition": "Handloom Cotton & Muslin",
+        "state": "Lakshadweep"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Lakshadweep",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32": {
+      "primaryCategoryId": "cotton",
+      "summary": "Kerala: Regional handloom cotton & muslin traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Handloom Cotton & Muslin",
+        "Kerala"
+      ],
+      "details": {
+        "tradition": "Handloom Cotton & Muslin",
+        "state": "Kerala"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Kerala",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33": {
+      "primaryCategoryId": "silk",
+      "summary": "Tamil Nadu: Regional silk & brocade traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Silk & Brocade",
+        "Tamil Nadu"
+      ],
+      "details": {
+        "tradition": "Silk & Brocade",
+        "state": "Tamil Nadu"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Tamil Nadu",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34": {
+      "primaryCategoryId": "cotton",
+      "summary": "Puducherry: Regional handloom cotton & muslin traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Handloom Cotton & Muslin",
+        "Puducherry"
+      ],
+      "details": {
+        "tradition": "Handloom Cotton & Muslin",
+        "state": "Puducherry"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Puducherry",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-35": {
+      "primaryCategoryId": "cotton",
+      "summary": "Andaman & Nicobar Island: Regional handloom cotton & muslin traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Handloom Cotton & Muslin",
+        "Andaman & Nicobar Island"
+      ],
+      "details": {
+        "tradition": "Handloom Cotton & Muslin",
+        "state": "Andaman & Nicobar Island"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Andaman & Nicobar Island",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-99": {
+      "primaryCategoryId": "wool",
+      "summary": "Jammu & Kashmir: Regional wool, shawl & felts traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Wool, Shawl & Felts",
+        "Jammu & Kashmir"
+      ],
+      "details": {
+        "tradition": "Wool, Shawl & Felts",
+        "state": "Jammu & Kashmir"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Jammu & Kashmir",
+          "confidence": "high"
+        }
+      ]
+    }
+  },
+  "records": {
+    "IN-09-197": {
+      "primaryCategoryId": "silk",
+      "summary": "Varanasi (Banarasi Silk & Brocade): GI-tagged silk sarees woven with gold and silver zari motifs inspired by Mughal florals.",
+      "tags": [
+        "Banarasi",
+        "Zari",
+        "GI Tag"
+      ],
+      "details": {
+        "craft": "Banarasi Brocade",
+        "category": "Silk & Brocade"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Banarasi Brocade",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/%27Sari%27_from_Varanasi_%28north-central_India%29%2C_silk_and_gold-wrapped_silk_yarn_with_supplementary_weft_brocade.jpg/330px-%27Sari%27_from_Varanasi_%28north-central_India%29%2C_silk_and_gold-wrapped_silk_yarn_with_supplementary_weft_brocade.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%27Sari%27_from_Varanasi_(north-central_India),_silk_and_gold-wrapped_silk_yarn_with_supplementary_weft_brocade.jpg",
+          "creator": "Unknown authorUnknown author",
+          "caption": "Banarasi silk sari",
+          "license": {
+            "licenseCode": "CC0-1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution": "Public Domain / CC0",
+            "shareAlikeRequired": false
+          }
+        }
+      ]
+    },
+    "IN-09-157": {
+      "primaryCategoryId": "embroidery",
+      "summary": "Lucknow (Chikankari): Delicate shadow-work white cotton embroidery practiced across Awadhi ateliers since the 18th century.",
+      "tags": [
+        "Chikankari",
+        "Embroidery",
+        "GI Tag"
+      ],
+      "details": {
+        "craft": "Awadhi Chikankari",
+        "category": "Embroidery & Tribal Weaves"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Awadhi Chikankari",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Craft_Artisans_of_India_02.jpg/330px-Craft_Artisans_of_India_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Craft_Artisans_of_India_02.jpg",
+          "creator": "CraftArtisansofIndia",
+          "caption": "Lucknow Chikankari",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Wikimedia Commons (CC BY-SA 4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-33-604": {
+      "primaryCategoryId": "silk",
+      "summary": "Kanchipuram (Kancheepuram Silk): Heavyweight mulberry silk sarees with contrasting korvai borders and temple zari.",
+      "tags": [
+        "Kanchipuram",
+        "Mulberry Silk",
+        "GI Tag"
+      ],
+      "details": {
+        "craft": "Kancheepuram Silk",
+        "category": "Silk & Brocade"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Kancheepuram Silk",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Kanchipuram_sarees_%287642282772%29.jpg/330px-Kanchipuram_sarees_%287642282772%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanchipuram_sarees_(7642282772).jpg",
+          "creator": "Kamal Venkit",
+          "caption": "Kanchipuram silk sari",
+          "license": {
+            "licenseCode": "CC-BY-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Wikimedia Commons (CC BY 4.0)",
+            "shareAlikeRequired": false
+          }
+        }
+      ]
+    },
+    "IN-29-572": {
+      "primaryCategoryId": "silk",
+      "summary": "Bengaluru (Mysore-Bengaluru Silk): Fine crepe mulberry silk heritage anchored by Karnataka’s historic sericulture belt.",
+      "tags": [
+        "Mysore Silk",
+        "Sericulture",
+        "GI Tag"
+      ],
+      "details": {
+        "craft": "Mysore Crepe Silk",
+        "category": "Silk & Brocade"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Mysore Crepe Silk",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Mysore_Silk_Saree.jpg/330px-Mysore_Silk_Saree.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mysore_Silk_Saree.jpg",
+          "creator": "Kiranravikumar",
+          "caption": "Mysore silk",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Wikimedia Commons (CC BY-SA 4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-28-536": {
+      "primaryCategoryId": "ikat",
+      "summary": "Hyderabad & Nalgonda Belt (Pochampally Ikat): Geometric double-ikat resist-dyed silk and cotton weaves of Telangana.",
+      "tags": [
+        "Pochampally",
+        "Ikat",
+        "GI Tag"
+      ],
+      "details": {
+        "craft": "Pochampally Double Ikat",
+        "category": "Ikat, Resist & Tie-Dye"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Pochampally Double Ikat",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-470": {
+      "primaryCategoryId": "ikat",
+      "summary": "Patan (Patan Patola): Rare double-ikat silk masterpiece where warp and weft threads are tie-dyed before weaving.",
+      "tags": [
+        "Patola",
+        "Double Ikat",
+        "GI Tag"
+      ],
+      "details": {
+        "craft": "Patan Patola",
+        "category": "Ikat, Resist & Tie-Dye"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Patan Patola",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-473": {
+      "primaryCategoryId": "cotton",
+      "summary": "Ahmedabad (Block Print & Khadi): Historic hub of cotton mill textiles, Ajrakh/Saudagari block printing, and Sabarmati Khadi.",
+      "tags": [
+        "Khadi",
+        "Block Print",
+        "Cotton"
+      ],
+      "details": {
+        "craft": "Sabarmati Khadi",
+        "category": "Handloom Cotton & Muslin"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Sabarmati Khadi",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18-322": {
+      "primaryCategoryId": "silk",
+      "summary": "Kamrup / Sualkuchi (Muga & Eri Silk): Assam’s naturally golden Muga silk — unique to the Brahmaputra valley and GI-protected.",
+      "tags": [
+        "Muga Silk",
+        "Sualkuchi",
+        "GI Tag"
+      ],
+      "details": {
+        "craft": "Assam Muga Golden Silk",
+        "category": "Silk & Brocade"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Assam Muga Golden Silk",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Assamese_Muga_With_Japi.jpg/330px-Assamese_Muga_With_Japi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Assamese_Muga_With_Japi.jpg",
+          "creator": "Satnath",
+          "caption": "Assam Muga golden silk",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Wikimedia Commons (CC BY-SA 4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-01-010": {
+      "primaryCategoryId": "wool",
+      "summary": "Srinagar (Kashmir Pashmina & Kani): Ultra-fine hand-spun Changthangi wool shawls woven with wooden bobbins (tujis).",
+      "tags": [
+        "Pashmina",
+        "Kani Shawl",
+        "GI Tag"
+      ],
+      "details": {
+        "craft": "Kashmir Pashmina",
+        "category": "Wool, Shawl & Felts"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Kashmir Pashmina",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Mandala_Chandar%2C_Kashmir_1840.jpg/330px-Mandala_Chandar%2C_Kashmir_1840.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mandala_Chandar,_Kashmir_1840.jpg",
+          "creator": "Unknown Kashmiri weaver. Photo by gallery?",
+          "caption": "Kashmir Pashmina",
+          "license": {
+            "licenseCode": "CC0-1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution": "Public Domain / CC0",
+            "shareAlikeRequired": false
+          }
+        }
+      ]
+    },
+    "IN-02-026": {
+      "primaryCategoryId": "wool",
+      "summary": "Kullu (Kullu Shawl): Bright geometric woollen shawls and pattus reflecting Himalayan tribal motifs.",
+      "tags": [
+        "Kullu Shawl",
+        "Wool",
+        "GI Tag"
+      ],
+      "details": {
+        "craft": "Kullu Handloom Shawl",
+        "category": "Wool, Shawl & Felts"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Kullu Handloom Shawl",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-110": {
+      "primaryCategoryId": "ikat",
+      "summary": "Jaipur (Sanganeri & Bagru Block Print): Natural-dye floral cotton prints stamped with carved teakwood blocks.",
+      "tags": [
+        "Sanganeri",
+        "Block Print",
+        "GI Tag"
+      ],
+      "details": {
+        "craft": "Sanganeri Block Print",
+        "category": "Ikat, Resist & Tie-Dye"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Sanganeri Block Print",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-127": {
+      "primaryCategoryId": "cotton",
+      "summary": "Kota (Kota Doria): Featherlight gossamer cotton-silk weave made of tiny checkered squares called khat.",
+      "tags": [
+        "Kota Doria",
+        "Cotton-Silk",
+        "GI Tag"
+      ],
+      "details": {
+        "craft": "Kota Doria",
+        "category": "Handloom Cotton & Muslin"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Kota Doria",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Genuine_handloom_kota_doria_masterpiece.jpg/330px-Genuine_handloom_kota_doria_masterpiece.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Genuine_handloom_kota_doria_masterpiece.jpg",
+          "creator": "Victoria Singh",
+          "caption": "Kota Doria weave",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Wikimedia Commons (CC BY-SA 4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-19-342": {
+      "primaryCategoryId": "cotton",
+      "summary": "Kolkata & Nadia Belt (Jamdani & Tant): Airy Bengal cotton weaves with inlaid geometric motifs and crisp borders.",
+      "tags": [
+        "Tant",
+        "Jamdani",
+        "Cotton"
+      ],
+      "details": {
+        "craft": "Bengal Tant & Jamdani",
+        "category": "Handloom Cotton & Muslin"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Bengal Tant & Jamdani",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-372": {
+      "primaryCategoryId": "ikat",
+      "summary": "Sambalpur (Sambalpuri Ikat): Bandha tie-dye sarees featuring conch, wheel, and lotus motifs across western Odisha.",
+      "tags": [
+        "Sambalpuri",
+        "Bandha",
+        "GI Tag"
+      ],
+      "details": {
+        "craft": "Sambalpuri Bandha",
+        "category": "Ikat, Resist & Tie-Dye"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Sambalpuri Bandha",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Sambalpuri_saree1.jpg/330px-Sambalpuri_saree1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sambalpuri_saree1.jpg",
+          "creator": "Rahul191313",
+          "caption": "Sambalpuri Ikat",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Wikimedia Commons (CC BY-SA 4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-27-519": {
+      "primaryCategoryId": "silk",
+      "summary": "Mumbai & Yeola Belt (Paithani Heritage): Rich silk sarees with peacock and oblique square pallus prized across Maharashtra.",
+      "tags": [
+        "Paithani",
+        "Zari",
+        "Silk"
+      ],
+      "details": {
+        "craft": "Paithani Silk",
+        "category": "Silk & Brocade"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Paithani Silk",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Paithani_Bridal_Sari_LACMA_M.75.4.23_%282_of_2%29.jpg/330px-Paithani_Bridal_Sari_LACMA_M.75.4.23_%282_of_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paithani_Bridal_Sari_LACMA_M.75.4.23_(2_of_2).jpg",
+          "creator": "Wikimedia Commons",
+          "caption": "Paithani silk sari",
+          "license": {
+            "licenseCode": "CC0-1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution": "Public Domain / CC0",
+            "shareAlikeRequired": false
+          }
+        }
+      ]
+    },
+    "IN-23-439": {
+      "primaryCategoryId": "silk",
+      "summary": "Indore & Maheshwar Belt (Maheshwari Silk-Cotton): Reversible zari-bordered Narmada valley weaves inspired by Holkar forts.",
+      "tags": [
+        "Maheshwari",
+        "Narmada",
+        "Silk-Cotton"
+      ],
+      "details": {
+        "craft": "Maheshwari Handloom",
+        "category": "Silk & Brocade"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Maheshwari Handloom",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-224": {
+      "primaryCategoryId": "silk",
+      "summary": "Bhagalpur (Bhagalpuri Tussar Silk): Breathable wild tussar silk known as the Silk City of eastern India.",
+      "tags": [
+        "Bhagalpuri",
+        "Tussar",
+        "GI Tag"
+      ],
+      "details": {
+        "craft": "Bhagalpuri Tussar",
+        "category": "Silk & Brocade"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Bhagalpuri Tussar",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-601": {
+      "primaryCategoryId": "cotton",
+      "summary": "Thiruvananthapuram (Balaramapuram Kasavu): Unbleached cotton mundus and sarees edged with gleaming gold kasavu borders.",
+      "tags": [
+        "Kasavu",
+        "Mundu",
+        "GI Tag"
+      ],
+      "details": {
+        "craft": "Balaramapuram Kasavu",
+        "category": "Handloom Cotton & Muslin"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Balaramapuram Kasavu",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03-048": {
+      "primaryCategoryId": "embroidery",
+      "summary": "Patiala (Phulkari): Vibrant floral darning-stitch embroidery on hand-spun khaddar across Punjab.",
+      "tags": [
+        "Phulkari",
+        "Embroidery",
+        "GI Tag"
+      ],
+      "details": {
+        "craft": "Punjab Phulkari",
+        "category": "Embroidery & Tribal Weaves"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Punjab Phulkari",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Contemporary_Phulkari_design.jpg/330px-Contemporary_Phulkari_design.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Contemporary_Phulkari_design.jpg",
+          "creator": "Sheebamadanloewinger",
+          "caption": "Punjab Phulkari",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Wikimedia Commons (CC BY-SA 4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-22-409": {
+      "primaryCategoryId": "silk",
+      "summary": "Raipur & Champa Belt (Kosa Silk): Lustrous, sturdy golden-tan wild tussar silk woven by Chhattisgarh’s Dewangan community.",
+      "tags": [
+        "Kosa Silk",
+        "Tussar",
+        "GI Tag"
+      ],
+      "details": {
+        "craft": "Chhattisgarh Kosa Silk",
+        "category": "Silk & Brocade"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Chhattisgarh Kosa Silk",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-15-283": {
+      "primaryCategoryId": "embroidery",
+      "summary": "Aizawl (Mizoram): Mizoram: Regional embroidery & tribal weaves traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Embroidery & Tribal Weaves",
+        "Mizoram",
+        "Aizawl"
+      ],
+      "details": {
+        "tradition": "Embroidery & Tribal Weaves",
+        "state": "Mizoram",
+        "district": "Aizawl"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Mizoram",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05-064": {
+      "primaryCategoryId": "wool",
+      "summary": "Almora (Uttarakhand): Uttarakhand: Regional wool, shawl & felts traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Wool, Shawl & Felts",
+        "Uttarakhand",
+        "Almora"
+      ],
+      "details": {
+        "tradition": "Wool, Shawl & Felts",
+        "state": "Uttarakhand",
+        "district": "Almora"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Uttarakhand",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06-070": {
+      "primaryCategoryId": "cotton",
+      "summary": "Ambala (Haryana): Haryana: Regional handloom cotton & muslin traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Handloom Cotton & Muslin",
+        "Haryana",
+        "Ambala"
+      ],
+      "details": {
+        "tradition": "Handloom Cotton & Muslin",
+        "state": "Haryana",
+        "district": "Ambala"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Haryana",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-12-260": {
+      "primaryCategoryId": "embroidery",
+      "summary": "Anjaw (Arunanchal Pradesh): Arunanchal Pradesh: Regional embroidery & tribal weaves traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Embroidery & Tribal Weaves",
+        "Arunanchal Pradesh",
+        "Anjaw"
+      ],
+      "details": {
+        "tradition": "Embroidery & Tribal Weaves",
+        "state": "Arunanchal Pradesh",
+        "district": "Anjaw"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Arunanchal Pradesh",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14-275": {
+      "primaryCategoryId": "embroidery",
+      "summary": "Bishnupur (Manipur): Manipur: Regional embroidery & tribal weaves traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Embroidery & Tribal Weaves",
+        "Manipur",
+        "Bishnupur"
+      ],
+      "details": {
+        "tradition": "Embroidery & Tribal Weaves",
+        "state": "Manipur",
+        "district": "Bishnupur"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Manipur",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20-355": {
+      "primaryCategoryId": "silk",
+      "summary": "Bokaro (Jharkhand): Jharkhand: Regional silk & brocade traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Silk & Brocade",
+        "Jharkhand",
+        "Bokaro"
+      ],
+      "details": {
+        "tradition": "Silk & Brocade",
+        "state": "Jharkhand",
+        "district": "Bokaro"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Jharkhand",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07-095": {
+      "primaryCategoryId": "embroidery",
+      "summary": "Central (NCT of Delhi): NCT of Delhi: Regional embroidery & tribal weaves traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Embroidery & Tribal Weaves",
+        "NCT of Delhi",
+        "Central"
+      ],
+      "details": {
+        "tradition": "Embroidery & Tribal Weaves",
+        "state": "NCT of Delhi",
+        "district": "Central"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "NCT of Delhi",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04-055": {
+      "primaryCategoryId": "cotton",
+      "summary": "Chandigarh (Chandigarh): Chandigarh: Regional handloom cotton & muslin traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Handloom Cotton & Muslin",
+        "Chandigarh"
+      ],
+      "details": {
+        "tradition": "Handloom Cotton & Muslin",
+        "state": "Chandigarh",
+        "district": "Chandigarh"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Chandigarh",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-26-496": {
+      "primaryCategoryId": "cotton",
+      "summary": "Dadra & Nagar Haveli (Dadara & Nagar Havelli): Dadara & Nagar Havelli: Regional handloom cotton & muslin traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Handloom Cotton & Muslin",
+        "Dadara & Nagar Havelli",
+        "Dadra & Nagar Haveli"
+      ],
+      "details": {
+        "tradition": "Handloom Cotton & Muslin",
+        "state": "Dadara & Nagar Havelli",
+        "district": "Dadra & Nagar Haveli"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Dadara & Nagar Havelli",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25-495": {
+      "primaryCategoryId": "cotton",
+      "summary": "Daman (Daman & Diu): Daman & Diu: Regional handloom cotton & muslin traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Handloom Cotton & Muslin",
+        "Daman & Diu",
+        "Daman"
+      ],
+      "details": {
+        "tradition": "Handloom Cotton & Muslin",
+        "state": "Daman & Diu",
+        "district": "Daman"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Daman & Diu",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-99-000": {
+      "primaryCategoryId": "wool",
+      "summary": "Data Not Available (Jammu & Kashmir): Jammu & Kashmir: Regional wool, shawl & felts traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Wool, Shawl & Felts",
+        "Jammu & Kashmir",
+        "Data Not Available"
+      ],
+      "details": {
+        "tradition": "Wool, Shawl & Felts",
+        "state": "Jammu & Kashmir",
+        "district": "Data Not Available"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Jammu & Kashmir",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-16-291": {
+      "primaryCategoryId": "embroidery",
+      "summary": "Dhalai (Tripura): Tripura: Regional embroidery & tribal weaves traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Embroidery & Tribal Weaves",
+        "Tripura",
+        "Dhalai"
+      ],
+      "details": {
+        "tradition": "Embroidery & Tribal Weaves",
+        "state": "Tripura",
+        "district": "Dhalai"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Tripura",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13-265": {
+      "primaryCategoryId": "embroidery",
+      "summary": "Dimapur (Nagaland): Nagaland: Regional embroidery & tribal weaves traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Embroidery & Tribal Weaves",
+        "Nagaland",
+        "Dimapur"
+      ],
+      "details": {
+        "tradition": "Embroidery & Tribal Weaves",
+        "state": "Nagaland",
+        "district": "Dimapur"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Nagaland",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-11-244": {
+      "primaryCategoryId": "embroidery",
+      "summary": "East (Sikkim): Sikkim: Regional embroidery & tribal weaves traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Embroidery & Tribal Weaves",
+        "Sikkim",
+        "East"
+      ],
+      "details": {
+        "tradition": "Embroidery & Tribal Weaves",
+        "state": "Sikkim",
+        "district": "East"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Sikkim",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17-294": {
+      "primaryCategoryId": "silk",
+      "summary": "East Garo Hills (Meghalaya): Meghalaya: Regional silk & brocade traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Silk & Brocade",
+        "Meghalaya",
+        "East Garo Hills"
+      ],
+      "details": {
+        "tradition": "Silk & Brocade",
+        "state": "Meghalaya",
+        "district": "East Garo Hills"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Meghalaya",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34-636": {
+      "primaryCategoryId": "cotton",
+      "summary": "Mahe (Puducherry): Puducherry: Regional handloom cotton & muslin traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Handloom Cotton & Muslin",
+        "Puducherry",
+        "Mahe"
+      ],
+      "details": {
+        "tradition": "Handloom Cotton & Muslin",
+        "state": "Puducherry",
+        "district": "Mahe"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Puducherry",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30-585": {
+      "primaryCategoryId": "cotton",
+      "summary": "North Goa (Goa): Goa: Regional handloom cotton & muslin traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Handloom Cotton & Muslin",
+        "Goa",
+        "North Goa"
+      ],
+      "details": {
+        "tradition": "Handloom Cotton & Muslin",
+        "state": "Goa",
+        "district": "North Goa"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Goa",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-35-638": {
+      "primaryCategoryId": "cotton",
+      "summary": "Nicobar (Andaman & Nicobar Island): Andaman & Nicobar Island: Regional handloom cotton & muslin traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Handloom Cotton & Muslin",
+        "Andaman & Nicobar Island",
+        "Nicobar"
+      ],
+      "details": {
+        "tradition": "Handloom Cotton & Muslin",
+        "state": "Andaman & Nicobar Island",
+        "district": "Nicobar"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Andaman & Nicobar Island",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-31-587": {
+      "primaryCategoryId": "cotton",
+      "summary": "Lakshadweep (Lakshadweep): Lakshadweep: Regional handloom cotton & muslin traditions documented under India’s ODOP and GI craft registries.",
+      "tags": [
+        "Handloom Cotton & Muslin",
+        "Lakshadweep"
+      ],
+      "details": {
+        "tradition": "Handloom Cotton & Muslin",
+        "state": "Lakshadweep",
+        "district": "Lakshadweep"
+      },
+      "sources": [
+        {
+          "sourceId": "investindia-odop",
+          "pageOrSection": "Lakshadweep",
+          "confidence": "high"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "polities-1857",
+  "domain": "polities",
+  "temporalMode": "time-series",
+  "name": "Polities & States: 1857",
+  "description": "1857 Snapshot: East India Company Presidencies (Bengal, Bombay, Madras), major Princely States, and key centres of the 1857 Uprising.",
+  "year": 1857,
+  "snapshotDate": "1857-05-10",
+  "cardLayout": "temporal-polity",
+  "keywords": [
+    "1857",
+    "company rule",
+    "presidency",
+    "princely states",
+    "british india",
+    "history",
+    "uprising"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Schwartzberg Atlas / Majumdar HCIP / Kshetraka Atlas",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "schwartzberg-1992",
+      "pageOrSection": "British India & Princely States (1857)",
+      "confidence": "medium"
+    },
+    {
+      "sourceId": "majumdar-hcip",
+      "pageOrSection": "Vol. IX: British Paramountcy",
+      "confidence": "medium"
+    }
+  ]
+}

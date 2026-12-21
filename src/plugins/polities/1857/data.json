@@ -1,0 +1,848 @@
+{
+  "year": 1857,
+  "snapshotDate": "1857-05-10",
+  "eraLabel": "Company Rule & Princely India (1857)",
+  "geoScope": "india",
+  "coverageMode": "complete",
+  "polities": {
+    "bengal-presidency": {
+      "polityId": "bengal-presidency",
+      "name": "Bengal Presidency (EIC)",
+      "category": "Company Presidency",
+      "sovereignPower": "East India Company",
+      "paletteToken": "ochre-saffron"
+    },
+    "bombay-presidency": {
+      "polityId": "bombay-presidency",
+      "name": "Bombay Presidency (EIC)",
+      "category": "Company Presidency",
+      "sovereignPower": "East India Company",
+      "paletteToken": "sandstone-rose"
+    },
+    "madras-presidency": {
+      "polityId": "madras-presidency",
+      "name": "Madras Presidency (EIC)",
+      "category": "Company Presidency",
+      "sovereignPower": "East India Company",
+      "paletteToken": "peacock-teal"
+    },
+    "princely-state": {
+      "polityId": "princely-state",
+      "name": "Princely State (Subsidiary Alliance)",
+      "category": "Princely State",
+      "sovereignPower": "Princely Ruler",
+      "paletteToken": "indus-cerulean"
+    },
+    "awadh-nwp": {
+      "polityId": "awadh-nwp",
+      "name": "Oudh & North-Western Provinces",
+      "category": "Company Territory",
+      "sovereignPower": "East India Company",
+      "paletteToken": "turmeric-gold"
+    }
+  },
+  "stateDefaults": {
+    "IN-01": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Jammu & Kashmir under Princely State (Subsidiary Alliance) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-02": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Himachal Pradesh under Princely State (Subsidiary Alliance) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-03": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Punjab under Princely State (Subsidiary Alliance) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-04": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Chandigarh under Princely State (Subsidiary Alliance) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-05": [
+      {
+        "polityId": "awadh-nwp",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Oudh & North-Western Provinces",
+        "areaShareBps": 10000,
+        "transitionNote": "Uttarakhand under Oudh & North-Western Provinces on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-06": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Haryana under Princely State (Subsidiary Alliance) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-07": [
+      {
+        "polityId": "awadh-nwp",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Oudh & North-Western Provinces",
+        "areaShareBps": 10000,
+        "transitionNote": "NCT of Delhi under Oudh & North-Western Provinces on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-08": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Rajasthan under Princely State (Subsidiary Alliance) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-09": [
+      {
+        "polityId": "awadh-nwp",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Oudh & North-Western Provinces",
+        "areaShareBps": 10000,
+        "transitionNote": "Uttar Pradesh under Oudh & North-Western Provinces on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-10": [
+      {
+        "polityId": "bengal-presidency",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bengal Presidency (EIC)",
+        "areaShareBps": 10000,
+        "transitionNote": "Bihar under Bengal Presidency (EIC) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-11": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Sikkim under Princely State (Subsidiary Alliance) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-12": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Arunanchal Pradesh under Princely State (Subsidiary Alliance) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-13": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Nagaland under Princely State (Subsidiary Alliance) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-14": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Manipur under Princely State (Subsidiary Alliance) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-15": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Mizoram under Princely State (Subsidiary Alliance) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-16": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Tripura under Princely State (Subsidiary Alliance) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-17": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Meghalaya under Princely State (Subsidiary Alliance) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-18": [
+      {
+        "polityId": "bengal-presidency",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bengal Presidency (EIC)",
+        "areaShareBps": 10000,
+        "transitionNote": "Assam under Bengal Presidency (EIC) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-19": [
+      {
+        "polityId": "bengal-presidency",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bengal Presidency (EIC)",
+        "areaShareBps": 10000,
+        "transitionNote": "West Bengal under Bengal Presidency (EIC) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-20": [
+      {
+        "polityId": "bengal-presidency",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bengal Presidency (EIC)",
+        "areaShareBps": 10000,
+        "transitionNote": "Jharkhand under Bengal Presidency (EIC) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-21": [
+      {
+        "polityId": "bengal-presidency",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bengal Presidency (EIC)",
+        "areaShareBps": 10000,
+        "transitionNote": "Odisha under Bengal Presidency (EIC) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-22": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Chhattisgarh under Princely State (Subsidiary Alliance) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-23": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Madhya Pradesh under Princely State (Subsidiary Alliance) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-24": [
+      {
+        "polityId": "bombay-presidency",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bombay Presidency (EIC)",
+        "areaShareBps": 10000,
+        "transitionNote": "Gujarat under Bombay Presidency (EIC) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-25": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Daman & Diu under Princely State (Subsidiary Alliance) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-26": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Dadara & Nagar Havelli under Princely State (Subsidiary Alliance) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-27": [
+      {
+        "polityId": "bombay-presidency",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bombay Presidency (EIC)",
+        "areaShareBps": 10000,
+        "transitionNote": "Maharashtra under Bombay Presidency (EIC) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-28": [
+      {
+        "polityId": "madras-presidency",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madras Presidency (EIC)",
+        "areaShareBps": 10000,
+        "transitionNote": "Andhra Pradesh under Madras Presidency (EIC) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-29": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Karnataka under Princely State (Subsidiary Alliance) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-30": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Goa under Princely State (Subsidiary Alliance) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-31": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Lakshadweep under Princely State (Subsidiary Alliance) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-32": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Kerala under Princely State (Subsidiary Alliance) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-33": [
+      {
+        "polityId": "madras-presidency",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madras Presidency (EIC)",
+        "areaShareBps": 10000,
+        "transitionNote": "Tamil Nadu under Madras Presidency (EIC) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-34": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Puducherry under Princely State (Subsidiary Alliance) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-35": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Andaman & Nicobar Island under Princely State (Subsidiary Alliance) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-99": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Jammu & Kashmir under Princely State (Subsidiary Alliance) on the eve of the 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "schwartzberg-1992",
+            "pageOrSection": "Plate VII.B",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ]
+  },
+  "records": {
+    "IN-07-094": [
+      {
+        "polityId": "awadh-nwp",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Oudh & North-Western Provinces",
+        "areaShareBps": 10000,
+        "transitionNote": "Delhi: Seat of Mughal Emperor Bahadur Shah II and major epicentre of the May 1857 Uprising.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1857 Uprising",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-09-157": [
+      {
+        "polityId": "awadh-nwp",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Oudh & North-Western Provinces",
+        "areaShareBps": 10000,
+        "transitionNote": "Lucknow: Annexed Kingdom of Oudh (1856); site of the prolonged Siege of the Residency under Begum Hazrat Mahal.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1857 Uprising",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-09-164": [
+      {
+        "polityId": "awadh-nwp",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Oudh & North-Western Provinces",
+        "areaShareBps": 10000,
+        "transitionNote": "Kanpur (Cawnpore): Strategic Ganges cantonment led by Nana Sahib and Tatya Tope during the 1857 uprising.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1857 Uprising",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-09-166": [
+      {
+        "polityId": "awadh-nwp",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Oudh & North-Western Provinces",
+        "areaShareBps": 10000,
+        "transitionNote": "Jhansi: Maratha principality annexed under Doctrine of Lapse (1854); defended fiercely by Rani Lakshmibai.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1857 Uprising",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-19-342": [
+      {
+        "polityId": "bengal-presidency",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bengal Presidency (EIC)",
+        "areaShareBps": 10000,
+        "transitionNote": "Calcutta: Capital of East India Company rule in India and administrative headquarters of the Bengal Presidency.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1857 Uprising",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-27-519": [
+      {
+        "polityId": "bombay-presidency",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bombay Presidency (EIC)",
+        "areaShareBps": 10000,
+        "transitionNote": "Bombay: Port capital of the Bombay Presidency overseeing western India and Arabian Sea trade.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1857 Uprising",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-33-603": [
+      {
+        "polityId": "madras-presidency",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Madras Presidency (EIC)",
+        "areaShareBps": 10000,
+        "transitionNote": "Madras (Fort St. George): Administrative headquarters of the Madras Presidency across southern India.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1857 Uprising",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-28-536": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Hyderabad State: Largest princely state in India under the Nizam (Subsidiary Alliance), remained aligned with the British in 1857.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1857 Uprising",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-29-572": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Kingdom of Mysore: Administered by British Commissioners (1831–1881) alongside the Wadiyar royal house.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1857 Uprising",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-08-110": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Jaipur State: Major Rajputana princely state within the Rajputana Agency.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1857 Uprising",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-01-010": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Jammu & Kashmir: Dogra princely state established under the 1846 Treaty of Amritsar.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1857 Uprising",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-32-601": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Travancore State: Princely state on the Malabar coast maintaining treaty relations with the Madras Presidency.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1857 Uprising",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-10-229": [
+      {
+        "polityId": "bengal-presidency",
+        "sovereigntyStatus": "direct",
+        "rulingEntity": "Bengal Presidency (EIC)",
+        "areaShareBps": 10000,
+        "transitionNote": "Patna & Danapur: Key eastern garrison town linked to Kunwar Singh’s 1857 campaign in Bihar.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1857 Uprising",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ],
+    "IN-03-048": [
+      {
+        "polityId": "princely-state",
+        "sovereigntyStatus": "indirect",
+        "rulingEntity": "Princely State (Subsidiary Alliance)",
+        "areaShareBps": 10000,
+        "transitionNote": "Patiala State: Prominent Phulkian Sikh princely state in Punjab.",
+        "sources": [
+          {
+            "sourceId": "majumdar-hcip",
+            "pageOrSection": "1857 Uprising",
+            "confidence": "medium"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -124,6 +124,20 @@
           "pageOrSection": "Chola & Nayaka Arts",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Murugashankari_Leo.jpg/330px-Murugashankari_Leo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Murugashankari_Leo.jpg",
+          "creator": "Vivekh 1979",
+          "caption": "Bharatanatyam",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Wikimedia Commons (CC BY-SA 4.0)",
+            "shareAlikeRequired": true
+          }
+        }
       ]
     },
     "IN-32-595": {
@@ -344,6 +358,20 @@
           "sourceId": "highway-on-my-plate",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Kathak_contemporary_03.jpg/330px-Kathak_contemporary_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathak_contemporary_03.jpg",
+          "creator": "Shinjinikulkarni",
+          "caption": "Kathak",
+          "license": {
+            "licenseCode": "CC-BY-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Wikimedia Commons (CC BY 4.0)",
+            "shareAlikeRequired": false
+          }
+        }
       ]
     },
     "IN-09-197": {
@@ -522,7 +550,7 @@
     "IN-01-010": {
       "regionId": "IN-01-010",
       "primaryCategoryId": "craft-and-textile",
-      "summary": "Srinagar is renowned for Pashmina & Kani shawl weaving, Papier-m\u00e2ch\u00e9, walnut wood carving, and Sufiana Kalam.",
+      "summary": "Srinagar is renowned for Pashmina & Kani shawl weaving, Papier-mâché, walnut wood carving, and Sufiana Kalam.",
       "tags": [
         "Pashmina",
         "Kani Shawl",
@@ -778,6 +806,20 @@
         "Kerala cuisine",
         "art and culture",
         "lighthouse"
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Kathakali_-Play_with_Kaurava.jpg/330px-Kathakali_-Play_with_Kaurava.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathakali_-Play_with_Kaurava.jpg",
+          "creator": "Bhoomi at Malayalam Wikipedia",
+          "caption": "Kathakali",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Wikimedia Commons (CC BY-SA 4.0)",
+            "shareAlikeRequired": true
+          }
+        }
       ]
     },
     "IN-27-528": {
@@ -1035,6 +1077,20 @@
         "Baisakhi festival",
         "Amritsari cuisine",
         "Transportation hub"
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Bhangra-dance.jpg/330px-Bhangra-dance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhangra-dance.jpg",
+          "creator": "Jaipuneetsingh",
+          "caption": "Punjab Bhangra",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Wikimedia Commons (CC BY-SA 4.0)",
+            "shareAlikeRequired": true
+          }
+        }
       ]
     },
     "IN-09-138": {
@@ -1390,7 +1446,7 @@
       ],
       "keywords": [
         "War Memorial",
-        "Japf\u00fc Hills",
+        "Japfü Hills",
         "Naga cuisine",
         "Hornbill Festival",
         "diverse ethnicities"

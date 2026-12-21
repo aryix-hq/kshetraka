@@ -27,7 +27,7 @@ export const DOMAIN_STORIES: Record<string, DomainStory> = {
     domain: "polities",
     thesis:
       "From 560+ princely states and British provinces in 1947 to 28 States and 8 Union Territories today, India's internal map was redrawn around language, culture, and governance.",
-    calloutStat: "1947 → 2026",
+    calloutStat: "300 CE → 2026",
     calloutLabel: "17 Constitutional Milestones",
     tourStops: []
   },
@@ -501,6 +501,70 @@ export const DOMAIN_STORIES: Record<string, DomainStory> = {
         narrationText: "Uttar Pradesh has India's largest state legislature with four hundred three Vidhan Sabha seats."
       }
     ]
+  },
+  textiles: {
+    domain: "textiles",
+    thesis: "From Kashmiri Pashmina and Banarasi brocade to Pochampally Ikat and golden Assam Muga silk, India’s weaving clusters map centuries of climate, fiber, and royal patronage.",
+    calloutStat: "20",
+    calloutLabel: "GI Textile Clusters Mapped",
+    tourStops: [
+      {
+        regionId: "IN-09-197",
+        title: "Banarasi Silk & Brocade, Varanasi",
+        story: "Woven with intricate gold and silver zari motifs inspired by Mughal florals, Banarasi silk remains one of India’s most celebrated GI textiles.",
+        narrationText: "Varanasi is renowned for Banarasi silk and brocade, woven with intricate gold and silver zari motifs."
+      },
+      {
+        regionId: "IN-33-604",
+        title: "Kanchipuram Silk, Tamil Nadu",
+        story: "Heavyweight mulberry silk sarees with contrasting korvai borders and temple zari woven by the artisan guilds of Kanchipuram.",
+        narrationText: "Kanchipuram silk is prized for its heavyweight mulberry yarn, contrasting borders, and temple zari."
+      },
+      {
+        regionId: "IN-28-536",
+        title: "Pochampally Double Ikat, Telangana",
+        story: "Resist-dyed warp and weft threads create crisp geometric patterns before they ever touch the handloom.",
+        narrationText: "Pochampally double ikat uses resist-dyed warp and weft threads to form geometric motifs on the handloom."
+      },
+      {
+        regionId: "IN-18-322",
+        title: "Golden Muga Silk, Sualkuchi",
+        story: "Found nowhere else on Earth, Assam’s naturally shimmering golden Muga silk deepens in lustre with every wash.",
+        narrationText: "Assam’s golden Muga silk, woven in Sualkuchi, is unique to the Brahmaputra valley and deepens in lustre over time."
+      }
+    ]
+  },
+  biodiversity: {
+    domain: "biodiversity",
+    thesis: "Spanning alpine cold deserts, mangrove deltas, floating lake parks, and tropical evergreen corridors, India holds four global biodiversity hotspots.",
+    calloutStat: "20",
+    calloutLabel: "Reserves & Ramsar Wetlands",
+    tourStops: [
+      {
+        regionId: "IN-33-611",
+        title: "Nilgiri Biosphere Reserve",
+        story: "India’s first biosphere reserve (1986), linking Western Ghats shola forests and grasslands across Tamil Nadu, Kerala, and Karnataka.",
+        narrationText: "The Nilgiri Biosphere Reserve, established in 1986, protects the shola forests and grasslands of the Western Ghats."
+      },
+      {
+        regionId: "IN-19-343",
+        title: "Sundarbans Mangrove Delta",
+        story: "The world’s largest contiguous mangrove forest, sheltering Royal Bengal tigers across tidal estuaries.",
+        narrationText: "The Sundarbans in West Bengal form the world’s largest mangrove delta and home to the Royal Bengal tiger."
+      },
+      {
+        regionId: "IN-14-275",
+        title: "Loktak Lake & Keibul Lamjao",
+        story: "Home to the world’s only floating national park (phumdis) and the last natural habitat of the endangered Sangai deer.",
+        narrationText: "Loktak Lake in Manipur hosts the world’s only floating national park and protects the endangered Sangai deer."
+      },
+      {
+        regionId: "IN-21-385",
+        title: "Chilika Lagoon, Odisha",
+        story: "Asia’s largest brackish water lagoon, supporting Irrawaddy dolphins and millions of migratory waterbirds.",
+        narrationText: "Chilika Lake in Odisha is Asia’s largest brackish water lagoon, vital for Irrawaddy dolphins and migratory birds."
+      }
+    ]
   }
 };
 
@@ -546,6 +610,94 @@ export const STATE_ELECTIONS_CHRONICLES: Record<number, YearChronicle> = {
 };
 
 export const POLITIES_CHRONICLES: Record<number, YearChronicle> = {
+  300: {
+    year: 300,
+    headline: "Classical India Threshold (300 CE)",
+    summary: "At the dawn of the Classical Age, the early Guptas of Magadha, Vakatakas of the Deccan, Western Kshatrapas, Pallavas, and Tamil Sangam kingdoms shaped the subcontinent.",
+    keyChanges: ["Early Gupta rise in Magadha", "Vakataka heartland in the Deccan", "Pallavas & Sangam kingdoms in the South"],
+    focusRegionId: "IN-10-229",
+    narrationText: "300 CE. At the threshold of India’s Classical Age, the Guptas, Vakatakas, Western Kshatrapas, Pallavas, and Tamil Sangam kingdoms span the subcontinent."
+  },
+  500: {
+    year: 500,
+    headline: "Gupta Golden Age & Regional Kingdoms (500 CE)",
+    summary: "Classical Sanskrit literature, Nalanda monastic scholarship, and Ajanta cave murals flourished under the Guptas, Vakatakas, Maitrakas, and Pallavas.",
+    keyChanges: ["Gupta Golden Age in northern India", "Vakataka patronage of Ajanta", "Maitrakas of Vallabhi & early Pallavas"],
+    focusRegionId: "IN-10-229",
+    narrationText: "500 CE. The Gupta Empire and Vakatakas anchor India’s Classical Age alongside the Maitrakas of Vallabhi, Pallavas, and Kamarupa."
+  },
+  750: {
+    year: 750,
+    headline: "Tripartite Struggle & Early Medieval India (750 CE)",
+    summary: "The Gurjara-Pratiharas, Palas, and Rashtrakutas contested Kannauj while the Pallavas and Karkotas anchored southern and Himalayan India.",
+    keyChanges: ["Tripartite Struggle for Kannauj", "Rashtrakuta Ellora Kailasa era", "Pala patronage of Nalanda & Vikramashila"],
+    focusRegionId: "IN-09-157",
+    narrationText: "750 CE. The Gurjara-Pratiharas, Palas, and Rashtrakutas contest northern India while the Pallavas flourish in the south."
+  },
+  1025: {
+    year: 1025,
+    headline: "Imperial Cholas, Paramaras & Chandellas (1025 CE)",
+    summary: "The Chola Empire reached its maritime zenith under Rajendra I, balancing Western Chalukyas, Paramaras, Solankis, Chandellas, and Palas.",
+    keyChanges: ["Chola naval supremacy across the Bay of Bengal", "Brihadisvara & Khajuraho temple age", "Western Chalukyas of Kalyani"],
+    focusRegionId: "IN-33-603",
+    narrationText: "1025 CE. The Chola Empire reaches its maritime peak under Rajendra the First alongside the Chalukyas, Paramaras, and Palas."
+  },
+  1250: {
+    year: 1250,
+    headline: "Delhi Sultanate, Kakatiyas, Hoysalas & Ahoms (1250 CE)",
+    summary: "The Mamluk Delhi Sultanate ruled northern India while Kakatiyas, Hoysalas, Eastern Gangas (Konark), and the newly founded Ahom Kingdom thrived.",
+    keyChanges: ["Mamluk Delhi Sultanate in the north", "Kakatiya Warangal & Hoysala temples", "Konark Sun Temple & Ahom Kingdom (est. 1228)"],
+    focusRegionId: "IN-07-094",
+    narrationText: "1250 CE. The Delhi Sultanate governs the north while Kakatiyas, Hoysalas, Eastern Gangas, and the Ahom Kingdom shape peninsular and eastern India."
+  },
+  1526: {
+    year: 1526,
+    headline: "Vijayanagara Zenith & First Battle of Panipat (1526)",
+    summary: "Babur founded the Mughal Empire at Panipat while the Vijayanagara Empire peaked under Sri Krishnadevaraya alongside Deccan and regional sultanates.",
+    keyChanges: ["First Battle of Panipat (1526)", "Vijayanagara peak under Krishnadevaraya", "Deccan, Gujarat & Bengal Sultanates"],
+    focusRegionId: "IN-29-572",
+    narrationText: "1526. Babur wins the First Battle of Panipat to found Mughal rule, while the Vijayanagara Empire flourishes under Krishnadevaraya in the south."
+  },
+  1600: {
+    year: 1600,
+    headline: "Akbar’s Mughal Empire & Deccan Sultanates (1600)",
+    summary: "Akbar consolidated Mughal administrative subahs and Rajput alliances while Bijapur, Golconda, Ahmadnagar, and southern Nayak kingdoms governed the Deccan and south.",
+    keyChanges: ["Akbar’s subah & Zabt revenue reforms", "Qutb Shahi Hyderabad (founded 1591)", "Nayak kingdoms of Tamil Nadu"],
+    focusRegionId: "IN-09-146",
+    narrationText: "1600. Akbar consolidates the Mughal Empire across northern India while the Deccan Sultanates and Nayak kingdoms thrive in the south."
+  },
+  1700: {
+    year: 1700,
+    headline: "Mughal Empire, Maratha Swarajya & Regional Kingdoms",
+    summary: "The Mughal Empire reaches its widest territorial span under Aurangzeb, while Maratha Swarajya, Rajput kingdoms, the Ahom Kingdom, and southern states reshape the balance of power.",
+    keyChanges: ["Mughal Empire zenith under Aurangzeb", "Maratha Swarajya in the Deccan", "Ahom Kingdom & Rajputana autonomy"],
+    focusRegionId: "IN-07-094",
+    narrationText: "1700. The Mughal Empire stands at its widest territorial extent, contested by Maratha Swarajya in the Deccan, the Ahom Kingdom in Assam, and regional powers across India."
+  },
+  1800: {
+    year: 1800,
+    headline: "Maratha Confederacy, Sikh Empire & EIC Expansion (1800)",
+    summary: "The Maratha Confederacy spanned western and central India, Maharaja Ranjit Singh unified the Sikh Empire, and the East India Company expanded after 1799.",
+    keyChanges: ["Maratha Confederacy from Pune", "Sikh Empire rising under Ranjit Singh", "EIC expansion post-Fourth Anglo-Mysore War"],
+    focusRegionId: "IN-27-521",
+    narrationText: "1800. The Maratha Confederacy dominates central and western India as Ranjit Singh builds the Sikh Empire and the East India Company expands."
+  },
+  1857: {
+    year: 1857,
+    headline: "Company Rule & Princely India (1857)",
+    summary: "On the eve of the 1857 Uprising, British India was governed through the Bengal, Bombay, and Madras Presidencies alongside hundreds of Princely States.",
+    keyChanges: ["Three East India Company Presidencies", "Doctrine of Lapse annexations", "Princely States under Subsidiary Alliance"],
+    focusRegionId: "IN-09-157",
+    narrationText: "1857. British India is divided between the Bengal, Bombay, and Madras Presidencies and hundreds of Princely States on the eve of the Uprising."
+  },
+  1905: {
+    year: 1905,
+    headline: "British Raj, Partition of Bengal & Swadeshi Era (1905)",
+    summary: "The 1905 Partition of Bengal sparked the nationwide Swadeshi movement across British Indian Provinces and Princely States.",
+    keyChanges: ["Partition of Bengal (1905)", "Swadeshi & Boycott movement", "British Crown Paramountcy over Princely States"],
+    focusRegionId: "IN-19-342",
+    narrationText: "1905. The Partition of Bengal sparks the Swadeshi movement across British India."
+  },
   1947: {
     year: 1947,
     headline: "Dominion of India & Princely Accessions",
