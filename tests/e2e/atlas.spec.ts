@@ -245,4 +245,28 @@ test.describe("Kshetraka Atlas E2E Gate (TC-001 to TC-029)", () => {
       expect(overlaps).toBe(false);
     }
   });
+
+  test("P1 Edge-case: Indic-script, empty, and alias search queries handle gracefully", async ({ page }) => {
+    const pageErrors: string[] = [];
+    page.on("pageerror", (err) => pageErrors.push(err.message));
+    await page.goto("/explore");
+    await page.getByRole("button", { name: /Open unified search/i }).click();
+    const input = page.getByPlaceholder(/Type a district, art form/i);
+    await expect(input).toBeVisible();
+
+    for (const q of ["", "ಕರ್ನಾಟಕ", "कर्नाटक", "தமிழ்நாடு", "zzz-no-such-district"]) {
+      await input.fill(q);
+      await page.waitForTimeout(80);
+    }
+    expect(pageErrors).toEqual([]);
+  });
+
+  test("P1 Edge-case: unknown plugin query recovers gracefully with visible canvas", async ({ page }) => {
+    const pageErrors: string[] = [];
+    page.on("pageerror", (err) => pageErrors.push(err.message));
+    await page.goto("/explore?theme=does-not-exist-plugin");
+    const canvas = page.locator("canvas").first();
+    await expect(canvas).toBeVisible();
+    expect(pageErrors).toEqual([]);
+  });
 });
