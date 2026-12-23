@@ -703,6 +703,20 @@
           "sourceId": "moefcc-wii",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Great-Indian-one-horned-rhinoceros-at-Kaziranga-national-park-in-Assam-India.jpg/330px-Great-Indian-one-horned-rhinoceros-at-Kaziranga-national-park-in-Assam-India.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "caption": "Indian rhinoceros",
+          "creator": "Mayank1704",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Mayank1704 via Wikimedia Commons",
+            "shareAlikeRequired": true
+          },
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great-Indian-one-horned-rhinoceros-at-Kaziranga-national-park-in-Assam-India.jpg"
+        }
       ]
     },
     "IN-24-479": {
@@ -720,6 +734,20 @@
         {
           "sourceId": "moefcc-wii",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Lions.Gir5_%28cropped%29.jpg/330px-Lions.Gir5_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "caption": "Asiatic lion",
+          "creator": "0720reemagupta",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "0720reemagupta via Wikimedia Commons",
+            "shareAlikeRequired": true
+          },
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lions.Gir5_(cropped).jpg"
         }
       ]
     },
@@ -739,6 +767,20 @@
           "sourceId": "moefcc-wii",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg/330px-Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "caption": "Bengal tiger",
+          "creator": "Tisha Mukherjee",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Tisha Mukherjee via Wikimedia Commons",
+            "shareAlikeRequired": true
+          },
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg"
+        }
       ]
     },
     "IN-08-108": {
@@ -756,6 +798,20 @@
         {
           "sourceId": "moefcc-wii",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Ranthambore_National_Park.JPG/330px-Ranthambore_National_Park.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "caption": "Ranthambore National Park",
+          "creator": "THerrington",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "THerrington via Wikimedia Commons",
+            "shareAlikeRequired": true
+          },
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ranthambore_National_Park.JPG"
         }
       ]
     },
@@ -775,6 +831,20 @@
           "sourceId": "moefcc-wii",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Lion-tailed_Macaque_in_Bristol_Zoo.jpg/330px-Lion-tailed_Macaque_in_Bristol_Zoo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "caption": "Lion-tailed macaque",
+          "creator": "Chris huh",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Chris huh via Wikimedia Commons",
+            "shareAlikeRequired": true
+          },
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lion-tailed_Macaque_in_Bristol_Zoo.jpg"
+        }
       ]
     },
     "IN-01-003": {
@@ -792,6 +862,20 @@
         {
           "sourceId": "moefcc-wii",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Irbis4.JPG/330px-Irbis4.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "caption": "Snow leopard",
+          "creator": "Irbis1983",
+          "license": {
+            "licenseCode": "CC0-1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution": "Irbis1983 via Wikimedia Commons",
+            "shareAlikeRequired": false
+          },
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Irbis4.JPG"
         }
       ]
     },
@@ -811,6 +895,20 @@
           "sourceId": "moefcc-wii",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Bharal_-_Shreeram_M_V_-_Kibber%2C_Spiti_Valley%2C_Himachal_Pradesh%2C_India.jpg/330px-Bharal_-_Shreeram_M_V_-_Kibber%2C_Spiti_Valley%2C_Himachal_Pradesh%2C_India.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "caption": "Bharal",
+          "creator": "Mvshreeram",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Mvshreeram via Wikimedia Commons",
+            "shareAlikeRequired": true
+          },
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bharal_-_Shreeram_M_V_-_Kibber,_Spiti_Valley,_Himachal_Pradesh,_India.jpg"
+        }
       ]
     },
     "IN-08-114": {
@@ -828,6 +926,20 @@
         {
           "sourceId": "moefcc-wii",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Chinkara_in_Tal_Chhapar_Sanctuary_November_2025_by_Tisha_Mukherjee_01.jpg/330px-Chinkara_in_Tal_Chhapar_Sanctuary_November_2025_by_Tisha_Mukherjee_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "caption": "Chinkara",
+          "creator": "Tisha Mukherjee",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Tisha Mukherjee via Wikimedia Commons",
+            "shareAlikeRequired": true
+          },
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinkara_in_Tal_Chhapar_Sanctuary_November_2025_by_Tisha_Mukherjee_01.jpg"
         }
       ]
     },
@@ -847,6 +959,20 @@
           "sourceId": "moefcc-wii",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Cervus_eldii4.jpg/330px-Cervus_eldii4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "caption": "Sangai",
+          "creator": "Wikimedia Commons Contributor",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Wikimedia Commons Contributor via Wikimedia Commons",
+            "shareAlikeRequired": true
+          },
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cervus_eldii4.jpg"
+        }
       ]
     },
     "IN-18-321": {
@@ -864,6 +990,20 @@
         {
           "sourceId": "moefcc-wii",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Golden_langur.jpg/330px-Golden_langur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "caption": "Gee's golden langur",
+          "creator": "The original uploader was Amartyabag at English Wikipedia.",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "The original uploader was Amartyabag at English Wikipedia. via Wikimedia Commons",
+            "shareAlikeRequired": true
+          },
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_langur.jpg"
         }
       ]
     },

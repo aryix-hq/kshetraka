@@ -18,6 +18,8 @@ export type SourceTier =
 
 export type ConfidenceLevel = "high" | "medium" | "disputed";
 
+export type ReviewStatus = "community" | "curated" | "expert-reviewed";
+
 export interface SourceWork {
   sourceId: string;
   tier: SourceTier;
@@ -94,6 +96,8 @@ export interface TemporalRegionSlice {
   areaShareBps: number;
   areaSqKm?: number;
   transitionNote?: string;
+  reviewStatus?: ReviewStatus;
+  editorialNote?: string;
   keywords?: string[];
   storyIds?: string[];
   sources: SourceCitation[];
@@ -123,6 +127,8 @@ export interface CulturalRegionRecord<TDetails = Record<string, unknown>> {
   tags: string[];
   keywords?: string[];
   details: TDetails;
+  reviewStatus?: ReviewStatus;
+  editorialNote?: string;
   media?: MediaAsset[];
   storyIds?: string[];
   sources: SourceCitation[];
@@ -164,6 +170,9 @@ export interface PluginManifest {
   year?: number;
   snapshotDate?: string;
   cardLayout: CardLayoutType;
+  reviewStatus?: ReviewStatus;
+  lastVerifiedAt?: string;
+  editorialNote?: string;
   keywords?: string[];
   licenseMetadata: LicenseMetadata;
   sources: SourceCitation[];

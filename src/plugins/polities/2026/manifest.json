@@ -7,7 +7,15 @@
   "year": 2026,
   "snapshotDate": "2026-01-01",
   "cardLayout": "temporal-polity",
-  "keywords": ["2026", "states", "union territories", "telangana", "ladakh", "jammu kashmir", "modern india"],
+  "keywords": [
+    "2026",
+    "states",
+    "union territories",
+    "telangana",
+    "ladakh",
+    "jammu kashmir",
+    "modern india"
+  ],
   "licenseMetadata": {
     "licenseCode": "CC-BY-4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -20,5 +28,7 @@
       "pageOrSection": "28 States and 8 Union Territories",
       "confidence": "high"
     }
-  ]
+  ],
+  "reviewStatus": "curated",
+  "lastVerifiedAt": "2026-12-23"
 }

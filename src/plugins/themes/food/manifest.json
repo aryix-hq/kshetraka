@@ -5,7 +5,17 @@
   "name": "Regional Culinary Heritage & GI Dishes",
   "description": "Traditional regional cuisines, staple grains, spice traditions, and GI-tagged dishes across Indian states and districts.",
   "cardLayout": "thematic-food",
-  "keywords": ["food", "cuisine", "gi tag", "biryani", "mysore pak", "dosa", "rogan josh", "thali", "sweets"],
+  "keywords": [
+    "food",
+    "cuisine",
+    "gi tag",
+    "biryani",
+    "mysore pak",
+    "dosa",
+    "rogan josh",
+    "thali",
+    "sweets"
+  ],
   "licenseMetadata": {
     "licenseCode": "CC-BY-4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -33,5 +43,8 @@
       "pageOrSection": "Uttar Pradesh ODOP Food & Agro Products",
       "confidence": "high"
     }
-  ]
+  ],
+  "reviewStatus": "curated",
+  "lastVerifiedAt": "2026-12-23",
+  "editorialNote": "Flagship cultural dataset curated from GI Registry, ODOP, and documented culinary archives. Community corrections welcome; academic peer review pending."
 }

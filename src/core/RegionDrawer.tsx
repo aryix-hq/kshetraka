@@ -162,6 +162,28 @@ export function RegionDrawer({
       ? "Medium Confidence"
       : "High Confidence";
 
+  const reviewStatus =
+    temporalSlices?.[0]?.reviewStatus ?? culturalRecord?.reviewStatus ?? activeManifest?.reviewStatus;
+  const reviewLabel =
+    reviewStatus === "expert-reviewed"
+      ? "Expert Reviewed"
+      : reviewStatus === "community"
+        ? "Community Submitted"
+        : reviewStatus === "curated"
+          ? "Curated"
+          : null;
+  const editorialNote =
+    temporalSlices?.find((s) => s.editorialNote)?.editorialNote ??
+    culturalRecord?.editorialNote ??
+    activeManifest?.editorialNote ??
+    null;
+  const isArchivalBoundaryApprox = Boolean(
+    activeManifest?.year &&
+      ((activeManifest.domain === "polities" && activeManifest.year < 1947) ||
+        ((activeManifest.domain === "centre-elections" || activeManifest.domain === "state-elections") &&
+          activeManifest.year < 2008))
+  );
+
   const copyLink = async () => {
     const url = new URL(window.location.href);
     url.searchParams.set("region", region.regionId);
@@ -226,6 +248,19 @@ export function RegionDrawer({
                 {confidenceLabel}
               </span>
             )}
+            {reviewLabel && (
+              <span
+                className={`rounded-full px-2.5 py-0.5 text-xs font-medium ${
+                  reviewStatus === "expert-reviewed"
+                    ? "bg-[var(--status-info-bg)] text-[var(--status-info-fg)]"
+                    : reviewStatus === "community"
+                      ? "bg-[var(--status-warning-bg)] text-[var(--status-warning-fg)]"
+                      : "border border-[var(--border-strong)] bg-elevated text-secondary"
+                }`}
+              >
+                {reviewLabel}
+              </span>
+            )}
             {!isTemporalDataset(dataset) && culturalRecord && (
               <span
                 className={`rounded-full px-2.5 py-0.5 text-xs font-medium ${
@@ -236,6 +271,24 @@ export function RegionDrawer({
               >
                 {dataset.records[region.regionId] ? "District Record" : "State Overview · District data needed"}
               </span>
+            )}
+          </div>
+        )}
+
+        {(editorialNote || isArchivalBoundaryApprox) && (
+          <div className="space-y-1 rounded-lg border border-[var(--border-strong)] bg-elevated px-3 py-2 text-xs text-secondary">
+            {isArchivalBoundaryApprox && (
+              <p>
+                <strong className="text-primary">Historical Approximation:</strong>{" "}
+                {activeManifest?.domain === "polities"
+                  ? `Pre-1947 polity snapshot (${activeManifest.year}) displayed on modern district polygons for archival reference only.`
+                  : `Pre-2008 election snapshot (${activeManifest?.year}) mapped against modern constituency/district boundaries.`}
+              </p>
+            )}
+            {editorialNote && (
+              <p>
+                <strong className="text-primary">Editorial Note:</strong> {editorialNote}
+              </p>
             )}
           </div>
         )}
@@ -354,6 +407,11 @@ export function RegionDrawer({
           <details open={isDisputed} className="rounded-lg border border-[var(--border-subtle)] bg-elevated p-3">
             <summary className="cursor-pointer text-xs font-semibold text-primary">
               Sources &amp; Citations ({citations.length})
+              {activeManifest?.lastVerifiedAt && (
+                <span className="ml-2 font-mono text-[10px] font-normal text-muted">
+                  · Verified {activeManifest.lastVerifiedAt}
+                </span>
+              )}
             </summary>
             <ul className="mt-2 space-y-2 text-xs text-secondary">
               {citations.map((c, idx) => {
