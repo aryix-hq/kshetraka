@@ -1,0 +1,58 @@
+name: "Bug Report"
+description: "Report a rendering, audio, search, navigation, or MCP bug in Kshetraka Atlas."
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: page_url
+    attributes:
+      label: "Affected URL / Route"
+      placeholder: "e.g., https://www.kshetraka.in/explore?theme=food&region=IN-29-572"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Component Area"
+      options:
+        - "Map Canvas & Boundaries"
+        - "Search & Filters"
+        - "Story Rail & Audio Narration"
+        - "Elections (Lok Sabha / Vidhan Sabha / Rajya Sabha)"
+        - "Region Drawer & Sources"
+        - "Remote MCP Endpoint (/api/mcp)"
+        - "Daily Quiz (/quiz)"
+        - "Mobile Layout / Accessibility"
+        - "Build / Verification Scripts"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to Reproduce"
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: "Expected vs. Actual Behavior"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: "Browser, OS & Viewport"
+      placeholder: "e.g., Safari 18 / iOS / 390×844"
+    validations:
+      required: false
+  - type: textarea
+    id: console_errors
+    attributes:
+      label: "Console Errors or Screenshots (optional)"
+      description: "Do not paste API keys, cookies, or personal information."
+    validations:
+      required: false

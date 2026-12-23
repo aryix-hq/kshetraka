@@ -1,0 +1,55 @@
+name: "Propose a New Dataset Plugin"
+description: "Submit a new thematic, historical, or earth-science dataset for Kshetraka Atlas (no React code required)."
+title: "[Dataset]: "
+labels: ["dataset-proposal", "good first issue"]
+body:
+  - type: input
+    id: dataset_name
+    attributes:
+      label: "Dataset Title"
+      placeholder: "e.g., Stepwells & Traditional Water Systems of India"
+    validations:
+      required: true
+  - type: dropdown
+    id: temporal_mode
+    attributes:
+      label: "Temporal Mode"
+      options:
+        - "evergreen (timeless / current baseline)"
+        - "time-series (multiple historical year snapshots)"
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: "Geographic Scope & Estimated Records"
+      placeholder: "Which states/districts are covered and roughly how many verified records?"
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: "Authoritative Primary / Open-Data Sources"
+      placeholder: "List Tier 1 government/academic works or Tier 2 open-licensed datasets with URLs."
+    validations:
+      required: true
+  - type: dropdown
+    id: license
+    attributes:
+      label: "Dataset License Compatibility"
+      options:
+        - "CC0-1.0 (Public Domain)"
+        - "CC-BY-4.0"
+        - "CC-BY-SA-4.0"
+        - "GODL-India (Government Open Data License)"
+    validations:
+      required: true
+  - type: checkboxes
+    id: provenance_check
+    attributes:
+      label: "Data Provenance & Security Confirmation"
+      options:
+        - label: "All entries will use canonical regionId values (IN-XX-XXX) and cite verifiable sources."
+          required: true
+        - label: "Submission contains data only (JSON/CSV) — no executable code, scraped copyrighted text, or personal data."
+          required: true
