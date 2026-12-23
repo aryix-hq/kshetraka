@@ -1,6 +1,6 @@
 # Kshetraka Atlas
 
-> An open-source, modular, interactive visual wiki and encyclopedia of India operated by ARYIX (https://www.aryix.co.in/).
+> An open-source, time-aware **Open Knowledge Atlas of India** for education, research, and AI/developer open data — operated by ARYIX (https://www.aryix.co.in/).
 
 ## Core Entrypoints
 - [Home & Overview](https://www.kshetraka.in/): Landing page with project overview, updates, and dataset index.

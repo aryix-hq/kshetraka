@@ -20,13 +20,13 @@ const WHATS_NEW = [
   },
   {
     badge: "Timelines",
-    title: "1947–2026 Borders & Elections",
-    detail: "Scrub through state reorganisations, Lok Sabha mandates, and Vidhan Sabha histories with narrated stories."
+    title: "300 CE → 2026 Borders & Elections",
+    detail: "Scrub through historical polities, state reorganisations, Lok Sabha mandates, and Vidhan Sabha histories with narrated stories."
   },
   {
-    badge: "Search",
-    title: "Instant Topic & Place Search (⌘K)",
-    detail: "Ask for any district, dish, landmark, or query like \"food in Karnataka\" to jump straight there."
+    badge: "Open API",
+    title: "Search (⌘K) & Remote MCP (/mcp)",
+    detail: "Query \"food in Karnataka\" in the atlas or connect AI tools and research notebooks via our stateless CC BY 4.0 MCP endpoint."
   }
 ];
 
@@ -60,6 +60,13 @@ export function LandingPage({
           </button>
           <button
             type="button"
+            onClick={() => onOpenInfo("mcp")}
+            className="hidden min-h-11 rounded-lg px-3 text-xs font-medium text-secondary hover:bg-subtle hover:text-primary sm:inline-flex sm:items-center"
+          >
+            MCP
+          </button>
+          <button
+            type="button"
             onClick={() => onOpenInfo("support")}
             className="min-h-11 rounded-lg px-3 text-xs font-medium text-secondary hover:bg-subtle hover:text-primary"
           >
@@ -79,15 +86,15 @@ export function LandingPage({
       <main className="mx-auto max-w-5xl space-y-12 px-4 pt-8 pb-16 md:px-6 md:pt-14">
         <section className="rounded-2xl border border-[var(--border-subtle)] bg-surface p-6 md:p-10">
           <p className="font-mono text-xs uppercase tracking-widest text-evergreen">
-            Interactive Visual Wiki &amp; Encyclopedia of India
+            Open Knowledge Atlas of India
           </p>
           <h1 className="mt-3 font-display text-3xl font-semibold leading-tight tracking-tight text-primary md:text-4xl">
-            Explore India&apos;s Culture, History &amp; Earth Sciences on One Open Map
+            Time-Aware, Open-Data Geography Across 641 Districts of India
           </h1>
           <p className="mt-4 max-w-2xl text-sm leading-relaxed text-secondary md:text-base">
-            Kshetraka Atlas brings together regional art forms, languages, culinary heritage,
-            geological formations, and historical eras across 641 districts. Every record is
-            backed by verifiable Tier 1 &amp; Tier 2 citations and open Creative Commons licensing.
+            Built for students, educators, researchers, and developers — Kshetraka Atlas connects
+            history (300 CE → 2026), culture, languages, elections, and earth sciences on one open
+            map with verifiable citations, Creative Commons licensing, and a live MCP API.
           </p>
 
           <div className="mt-6 flex flex-wrap items-center gap-3">

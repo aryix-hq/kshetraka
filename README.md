@@ -1,7 +1,9 @@
 # Kshetraka Atlas
 
-An open-source, modular, interactive **visual wiki and encyclopedia of India** — mapping regional culture, art forms, languages, earth sciences, and historical eras on an Albers Equal-Area Canvas 2D map hosted on Cloudflare Edge.
+An open-source, modular **Open Knowledge Atlas of India** — an interconnected, time-aware geographic knowledge system for culture, art forms, languages, elections, earth sciences, and historical eras (`300 CE → 2026`) on an Albers Equal-Area Canvas 2D map hosted on Cloudflare Edge.
 
+- **Live Atlas**: [`https://www.kshetraka.in`](https://www.kshetraka.in)
+- **MCP Endpoint & Guide**: [`/mcp`](https://www.kshetraka.in/mcp) · `https://www.kshetraka.in/api/mcp`
 - **Repository**: [`https://github.com/aryix-hq/kshetraka`](https://github.com/aryix-hq/kshetraka)
 - **Operating Entity**: **[ARYIX](https://www.aryix.co.in/)**
 - **Contact**: `contact@aryix.co.in`
@@ -14,7 +16,18 @@ An open-source, modular, interactive **visual wiki and encyclopedia of India** �
 - **Pure-Data JSON Plugins**: Add new regional datasets (`manifest.json` + `data.json`, zero TypeScript/React code required) under `src/plugins/`. Supports both `evergreen` (e.g., `art-forms`, `stones-and-rocks`) and `time-series` (e.g., `polities`, `languages`) modes.
 - **Unified Indexed Search (`⌘K`)**: Instant client-side search across districts, historical aliases, polities, and themes.
 - **Colorblind-Safe Archival Cartography**: 12 qualitative tokens (`Okabe-Ito` / `Paul Tol`), Dark (`Archival Obsidian`) & Light (`Archival Vellum`) themes, and `>= 44×44px` touch targets across desktop, tablet, and mobile.
-- **Automated Verification Gates**: Every PR is verified by `verify:schema`, `verify:licenses`, `verify:sources`, `verify:geo`, and `verify:bundle`.
+- **Automated Verification Gates**: Every PR is verified by `verify:schema`, `verify:licenses`, `verify:sources`, `verify:geo`, `verify:elections`, `verify:completeness`, `verify:bundle`, and Playwright E2E tests.
+- **Open-Data Infrastructure (`/api/mcp`)**: Stateless JSON-RPC 2.0 Model Context Protocol endpoint so educators, researchers, and AI applications can query Kshetraka datasets directly under `CC BY 4.0`.
+
+---
+
+## Contribute Without Writing Code
+
+Historians, geographers, linguists, and researchers can contribute directly via GitHub Issue templates:
+- [Submit a District Correction or Record](https://github.com/aryix-hq/kshetraka/issues/new?template=data-correction.yml)
+- [Propose a New Dataset Plugin (`good first issue`)](https://github.com/aryix-hq/kshetraka/issues/new?template=dataset-submission.yml)
+- [Report a Bug](https://github.com/aryix-hq/kshetraka/issues/new?template=bug-report.yml)
+- [Security Policy (`SECURITY.md`)](./SECURITY.md)
 
 ---
 
