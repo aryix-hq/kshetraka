@@ -212,14 +212,6 @@ export function InfoPages({ route, onClose }: InfoPagesProps) {
                   Support via Razorpay →
                 </a>
                 <a
-                  href="https://pages.razorpay.com/pl_UFuViOX7Vqp0un/view"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex min-h-11 items-center rounded-lg border border-[var(--border-strong)] bg-elevated px-4 text-xs font-semibold text-primary hover:bg-subtle"
-                >
-                  Pay Now (Hosted Checkout)
-                </a>
-                <a
                   href="https://github.com/aryix-hq/kshetraka"
                   target="_blank"
                   rel="noopener noreferrer"
