@@ -1,0 +1,35 @@
+{
+  "id": "ports-and-trade-routes",
+  "domain": "ports-and-trade-routes",
+  "temporalMode": "evergreen",
+  "name": "Historic Ports & Maritime Trade Gateways",
+  "description": "Ancient Indo-Roman emporia, medieval spice ports, colonial presidencies, and modern major seaports along India's coastline.",
+  "cardLayout": "thematic-kv",
+  "keywords": [
+    "ports",
+    "trade routes",
+    "maritime",
+    "silk route",
+    "spice route",
+    "harbours",
+    "ncert"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kshetraka Atlas Curators (factual references: NCERT History & Geography)",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "ncert-history",
+      "pageOrSection": "Classes VI–XII factual index",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "ncert-geography",
+      "pageOrSection": "Classes VI–XII ports & trade",
+      "confidence": "high"
+    }
+  ]
+}

@@ -23,6 +23,60 @@ export interface YearChronicle {
 }
 
 export const DOMAIN_STORIES: Record<string, DomainStory> = {
+  "archaeological-sites": {
+    domain: "archaeological-sites",
+    thesis:
+      "From Harappan brick cities and Mauryan pillars to medieval temple capitals and freedom-movement landmarks, India's built memory traces five millennia across modern districts.",
+    calloutStat: "35",
+    calloutLabel: "Site Districts Mapped",
+    tourStops: [
+      {
+        regionId: "IN-24-468",
+        title: "Dholavira, Rann of Kutch",
+        story: "A major Harappan city renowned for precision stone masonry and sophisticated rainwater harvesting reservoirs.",
+        narrationText: "Dholavira in the Rann of Kutch was a major Harappan city renowned for stone masonry and rainwater harvesting reservoirs."
+      },
+      {
+        regionId: "IN-10-230",
+        title: "Pataliputra (Patna)",
+        story: "Imperial capital of Magadha, the Mauryas, and the Guptas at the confluence of the Ganga and Son.",
+        narrationText: "Pataliputra served as the imperial capital of Magadha, the Mauryas, and the Guptas along the Ganga."
+      },
+      {
+        regionId: "IN-29-565",
+        title: "Hampi (Vijayanagara)",
+        story: "Boulder-strewn capital of the Vijayanagara Empire along the Tungabhadra river.",
+        narrationText: "Hampi was the monumental capital of the Vijayanagara Empire along the Tungabhadra river."
+      }
+    ]
+  },
+  "ports-and-trade-routes": {
+    domain: "ports-and-trade-routes",
+    thesis:
+      "Monsoon winds linked India's western and eastern coasts to Mesopotamia, Rome, Arabia, and Southeast Asia—transforming port cities into hubs of spice, silk, and cultural exchange.",
+    calloutStat: "16",
+    calloutLabel: "Port Districts Mapped",
+    tourStops: [
+      {
+        regionId: "IN-24-488",
+        title: "Bharuch (Barygaza)",
+        story: "Ancient estuarine gateway on the Narmada connecting inland trade routes to the Arabian Sea.",
+        narrationText: "Bharuch, known in ancient maritime logs as Barygaza, linked central India to Arabian Sea trade."
+      },
+      {
+        regionId: "IN-32-595",
+        title: "Muziris & Kochi",
+        story: "Historic Malabar Coast emporium famed for black pepper and maritime exchange across the Indian Ocean.",
+        narrationText: "Muziris and Kochi anchored the Malabar Coast spice trade across the Indian Ocean."
+      },
+      {
+        regionId: "IN-34-635",
+        title: "Arikamedu (Puducherry)",
+        story: "Coromandel archaeological port yielding Roman amphorae, beads, and Indo-Mediterranean trade evidence.",
+        narrationText: "Arikamedu near Puducherry reveals Indo-Mediterranean trade links through Roman amphorae and glass beads."
+      }
+    ]
+  },
   polities: {
     domain: "polities",
     thesis:
