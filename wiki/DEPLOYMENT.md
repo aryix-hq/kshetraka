@@ -2,42 +2,42 @@
 
 > **Custodian**: DevOps & Platform Lead  
 > **Repository**: `https://github.com/aryix-hq/kshetraka`  
-> **Status**: Living Deployment Specification (v2.2)  
-> **Target Platform**: Cloudflare Pages + Cloudflare D1 + Cloudflare R2 (`media.<domain>`)
+> **Status**: Living Deployment Specification (v2.3 — aligned with `wrangler.toml`)  
+> **Target Platform**: Cloudflare Workers with Static Assets (`[assets]`) + Cloudflare R2 (`kshetraka`)
 
 ---
 
-## 1. Hosting Strategy: Cloudflare-First ($0 Free Tier Baseline)
+## 1. Hosting Strategy: Cloudflare Workers + Static Assets + R2
 
-| Layer | Cloudflare Service | Purpose | Cost |
+| Layer | Cloudflare Service | Status | Purpose |
 | :--- | :--- | :--- | :--- |
-| **Static Frontend & TopoJSON** | **Cloudflare Pages** | Serves Vite React bundle + `india-regions.topojson` with Brotli compression & global edge caching | ₹0 / $0 |
-| **PR Previews** | **Cloudflare Pages Previews** | Automatic immutable preview URL (`<branch>.kshetraka.pages.dev`) on every GitHub PR | ₹0 / $0 |
-| **Daily Quiz & MCP APIs (Phase 3/4)** | **Cloudflare Pages Functions + D1 (FTS5)** | Atomic SQL counters (`/api/quiz/submit`), zero-login correction queue, and stateless Streamable HTTP MCP (`/api/mcp`). Daily quiz reads are 100% static (`0` Worker calls). | ₹0 / $0 |
-| **Media Assets (Phase 2B+)** | **Cloudflare R2 (`media.<domain>`)** | Content-addressed `.webm` Opus + `.m4a` AAC audio, landmark thumbnails, and large Wave 4 shards behind explicit Zone Cache Rules & `Range` CORS (`ExposeHeaders`). | ₹0 / $0 (10 GB free) |
-| **Telemetry** | **Cloudflare Web Analytics** | Cookieless, DPDP 2023 compliant traffic analytics | ₹0 / $0 |
+| **Static Frontend & TopoJSON** | **Workers Static Assets (`[assets]`)** | **Live** | Serves Vite React bundle (`./dist`), `india-regions.topo.json`, and generated JSON/SSG shells with `html_handling = "drop-trailing-slash"`. |
+| **PR Previews** | **Workers Previews (`[previews]`)** | **Configured** | Branch preview deployments for PR review. |
+| **MCP & Media Proxy APIs** | **Cloudflare Worker (`functions/worker.ts`)** | **Live** | Routes `/api/*` first (`run_worker_first = ["/api/*"]`): stateless Streamable HTTP MCP (`/api/mcp`) and R2 media proxy (`/api/media/*`). |
+| **Media Assets** | **Cloudflare R2 (`MEDIA_BUCKET = "kshetraka"`)** | **Live** | Content-addressed `.m4a` audio narration clips and future mirrored media. |
+| **Quiz & Corrections Storage** | **Cloudflare D1 (`DB`)** | **Planned** | Commented out in `wrangler.toml`. Today, quiz streaks use `localStorage` and corrections open a pre-filled GitHub issue template (`/api/quiz/submit` and `/api/correct-data` are not yet implemented). |
+| **Analytics & Consent** | **GTM (`GTM-PZWKHGGG`) Consent Mode v2** | **Live (denied default)** | `public/gtm-init.js` sets all Consent Mode v2 storage keys to `"denied"`. No Cookiebot CMP script is currently loaded. |
 
 ---
 
 ## 2. Local Development & Preview Commands
 
 ```bash
-# 1. Install dependencies
+# 1. Install dependencies (Node.js 22+ required)
 npm install
 
 # 2. Run local dev server
 npm run dev
 
-# 3. Run all 5 mandatory pre-PR verification gates
-npm run verify:schema
-npm run verify:licenses
-npm run verify:sources
-npm run verify:geo
-npm run verify:bundle
-npm run build
+# 3. Run all verification gates, build, and bundle checks
+npm run verify:all
+npm run qa:themes
 
-# 4. Local Cloudflare Pages / Workers preview via Wrangler
-npx wrangler pages dev dist
+# 4. Run Playwright E2E tests
+npm run test:e2e
+
+# 5. Local Cloudflare Worker preview via Wrangler
+npx wrangler dev
 ```
 
 ---
