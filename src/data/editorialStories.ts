@@ -77,31 +77,55 @@ export const DOMAIN_STORIES: Record<string, DomainStory> = {
       }
     ]
   },
-  "energy-and-infrastructure": {
-    domain: "energy-and-infrastructure",
-    thesis:
-      "Exact district locations of India's major dams, hydroelectric stations, nuclear power reactors, mineral mines, and flagship factories — clearly tagging facilities under construction.",
-    calloutStat: "42",
+  "dams-and-hydro": {
+    domain: "dams-and-hydro",
+    thesis: "Exact district locations of India's operational and under-construction dams, reservoirs, and hydroelectric power stations across Himalayan and peninsular river basins.",
+    calloutStat: "18",
     calloutLabel: "Exact Districts Mapped",
     tourStops: [
-      {
-        regionId: "IN-05-059",
-        title: "Tehri Dam & Hydro Complex",
-        story: "India's tallest rockfill dam (260.5 m) on the Bhagirathi generating 1,000 MW+ of hydropower.",
-        narrationText: "Tehri Dam in Uttarakhand is India's tallest rockfill dam, generating over 1,000 megawatts on the Bhagirathi."
-      },
-      {
-        regionId: "IN-33-628",
-        title: "Kudankulam Nuclear Plant",
-        story: "India's largest nuclear power site with Units 1–2 operational and Units 3–6 under construction.",
-        narrationText: "Kudankulam in Tirunelveli is India's largest nuclear site, with four additional units under construction."
-      },
-      {
-        regionId: "IN-24-474",
-        title: "Dholera Semiconductor Fab (UC)",
-        story: "India's first commercial semiconductor wafer fabrication facility currently under construction.",
-        narrationText: "Dholera in Ahmadabad district is home to India's first commercial semiconductor fab under construction."
-      }
+      { regionId: "IN-05-059", title: "Tehri Dam (260.5 m)", story: "India's tallest rockfill dam on the Bhagirathi.", narrationText: "Tehri Dam in Uttarakhand is India's tallest rockfill dam." },
+      { regionId: "IN-18-308", title: "Subansiri Lower HEP (UC)", story: "2,000 MW gravity dam in the Eastern Himalayas under construction.", narrationText: "Subansiri Lower is a 2,000 megawatt hydroelectric project under construction." }
+    ]
+  },
+  "power-plants": {
+    domain: "power-plants",
+    thesis: "Exact district locations of India's nuclear reactors (operational & under construction), super thermal stations, and mega solar/wind renewable parks.",
+    calloutStat: "18",
+    calloutLabel: "Exact Districts Mapped",
+    tourStops: [
+      { regionId: "IN-33-628", title: "Kudankulam NPP", story: "India's largest nuclear power site with four units under construction.", narrationText: "Kudankulam in Tirunelveli is India's largest nuclear power site." },
+      { regionId: "IN-08-113", title: "Bhadla Solar Park", story: "One of the world's largest solar parks spanning 2,245 MW in Jodhpur.", narrationText: "Bhadla Solar Park in Jodhpur is one of the largest solar complexes in the world." }
+    ]
+  },
+  "major-mines": {
+    domain: "major-mines",
+    thesis: "Exact district locations of India's flagship coal, iron ore, gold, copper, diamond, uranium, bauxite, lignite, zinc–lead, and petroleum extraction sites.",
+    calloutStat: "18",
+    calloutLabel: "Exact Districts Mapped",
+    tourStops: [
+      { regionId: "IN-20-354", title: "Jharia Coalfield", story: "India's premier prime coking coal belt in Dhanbad.", narrationText: "Jharia Coalfield in Dhanbad supplies prime coking coal to steel plants." },
+      { regionId: "IN-23-426", title: "Panna Diamond Mine", story: "India's sole mechanized diamond mine in a kimberlite pipe.", narrationText: "Majhgawan in Panna is India's sole mechanized diamond mine." }
+    ]
+  },
+  "major-factories": {
+    domain: "major-factories",
+    thesis: "Exact district locations of India's steel plants, refineries, aerospace hubs, rail factories, auto/EV clusters, petrochemicals, and semiconductor fabs.",
+    calloutStat: "18",
+    calloutLabel: "Exact Districts Mapped",
+    tourStops: [
+      { regionId: "IN-20-357", title: "Tata Steel Jamshedpur", story: "India's first integrated private steel plant founded in 1907.", narrationText: "Tata Steel Jamshedpur is India's first integrated private steel plant." },
+      { regionId: "IN-24-474", title: "Dholera Semiconductor Fab (UC)", story: "India's first commercial wafer fab under construction.", narrationText: "Dholera hosts India's first commercial semiconductor fab under construction." }
+    ]
+  },
+  "historic-battles": {
+    domain: "historic-battles",
+    thesis: "From Kalinga and Tarain to Panipat, Plassey, the 1857 Rebellion, Kohima, and Kargil — decisive battles and wars mapped to their exact modern districts.",
+    calloutStat: "22",
+    calloutLabel: "Battlefields Mapped",
+    tourStops: [
+      { regionId: "IN-06-075", title: "Three Battles of Panipat", story: "1526, 1556, and 1761 — three clashes that repeatedly reshaped North Indian rule.", narrationText: "Panipat hosted three decisive battles in 1526, 1556, and 1761." },
+      { regionId: "IN-19-336", title: "Battle of Plassey (1757)", story: "Inaugurated East India Company political rule in Bengal.", narrationText: "The Battle of Plassey in 1757 inaugurated East India Company rule in Bengal." },
+      { regionId: "IN-01-004", title: "Kargil War (1999)", story: "High-altitude conflict along the Dras–Kargil ridgelines.", narrationText: "Kargil and Dras witnessed the high-altitude 1999 conflict." }
     ]
   },
   "archaeological-sites": {

@@ -1239,6 +1239,198 @@
           "confidence": "high"
         }
       ]
+    },
+    "IN-29-575": {
+      "regionId": "IN-29-575",
+      "primaryCategoryId": "modern-port",
+      "summary": "New Mangalore Port (Dakshina Kannada, KA): Major deep-water all-weather port handling petroleum, iron ore, and coffee exports.",
+      "tags": [
+        "New Mangalore Port",
+        "Maritime Port"
+      ],
+      "keywords": [
+        "new mangalore port",
+        "port"
+      ],
+      "details": {
+        "portName": "New Mangalore Port",
+        "periodType": "Modern Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Major Ports of India",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-550": {
+      "regionId": "IN-28-550",
+      "primaryCategoryId": "modern-port",
+      "summary": "Krishnapatnam Port (Nellore, AP): Deep-water eastern seaport serving thermal coal, container, and agri-cargo corridors.",
+      "tags": [
+        "Krishnapatnam Port",
+        "Maritime Port"
+      ],
+      "keywords": [
+        "krishnapatnam port",
+        "port"
+      ],
+      "details": {
+        "portName": "Krishnapatnam Port",
+        "periodType": "Modern Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Major Ports of India",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-388": {
+      "regionId": "IN-21-388",
+      "primaryCategoryId": "modern-port",
+      "summary": "Gopalpur Port (Ganjam, OD): Deep-draft Bay of Bengal port handling mineral ores and industrial bulk cargo.",
+      "tags": [
+        "Gopalpur Port",
+        "Maritime Port"
+      ],
+      "keywords": [
+        "gopalpur port",
+        "port"
+      ],
+      "details": {
+        "portName": "Gopalpur Port",
+        "periodType": "Modern Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Major Ports of India",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-479": {
+      "regionId": "IN-24-479",
+      "primaryCategoryId": "ancient-port",
+      "summary": "Veraval & Prabhas Patan (Junagadh/Gir Somnath, GJ): Historic Arabian Sea fishing and maritime trade port linked to Somnath.",
+      "tags": [
+        "Veraval Port",
+        "Maritime Port"
+      ],
+      "keywords": [
+        "veraval port",
+        "port"
+      ],
+      "details": {
+        "portName": "Veraval Port",
+        "periodType": "Ancient Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Major Ports of India",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-481": {
+      "regionId": "IN-24-481",
+      "primaryCategoryId": "colonial-medieval-port",
+      "summary": "Bhavnagar & Ghogha Port (Bhavnagar, GJ): Historic Gulf of Khambhat trade port and modern Ro-Ro ferry terminal.",
+      "tags": [
+        "Bhavnagar Port",
+        "Maritime Port"
+      ],
+      "keywords": [
+        "bhavnagar port",
+        "port"
+      ],
+      "details": {
+        "portName": "Bhavnagar Port",
+        "periodType": "Colonial Medieval Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Major Ports of India",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-528": {
+      "regionId": "IN-27-528",
+      "primaryCategoryId": "colonial-medieval-port",
+      "summary": "Ratnagiri & Dabhol Coast (MH): Historic Konkan maritime anchorages linking Deccan passes to Arabian Sea shipping.",
+      "tags": [
+        "Ratnagiri / Dabhol",
+        "Maritime Port"
+      ],
+      "keywords": [
+        "ratnagiri / dabhol",
+        "port"
+      ],
+      "details": {
+        "portName": "Ratnagiri / Dabhol",
+        "periodType": "Colonial Medieval Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Major Ports of India",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-520": {
+      "regionId": "IN-27-520",
+      "primaryCategoryId": "modern-port",
+      "summary": "Jawaharlal Nehru Port (JNPT / Nhava Sheva, Raigad, MH): India premier container port handling over half of major-port container traffic.",
+      "tags": [
+        "JNPT / Nhava Sheva",
+        "Maritime Port"
+      ],
+      "keywords": [
+        "jnpt / nhava sheva",
+        "port"
+      ],
+      "details": {
+        "portName": "JNPT / Nhava Sheva",
+        "periodType": "Modern Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Major Ports of India",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-35-640": {
+      "regionId": "IN-35-640",
+      "primaryCategoryId": "modern-port",
+      "summary": "Port Blair Harbour (South Andaman): Strategic Bay of Bengal maritime hub along international Malacca shipping lanes.",
+      "tags": [
+        "Port Blair Port",
+        "Maritime Port"
+      ],
+      "keywords": [
+        "port blair port",
+        "port"
+      ],
+      "details": {
+        "portName": "Port Blair Port",
+        "periodType": "Modern Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Major Ports of India",
+          "confidence": "high"
+        }
+      ]
     }
   }
 }

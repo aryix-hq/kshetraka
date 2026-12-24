@@ -464,9 +464,10 @@ export function App() {
 
   const showSubcontinentNeighbors = Boolean(
     activeManifest &&
-      ((activeManifest.domain === "polities" && (activeManifest.year ?? 2026) < 1947) ||
+      (activeManifest.domain === "polities" ||
         activeManifest.domain === "archaeological-sites" ||
-        activeManifest.domain === "physiography-and-passes")
+        activeManifest.domain === "physiography-and-passes" ||
+        activeManifest.domain === "historic-battles")
   );
 
   useEffect(() => {

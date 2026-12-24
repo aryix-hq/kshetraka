@@ -1,0 +1,30 @@
+{
+  "id": "dams-and-hydro",
+  "domain": "dams-and-hydro",
+  "temporalMode": "evergreen",
+  "name": "Dams & Hydroelectric Projects",
+  "description": "Exact district locations of India major operational and under-construction dams, reservoirs, and hydroelectric power stations.",
+  "cardLayout": "thematic-kv",
+  "reviewStatus": "curated",
+  "lastVerifiedAt": "2026-12-24",
+  "keywords": [
+    "dams",
+    "hydroelectric",
+    "reservoirs",
+    "irrigation",
+    "under construction"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kshetraka Atlas Curators (CWC / CEA public references)",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "moes-india",
+      "pageOrSection": "National Register of Large Dams / CEA",
+      "confidence": "high"
+    }
+  ]
+}
