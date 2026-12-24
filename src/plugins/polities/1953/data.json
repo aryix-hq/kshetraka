@@ -139,10 +139,10 @@
       "paletteToken": "peacock-teal"
     },
     "entity-madras-state-part-a": {
-      "id": "entity-madras-state-part-a",
       "name": "Madras State (Part A)",
       "category": "part-a",
-      "paletteToken": "peacock-teal"
+      "paletteToken": "peacock-teal",
+      "polityId": "entity-madras-state-part-a"
     },
     "entity-french-india-pondicherry": {
       "polityId": "entity-french-india-pondicherry",
@@ -159,112 +159,112 @@
       "paletteToken": "deccan-slate"
     },
     "entity-hyderabad-state-part-b": {
-      "id": "entity-hyderabad-state-part-b",
       "name": "Hyderabad State (Part B)",
       "category": "princely-integrated",
-      "paletteToken": "sandstone-rose"
+      "paletteToken": "sandstone-rose",
+      "polityId": "entity-hyderabad-state-part-b"
     },
     "entity-bombay-state-part-a": {
-      "id": "entity-bombay-state-part-a",
       "name": "Bombay State (Part A)",
       "category": "part-a",
-      "paletteToken": "ochre-saffron"
+      "paletteToken": "ochre-saffron",
+      "polityId": "entity-bombay-state-part-a"
     },
     "entity-saurashtra-state-part-b": {
-      "id": "entity-saurashtra-state-part-b",
       "name": "Saurashtra State (Part B)",
       "category": "princely-integrated",
-      "paletteToken": "marigold-amber"
+      "paletteToken": "marigold-amber",
+      "polityId": "entity-saurashtra-state-part-b"
     },
     "entity-kutch-state-part-c": {
-      "id": "entity-kutch-state-part-c",
       "name": "Kutch State (Part C)",
       "category": "part-c",
-      "paletteToken": "deccan-slate"
+      "paletteToken": "deccan-slate",
+      "polityId": "entity-kutch-state-part-c"
     },
     "entity-andhra-state-part-a": {
-      "id": "entity-andhra-state-part-a",
       "name": "Andhra State (Part A, Oct 1953)",
       "category": "part-a",
-      "paletteToken": "turmeric-gold"
+      "paletteToken": "turmeric-gold",
+      "polityId": "entity-andhra-state-part-a"
     },
     "entity-mysore-state-part-b": {
-      "id": "entity-mysore-state-part-b",
       "name": "Mysore State (Part B)",
       "category": "princely-integrated",
-      "paletteToken": "ganga-cobalt"
+      "paletteToken": "ganga-cobalt",
+      "polityId": "entity-mysore-state-part-b"
     },
     "entity-coorg-state-part-c": {
-      "id": "entity-coorg-state-part-c",
       "name": "Coorg State (Part C)",
       "category": "part-c",
-      "paletteToken": "coral-rust"
+      "paletteToken": "coral-rust",
+      "polityId": "entity-coorg-state-part-c"
     },
     "entity-travancore-cochin-part-b": {
-      "id": "entity-travancore-cochin-part-b",
       "name": "Travancore-Cochin (Part B)",
       "category": "princely-integrated",
-      "paletteToken": "cardamom-sage"
+      "paletteToken": "cardamom-sage",
+      "polityId": "entity-travancore-cochin-part-b"
     },
     "entity-madhya-pradesh-part-a": {
-      "id": "entity-madhya-pradesh-part-a",
       "name": "Madhya Pradesh (Part A)",
       "category": "part-a",
-      "paletteToken": "cardamom-sage"
+      "paletteToken": "cardamom-sage",
+      "polityId": "entity-madhya-pradesh-part-a"
     },
     "entity-madhya-bharat-part-b": {
-      "id": "entity-madhya-bharat-part-b",
       "name": "Madhya Bharat (Part B)",
       "category": "princely-integrated",
-      "paletteToken": "indus-cerulean"
+      "paletteToken": "indus-cerulean",
+      "polityId": "entity-madhya-bharat-part-b"
     },
     "entity-vindhya-pradesh-part-c": {
-      "id": "entity-vindhya-pradesh-part-c",
       "name": "Vindhya Pradesh (Part C)",
       "category": "part-c",
-      "paletteToken": "sandstone-rose"
+      "paletteToken": "sandstone-rose",
+      "polityId": "entity-vindhya-pradesh-part-c"
     },
     "entity-bhopal-state-part-c": {
-      "id": "entity-bhopal-state-part-c",
       "name": "Bhopal State (Part C)",
       "category": "part-c",
-      "paletteToken": "vermilion-terracotta"
+      "paletteToken": "vermilion-terracotta",
+      "polityId": "entity-bhopal-state-part-c"
     },
     "entity-pepsu-part-b": {
-      "id": "entity-pepsu-part-b",
       "name": "PEPSU (Part B)",
       "category": "princely-integrated",
-      "paletteToken": "vermilion-terracotta"
+      "paletteToken": "vermilion-terracotta",
+      "polityId": "entity-pepsu-part-b"
     },
     "entity-ajmer-state-part-c": {
-      "id": "entity-ajmer-state-part-c",
       "name": "Ajmer State (Part C)",
       "category": "part-c",
-      "paletteToken": "ganga-cobalt"
+      "paletteToken": "ganga-cobalt",
+      "polityId": "entity-ajmer-state-part-c"
     },
     "entity-bilaspur-state-part-c": {
-      "id": "entity-bilaspur-state-part-c",
       "name": "Bilaspur State (Part C)",
       "category": "part-c",
-      "paletteToken": "marigold-amber"
+      "paletteToken": "marigold-amber",
+      "polityId": "entity-bilaspur-state-part-c"
     },
     "entity-uttar-pradesh-part-a": {
-      "id": "entity-uttar-pradesh-part-a",
       "name": "Uttar Pradesh (Part A)",
       "category": "part-a",
-      "paletteToken": "ganga-cobalt"
+      "paletteToken": "ganga-cobalt",
+      "polityId": "entity-uttar-pradesh-part-a"
     },
     "entity-bihar-part-a": {
-      "id": "entity-bihar-part-a",
       "name": "Bihar (Part A)",
       "category": "part-a",
-      "paletteToken": "turmeric-gold"
+      "paletteToken": "turmeric-gold",
+      "polityId": "entity-bihar-part-a"
     },
     "entity-punjab-part-a": {
-      "id": "entity-punjab-part-a",
       "name": "Punjab (Part A)",
       "category": "part-a",
-      "paletteToken": "cardamom-sage"
+      "paletteToken": "cardamom-sage",
+      "polityId": "entity-punjab-part-a"
     }
   },
   "stateDefaults": {

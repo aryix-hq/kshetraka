@@ -73,6 +73,69 @@ export function DynamicLegend({
     );
   }
 
+  const TIER_LABELS: Record<string, string> = {
+    "part-a": "Part A States",
+    "princely-integrated": "Part B / Princely States",
+    "part-c": "Part C States",
+    "part-d": "Part D / Territories",
+    "union-territory": "Union Territories",
+    "state": "States",
+    "foreign-enclave": "Foreign Enclaves",
+    "protectorate": "Protectorates",
+    "disputed": "Disputed / Special",
+    "british-province": "British Provinces",
+    "princely-state": "Princely States",
+    "empire": "Empires & Kingdoms"
+  };
+
+  const tierOrder = Object.keys(TIER_LABELS);
+  const distinctCategories = new Set(items.map((i) => i.category).filter(Boolean));
+  const useGroupedTiers = distinctCategories.size >= 2 && items.length >= 8;
+
+  const groupedItems = useGroupedTiers
+    ? Array.from(
+        items.reduce((acc, item) => {
+          const key = item.category || "other";
+          const list = acc.get(key) ?? [];
+          list.push(item);
+          acc.set(key, list);
+          return acc;
+        }, new Map<string, LegendItem[]>())
+      ).sort(([a], [b]) => {
+        const ia = tierOrder.indexOf(a);
+        const ib = tierOrder.indexOf(b);
+        return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+      })
+    : [["all", items] as [string, LegendItem[]]];
+
+  const renderItem = (item: LegendItem) => {
+    const isSelected = activeFilterIds.has(item.id);
+    const isDimmed = activeFilterIds.size > 0 && !isSelected;
+    return (
+      <li key={item.id}>
+        <button
+          type="button"
+          onClick={() => onToggleFilter(item.id)}
+          aria-pressed={isSelected}
+          className={`flex min-h-11 w-full items-center gap-2.5 rounded-lg px-2 py-1 text-left text-xs transition ${
+            isSelected
+              ? "bg-subtle font-semibold text-primary ring-1 ring-[var(--accent-primary)]"
+              : isDimmed
+                ? "text-muted opacity-60 hover:bg-subtle/60"
+                : "text-secondary hover:bg-subtle"
+          }`}
+        >
+          <span
+            aria-hidden="true"
+            className="h-3.5 w-3.5 shrink-0 rounded-sm border border-[var(--border-strong)]"
+            style={{ backgroundColor: item.color }}
+          />
+          <span className="truncate">{item.label}</span>
+        </button>
+      </li>
+    );
+  };
+
   return (
     <aside
       aria-label="Map Legend"
@@ -101,41 +164,24 @@ export function DynamicLegend({
 
       {!isCollapsed && (
         <div className="relative mt-2">
-          <ul className="max-h-40 space-y-1 overflow-y-auto pr-1">
-        {items.map((item) => {
-          const isSelected = activeFilterIds.has(item.id);
-          const isDimmed = activeFilterIds.size > 0 && !isSelected;
-          return (
-            <li key={item.id}>
-              <button
-                type="button"
-                onClick={() => onToggleFilter(item.id)}
-                aria-pressed={isSelected}
-                className={`flex min-h-11 w-full items-center gap-2.5 rounded-lg px-2 py-1 text-left text-xs transition ${
-                  isSelected
-                    ? "bg-subtle font-semibold text-primary ring-1 ring-[var(--accent-primary)]"
-                    : isDimmed
-                      ? "text-muted opacity-60 hover:bg-subtle/60"
-                      : "text-secondary hover:bg-subtle"
-                }`}
-              >
-                <span
-                  aria-hidden="true"
-                  className="h-3.5 w-3.5 shrink-0 rounded-sm border border-[var(--border-strong)]"
-                  style={{ backgroundColor: item.color }}
-                />
-                <span className="truncate">{item.label}</span>
-              </button>
-            </li>
-          );
-        })}
-        </ul>
-        {items.length > 5 && (
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute right-0 bottom-0 left-0 h-5 bg-gradient-to-t from-surface to-transparent"
-          />
-        )}
+          <div className="max-h-48 space-y-2.5 overflow-y-auto pr-1">
+            {groupedItems.map(([key, group]) => (
+              <section key={key} aria-label={TIER_LABELS[key] ?? "Legend items"}>
+                {useGroupedTiers && (
+                  <h3 className="mb-1 px-2 text-[10px] font-semibold uppercase tracking-wider text-muted">
+                    {TIER_LABELS[key] ?? key.replace(/-/g, " ")} ({group.length})
+                  </h3>
+                )}
+                <ul className="space-y-1">{group.map(renderItem)}</ul>
+              </section>
+            ))}
+          </div>
+          {items.length > 5 && (
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute right-0 bottom-0 left-0 h-5 bg-gradient-to-t from-surface to-transparent"
+            />
+          )}
         </div>
       )}
     </aside>
