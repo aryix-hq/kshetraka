@@ -338,10 +338,9 @@ export function App() {
     return { topology: domainGeo.topology, fills, meta: domainGeo.meta };
   }, [domainGeo, activeManifest?.id, legendItems, activeFilterIds]);
 
-  const isHistoricPolity =
-    activeManifest?.domain === "polities" &&
-    typeof activeManifest.year === "number" &&
-    activeManifest.year <= 1972;
+  // Use crisp canonical 641-district india-regions.topo.json for all polities
+  // (dissolved polities/*.topo.json had 68-80 unclosed rings / self-crossing spikes).
+  const isHistoricPolity = false;
 
   useEffect(() => {
     if (!isHistoricPolity || !activeManifest) {
