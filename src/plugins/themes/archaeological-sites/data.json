@@ -1,0 +1,1946 @@
+{
+  "coverageMode": "partial",
+  "categories": {
+    "harappan": {
+      "categoryId": "harappan",
+      "label": "Indus / Harappan Cities",
+      "paletteToken": "marigold-amber"
+    },
+    "ancient-buddhist": {
+      "categoryId": "ancient-buddhist",
+      "label": "Ancient & Buddhist Centres",
+      "paletteToken": "peacock-teal"
+    },
+    "medieval-classical": {
+      "categoryId": "medieval-classical",
+      "label": "Classical & Medieval Capitals",
+      "paletteToken": "ganga-cobalt"
+    },
+    "modern-freedom": {
+      "categoryId": "modern-freedom",
+      "label": "Freedom Movement & Modern",
+      "paletteToken": "vermilion-terracotta"
+    }
+  },
+  "stateDefaults": {
+    "IN-03": {
+      "primaryCategoryId": "modern-freedom",
+      "summary": "Jallianwala Bagh, in Amritsar, is historically significant for the 1919 massacre where British troops fired on unarmed protesters, highlighting colonial brutality and fueling Indian independence movement.",
+      "tags": [
+        "Jallianwala Bagh"
+      ],
+      "keywords": [
+        "jallianwala bagh"
+      ],
+      "details": {
+        "siteName": "Jallianwala Bagh",
+        "relatedSites": "Jallianwala Bagh",
+        "eraGroup": "Modern Freedom"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VIII (p.72-79)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class X (p.69-76)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Panipat, a site of three significant battles, symbolizes India's military history and the clash of empires.",
+      "tags": [
+        "Panipat"
+      ],
+      "keywords": [
+        "panipat"
+      ],
+      "details": {
+        "siteName": "Panipat",
+        "relatedSites": "Panipat",
+        "eraGroup": "Medieval Classical"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VIII (p.60-69)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.124-133)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.99-106)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Red Fort, built in 1638 by Shah Jahan, is historically significant in India as the site of the Mughal Empire's power and the location of the Indian Rebellion of 1857.",
+      "tags": [
+        "Red Fort"
+      ],
+      "keywords": [
+        "red fort"
+      ],
+      "details": {
+        "siteName": "Red Fort",
+        "relatedSites": "Red Fort",
+        "eraGroup": "Medieval Classical"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VII (p.11-20)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.123-131)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.76-81)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08": {
+      "primaryCategoryId": "harappan",
+      "summary": "Kalibangan, in Rajasthan, is significant for its Harappan-era archaeological findings, providing insights into ancient Indian civilization's urban planning and trade.",
+      "tags": [
+        "Kalibangan"
+      ],
+      "keywords": [
+        "kalibangan"
+      ],
+      "details": {
+        "siteName": "Kalibangan",
+        "relatedSites": "Kalibangan",
+        "eraGroup": "Harappan"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.41-50)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.2-11)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.12-20)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09": {
+      "primaryCategoryId": "modern-freedom",
+      "summary": "Meerut, located in northern India, has historical significance as a site of ancient battles and a major railway junction, playing a role in India's struggle for independence.",
+      "tags": [
+        "Meerut"
+      ],
+      "keywords": [
+        "meerut"
+      ],
+      "details": {
+        "siteName": "Meerut",
+        "relatedSites": "Meerut",
+        "eraGroup": "Modern Freedom"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.2-11)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.108-113)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.67-74)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10": {
+      "primaryCategoryId": "modern-freedom",
+      "summary": "Champaran, in Bihar, is historically significant for being the site of Gandhi's first major civil disobedience campaign against the British indigo plantation system in 1917.",
+      "tags": [
+        "Champaran"
+      ],
+      "keywords": [
+        "champaran"
+      ],
+      "details": {
+        "siteName": "Champaran",
+        "relatedSites": "Champaran",
+        "eraGroup": "Modern Freedom"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.28-33)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VIII (p.72-79)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class X (p.48-55)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19": {
+      "primaryCategoryId": "modern-freedom",
+      "summary": "Plassey, in West Bengal, was a pivotal 1757 battle marking British East India Company's dominance over Mughal Empire, shaping India's colonial history.",
+      "tags": [
+        "Plassey"
+      ],
+      "keywords": [
+        "plassey"
+      ],
+      "details": {
+        "siteName": "Plassey",
+        "relatedSites": "Plassey",
+        "eraGroup": "Modern Freedom"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VIII (p.52-61)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class IX (p.143-151)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.192-199)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21": {
+      "primaryCategoryId": "ancient-buddhist",
+      "summary": "Kalinga, an ancient kingdom in eastern India, is historically significant for its pivotal role in the Mauryan Empire's expansion under Ashoka, marking a shift towards Buddhism and non-violent governance.",
+      "tags": [
+        "Kalinga"
+      ],
+      "keywords": [
+        "kalinga"
+      ],
+      "details": {
+        "siteName": "Kalinga",
+        "relatedSites": "Kalinga",
+        "eraGroup": "Ancient Buddhist"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class X (p.27-32)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class X (p.121-126)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.91-100)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23": {
+      "primaryCategoryId": "ancient-buddhist",
+      "summary": "Ujjain, an ancient Indian city, is historically significant as one of the four sacred sites in Hinduism and a major center for astronomy and mathematics.",
+      "tags": [
+        "Ujjain"
+      ],
+      "keywords": [
+        "ujjain"
+      ],
+      "details": {
+        "siteName": "Ujjain",
+        "relatedSites": "Ujjain",
+        "eraGroup": "Ancient Buddhist"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.27-32)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.21-29)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.81-90)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24": {
+      "primaryCategoryId": "harappan",
+      "summary": "Dholavira, an ancient Indus Valley Civilization site in Gujarat, is historically significant for its well-planned urban layout and advanced water management system, offering insights into early urban planning and sustainability.",
+      "tags": [
+        "Dholavira"
+      ],
+      "keywords": [
+        "dholavira"
+      ],
+      "details": {
+        "siteName": "Dholavira",
+        "relatedSites": "Dholavira",
+        "eraGroup": "Harappan"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.51-60)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.2-11)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.12-20)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Ajanta, a UNESCO World Heritage site in Maharashtra, India, is historically significant for its 30 rock-cut Buddhist cave temples and monasteries, dating from the 2nd century BCE to the 6th century CE, renowned for their intricate art and sculptures.",
+      "tags": [
+        "Ajanta",
+        "Ellora"
+      ],
+      "keywords": [
+        "ajanta",
+        "ellora"
+      ],
+      "details": {
+        "siteName": "Ajanta",
+        "relatedSites": "Ajanta, Ellora",
+        "eraGroup": "Medieval Classical"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.131-140)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.141-150)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VIII (p.62-71)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Aihole, in Karnataka, India, is historically significant for its well-preserved rock-cut temples and cave monuments dating back to the 5th to 7th centuries, showcasing the evolution of Indian architecture and art.",
+      "tags": [
+        "Aihole",
+        "Badami"
+      ],
+      "keywords": [
+        "aihole",
+        "badami"
+      ],
+      "details": {
+        "siteName": "Aihole",
+        "relatedSites": "Aihole, Badami",
+        "eraGroup": "Medieval Classical"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.121-130)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.131-140)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.50-59)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Mahabalipuram, a UNESCO World Heritage site, is historically significant for its 7th-century rock-cut temples and shore sculptures, showcasing Pallava dynasty art and architecture.",
+      "tags": [
+        "Mahabalipuram",
+        "Kanchipuram"
+      ],
+      "keywords": [
+        "mahabalipuram",
+        "kanchipuram"
+      ],
+      "details": {
+        "siteName": "Mahabalipuram",
+        "relatedSites": "Mahabalipuram, Kanchipuram",
+        "eraGroup": "Medieval Classical"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.131-140)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.101-110)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.111-117)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-01": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Archaeological and historical sites from this state/UT are queued for verified district-level curation.",
+      "tags": [
+        "Historical India"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-02": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Archaeological and historical sites from this state/UT are queued for verified district-level curation.",
+      "tags": [
+        "Historical India"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-04": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Archaeological and historical sites from this state/UT are queued for verified district-level curation.",
+      "tags": [
+        "Historical India"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-05": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Archaeological and historical sites from this state/UT are queued for verified district-level curation.",
+      "tags": [
+        "Historical India"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-11": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Archaeological and historical sites from this state/UT are queued for verified district-level curation.",
+      "tags": [
+        "Historical India"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-12": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Archaeological and historical sites from this state/UT are queued for verified district-level curation.",
+      "tags": [
+        "Historical India"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-13": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Archaeological and historical sites from this state/UT are queued for verified district-level curation.",
+      "tags": [
+        "Historical India"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-14": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Archaeological and historical sites from this state/UT are queued for verified district-level curation.",
+      "tags": [
+        "Historical India"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-15": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Archaeological and historical sites from this state/UT are queued for verified district-level curation.",
+      "tags": [
+        "Historical India"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-16": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Archaeological and historical sites from this state/UT are queued for verified district-level curation.",
+      "tags": [
+        "Historical India"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-17": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Archaeological and historical sites from this state/UT are queued for verified district-level curation.",
+      "tags": [
+        "Historical India"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-18": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Archaeological and historical sites from this state/UT are queued for verified district-level curation.",
+      "tags": [
+        "Historical India"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-20": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Archaeological and historical sites from this state/UT are queued for verified district-level curation.",
+      "tags": [
+        "Historical India"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-22": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Archaeological and historical sites from this state/UT are queued for verified district-level curation.",
+      "tags": [
+        "Historical India"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-25": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Archaeological and historical sites from this state/UT are queued for verified district-level curation.",
+      "tags": [
+        "Historical India"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-26": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Archaeological and historical sites from this state/UT are queued for verified district-level curation.",
+      "tags": [
+        "Historical India"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-28": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Archaeological and historical sites from this state/UT are queued for verified district-level curation.",
+      "tags": [
+        "Historical India"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-30": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Archaeological and historical sites from this state/UT are queued for verified district-level curation.",
+      "tags": [
+        "Historical India"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-31": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Archaeological and historical sites from this state/UT are queued for verified district-level curation.",
+      "tags": [
+        "Historical India"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-32": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Archaeological and historical sites from this state/UT are queued for verified district-level curation.",
+      "tags": [
+        "Historical India"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-34": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Archaeological and historical sites from this state/UT are queued for verified district-level curation.",
+      "tags": [
+        "Historical India"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-35": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Archaeological and historical sites from this state/UT are queued for verified district-level curation.",
+      "tags": [
+        "Historical India"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-99": {
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Archaeological and historical sites from this state/UT are queued for verified district-level curation.",
+      "tags": [
+        "Historical India"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    }
+  },
+  "records": {
+    "IN-03-049": {
+      "regionId": "IN-03-049",
+      "primaryCategoryId": "modern-freedom",
+      "summary": "Jallianwala Bagh, in Amritsar, is historically significant for the 1919 massacre where British troops fired on unarmed protesters, highlighting colonial brutality and fueling Indian independence movement.",
+      "tags": [
+        "Jallianwala Bagh"
+      ],
+      "keywords": [
+        "jallianwala bagh"
+      ],
+      "details": {
+        "siteName": "Jallianwala Bagh",
+        "relatedSites": "Jallianwala Bagh",
+        "eraGroup": "Modern Freedom"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VIII (p.72-79)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class X (p.69-76)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06-075": {
+      "regionId": "IN-06-075",
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Panipat, a site of three significant battles, symbolizes India's military history and the clash of empires.",
+      "tags": [
+        "Panipat"
+      ],
+      "keywords": [
+        "panipat"
+      ],
+      "details": {
+        "siteName": "Panipat",
+        "relatedSites": "Panipat",
+        "eraGroup": "Medieval Classical"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VIII (p.60-69)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.124-133)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.99-106)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06-080": {
+      "regionId": "IN-06-080",
+      "primaryCategoryId": "harappan",
+      "summary": "Rakhigarhi, located in Haryana, is one of the largest and oldest known Neolithic sites in South Asia, providing insights into early agricultural practices and village life.",
+      "tags": [
+        "Rakhigarhi"
+      ],
+      "keywords": [
+        "rakhigarhi"
+      ],
+      "details": {
+        "siteName": "Rakhigarhi",
+        "relatedSites": "Rakhigarhi",
+        "eraGroup": "Harappan"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.2-11)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07-095": {
+      "regionId": "IN-07-095",
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Red Fort, built in 1638 by Shah Jahan, is historically significant in India as the site of the Mughal Empire's power and the location of the Indian Rebellion of 1857.",
+      "tags": [
+        "Red Fort"
+      ],
+      "keywords": [
+        "red fort"
+      ],
+      "details": {
+        "siteName": "Red Fort",
+        "relatedSites": "Red Fort",
+        "eraGroup": "Medieval Classical"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VII (p.11-20)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.123-131)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.76-81)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07-098": {
+      "regionId": "IN-07-098",
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Qutub Minar, a 73-meter-tall tower in Delhi, is historically significant as the tallest minaret in India, built by Qutb-ud-din Aibak in 1192 to commemorate the victory of the Delhi Sultanate over the last Hindu kingdom of Delhi.",
+      "tags": [
+        "Qutub Minar"
+      ],
+      "keywords": [
+        "qutub minar"
+      ],
+      "details": {
+        "siteName": "Qutub Minar",
+        "relatedSites": "Qutub Minar",
+        "eraGroup": "Medieval Classical"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.92-101)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-100": {
+      "regionId": "IN-08-100",
+      "primaryCategoryId": "harappan",
+      "summary": "Kalibangan, in Rajasthan, is significant for its Harappan-era archaeological findings, providing insights into ancient Indian civilization's urban planning and trade.",
+      "tags": [
+        "Kalibangan"
+      ],
+      "keywords": [
+        "kalibangan"
+      ],
+      "details": {
+        "siteName": "Kalibangan",
+        "relatedSites": "Kalibangan",
+        "eraGroup": "Harappan"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.41-50)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.2-11)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.12-20)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-138": {
+      "regionId": "IN-09-138",
+      "primaryCategoryId": "modern-freedom",
+      "summary": "Meerut, located in northern India, has historical significance as a site of ancient battles and a major railway junction, playing a role in India's struggle for independence.",
+      "tags": [
+        "Meerut"
+      ],
+      "keywords": [
+        "meerut"
+      ],
+      "details": {
+        "siteName": "Meerut",
+        "relatedSites": "Meerut",
+        "eraGroup": "Modern Freedom"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.2-11)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.108-113)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.67-74)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-145": {
+      "regionId": "IN-09-145",
+      "primaryCategoryId": "ancient-buddhist",
+      "summary": "Mathura, a historical site in India, is significant for its association with Lord Krishna, a central figure in Hinduism, and as a major center for art, culture, and spirituality.",
+      "tags": [
+        "Mathura"
+      ],
+      "keywords": [
+        "mathura"
+      ],
+      "details": {
+        "siteName": "Mathura",
+        "relatedSites": "Mathura",
+        "eraGroup": "Ancient Buddhist"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.27-32)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.100-107)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.101-110)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-146": {
+      "regionId": "IN-09-146",
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Fatehpur Sikri, built by Akbar in 1571, is historically significant as the capital of the Mughal Empire and geographically notable for its blend of Islamic and Hindu architectural styles.",
+      "tags": [
+        "Fatehpur Sikri"
+      ],
+      "keywords": [
+        "fatehpur sikri"
+      ],
+      "details": {
+        "siteName": "Fatehpur Sikri",
+        "relatedSites": "Fatehpur Sikri",
+        "eraGroup": "Medieval Classical"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.48-55)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.91-98)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.123-131)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-160": {
+      "regionId": "IN-09-160",
+      "primaryCategoryId": "ancient-buddhist",
+      "summary": "Kannauj, an ancient city in Uttar Pradesh, was a crucial center of power and learning during the Pala Empire, known for its strategic location and historical significance in Indian history.",
+      "tags": [
+        "Kannauj"
+      ],
+      "keywords": [
+        "kannauj"
+      ],
+      "details": {
+        "siteName": "Kannauj",
+        "relatedSites": "Kannauj",
+        "eraGroup": "Ancient Buddhist"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.28-33)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-188": {
+      "regionId": "IN-09-188",
+      "primaryCategoryId": "modern-freedom",
+      "summary": "Chauri Chaura, a village in Uttar Pradesh, gained historical significance as a site of violent clashes between Indian protesters and British police during the Non-Cooperation Movement in 1922.",
+      "tags": [
+        "Chauri Chaura"
+      ],
+      "keywords": [
+        "chauri chaura"
+      ],
+      "details": {
+        "siteName": "Chauri Chaura",
+        "relatedSites": "Chauri Chaura",
+        "eraGroup": "Modern Freedom"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VIII (p.80-87)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class X (p.56-62)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class X (p.63-68)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-197": {
+      "regionId": "IN-09-197",
+      "primaryCategoryId": "ancient-buddhist",
+      "summary": "Sarnath, in Uttar Pradesh, is historically significant as the site of Buddha's first sermon after enlightenment, marking the beginning of Buddhism.",
+      "tags": [
+        "Sarnath"
+      ],
+      "keywords": [
+        "sarnath"
+      ],
+      "details": {
+        "siteName": "Sarnath",
+        "relatedSites": "Sarnath",
+        "eraGroup": "Ancient Buddhist"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.71-80)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.81-90)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.28-36)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-203": {
+      "regionId": "IN-10-203",
+      "primaryCategoryId": "modern-freedom",
+      "summary": "Champaran, in Bihar, is historically significant for being the site of Gandhi's first major civil disobedience campaign against the British indigo plantation system in 1917.",
+      "tags": [
+        "Champaran"
+      ],
+      "keywords": [
+        "champaran"
+      ],
+      "details": {
+        "siteName": "Champaran",
+        "relatedSites": "Champaran",
+        "eraGroup": "Modern Freedom"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.28-33)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VIII (p.72-79)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class X (p.48-55)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-220": {
+      "regionId": "IN-10-220",
+      "primaryCategoryId": "ancient-buddhist",
+      "summary": "Vaishali, in Bihar, was a major ancient city and capital of the Magadha Empire, known for its historical significance as the site of the first Buddhist council and for its role in the spread of Buddhism.",
+      "tags": [
+        "Vaishali"
+      ],
+      "keywords": [
+        "vaishali"
+      ],
+      "details": {
+        "siteName": "Vaishali",
+        "relatedSites": "Vaishali",
+        "eraGroup": "Ancient Buddhist"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.71-80)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.28-36)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.43-49)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-229": {
+      "regionId": "IN-10-229",
+      "primaryCategoryId": "ancient-buddhist",
+      "summary": "Nalanda, an ancient university in northeastern India, was a center of learning and intellectual excellence from the 5th to the 12th centuries, renowned for its advanced education in Buddhism, philosophy, and the sciences.",
+      "tags": [
+        "Nalanda",
+        "Rajagriha"
+      ],
+      "keywords": [
+        "nalanda",
+        "rajagriha"
+      ],
+      "details": {
+        "siteName": "Nalanda",
+        "relatedSites": "Nalanda, Rajagriha",
+        "eraGroup": "Ancient Buddhist"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.111-120)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.50-59)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-230": {
+      "regionId": "IN-10-230",
+      "primaryCategoryId": "ancient-buddhist",
+      "summary": "Pataliputra, located in modern-day Bihar, was a crucial ancient capital of the Maurya Empire, known for its strategic location and as a center of trade, culture, and learning.",
+      "tags": [
+        "Pataliputra"
+      ],
+      "keywords": [
+        "pataliputra"
+      ],
+      "details": {
+        "siteName": "Pataliputra",
+        "relatedSites": "Pataliputra",
+        "eraGroup": "Ancient Buddhist"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.27-32)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.71-80)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.81-90)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-236": {
+      "regionId": "IN-10-236",
+      "primaryCategoryId": "ancient-buddhist",
+      "summary": "Bodh Gaya, in Bihar, is historically significant as the site where Siddhartha Gautama attained enlightenment and became the Buddha.",
+      "tags": [
+        "Bodh Gaya"
+      ],
+      "keywords": [
+        "bodh gaya"
+      ],
+      "details": {
+        "siteName": "Bodh Gaya",
+        "relatedSites": "Bodh Gaya",
+        "eraGroup": "Ancient Buddhist"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.71-80)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.58-64)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.91-100)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-333": {
+      "regionId": "IN-19-333",
+      "primaryCategoryId": "modern-freedom",
+      "summary": "Plassey, in West Bengal, was a pivotal 1757 battle marking British East India Company's dominance over Mughal Empire, shaping India's colonial history.",
+      "tags": [
+        "Plassey"
+      ],
+      "keywords": [
+        "plassey"
+      ],
+      "details": {
+        "siteName": "Plassey",
+        "relatedSites": "Plassey",
+        "eraGroup": "Modern Freedom"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VIII (p.52-61)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class IX (p.143-151)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.192-199)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-334": {
+      "regionId": "IN-19-334",
+      "primaryCategoryId": "modern-freedom",
+      "summary": "Shantiniketan, established by Rabindranath Tagore in 1901, is a UNESCO World Heritage site known for its unique educational philosophy and architectural beauty, significantly influencing Indian culture and education.",
+      "tags": [
+        "Shantiniketan"
+      ],
+      "keywords": [
+        "shantiniketan"
+      ],
+      "details": {
+        "siteName": "Shantiniketan",
+        "relatedSites": "Shantiniketan",
+        "eraGroup": "Modern Freedom"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class IX (p.1-10)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class IX (p.180-186)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-386": {
+      "regionId": "IN-21-386",
+      "primaryCategoryId": "ancient-buddhist",
+      "summary": "Kalinga, an ancient kingdom in eastern India, is historically significant for its pivotal role in the Mauryan Empire's expansion under Ashoka, marking a shift towards Buddhism and non-violent governance.",
+      "tags": [
+        "Kalinga"
+      ],
+      "keywords": [
+        "kalinga"
+      ],
+      "details": {
+        "siteName": "Kalinga",
+        "relatedSites": "Kalinga",
+        "eraGroup": "Ancient Buddhist"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class X (p.27-32)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class X (p.121-126)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.91-100)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-387": {
+      "regionId": "IN-21-387",
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Konark, in Odisha, is historically significant for its 13th-century Sun Temple, an architectural marvel blending Hindu and Kalinga styles, known for its intricate stone carvings and unique design.",
+      "tags": [
+        "Konark"
+      ],
+      "keywords": [
+        "konark"
+      ],
+      "details": {
+        "siteName": "Konark",
+        "relatedSites": "Konark",
+        "eraGroup": "Medieval Classical"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VII (p.31-40)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.50-59)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-435": {
+      "regionId": "IN-23-435",
+      "primaryCategoryId": "ancient-buddhist",
+      "summary": "Ujjain, an ancient Indian city, is historically significant as one of the four sacred sites in Hinduism and a major center for astronomy and mathematics.",
+      "tags": [
+        "Ujjain"
+      ],
+      "keywords": [
+        "ujjain"
+      ],
+      "details": {
+        "siteName": "Ujjain",
+        "relatedSites": "Ujjain",
+        "eraGroup": "Ancient Buddhist"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.27-32)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.21-29)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.81-90)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-446": {
+      "regionId": "IN-23-446",
+      "primaryCategoryId": "ancient-buddhist",
+      "summary": "Sanchi, in Madhya Pradesh, is historically significant as a major Buddhist stupa site, dating back to the 3rd century BCE, and is geographically notable for its well-preserved ancient architecture and monuments.",
+      "tags": [
+        "Sanchi"
+      ],
+      "keywords": [
+        "sanchi"
+      ],
+      "details": {
+        "siteName": "Sanchi",
+        "relatedSites": "Sanchi",
+        "eraGroup": "Ancient Buddhist"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.101-110)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.111-120)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.131-140)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-468": {
+      "regionId": "IN-24-468",
+      "primaryCategoryId": "harappan",
+      "summary": "Dholavira, an ancient Indus Valley Civilization site in Gujarat, is historically significant for its well-planned urban layout and advanced water management system, offering insights into early urban planning and sustainability.",
+      "tags": [
+        "Dholavira"
+      ],
+      "keywords": [
+        "dholavira"
+      ],
+      "details": {
+        "siteName": "Dholavira",
+        "relatedSites": "Dholavira",
+        "eraGroup": "Harappan"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.51-60)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.2-11)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.12-20)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-474": {
+      "regionId": "IN-24-474",
+      "primaryCategoryId": "harappan",
+      "summary": "Lothal, an archaeological site in Gujarat, India, is significant for its well-preserved Harappan port, providing insights into ancient trade and maritime activities in the Indus Valley Civilization.",
+      "tags": [
+        "Lothal"
+      ],
+      "keywords": [
+        "lothal"
+      ],
+      "details": {
+        "siteName": "Lothal",
+        "relatedSites": "Lothal",
+        "eraGroup": "Harappan"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.41-50)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.51-60)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.2-11)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-483": {
+      "regionId": "IN-24-483",
+      "primaryCategoryId": "modern-freedom",
+      "summary": "Kheda, in Gujarat, India, is historically significant for its role in the 1907 Indian Rebellion of 1907, where farmers led by Sardar Vallabhbhai Patel resisted oppressive British policies, exemplifying the Indian struggle for independence.",
+      "tags": [
+        "Kheda"
+      ],
+      "keywords": [
+        "kheda"
+      ],
+      "details": {
+        "siteName": "Kheda",
+        "relatedSites": "Kheda",
+        "eraGroup": "Modern Freedom"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VIII (p.72-79)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VIII (p.80-87)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class X (p.48-55)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-490": {
+      "regionId": "IN-24-490",
+      "primaryCategoryId": "modern-freedom",
+      "summary": "Dandi, in Gujarat, India, holds historical significance as the site of Gandhi's famous Salt March in 1930, a pivotal event in India's struggle for independence from British rule.",
+      "tags": [
+        "Dandi"
+      ],
+      "keywords": [
+        "dandi"
+      ],
+      "details": {
+        "siteName": "Dandi",
+        "relatedSites": "Dandi",
+        "eraGroup": "Modern Freedom"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.60-67)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VIII (p.80-87)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class X (p.63-68)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-515": {
+      "regionId": "IN-27-515",
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Ajanta, a UNESCO World Heritage site in Maharashtra, India, is historically significant for its 30 rock-cut Buddhist cave temples and monasteries, dating from the 2nd century BCE to the 6th century CE, renowned for their intricate art and sculptures.",
+      "tags": [
+        "Ajanta",
+        "Ellora"
+      ],
+      "keywords": [
+        "ajanta",
+        "ellora"
+      ],
+      "details": {
+        "siteName": "Ajanta",
+        "relatedSites": "Ajanta, Ellora",
+        "eraGroup": "Medieval Classical"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.131-140)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.141-150)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VIII (p.62-71)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-556": {
+      "regionId": "IN-29-556",
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Aihole, in Karnataka, India, is historically significant for its well-preserved rock-cut temples and cave monuments dating back to the 5th to 7th centuries, showcasing the evolution of Indian architecture and art.",
+      "tags": [
+        "Aihole",
+        "Badami"
+      ],
+      "keywords": [
+        "aihole",
+        "badami"
+      ],
+      "details": {
+        "siteName": "Aihole",
+        "relatedSites": "Aihole, Badami",
+        "eraGroup": "Medieval Classical"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.121-130)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.131-140)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.50-59)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-557": {
+      "regionId": "IN-29-557",
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Bijapur, a historical site in Karnataka, India, was once the capital of the Adil Shahi dynasty and is renowned for its well-preserved monuments, including the iconic Gol Gumbaz, a mausoleum with the world's largest dome.",
+      "tags": [
+        "Bijapur",
+        "Talikota"
+      ],
+      "keywords": [
+        "bijapur",
+        "talikota"
+      ],
+      "details": {
+        "siteName": "Bijapur",
+        "relatedSites": "Bijapur, Talikota",
+        "eraGroup": "Medieval Classical"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class IX (p.103-109)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.41-47)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.56-64)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-565": {
+      "regionId": "IN-29-565",
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Hampi, an ancient UNESCO World Heritage site in Karnataka, is historically significant for its well-preserved ruins of the Vijayanagara Empire, showcasing the pinnacle of Dravidian architecture and art.",
+      "tags": [
+        "Hampi"
+      ],
+      "keywords": [
+        "hampi"
+      ],
+      "details": {
+        "siteName": "Hampi",
+        "relatedSites": "Hampi",
+        "eraGroup": "Medieval Classical"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.56-64)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.65-73)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.74-83)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-573": {
+      "regionId": "IN-29-573",
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Seringapatam, site of Tipu Sultan's fort, is historically significant for its role in the Anglo-Mysore Wars and as a symbol of resistance against British colonialism.",
+      "tags": [
+        "Seringapatam"
+      ],
+      "keywords": [
+        "seringapatam"
+      ],
+      "details": {
+        "siteName": "Seringapatam",
+        "relatedSites": "Seringapatam",
+        "eraGroup": "Medieval Classical"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VIII (p.52-61)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-604": {
+      "regionId": "IN-33-604",
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Mahabalipuram, a UNESCO World Heritage site, is historically significant for its 7th-century rock-cut temples and shore sculptures, showcasing Pallava dynasty art and architecture.",
+      "tags": [
+        "Mahabalipuram",
+        "Kanchipuram"
+      ],
+      "keywords": [
+        "mahabalipuram",
+        "kanchipuram"
+      ],
+      "details": {
+        "siteName": "Mahabalipuram",
+        "relatedSites": "Mahabalipuram, Kanchipuram",
+        "eraGroup": "Medieval Classical"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.131-140)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.101-110)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.111-117)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-620": {
+      "regionId": "IN-33-620",
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Thanjavur, in Tamil Nadu, is historically significant for its ancient temples, including the Brihadisvara Temple, a UNESCO World Heritage site, and for its role in the rise of the Chola Empire.",
+      "tags": [
+        "Thanjavur",
+        "Tanjore",
+        "Brihadishvara"
+      ],
+      "keywords": [
+        "thanjavur",
+        "tanjore",
+        "brihadishvara"
+      ],
+      "details": {
+        "siteName": "Thanjavur",
+        "relatedSites": "Thanjavur, Tanjore, Brihadishvara",
+        "eraGroup": "Medieval Classical"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.50-59)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.33-40)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.56-64)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-623": {
+      "regionId": "IN-33-623",
+      "primaryCategoryId": "medieval-classical",
+      "summary": "Madurai, India's seventh-largest city, is historically significant as a major center of Tamil culture, religion, and learning, known for its ancient Meenakshi Amman Temple and as the site of the Sangam literary assemblies.",
+      "tags": [
+        "Madurai"
+      ],
+      "keywords": [
+        "madurai"
+      ],
+      "details": {
+        "siteName": "Madurai",
+        "relatedSites": "Madurai",
+        "eraGroup": "Medieval Classical"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.20-26)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.27-32)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.53-59)",
+          "confidence": "high"
+        }
+      ]
+    }
+  }
+}

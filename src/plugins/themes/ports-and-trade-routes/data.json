@@ -1,0 +1,1244 @@
+{
+  "coverageMode": "partial",
+  "categories": {
+    "ancient-port": {
+      "categoryId": "ancient-port",
+      "label": "Ancient Maritime Emporia",
+      "paletteToken": "marigold-amber"
+    },
+    "colonial-medieval-port": {
+      "categoryId": "colonial-medieval-port",
+      "label": "Medieval & Colonial Ports",
+      "paletteToken": "peacock-teal"
+    },
+    "modern-port": {
+      "categoryId": "modern-port",
+      "label": "Modern Major Ports",
+      "paletteToken": "indus-cerulean"
+    }
+  },
+  "stateDefaults": {
+    "IN-19": {
+      "primaryCategoryId": "colonial-medieval-port",
+      "summary": "Calcutta, now known as Kolkata, was historically significant as India's capital under British rule and a major maritime port and trade gateway.",
+      "tags": [
+        "Calcutta"
+      ],
+      "keywords": [
+        "calcutta"
+      ],
+      "details": {
+        "portName": "Calcutta",
+        "relatedGateways": "Calcutta",
+        "periodType": "Colonial Medieval Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.2-11)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.2-11)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.2-11)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24": {
+      "primaryCategoryId": "modern-port",
+      "summary": "Kandla, India's first planned port, is historically significant for facilitating trade and boosting economic growth in the western region since its establishment in 1958.",
+      "tags": [
+        "Kandla"
+      ],
+      "keywords": [
+        "kandla"
+      ],
+      "details": {
+        "portName": "Kandla",
+        "relatedGateways": "Kandla",
+        "periodType": "Modern Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.22-27)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.27-32)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.100-107)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Sopara, located in the state of Maharashtra, India, was historically significant as a major maritime port and trade gateway, facilitating commerce between India and the Roman Empire during the ancient period.",
+      "tags": [
+        "Sopara"
+      ],
+      "keywords": [
+        "sopara"
+      ],
+      "details": {
+        "portName": "Sopara",
+        "relatedGateways": "Sopara",
+        "periodType": "Ancient Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.28-36)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.43-49)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28": {
+      "primaryCategoryId": "modern-port",
+      "summary": "Visakhapatnam, India's easternmost major port, is strategically located on the Bay of Bengal, facilitating crucial trade routes and economic growth since colonial times.",
+      "tags": [
+        "Visakhapatnam"
+      ],
+      "keywords": [
+        "visakhapatnam"
+      ],
+      "details": {
+        "portName": "Visakhapatnam",
+        "relatedGateways": "Visakhapatnam",
+        "periodType": "Modern Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.100-107)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30": {
+      "primaryCategoryId": "colonial-medieval-port",
+      "summary": "Goa, a former Portuguese colony, is historically significant as a maritime port and trade gateway, influencing India's economic and cultural ties with the West.",
+      "tags": [
+        "Goa"
+      ],
+      "keywords": [
+        "goa"
+      ],
+      "details": {
+        "portName": "Goa",
+        "relatedGateways": "Goa",
+        "periodType": "Colonial Medieval Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.12-21)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.46-54)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.74-81)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32": {
+      "primaryCategoryId": "colonial-medieval-port",
+      "summary": "Calicut, India's ancient maritime port, was a crucial trade gateway connecting the East and West, fostering cultural exchange and economic prosperity for centuries.",
+      "tags": [
+        "Calicut",
+        "Kozhikode"
+      ],
+      "keywords": [
+        "calicut",
+        "kozhikode"
+      ],
+      "details": {
+        "portName": "Calicut",
+        "relatedGateways": "Calicut, Kozhikode",
+        "periodType": "Colonial Medieval Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.100-107)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VIII (p.60-69)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VIII (p.11-19)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33": {
+      "primaryCategoryId": "colonial-medieval-port",
+      "summary": "Madras, now Chennai, was India's first British colonial port, pivotal for trade and the spread of Western influence.",
+      "tags": [
+        "Madras"
+      ],
+      "keywords": [
+        "madras"
+      ],
+      "details": {
+        "portName": "Madras",
+        "relatedGateways": "Madras",
+        "periodType": "Colonial Medieval Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.2-11)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.27-32)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VIII (p.11-19)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Arikamedu, located in Tamil Nadu, served as a crucial maritime port and trade gateway, facilitating extensive commercial exchanges between India and the Roman Empire during the 1st century CE.",
+      "tags": [
+        "Arikamedu"
+      ],
+      "keywords": [
+        "arikamedu"
+      ],
+      "details": {
+        "portName": "Arikamedu",
+        "relatedGateways": "Arikamedu",
+        "periodType": "Ancient Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.91-100)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.101-110)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.111-120)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-01": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-02": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-03": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-04": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-05": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-06": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-07": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-08": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-09": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-10": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-11": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-12": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-13": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-14": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-15": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-16": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-17": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-18": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-20": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-21": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-22": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-23": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-25": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-26": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-29": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-31": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-35": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-99": {
+      "primaryCategoryId": "ancient-port",
+      "summary": "Inland trade links and maritime connections for this state/UT are queued for route-level curation.",
+      "tags": [
+        "Trade Network"
+      ],
+      "details": {
+        "status": "State overview — district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Classes VI–XII reference",
+          "confidence": "medium"
+        }
+      ]
+    }
+  },
+  "records": {
+    "IN-19-342": {
+      "regionId": "IN-19-342",
+      "primaryCategoryId": "colonial-medieval-port",
+      "summary": "Calcutta, now known as Kolkata, was historically significant as India's capital under British rule and a major maritime port and trade gateway.",
+      "tags": [
+        "Calcutta"
+      ],
+      "keywords": [
+        "calcutta"
+      ],
+      "details": {
+        "portName": "Calcutta",
+        "relatedGateways": "Calcutta",
+        "periodType": "Colonial Medieval Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.2-11)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.2-11)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.2-11)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-468": {
+      "regionId": "IN-24-468",
+      "primaryCategoryId": "modern-port",
+      "summary": "Kandla, India's first planned port, is historically significant for facilitating trade and boosting economic growth in the western region since its establishment in 1958.",
+      "tags": [
+        "Kandla"
+      ],
+      "keywords": [
+        "kandla"
+      ],
+      "details": {
+        "portName": "Kandla",
+        "relatedGateways": "Kandla",
+        "periodType": "Modern Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.22-27)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.27-32)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.100-107)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-482": {
+      "regionId": "IN-24-482",
+      "primaryCategoryId": "ancient-port",
+      "summary": "Cambay, a former maritime port and trade gateway in India, was historically significant for its role in facilitating trade between India and the Islamic world during the medieval period.",
+      "tags": [
+        "Cambay"
+      ],
+      "keywords": [
+        "cambay"
+      ],
+      "details": {
+        "portName": "Cambay",
+        "relatedGateways": "Cambay",
+        "periodType": "Ancient Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.68-77)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class IX (p.158-163)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-488": {
+      "regionId": "IN-24-488",
+      "primaryCategoryId": "ancient-port",
+      "summary": "Bharuch, located on the Narmada River, has been a crucial maritime port and trade gateway in India since ancient times, facilitating trade with Persia, Africa, and the Middle East.",
+      "tags": [
+        "Bharuch",
+        "Barygaza"
+      ],
+      "keywords": [
+        "bharuch",
+        "barygaza"
+      ],
+      "details": {
+        "portName": "Bharuch",
+        "relatedGateways": "Bharuch, Barygaza",
+        "periodType": "Ancient Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.34-39)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.108-113)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.101-110)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-492": {
+      "regionId": "IN-24-492",
+      "primaryCategoryId": "colonial-medieval-port",
+      "summary": "Surat, India's historic maritime port and trade gateway, played a pivotal role in the spice trade, fostering economic prosperity and cultural exchange between India and the West.",
+      "tags": [
+        "Surat"
+      ],
+      "keywords": [
+        "surat"
+      ],
+      "details": {
+        "portName": "Surat",
+        "relatedGateways": "Surat",
+        "periodType": "Colonial Medieval Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.20-26)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.27-32)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.108-113)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-517": {
+      "regionId": "IN-27-517",
+      "primaryCategoryId": "ancient-port",
+      "summary": "Sopara, located in the state of Maharashtra, India, was historically significant as a major maritime port and trade gateway, facilitating commerce between India and the Roman Empire during the ancient period.",
+      "tags": [
+        "Sopara"
+      ],
+      "keywords": [
+        "sopara"
+      ],
+      "details": {
+        "portName": "Sopara",
+        "relatedGateways": "Sopara",
+        "periodType": "Ancient Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.28-36)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.43-49)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-519": {
+      "regionId": "IN-27-519",
+      "primaryCategoryId": "colonial-medieval-port",
+      "summary": "Bombay, now Mumbai, was historically significant as India's major maritime port and trade gateway, fostering economic growth and cultural exchange since the 17th century.",
+      "tags": [
+        "Bombay"
+      ],
+      "keywords": [
+        "bombay"
+      ],
+      "details": {
+        "portName": "Bombay",
+        "relatedGateways": "Bombay",
+        "periodType": "Colonial Medieval Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.27-32)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.85-92)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.93-99)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-544": {
+      "regionId": "IN-28-544",
+      "primaryCategoryId": "modern-port",
+      "summary": "Visakhapatnam, India's easternmost major port, is strategically located on the Bay of Bengal, facilitating crucial trade routes and economic growth since colonial times.",
+      "tags": [
+        "Visakhapatnam"
+      ],
+      "keywords": [
+        "visakhapatnam"
+      ],
+      "details": {
+        "portName": "Visakhapatnam",
+        "relatedGateways": "Visakhapatnam",
+        "periodType": "Modern Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.100-107)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-547": {
+      "regionId": "IN-28-547",
+      "primaryCategoryId": "colonial-medieval-port",
+      "summary": "Masulipatnam, located on the Coromandel Coast, served as a crucial maritime port and trade gateway for India, facilitating extensive commercial exchanges with Southeast Asia and the Middle East from the 16th to the 19th centuries.",
+      "tags": [
+        "Masulipatnam"
+      ],
+      "keywords": [
+        "masulipatnam"
+      ],
+      "details": {
+        "portName": "Masulipatnam",
+        "relatedGateways": "Masulipatnam",
+        "periodType": "Colonial Medieval Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VIII (p.60-69)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VIII (p.11-19)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30-585": {
+      "regionId": "IN-30-585",
+      "primaryCategoryId": "colonial-medieval-port",
+      "summary": "Goa, a former Portuguese colony, is historically significant as a maritime port and trade gateway, influencing India's economic and cultural ties with the West.",
+      "tags": [
+        "Goa"
+      ],
+      "keywords": [
+        "goa"
+      ],
+      "details": {
+        "portName": "Goa",
+        "relatedGateways": "Goa",
+        "periodType": "Colonial Medieval Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.12-21)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.46-54)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.74-81)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-591": {
+      "regionId": "IN-32-591",
+      "primaryCategoryId": "colonial-medieval-port",
+      "summary": "Calicut, India's ancient maritime port, was a crucial trade gateway connecting the East and West, fostering cultural exchange and economic prosperity for centuries.",
+      "tags": [
+        "Calicut",
+        "Kozhikode"
+      ],
+      "keywords": [
+        "calicut",
+        "kozhikode"
+      ],
+      "details": {
+        "portName": "Calicut",
+        "relatedGateways": "Calicut, Kozhikode",
+        "periodType": "Colonial Medieval Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.100-107)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VIII (p.60-69)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VIII (p.11-19)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-595": {
+      "regionId": "IN-32-595",
+      "primaryCategoryId": "colonial-medieval-port",
+      "summary": "Cochin, India's oldest port, played a crucial role in the spice trade, facilitating European colonization and economic development.",
+      "tags": [
+        "Cochin",
+        "Kochi"
+      ],
+      "keywords": [
+        "cochin",
+        "kochi"
+      ],
+      "details": {
+        "portName": "Cochin",
+        "relatedGateways": "Cochin, Kochi",
+        "periodType": "Colonial Medieval Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XI (p.22-27)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.100-107)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VIII (p.11-19)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-603": {
+      "regionId": "IN-33-603",
+      "primaryCategoryId": "colonial-medieval-port",
+      "summary": "Madras, now Chennai, was India's first British colonial port, pivotal for trade and the spread of Western influence.",
+      "tags": [
+        "Madras"
+      ],
+      "keywords": [
+        "madras"
+      ],
+      "details": {
+        "portName": "Madras",
+        "relatedGateways": "Madras",
+        "periodType": "Colonial Medieval Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.2-11)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.27-32)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VIII (p.11-19)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-618": {
+      "regionId": "IN-33-618",
+      "primaryCategoryId": "ancient-port",
+      "summary": "Puhar, an ancient maritime port in Tamil Nadu, was a crucial trade gateway connecting India to Southeast Asia and the Mediterranean, thriving during the Sangam period.",
+      "tags": [
+        "Puhar",
+        "Kaveripattinam"
+      ],
+      "keywords": [
+        "puhar",
+        "kaveripattinam"
+      ],
+      "details": {
+        "portName": "Puhar",
+        "relatedGateways": "Puhar, Kaveripattinam",
+        "periodType": "Ancient Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.111-120)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.141-150)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.43-49)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-627": {
+      "regionId": "IN-33-627",
+      "primaryCategoryId": "modern-port",
+      "summary": "Tuticorin, India's oldest port, is historically significant for its role in the spice trade and as a gateway for British colonial expansion.",
+      "tags": [
+        "Tuticorin"
+      ],
+      "keywords": [
+        "tuticorin"
+      ],
+      "details": {
+        "portName": "Tuticorin",
+        "relatedGateways": "Tuticorin",
+        "periodType": "Modern Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class XII (p.100-107)",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34-635": {
+      "regionId": "IN-34-635",
+      "primaryCategoryId": "ancient-port",
+      "summary": "Arikamedu, located in Tamil Nadu, served as a crucial maritime port and trade gateway, facilitating extensive commercial exchanges between India and the Roman Empire during the 1st century CE.",
+      "tags": [
+        "Arikamedu"
+      ],
+      "keywords": [
+        "arikamedu"
+      ],
+      "details": {
+        "portName": "Arikamedu",
+        "relatedGateways": "Arikamedu",
+        "periodType": "Ancient Port"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.91-100)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.101-110)",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Class VI (p.111-120)",
+          "confidence": "high"
+        }
+      ]
+    }
+  }
+}

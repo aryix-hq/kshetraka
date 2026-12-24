@@ -135,6 +135,22 @@
       "author": "Wikipedia Contributors (CC BY-SA 4.0)",
       "publication": "Wikimedia Foundation",
       "url": "https://en.wikipedia.org/wiki/Elections_in_India"
+    },
+    "ncert-history": {
+      "sourceId": "ncert-history",
+      "tier": "tier-1-academic",
+      "title": "NCERT History Textbooks (Classes VI–XII, Factual Reference)",
+      "author": "National Council of Educational Research and Training (NCERT)",
+      "publication": "NCERT, Government of India",
+      "url": "https://ncert.nic.in/textbook.php"
+    },
+    "ncert-geography": {
+      "sourceId": "ncert-geography",
+      "tier": "tier-1-academic",
+      "title": "NCERT Geography Textbooks (Classes VI–XII, Factual Reference)",
+      "author": "National Council of Educational Research and Training (NCERT)",
+      "publication": "NCERT, Government of India",
+      "url": "https://ncert.nic.in/textbook.php"
     }
   }
 }
