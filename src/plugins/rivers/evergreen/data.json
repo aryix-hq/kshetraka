@@ -1435,6 +1435,20 @@
           "sourceId": "survey-of-india",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Gomukh_the_source_of_Ganga.jpg/330px-Gomukh_the_source_of_Ganga.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "caption": "Gangotri Glacier",
+          "creator": "Pranab basak",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Pranab basak via Wikimedia Commons",
+            "shareAlikeRequired": true
+          },
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gomukh_the_source_of_Ganga.jpg"
+        }
       ]
     },
     "IN-09-175": {
@@ -1455,6 +1469,20 @@
           "sourceId": "survey-of-india",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/NorthIndiaCircuit_250.jpg/330px-NorthIndiaCircuit_250.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "caption": "Triveni Sangam",
+          "creator": "L1CENSET0K1LL at English Wikipedia",
+          "license": {
+            "licenseCode": "CC0-1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution": "L1CENSET0K1LL at English Wikipedia via Wikimedia Commons",
+            "shareAlikeRequired": false
+          },
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:NorthIndiaCircuit_250.jpg"
+        }
       ]
     },
     "IN-18-321": {
@@ -1472,6 +1500,20 @@
         {
           "sourceId": "survey-of-india",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Ganges-Brahmaputra-Meghna_basins.jpg/330px-Ganges-Brahmaputra-Meghna_basins.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "caption": "Brahmaputra River",
+          "creator": "Pfly",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Pfly via Wikimedia Commons",
+            "shareAlikeRequired": true
+          },
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ganges-Brahmaputra-Meghna_basins.jpg"
         }
       ]
     },
@@ -1492,6 +1534,20 @@
           "sourceId": "survey-of-india",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Nwgbridge.JPG/330px-Nwgbridge.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "caption": "Godavari River",
+          "creator": "Original uploader was Rishabhchandan at en.wikipedia.\n\nLater version(s) were uploaded by Tatiraju.ri",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Original uploader was Rishabhchandan at en.wikipedia.\n\nLater version(s) were uploaded by Tatiraju.ri via Wikimedia Commons",
+            "shareAlikeRequired": true
+          },
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nwgbridge.JPG"
+        }
       ]
     },
     "IN-27-527": {
@@ -1510,6 +1566,20 @@
         {
           "sourceId": "survey-of-india",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Back_Water_View.jpg/330px-Back_Water_View.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "caption": "Krishna River",
+          "creator": "Munna Aawara",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Munna Aawara via Wikimedia Commons",
+            "shareAlikeRequired": true
+          },
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Back_Water_View.jpg"
         }
       ]
     },
@@ -1530,6 +1600,20 @@
           "sourceId": "survey-of-india",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Shivanasamudra_Falls_on_Kaveri.jpg/330px-Shivanasamudra_Falls_on_Kaveri.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "caption": "Kaveri",
+          "creator": "Magentic Manifestations",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Magentic Manifestations via Wikimedia Commons",
+            "shareAlikeRequired": true
+          },
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shivanasamudra_Falls_on_Kaveri.jpg"
+        }
       ]
     },
     "IN-23-451": {
@@ -1548,6 +1632,20 @@
         {
           "sourceId": "survey-of-india",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Dhuandhar_Waterfalls_in_Bhedaghat%2C_India.jpg/330px-Dhuandhar_Waterfalls_in_Bhedaghat%2C_India.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "caption": "Dhuandhar Falls",
+          "creator": "Monish 006",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Monish 006 via Wikimedia Commons",
+            "shareAlikeRequired": true
+          },
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dhuandhar_Waterfalls_in_Bhedaghat,_India.jpg"
         }
       ]
     },
@@ -1568,6 +1666,20 @@
           "sourceId": "survey-of-india",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Hirakud_Dam.jpg/330px-Hirakud_Dam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "caption": "Hirakud Dam",
+          "creator": "Government of Odisha",
+          "license": {
+            "licenseCode": "CC-BY-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Government of Odisha via Wikimedia Commons",
+            "shareAlikeRequired": false
+          },
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hirakud_Dam.jpg"
+        }
       ]
     },
     "IN-09-197": {
@@ -1586,6 +1698,20 @@
           "sourceId": "survey-of-india",
           "pageOrSection": "Central Water Commission & India-WRIS River Basins",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Varanasi%2C_India%2C_Ghats%2C_Cremation_ceremony_in_progress.jpg/330px-Varanasi%2C_India%2C_Ghats%2C_Cremation_ceremony_in_progress.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "caption": "Varanasi",
+          "creator": "Vyacheslav Argenberg",
+          "license": {
+            "licenseCode": "CC-BY-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Vyacheslav Argenberg via Wikimedia Commons",
+            "shareAlikeRequired": false
+          },
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Varanasi,_India,_Ghats,_Cremation_ceremony_in_progress.jpg"
         }
       ]
     },
@@ -1610,10 +1736,11 @@
     },
     "IN-19-342": {
       "primaryCategoryId": "ganga-basin",
-      "summary": "Hooghly Distributary (Kolkata): Tidal Bhagirathi-Hooghly distributary carrying Ganga waters to the Bay of Bengal.",
+      "summary": "Hooghly Distributary (Kolkata): Tidal Bhagirathi-Hooghly distributary carrying Ganga waters to the Bay of Bengal. Also includes Hugli (Hooghly) River: Tidal Bhagirathi–Hugli distributary of the Ganga anchoring eastern maritime navigation and Kolkata port.",
       "tags": [
         "Hooghly Distributary (Kolkata)",
-        "ganga basin"
+        "ganga basin",
+        "Hugli (Hooghly) River"
       ],
       "details": {
         "riverCourse": "Hooghly Distributary (Kolkata)",
@@ -1624,6 +1751,20 @@
           "sourceId": "survey-of-india",
           "pageOrSection": "Central Water Commission & India-WRIS River Basins",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Howrah_bridge_at_night.jpg/330px-Howrah_bridge_at_night.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+          "caption": "Howrah Bridge",
+          "creator": "Apoorva Karlekar",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Apoorva Karlekar via Wikimedia Commons",
+            "shareAlikeRequired": true
+          },
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Howrah_bridge_at_night.jpg"
         }
       ]
     },
@@ -2199,6 +2340,167 @@
       "sources": [
         {
           "sourceId": "survey-of-india",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-209": {
+      "regionId": "IN-10-209",
+      "primaryCategoryId": "ganga-basin",
+      "summary": "Kosi River (Supaul–Saharsa, Bihar): Trans-Himalayan Saptakoshi tributary notorious for braided channel shifts across the north Bihar plain.",
+      "tags": [
+        "Kosi River",
+        "NCERT River"
+      ],
+      "keywords": [
+        "kosi river",
+        "river"
+      ],
+      "details": {
+        "river": "Kosi River"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Drainage Systems",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05-057": {
+      "regionId": "IN-05-057",
+      "primaryCategoryId": "ganga-basin",
+      "summary": "Alaknanda River (Chamoli, UK): Major Himalayan headstream of the Ganga merging with the Bhagirathi at Devprayag.",
+      "tags": [
+        "Alaknanda River",
+        "NCERT River"
+      ],
+      "keywords": [
+        "alaknanda river",
+        "river"
+      ],
+      "details": {
+        "river": "Alaknanda River"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Drainage Systems",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-444": {
+      "regionId": "IN-23-444",
+      "primaryCategoryId": "ganga-basin",
+      "summary": "Betwa River (Bhopal–Raisen, MP): Vindhyan tributary of the Yamuna flowing northward across the Malwa and Bundelkhand plateaus.",
+      "tags": [
+        "Betwa River",
+        "NCERT River"
+      ],
+      "keywords": [
+        "betwa river",
+        "river"
+      ],
+      "details": {
+        "river": "Betwa River"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Drainage Systems",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-180": {
+      "regionId": "IN-09-180",
+      "primaryCategoryId": "ganga-basin",
+      "summary": "Ghaghara River (Ayodhya–Bahraich, UP): Largest tributary of the Ganga by discharge volume originating near Mapchachungo glacier in Tibet.",
+      "tags": [
+        "Ghaghara River",
+        "NCERT River"
+      ],
+      "keywords": [
+        "ghaghara river",
+        "river"
+      ],
+      "details": {
+        "river": "Ghaghara River"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Drainage Systems",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-581": {
+      "regionId": "IN-29-581",
+      "primaryCategoryId": "kaveri-basin",
+      "summary": "Pennar (Penna) River (Kolar/Nandi Hills origin, KA–AP): Seasonal east-flowing peninsular river crossing Rayalaseema to the Bay of Bengal at Nellore.",
+      "tags": [
+        "Pennar River",
+        "NCERT River"
+      ],
+      "keywords": [
+        "pennar river",
+        "river"
+      ],
+      "details": {
+        "river": "Pennar River"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Drainage Systems",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05-058": {
+      "regionId": "IN-05-058",
+      "primaryCategoryId": "ganga-basin",
+      "summary": "Mandakini River (Rudraprayag, UK): Glacial Alaknanda tributary descending from Chorabari Glacier near Kedarnath to Rudraprayag.",
+      "tags": [
+        "Mandakini River",
+        "NCERT River"
+      ],
+      "keywords": [
+        "mandakini river",
+        "river"
+      ],
+      "details": {
+        "river": "Mandakini River"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Drainage Systems",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-100": {
+      "regionId": "IN-08-100",
+      "primaryCategoryId": "indus-basin",
+      "summary": "Saraswati / Ghaggar–Hakra Palaeo-Channel (Hanumangarh, RJ): Seasonal dry river bed studied by GSI/ISRO as the ancient palaeo-channel system linked to Harappan settlements.",
+      "tags": [
+        "Saraswati (Palaeo-Channel)",
+        "NCERT River"
+      ],
+      "keywords": [
+        "saraswati (palaeo-channel)",
+        "river"
+      ],
+      "details": {
+        "river": "Saraswati (Palaeo-Channel)"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-geography",
+          "pageOrSection": "Drainage Systems",
           "confidence": "high"
         }
       ]

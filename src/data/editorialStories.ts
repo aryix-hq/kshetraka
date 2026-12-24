@@ -23,6 +23,33 @@ export interface YearChronicle {
 }
 
 export const DOMAIN_STORIES: Record<string, DomainStory> = {
+  "climate-and-monsoon": {
+    domain: "climate-and-monsoon",
+    thesis:
+      "Driven by the annual migration of the ITCZ, Coriolis deflection, and India's mountain relief, the monsoon divides the subcontinent into rainforests, rain shadows, winter-rain plains, and cyclone coasts.",
+    calloutStat: "20",
+    calloutLabel: "Climate Zones Mapped",
+    tourStops: [
+      {
+        regionId: "IN-17-298",
+        title: "Mawsynram & Cherrapunji",
+        story: "World's wettest escarpment belt receiving over 11,000 mm of annual orographic monsoon rainfall.",
+        narrationText: "Mawsynram in the East Khasi Hills receives over 11,000 millimetres of annual monsoon rainfall."
+      },
+      {
+        regionId: "IN-32-595",
+        title: "Kochi — Monsoon Onset",
+        story: "Gateway where the Arabian Sea branch of the Southwest Monsoon reaches India around June 1.",
+        narrationText: "Kochi on the Malabar coast welcomes the onset of the Southwest Monsoon around June first."
+      },
+      {
+        regionId: "IN-01-003",
+        title: "Leh — Cold Rain Shadow",
+        story: "High-altitude cold desert shielded from monsoon clouds by the Great Himalayas.",
+        narrationText: "Leh lies in the Himalayan rain shadow, creating a high-altitude cold desert with under 100 millimetres of rain."
+      }
+    ]
+  },
   "physiography-and-passes": {
     domain: "physiography-and-passes",
     thesis:

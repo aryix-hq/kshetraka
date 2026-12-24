@@ -612,6 +612,16 @@ export function StoryRail({
         {chronicle ? chronicle.summary : domainStory.thesis}
       </p>
 
+      {activeManifest?.domain === "polities" &&
+        activeManifest.year !== undefined &&
+        activeManifest.year < 1947 && (
+          <p className="rounded-lg border border-[var(--border-strong)] bg-elevated px-2.5 py-1.5 text-[11px] leading-snug text-muted">
+            <strong className="text-secondary">Archival Reference:</strong> Pre-1947 frontiers (
+            {activeManifest.year}) are approximated on modern district polygons; contested claims
+            are noted in district Sources.
+          </p>
+        )}
+
       {stateScope && (
         <div className="flex items-center justify-between gap-2 rounded-lg border border-[var(--accent-primary)] bg-subtle px-2.5 py-1.5 text-xs">
           <span className="font-medium text-primary">
