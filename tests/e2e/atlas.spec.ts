@@ -10,7 +10,7 @@ test.describe("Kshetraka Atlas E2E Gate (TC-001 to TC-029)", () => {
     });
 
     await page.goto("/");
-    await expect(page.getByRole("heading", { level: 1 })).toContainText(/Explore India/i);
+    await expect(page.getByRole("heading", { level: 1 })).toContainText(/641 Districts of India/i);
     await expect(page.getByRole("link", { name: "ARYIX" })).toHaveAttribute("href", "https://www.aryix.co.in/");
     await expect(page.getByRole("button", { name: /Explore the Map/i })).toBeVisible();
 
