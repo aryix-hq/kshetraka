@@ -489,11 +489,86 @@ export function App() {
 
   const activeExtSites = useMemo(() => {
     if (!activeManifest || !showSubcontinentNeighbors) return null;
-    if (activeManifest.domain === "polities") {
-      return extSitesData.filter((s) => s.domain === "archaeological-sites");
+    // Never leak archaeological/pass pins onto polities or unrelated maps
+    if (activeManifest.domain === "polities" || activeManifest.domain === "historic-battles") {
+      return null;
     }
     return extSitesData.filter((s) => s.domain === activeManifest.domain);
   }, [activeManifest, showSubcontinentNeighbors, extSitesData]);
+
+  // Historical empire extents across neighboring territories (archival approximations)
+  const activeExtFills = useMemo<Record<string, { color: string; label?: string }> | null>(() => {
+    if (!activeManifest || activeManifest.domain !== "polities" || !activeManifest.year) return null;
+    const yr = activeManifest.year;
+    if (yr >= 1947) return null;
+    const c = (tok: Parameters<typeof resolvePaletteHex>[0]) => resolvePaletteHex(tok, theme);
+    const MAP: Record<number, Record<string, { color: string; label?: string }>> = {
+      300: {
+        "EXT-PK": { color: c("indus-cerulean"), label: "Kushan Frontier" },
+        "EXT-AF": { color: c("indus-cerulean"), label: "Kushan / Sassanid" },
+        "EXT-LK": { color: c("peacock-teal"), label: "Anuradhapura" }
+      },
+      500: {
+        "EXT-BD": { color: c("marigold-amber"), label: "Gupta / Vanga" },
+        "EXT-PK": { color: c("vermilion-terracotta"), label: "Alchon Huns" },
+        "EXT-AF": { color: c("vermilion-terracotta"), label: "Alchon Huns" },
+        "EXT-LK": { color: c("peacock-teal"), label: "Anuradhapura" }
+      },
+      750: {
+        "EXT-BD": { color: c("cardamom-sage"), label: "Pala Empire" },
+        "EXT-CN-XZ": { color: c("deccan-slate"), label: "Tibetan Empire" },
+        "EXT-PK": { color: c("indus-cerulean"), label: "Sindh / Arab Frontier" }
+      },
+      1025: {
+        "EXT-LK": { color: c("peacock-teal"), label: "Chola (Polonnaruwa)" },
+        "EXT-PK": { color: c("indus-cerulean"), label: "Ghaznavid Empire" },
+        "EXT-AF": { color: c("indus-cerulean"), label: "Ghaznavid Empire" },
+        "EXT-BD": { color: c("cardamom-sage"), label: "Pala Empire" },
+        "EXT-MM": { color: c("peacock-teal"), label: "Chola Maritime Reach → SE Asia" }
+      },
+      1250: {
+        "EXT-PK": { color: c("ochre-saffron"), label: "Delhi Sultanate" },
+        "EXT-BD": { color: c("cardamom-sage"), label: "Bengal Frontier" },
+        "EXT-MM": { color: c("deccan-slate"), label: "Pagan Kingdom" },
+        "EXT-LK": { color: c("peacock-teal"), label: "Polonnaruwa" }
+      },
+      1526: {
+        "EXT-AF": { color: c("ochre-saffron"), label: "Early Mughal (Kabul)" },
+        "EXT-PK": { color: c("ochre-saffron"), label: "Early Mughal" },
+        "EXT-BD": { color: c("cardamom-sage"), label: "Bengal Sultanate" }
+      },
+      1600: {
+        "EXT-AF": { color: c("ochre-saffron"), label: "Mughal Empire" },
+        "EXT-PK": { color: c("ochre-saffron"), label: "Mughal Empire" },
+        "EXT-BD": { color: c("ochre-saffron"), label: "Mughal (Bengal Subah)" }
+      },
+      1700: {
+        "EXT-AF": { color: c("ochre-saffron"), label: "Mughal Empire" },
+        "EXT-PK": { color: c("ochre-saffron"), label: "Mughal Empire" },
+        "EXT-BD": { color: c("ochre-saffron"), label: "Mughal (Bengal Subah)" }
+      },
+      1800: {
+        "EXT-PK": { color: c("indus-cerulean"), label: "Sikh / Durrani Frontier" },
+        "EXT-AF": { color: c("deccan-slate"), label: "Durrani Empire" },
+        "EXT-NP": { color: c("vermilion-terracotta"), label: "Gorkha Kingdom" },
+        "EXT-BD": { color: c("coral-rust"), label: "British Bengal" },
+        "EXT-LK": { color: c("coral-rust"), label: "British Ceylon" }
+      },
+      1857: {
+        "EXT-PK": { color: c("coral-rust"), label: "British India" },
+        "EXT-BD": { color: c("coral-rust"), label: "British Bengal" },
+        "EXT-MM": { color: c("coral-rust"), label: "British Lower Burma" },
+        "EXT-LK": { color: c("coral-rust"), label: "British Ceylon" }
+      },
+      1905: {
+        "EXT-PK": { color: c("coral-rust"), label: "British Raj" },
+        "EXT-BD": { color: c("coral-rust"), label: "Bengal Partition (1905)" },
+        "EXT-MM": { color: c("coral-rust"), label: "British Raj (Burma)" },
+        "EXT-LK": { color: c("coral-rust"), label: "British Ceylon" }
+      }
+    };
+    return MAP[yr] ?? null;
+  }, [activeManifest, theme]);
 
   useEffect(() => {
     if (activeManifest?.domain) {
@@ -564,6 +639,7 @@ export function App() {
               : polityOverlay?.meta ?? domainOverlay?.meta ?? null
           }
           subcontinentTopology={showSubcontinentNeighbors ? subcontinentTopo : null}
+          extFills={activeExtFills}
           extSites={activeExtSites}
           onSelectRegion={handleSelectRegion}
           onCanvasReady={setMapCanvasEl}
