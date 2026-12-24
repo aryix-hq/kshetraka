@@ -23,6 +23,33 @@ export interface YearChronicle {
 }
 
 export const DOMAIN_STORIES: Record<string, DomainStory> = {
+  "physiography-and-passes": {
+    domain: "physiography-and-passes",
+    thesis:
+      "From the Karakoram and Eastern Himalayas to the ancient Aravallis, Vindhyas, Western Ghats, and Meghalaya Plateau, India's relief shapes its monsoons, rivers, and trade corridors.",
+    calloutStat: "28",
+    calloutLabel: "Peaks, Ranges & Passes",
+    tourStops: [
+      {
+        regionId: "IN-11-242",
+        title: "Kangchenjunga (8,586 m)",
+        story: "India's highest peak anchoring the Eastern Himalaya on the Sikkim–Nepal frontier.",
+        narrationText: "Kangchenjunga in West Sikkim rises to 8,586 metres as India's highest peak."
+      },
+      {
+        regionId: "IN-32-596",
+        title: "Anamudi (2,695 m)",
+        story: "Highest summit of the Western Ghats and all of peninsular India.",
+        narrationText: "Anamudi in Idukki district is the highest peak in peninsular India at 2,695 metres."
+      },
+      {
+        regionId: "IN-11-244",
+        title: "Nathu La Pass (4,310 m)",
+        story: "Historic trans-Himalayan Silk Route gateway connecting Sikkim to Tibet.",
+        narrationText: "Nathu La in East Sikkim connects the Eastern Himalayas to Tibet along a historic Silk Route."
+      }
+    ]
+  },
   "archaeological-sites": {
     domain: "archaeological-sites",
     thesis:
