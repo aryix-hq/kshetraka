@@ -204,10 +204,26 @@ export function InfoPages({ route, onClose }: InfoPagesProps) {
 
               <div className="flex flex-wrap gap-3 pt-2">
                 <a
-                  href="https://github.com/aryix-hq/kshetraka"
+                  href="https://rzp.io/rzp/kshetraka"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex min-h-11 items-center rounded-lg bg-[var(--accent-primary)] px-4 text-xs font-semibold text-[var(--text-inverse)] hover:bg-[var(--accent-primary-hover)]"
+                >
+                  Support via Razorpay →
+                </a>
+                <a
+                  href="https://pages.razorpay.com/pl_UFuViOX7Vqp0un/view"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex min-h-11 items-center rounded-lg border border-[var(--border-strong)] bg-elevated px-4 text-xs font-semibold text-primary hover:bg-subtle"
+                >
+                  Pay Now (Hosted Checkout)
+                </a>
+                <a
+                  href="https://github.com/aryix-hq/kshetraka"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex min-h-11 items-center rounded-lg border border-[var(--border-subtle)] bg-surface px-4 text-xs font-medium text-secondary hover:bg-subtle hover:text-primary"
                 >
                   Star &amp; Sponsor on GitHub →
                 </a>
