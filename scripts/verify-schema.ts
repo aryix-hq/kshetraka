@@ -36,6 +36,9 @@ const ManifestSchema = z.object({
     "thematic-landmarks",
     "thematic-kv"
   ]),
+  reviewStatus: z.enum(["community", "curated", "expert-reviewed"]).optional(),
+  lastVerifiedAt: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
+  editorialNote: z.string().max(600).optional(),
   keywords: z.array(z.string().max(60)).max(30).optional(),
   licenseMetadata: LicenseSchema,
   sources: z.array(CitationSchema).min(1)

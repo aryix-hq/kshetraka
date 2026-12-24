@@ -101,6 +101,10 @@ export function App() {
       { name: string; stateName: string; polityId: string; category: string; paletteToken: string; sampleRegionId: string }
     > | null;
   }>({ pluginId: null, topology: null, meta: null });
+  const [subcontinentTopo, setSubcontinentTopo] = useState<Topology | null>(null);
+  const [extSitesData, setExtSitesData] = useState<
+    Array<{ id: string; label: string; extId: string; x: number; y: number; domain: string }>
+  >([]);
   const [inMapView, setInMapView] = useState<boolean>(detectInitialMapView);
   const [initialStoryOpen, setInitialStoryOpen] = useState<boolean>(() => {
     const params = new URLSearchParams(window.location.search);
@@ -458,6 +462,38 @@ export function App() {
   // Standardized UI: always render collapsible DynamicLegend inside the left rail (no bottom pill clipping).
   const usePillLegend = false;
 
+  const showSubcontinentNeighbors = Boolean(
+    activeManifest &&
+      ((activeManifest.domain === "polities" && (activeManifest.year ?? 2026) < 1947) ||
+        activeManifest.domain === "archaeological-sites" ||
+        activeManifest.domain === "physiography-and-passes")
+  );
+
+  useEffect(() => {
+    if (!showSubcontinentNeighbors || subcontinentTopo) return;
+    Promise.all([
+      fetch("/geo/subcontinent-context.topo.json").then((r) => (r.ok ? (r.json() as Promise<Topology>) : null)),
+      fetch("/geo/ext-sites.json").then((r) =>
+        r.ok
+          ? (r.json() as Promise<{ sites: Array<{ id: string; label: string; extId: string; x: number; y: number; domain: string }> }>)
+          : null
+      )
+    ])
+      .then(([topo, sitesJson]) => {
+        if (topo) setSubcontinentTopo(topo);
+        if (sitesJson?.sites) setExtSitesData(sitesJson.sites);
+      })
+      .catch(() => {});
+  }, [showSubcontinentNeighbors, subcontinentTopo]);
+
+  const activeExtSites = useMemo(() => {
+    if (!activeManifest || !showSubcontinentNeighbors) return null;
+    if (activeManifest.domain === "polities") {
+      return extSitesData.filter((s) => s.domain === "archaeological-sites");
+    }
+    return extSitesData.filter((s) => s.domain === activeManifest.domain);
+  }, [activeManifest, showSubcontinentNeighbors, extSitesData]);
+
   useEffect(() => {
     if (activeManifest?.domain) {
       preloadDomainAudio(activeManifest.domain);
@@ -526,6 +562,8 @@ export function App() {
               ? electionOverlay.meta
               : polityOverlay?.meta ?? domainOverlay?.meta ?? null
           }
+          subcontinentTopology={showSubcontinentNeighbors ? subcontinentTopo : null}
+          extSites={activeExtSites}
           onSelectRegion={handleSelectRegion}
           onCanvasReady={setMapCanvasEl}
         />

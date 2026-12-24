@@ -1,0 +1,54 @@
+{
+  "sites": [
+    {
+      "id": "SITE-MOHENJODARO",
+      "label": "Mohenjo-daro",
+      "extId": "EXT-PK",
+      "lon": 68.1378,
+      "lat": 27.3243,
+      "domain": "archaeological-sites",
+      "x": 250.43,
+      "y": 269.9
+    },
+    {
+      "id": "SITE-HARAPPA",
+      "label": "Harappa",
+      "extId": "EXT-PK",
+      "lon": 72.8639,
+      "lat": 30.629,
+      "domain": "archaeological-sites",
+      "x": 362.38,
+      "y": 188.69
+    },
+    {
+      "id": "SITE-TAXILA",
+      "label": "Taxila",
+      "extId": "EXT-PK",
+      "lon": 72.7875,
+      "lat": 33.7458,
+      "domain": "archaeological-sites",
+      "x": 363.93,
+      "y": 107.15
+    },
+    {
+      "id": "SITE-LUMBINI",
+      "label": "Lumbini",
+      "extId": "EXT-NP",
+      "lon": 83.2756,
+      "lat": 27.4698,
+      "domain": "archaeological-sites",
+      "x": 598.2,
+      "y": 273.43
+    },
+    {
+      "id": "PASS-BOLAN",
+      "label": "Bolan Pass",
+      "extId": "EXT-PK",
+      "lon": 67.3,
+      "lat": 29.8833,
+      "domain": "physiography-and-passes",
+      "x": 236.3,
+      "y": 201.09
+    }
+  ]
+}

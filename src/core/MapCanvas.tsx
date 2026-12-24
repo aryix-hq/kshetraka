@@ -32,6 +32,8 @@ interface MapCanvasProps {
   electionTopology?: Topology | null;
   electionFills?: Record<string, string> | null;
   electionMeta?: Record<string, { name: string; stateName: string; stateCode?: string }> | null;
+  subcontinentTopology?: Topology | null;
+  extSites?: Array<{ id: string; label: string; extId: string; x: number; y: number; domain: string }> | null;
   onSelectRegion: (regionId: string | null) => void;
   onCanvasReady?: (canvas: HTMLCanvasElement | null) => void;
 }
@@ -84,6 +86,8 @@ export function MapCanvas({
   electionTopology = null,
   electionFills = null,
   electionMeta = null,
+  subcontinentTopology = null,
+  extSites = null,
   onSelectRegion,
   onCanvasReady
 }: MapCanvasProps) {
@@ -95,6 +99,7 @@ export function MapCanvas({
   const externalPath2DRef = useRef<Path2D | null>(null);
   const statePath2DRef = useRef<Path2D | null>(null);
   const districtPath2DRef = useRef<Path2D | null>(null);
+  const subcontinentPathsRef = useRef<Array<{ id: string; name: string; path2d: Path2D; cx: number; cy: number }>>([]);
   const riverLinesRef = useRef<Array<{ name: string; path2d: Path2D }>>([]);
   const cameraRef = useRef({ k: 1, tx: 0, ty: 0 });
   const flyAnimRef = useRef<number | null>(null);
@@ -318,6 +323,54 @@ export function MapCanvas({
     }
     const hatchPattern = hatchCacheRef.current.pattern;
 
+    // Render subtle archival neighboring territories (EXT-*) behind India when active
+    if (subcontinentTopology?.objects.neighbors) {
+      if (subcontinentPathsRef.current.length === 0) {
+        const sfc = topojson.feature(
+          subcontinentTopology,
+          subcontinentTopology.objects.neighbors
+        ) as unknown as GeoJSON.FeatureCollection;
+        const sgen = geoPath();
+        subcontinentPathsRef.current = sfc.features.map((f) => {
+          const dStr = sgen(f) ?? "";
+          const c = sgen.centroid(f);
+          const props = (f.properties ?? {}) as Record<string, unknown>;
+          return {
+            id: String(props.regionId ?? f.id ?? ""),
+            name: String(props.name ?? "").replace(" Context", "").replace(" (Burma)", ""),
+            path2d: new Path2D(dStr),
+            cx: c[0] || 0,
+            cy: c[1] || 0
+          };
+        });
+      }
+      const nbFill = theme === "dark" ? "#1A1815" : "#E6E1D6";
+      const nbStroke = theme === "dark" ? "rgba(180,170,152,0.34)" : "rgba(95,86,74,0.38)";
+      const nbLabel = theme === "dark" ? "rgba(190,180,162,0.62)" : "rgba(75,68,58,0.68)";
+      ctx.save();
+      ctx.setLineDash([4 / k, 3 / k]);
+      ctx.lineWidth = 0.85 / k;
+      ctx.fillStyle = nbFill;
+      ctx.strokeStyle = nbStroke;
+      for (const nb of subcontinentPathsRef.current) {
+        ctx.fill(nb.path2d);
+        ctx.stroke(nb.path2d);
+      }
+      ctx.setLineDash([]);
+      ctx.font = `600 ${Math.max(8, 10) / k}px system-ui, -apple-system, sans-serif`;
+      ctx.fillStyle = nbLabel;
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      for (const nb of subcontinentPathsRef.current) {
+        if (nb.name && nb.cx > 60 && nb.cx < 1050 && nb.cy > -80 && nb.cy < 920) {
+          ctx.fillText(nb.name, nb.cx, nb.cy);
+        }
+      }
+      ctx.restore();
+    } else if (subcontinentPathsRef.current.length > 0) {
+      subcontinentPathsRef.current = [];
+    }
+
     const isRiversLayer = Boolean(
       dataset && "riverCourses" in dataset && Array.isArray(dataset.riverCourses)
     );
@@ -512,6 +565,46 @@ export function MapCanvas({
         ctx.textAlign = "center";
         ctx.textBaseline = "middle";
         ctx.fillText(course.name, mid[0], boxY + boxH / 2);
+        ctx.restore();
+      }
+    }
+
+    // Render archival pins for EXT-* subcontinent sites (Mohenjo-daro, Harappa, Taxila, Lumbini, Bolan Pass)
+    if (extSites && extSites.length > 0) {
+      const pinColor = theme === "dark" ? "#E6B84C" : "#B88A18";
+      const labelBg = theme === "dark" ? "rgba(18, 17, 15, 0.88)" : "rgba(250, 248, 243, 0.92)";
+      const labelFg = theme === "dark" ? "#F3EFE6" : "#1C1915";
+      for (const s of extSites) {
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(s.x, s.y, 4.2 / k, 0, Math.PI * 2);
+        ctx.fillStyle = pinColor;
+        ctx.fill();
+        ctx.lineWidth = 1.1 / k;
+        ctx.strokeStyle = labelBg;
+        ctx.stroke();
+
+        const fontSize = 9.5 / k;
+        ctx.font = `600 ${fontSize}px system-ui, -apple-system, sans-serif`;
+        const tw = ctx.measureText(s.label).width;
+        const px = 4 / k;
+        const py = 2 / k;
+        const bw = tw + px * 2;
+        const bh = fontSize + py * 2;
+        const bx = s.x - bw / 2;
+        const by = s.y - bh - 6 / k;
+        ctx.fillStyle = labelBg;
+        ctx.strokeStyle = pinColor;
+        ctx.lineWidth = 0.8 / k;
+        ctx.beginPath();
+        ctx.roundRect(bx, by, bw, bh, 3 / k);
+        ctx.fill();
+        ctx.stroke();
+
+        ctx.fillStyle = labelFg;
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.fillText(s.label, s.x, by + bh / 2);
         ctx.restore();
       }
     }
