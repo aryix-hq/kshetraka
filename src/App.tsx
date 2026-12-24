@@ -282,16 +282,9 @@ export function App() {
     });
   };
 
-  const DOMAIN_GEO_URLS: Record<string, string> = {
-    rivers: "/geo/india-basins.topo.json",
-    "soils-of-india": "/geo/india-soils.topo.json",
-    "stones-and-rocks": "/geo/india-geology.topo.json",
-    "vegetation-and-forests": "/geo/india-biomes.topo.json",
-    crops: "/geo/india-crops.topo.json",
-    "mines-and-minerals": "/geo/india-minerals.topo.json",
-    "industries-of-india": "/geo/india-industries.topo.json",
-    "languages-2011": "/geo/india-languages.topo.json"
-  };
+  // Use crisp canonical 641-district polygons (india-regions.topo.json) instead of
+  // dissolved ZONE-* overlays that produced self-intersecting ring tears.
+  const DOMAIN_GEO_URLS: Record<string, string> = {};
 
   const activeDomainGeoUrl = activeManifest ? DOMAIN_GEO_URLS[activeManifest.id] : undefined;
 
@@ -462,11 +455,8 @@ export function App() {
     activeManifest?.domain === "state-elections" ||
     activeManifest?.domain === "rajya-sabha";
 
-  const usePillLegend =
-    !isElectionDomain &&
-    activeManifest?.temporalMode !== "time-series" &&
-    legendItems.length > 0 &&
-    legendItems.length <= 8;
+  // Standardized UI: always render collapsible DynamicLegend inside the left rail (no bottom pill clipping).
+  const usePillLegend = false;
 
   useEffect(() => {
     if (activeManifest?.domain) {
