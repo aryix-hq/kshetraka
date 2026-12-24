@@ -1526,6 +1526,237 @@
           "confidence": "high"
         }
       ]
+    },
+    "IN-23-431": {
+      "regionId": "IN-23-431",
+      "primaryCategoryId": "tiger-forests",
+      "summary": "Bandhavgarh National Park (Umaria) holds one of India highest Royal Bengal Tiger densities amidst Vindhyan sal forests and hilltop fortress ruins.",
+      "tags": [
+        "National Park",
+        "Tiger Reserve",
+        "Bandhavgarh",
+        "Sal Forest"
+      ],
+      "keywords": [
+        "bandhavgarh",
+        "umaria",
+        "national park",
+        "tiger"
+      ],
+      "details": {
+        "protectedArea": "Bandhavgarh National Park & Tiger Reserve",
+        "keySpecies": "Royal Bengal Tiger, Leopard, Gaur, Sambar"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "pageOrSection": "National Parks & Tiger Reserves",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-02-025": {
+      "regionId": "IN-02-025",
+      "primaryCategoryId": "himalayan-alpine",
+      "summary": "Pin Valley National Park (Lahaul & Spiti) protects high-altitude trans-Himalayan cold-desert fauna including Snow Leopard and Himalayan Ibex.",
+      "tags": [
+        "National Park",
+        "Pin Valley",
+        "Cold Desert",
+        "Snow Leopard"
+      ],
+      "keywords": [
+        "pin valley",
+        "spiti",
+        "national park",
+        "snow leopard",
+        "ibex"
+      ],
+      "details": {
+        "protectedArea": "Pin Valley National Park",
+        "keySpecies": "Snow Leopard, Siberian Ibex, Bharal"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "pageOrSection": "Trans-Himalayan Protected Areas",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-104": {
+      "regionId": "IN-08-104",
+      "primaryCategoryId": "arid-grassland",
+      "summary": "Sariska Wildlife Sanctuary & Tiger Reserve (Alwar) safeguards Aravalli dry deciduous hills, reintroduced Bengal Tigers, Striped Hyenas, and Nilgai.",
+      "tags": [
+        "Wildlife Sanctuary",
+        "Tiger Reserve",
+        "Sariska",
+        "Aravalli"
+      ],
+      "keywords": [
+        "sariska",
+        "alwar",
+        "wildlife sanctuary",
+        "tiger reserve"
+      ],
+      "details": {
+        "protectedArea": "Sariska Wildlife Sanctuary & Tiger Reserve",
+        "keySpecies": "Royal Bengal Tiger, Leopard, Caracal, Sambar"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "pageOrSection": "Aravalli Wildlife Sanctuaries",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-105": {
+      "regionId": "IN-08-105",
+      "primaryCategoryId": "wetland-floodplain",
+      "summary": "Keoladeo National Park (Bharatpur) is a UNESCO World Heritage wetland sanctuary hosting over 370 resident and migratory bird species across seasonal marshes.",
+      "tags": [
+        "National Park",
+        "Ramsar",
+        "UNESCO",
+        "Keoladeo",
+        "Bharatpur"
+      ],
+      "keywords": [
+        "keoladeo",
+        "bharatpur",
+        "national park",
+        "wetland",
+        "ramsar"
+      ],
+      "details": {
+        "protectedArea": "Keoladeo Ghana National Park",
+        "keySpecies": "Painted Stork, Sarus Crane, Greater Spotted Eagle"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "pageOrSection": "UNESCO Wetland National Parks",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-457": {
+      "regionId": "IN-23-457",
+      "primaryCategoryId": "tiger-forests",
+      "summary": "Kanha National Park (Mandla–Balaghat) in the Satpura Maikal hills rescued the hard-ground Barasingha (swamp deer) from near extinction alongside thriving tiger populations.",
+      "tags": [
+        "National Park",
+        "Tiger Reserve",
+        "Kanha",
+        "Barasingha"
+      ],
+      "keywords": [
+        "kanha",
+        "balaghat",
+        "national park",
+        "barasingha",
+        "tiger"
+      ],
+      "details": {
+        "protectedArea": "Kanha National Park & Tiger Reserve",
+        "keySpecies": "Hard-ground Barasingha, Royal Bengal Tiger, Dhole"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "pageOrSection": "Central Indian Tiger Reserves",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-632": {
+      "regionId": "IN-33-632",
+      "primaryCategoryId": "western-ghats-endemic",
+      "summary": "Anamalai (Indira Gandhi) Tiger Reserve & National Park (Coimbatore) spans montane shola grasslands and evergreen slopes supporting Nilgiri Tahr and Asian Elephants.",
+      "tags": [
+        "National Park",
+        "Tiger Reserve",
+        "Anamalai",
+        "Western Ghats"
+      ],
+      "keywords": [
+        "anamalai",
+        "indira gandhi",
+        "coimbatore",
+        "national park",
+        "nilgiri tahr"
+      ],
+      "details": {
+        "protectedArea": "Anamalai (Indira Gandhi) National Park",
+        "keySpecies": "Nilgiri Tahr, Lion-tailed Macaque, Asian Elephant"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "pageOrSection": "Western Ghats Protected Areas",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-01-010": {
+      "regionId": "IN-01-010",
+      "primaryCategoryId": "himalayan-alpine",
+      "summary": "Dachigam National Park (Srinagar) is the last viable wild refuge of the critically endangered Hangul (Kashmir Stag) across Zabarwan alpine meadows.",
+      "tags": [
+        "National Park",
+        "Dachigam",
+        "Hangul",
+        "Kashmir"
+      ],
+      "keywords": [
+        "dachigam",
+        "srinagar",
+        "national park",
+        "hangul",
+        "kashmir stag"
+      ],
+      "details": {
+        "protectedArea": "Dachigam National Park",
+        "keySpecies": "Hangul (Kashmir Stag), Himalayan Black Bear, Musk Deer"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "pageOrSection": "Himalayan National Parks",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-379": {
+      "regionId": "IN-21-379",
+      "primaryCategoryId": "wetland-floodplain",
+      "summary": "Bhitarkanika National Park (Kendrapara) protects India second-largest mangrove ecosystem, Saltwater Crocodiles, and Gahirmatha Olive Ridley sea turtle nesting beaches.",
+      "tags": [
+        "National Park",
+        "Mangrove",
+        "Ramsar",
+        "Bhitarkanika"
+      ],
+      "keywords": [
+        "bhitarkanika",
+        "kendrapara",
+        "national park",
+        "mangrove",
+        "crocodile"
+      ],
+      "details": {
+        "protectedArea": "Bhitarkanika National Park & Ramsar Site",
+        "keySpecies": "Saltwater Crocodile, Olive Ridley Turtle, White Crocodile"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "pageOrSection": "Coastal & Mangrove National Parks",
+          "confidence": "high"
+        }
+      ]
     }
   }
 }

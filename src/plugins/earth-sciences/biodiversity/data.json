@@ -1692,6 +1692,205 @@
           "confidence": "high"
         }
       ]
+    },
+    "IN-08-110": {
+      "regionId": "IN-08-110",
+      "primaryCategoryId": "wetland",
+      "summary": "Sambhar Salt Lake (Jaipur–Nagaur) is India largest inland saline lake and a designated Ramsar wetland supporting wintering flamingos and migratory waterbirds.",
+      "tags": [
+        "Ramsar Wetland",
+        "Saline Lake",
+        "Sambhar",
+        "Flamingos"
+      ],
+      "keywords": [
+        "sambhar",
+        "jaipur",
+        "ramsar",
+        "wetland",
+        "salt lake"
+      ],
+      "details": {
+        "designation": "Ramsar Wetland of International Importance",
+        "ecosystem": "Inland saline wetland"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "pageOrSection": "Ramsar Sites in India",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-444": {
+      "regionId": "IN-23-444",
+      "primaryCategoryId": "wetland",
+      "summary": "Bhoj Wetland (Upper and Lower Lakes, Bhopal) is a historic human-made Ramsar site sustaining urban biodiversity, Sarus Cranes, and over 20,000 wintering waterfowl.",
+      "tags": [
+        "Ramsar Wetland",
+        "Bhoj Wetland",
+        "Bhopal",
+        "Waterfowl"
+      ],
+      "keywords": [
+        "bhoj",
+        "bhopal",
+        "ramsar",
+        "wetland",
+        "upper lake"
+      ],
+      "details": {
+        "designation": "Ramsar Wetland of International Importance",
+        "ecosystem": "Freshwater urban reservoir"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "pageOrSection": "Ramsar Sites in India",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-617": {
+      "regionId": "IN-33-617",
+      "primaryCategoryId": "mangrove",
+      "summary": "Pichavaram Mangrove Forest (Cuddalore) forms a tidal labyrinth of estuarine creeks between Vellar and Coleroon rivers buffering the Coromandel coast.",
+      "tags": [
+        "Mangrove",
+        "Ramsar",
+        "Pichavaram",
+        "Estuary"
+      ],
+      "keywords": [
+        "pichavaram",
+        "cuddalore",
+        "mangrove",
+        "ramsar",
+        "coromandel"
+      ],
+      "details": {
+        "designation": "Ramsar Site & Mangrove Forest",
+        "ecosystem": "Intertidal Avicennia–Rhizophora mangrove"
+      },
+      "sources": [
+        {
+          "sourceId": "fsi-india",
+          "pageOrSection": "Mangrove Cover Assessment",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28-545": {
+      "regionId": "IN-28-545",
+      "primaryCategoryId": "mangrove",
+      "summary": "Coringa Wildlife Sanctuary (East Godavari) is India second-largest stretch of mangrove forest, sheltering Fishing Cats, Smooth-coated Otters, and Kakinada Bay mudflats.",
+      "tags": [
+        "Mangrove",
+        "Wildlife Sanctuary",
+        "Coringa",
+        "Godavari Delta"
+      ],
+      "keywords": [
+        "coringa",
+        "east godavari",
+        "mangrove",
+        "wildlife sanctuary"
+      ],
+      "details": {
+        "designation": "Wildlife Sanctuary & Mangrove Reserve",
+        "ecosystem": "Deltaic tidal mangrove"
+      },
+      "sources": [
+        {
+          "sourceId": "fsi-india",
+          "pageOrSection": "East Coast Mangrove Forests",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22-406": {
+      "regionId": "IN-22-406",
+      "primaryCategoryId": "biosphere",
+      "summary": "Achanakmar–Amarkantak Biosphere Reserve (Bilaspur–Anuppur) straddles the Maikal hills where the Narmada, Son, and Johilla rivers originate inside dense sal forests.",
+      "tags": [
+        "Biosphere Reserve",
+        "UNESCO MAB",
+        "Achanakmar",
+        "Amarkantak"
+      ],
+      "keywords": [
+        "achanakmar",
+        "amarkantak",
+        "bilaspur",
+        "biosphere reserve"
+      ],
+      "details": {
+        "designation": "UNESCO Man & Biosphere Reserve",
+        "ecosystem": "Tropical moist deciduous sal hills"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "pageOrSection": "Biosphere Reserves of India",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32-598": {
+      "regionId": "IN-32-598",
+      "primaryCategoryId": "wetland",
+      "summary": "Vembanad–Kol Wetland (Alappuzha–Ernakulam) is Kerala largest brackish backwater system and a Ramsar site sustaining fisheries, mangroves, and migratory waterbirds.",
+      "tags": [
+        "Ramsar Wetland",
+        "Vembanad",
+        "Backwaters",
+        "Mangrove"
+      ],
+      "keywords": [
+        "vembanad",
+        "alappuzha",
+        "ramsar",
+        "wetland",
+        "backwaters"
+      ],
+      "details": {
+        "designation": "Ramsar Wetland of International Importance",
+        "ecosystem": "Coastal brackish lagoon & estuary"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "pageOrSection": "Ramsar Sites in India",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-342": {
+      "regionId": "IN-19-342",
+      "primaryCategoryId": "wetland",
+      "summary": "East Kolkata Wetlands is a globally celebrated Ramsar site where natural oxidation ponds treat municipal wastewater while supporting sustainable aquaculture and horticulture.",
+      "tags": [
+        "Ramsar Wetland",
+        "East Kolkata",
+        "Urban Ecology"
+      ],
+      "keywords": [
+        "east kolkata",
+        "kolkata",
+        "ramsar",
+        "wetland"
+      ],
+      "details": {
+        "designation": "Ramsar Wetland of International Importance",
+        "ecosystem": "Peri-urban freshwater marsh"
+      },
+      "sources": [
+        {
+          "sourceId": "moefcc-wii",
+          "pageOrSection": "Ramsar Sites in India",
+          "confidence": "high"
+        }
+      ]
     }
   }
 }
