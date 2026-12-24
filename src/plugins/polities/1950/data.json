@@ -12,20 +12,6 @@
       "sovereignPower": "Republic of India",
       "paletteToken": "indus-cerulean"
     },
-    "entity-himachal-pradesh-bilaspur-part-c-states": {
-      "polityId": "entity-himachal-pradesh-bilaspur-part-c-states",
-      "name": "Himachal Pradesh & Bilaspur (Part C States)",
-      "category": "Part C State",
-      "sovereignPower": "Republic of India",
-      "paletteToken": "ochre-saffron"
-    },
-    "entity-punjab-part-a-pepsu-part-b": {
-      "polityId": "entity-punjab-part-a-pepsu-part-b",
-      "name": "Punjab (Part A) & PEPSU (Part B)",
-      "category": "Part A State",
-      "sovereignPower": "Republic of India",
-      "paletteToken": "cardamom-sage"
-    },
     "entity-punjab-part-a-state": {
       "polityId": "entity-punjab-part-a-state",
       "name": "Punjab (Part A State)",
@@ -46,13 +32,6 @@
       "category": "Part C State",
       "sovereignPower": "Republic of India",
       "paletteToken": "vermilion-terracotta"
-    },
-    "entity-rajasthan-part-b-ajmer-part-c": {
-      "polityId": "entity-rajasthan-part-b-ajmer-part-c",
-      "name": "Rajasthan (Part B) & Ajmer (Part C)",
-      "category": "Part B State",
-      "sovereignPower": "Republic of India",
-      "paletteToken": "sandstone-rose"
     },
     "entity-bihar-part-a-state": {
       "polityId": "entity-bihar-part-a-state",
@@ -138,27 +117,6 @@
       "sovereignPower": "Republic of India",
       "paletteToken": "indus-cerulean"
     },
-    "entity-madhya-pradesh-eastern-chhattisgarh-plains-part-": {
-      "polityId": "entity-madhya-pradesh-eastern-chhattisgarh-plains-part-",
-      "name": "Madhya Pradesh (Eastern Chhattisgarh Plains, Part A)",
-      "category": "Part A State",
-      "sovereignPower": "Republic of India",
-      "paletteToken": "peacock-teal"
-    },
-    "entity-madhya-pradesh-part-a-madhya-bharat-part-b-bhopa": {
-      "polityId": "entity-madhya-pradesh-part-a-madhya-bharat-part-b-bhopa",
-      "name": "Madhya Pradesh (Part A), Madhya Bharat (Part B), Bhopal & Vindhya Pradesh (Part C)",
-      "category": "Part A State",
-      "sovereignPower": "Republic of India",
-      "paletteToken": "peacock-teal"
-    },
-    "entity-bombay-part-a-saurashtra-part-b-kutch-part-c": {
-      "polityId": "entity-bombay-part-a-saurashtra-part-b-kutch-part-c",
-      "name": "Bombay (Part A), Saurashtra (Part B) & Kutch (Part C)",
-      "category": "Part B State",
-      "sovereignPower": "Republic of India",
-      "paletteToken": "ochre-saffron"
-    },
     "entity-portuguese-india-daman-diu": {
       "polityId": "entity-portuguese-india-daman-diu",
       "name": "Portuguese India (Daman & Diu)",
@@ -173,26 +131,12 @@
       "sovereignPower": "Portugal",
       "paletteToken": "vermilion-terracotta"
     },
-    "entity-bombay-state-part-a-hyderabad-marathwada-part-b": {
-      "polityId": "entity-bombay-state-part-a-hyderabad-marathwada-part-b",
-      "name": "Bombay State (Part A) & Hyderabad Marathwada (Part B)",
-      "category": "Part A State",
-      "sovereignPower": "Republic of India",
-      "paletteToken": "cardamom-sage"
-    },
     "entity-madras-state-coastal-andhra-rayalaseema-part-a": {
       "polityId": "entity-madras-state-coastal-andhra-rayalaseema-part-a",
       "name": "Madras State (Coastal Andhra & Rayalaseema, Part A)",
       "category": "Part A State",
       "sovereignPower": "Republic of India",
       "paletteToken": "turmeric-gold"
-    },
-    "entity-mysore-state-part-b-coorg-part-c": {
-      "polityId": "entity-mysore-state-part-b-coorg-part-c",
-      "name": "Mysore State (Part B) & Coorg (Part C)",
-      "category": "Part B State",
-      "sovereignPower": "Republic of India",
-      "paletteToken": "ganga-cobalt"
     },
     "entity-portuguese-india-goa": {
       "polityId": "entity-portuguese-india-goa",
@@ -207,13 +151,6 @@
       "category": "Part A State",
       "sovereignPower": "Republic of India",
       "paletteToken": "peacock-teal"
-    },
-    "entity-travancore-cochin-part-b-malabar-madras-part-a": {
-      "polityId": "entity-travancore-cochin-part-b-malabar-madras-part-a",
-      "name": "Travancore-Cochin (Part B) & Malabar (Madras Part A)",
-      "category": "Part B State",
-      "sovereignPower": "Republic of India",
-      "paletteToken": "malabar-olive"
     },
     "entity-madras-state-part-a": {
       "polityId": "entity-madras-state-part-a",
@@ -235,13 +172,6 @@
       "category": "Part D Territory",
       "sovereignPower": "Republic of India",
       "paletteToken": "deccan-slate"
-    },
-    "entity-hyderabad-state-telangana-region-part-b": {
-      "polityId": "entity-hyderabad-state-telangana-region-part-b",
-      "name": "Hyderabad State (Telangana Region, Part B)",
-      "category": "Part B State",
-      "sovereignPower": "Republic of India",
-      "paletteToken": "sandstone-rose"
     },
     "entity-pepsu-part-b-state": {
       "polityId": "entity-pepsu-part-b-state",

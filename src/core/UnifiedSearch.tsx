@@ -60,11 +60,15 @@ export function UnifiedSearch({ activeDomain, plugins = [], onSelectEntry }: Uni
       : Array.from(new Set(plugins.map((p) => p.domain)));
     const pending = shardsToLoad.filter((d) => !loadedShardsRef.current.has(d));
     if (pending.length > 0) {
-      pending.forEach((d) => loadedShardsRef.current.add(d));
       const settled = await Promise.allSettled(
         pending.map(async (domain) => {
           const shardRes = await fetch(`/data/search/${domain}.json`);
-          return shardRes.ok ? ((await shardRes.json()) as SearchIndexEntry[]) : [];
+          if (!shardRes.ok) {
+            throw new Error(`Shard fetch failed: ${domain}`);
+          }
+          // Only mark shard loaded after a successful response so failures can retry
+          loadedShardsRef.current.add(domain);
+          return (await shardRes.json()) as SearchIndexEntry[];
         })
       );
       const merged: SearchIndexEntry[] = [];

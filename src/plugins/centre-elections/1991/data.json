@@ -23,20 +23,10 @@
       "label": "DMK / AIADMK / TDP / YSRCP / BRS",
       "paletteToken": "peacock-teal"
     },
-    "regional-east": {
-      "categoryId": "regional-east",
-      "label": "AITC / BJD / JMM / NE Regional",
-      "paletteToken": "cardamom-sage"
-    },
     "regional-north": {
       "categoryId": "regional-north",
       "label": "SP / BSP / JD / RJD / AAP / SAD",
       "paletteToken": "turmeric-gold"
-    },
-    "other-regional": {
-      "categoryId": "other-regional",
-      "label": "State & Independent Parties",
-      "paletteToken": "sandstone-rose"
     }
   },
   "stateDefaults": {

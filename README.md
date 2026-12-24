@@ -34,6 +34,7 @@ Historians, geographers, linguists, and researchers can contribute directly via 
 ## Quick Start
 
 ```bash
+# Requires Node.js 22+
 # Install dependencies
 npm install
 
@@ -48,8 +49,9 @@ npm run verify:all
 
 ## Public Wiki & Documentation
 
-- [Architecture & Technical Specs](./wiki/ARCHITECTURE.md)
 - [Formal Data Schema (`v2.2`)](./wiki/DATA_SCHEMA.md)
+- [Domain Models](./wiki/DOMAIN_MODELS.md)
+- [Deployment Guide](./wiki/DEPLOYMENT.md)
 - [Features & Use Cases](./wiki/FEATURES_AND_USE_CASES.md)
 - [Phased Dataset Roadmap](./wiki/DATASET_ROADMAP.md)
 - [Design & Layout Guidelines](./wiki/DESIGN_AND_LAYOUT.md)

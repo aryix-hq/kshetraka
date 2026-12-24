@@ -13,11 +13,6 @@
       "label": "INC / UPA / INDIA",
       "paletteToken": "indus-cerulean"
     },
-    "left-front": {
-      "categoryId": "left-front",
-      "label": "Left Front / CPI(M) / CPI",
-      "paletteToken": "vermilion-terracotta"
-    },
     "regional-south": {
       "categoryId": "regional-south",
       "label": "DMK / AIADMK / TDP / YSRCP / BRS",
@@ -27,16 +22,6 @@
       "categoryId": "regional-east",
       "label": "AITC / BJD / JMM / NE Regional",
       "paletteToken": "cardamom-sage"
-    },
-    "regional-north": {
-      "categoryId": "regional-north",
-      "label": "SP / BSP / JD / RJD / AAP / SAD",
-      "paletteToken": "turmeric-gold"
-    },
-    "other-regional": {
-      "categoryId": "other-regional",
-      "label": "State & Independent Parties",
-      "paletteToken": "sandstone-rose"
     }
   },
   "stateDefaults": {

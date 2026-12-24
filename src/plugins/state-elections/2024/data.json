@@ -3,31 +3,6 @@
   "year": 2024,
   "snapshotDate": "2024-06-09",
   "categories": {
-    "congress-states": {
-      "categoryId": "congress-states",
-      "label": "Congress-Led State Era",
-      "paletteToken": "indus-cerulean"
-    },
-    "left-regional": {
-      "categoryId": "left-regional",
-      "label": "Left / Communist State Milestone",
-      "paletteToken": "vermilion-terracotta"
-    },
-    "janata-regional": {
-      "categoryId": "janata-regional",
-      "label": "Janata & Left Front Era",
-      "paletteToken": "cardamom-sage"
-    },
-    "regional-coalition": {
-      "categoryId": "regional-coalition",
-      "label": "Regional & SVD Coalitions",
-      "paletteToken": "peacock-teal"
-    },
-    "bjp-nda-states": {
-      "categoryId": "bjp-nda-states",
-      "label": "NDA & Regional Bipolar Era",
-      "paletteToken": "ochre-saffron"
-    },
     "federal-mix": {
       "categoryId": "federal-mix",
       "label": "Current Federal Multi-Party Landscape",

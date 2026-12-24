@@ -13,11 +13,6 @@
       "label": "INC / UPA / INDIA",
       "paletteToken": "indus-cerulean"
     },
-    "left-front": {
-      "categoryId": "left-front",
-      "label": "Left Front / CPI(M) / CPI",
-      "paletteToken": "vermilion-terracotta"
-    },
     "regional-south": {
       "categoryId": "regional-south",
       "label": "DMK / AIADMK / TDP / YSRCP / BRS",

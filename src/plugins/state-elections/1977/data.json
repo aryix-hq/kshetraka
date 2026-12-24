@@ -22,16 +22,6 @@
       "categoryId": "regional-coalition",
       "label": "Regional & SVD Coalitions",
       "paletteToken": "peacock-teal"
-    },
-    "bjp-nda-states": {
-      "categoryId": "bjp-nda-states",
-      "label": "NDA & Regional Bipolar Era",
-      "paletteToken": "ochre-saffron"
-    },
-    "federal-mix": {
-      "categoryId": "federal-mix",
-      "label": "Current Federal Multi-Party Landscape",
-      "paletteToken": "turmeric-gold"
     }
   },
   "stateDefaults": {
