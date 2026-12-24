@@ -23,6 +23,33 @@ export interface YearChronicle {
 }
 
 export const DOMAIN_STORIES: Record<string, DomainStory> = {
+  "energy-and-infrastructure": {
+    domain: "energy-and-infrastructure",
+    thesis:
+      "Exact district locations of India's major dams, hydroelectric stations, nuclear power reactors, mineral mines, and flagship factories — clearly tagging facilities under construction.",
+    calloutStat: "42",
+    calloutLabel: "Exact Districts Mapped",
+    tourStops: [
+      {
+        regionId: "IN-05-059",
+        title: "Tehri Dam & Hydro Complex",
+        story: "India's tallest rockfill dam (260.5 m) on the Bhagirathi generating 1,000 MW+ of hydropower.",
+        narrationText: "Tehri Dam in Uttarakhand is India's tallest rockfill dam, generating over 1,000 megawatts on the Bhagirathi."
+      },
+      {
+        regionId: "IN-33-628",
+        title: "Kudankulam Nuclear Plant",
+        story: "India's largest nuclear power site with Units 1–2 operational and Units 3–6 under construction.",
+        narrationText: "Kudankulam in Tirunelveli is India's largest nuclear site, with four additional units under construction."
+      },
+      {
+        regionId: "IN-24-474",
+        title: "Dholera Semiconductor Fab (UC)",
+        story: "India's first commercial semiconductor wafer fabrication facility currently under construction.",
+        narrationText: "Dholera in Ahmadabad district is home to India's first commercial semiconductor fab under construction."
+      }
+    ]
+  },
   "archaeological-sites": {
     domain: "archaeological-sites",
     thesis:
