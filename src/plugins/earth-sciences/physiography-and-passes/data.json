@@ -1479,6 +1479,33 @@
           "confidence": "high"
         }
       ]
+    },
+    "IN-20-364": {
+      "regionId": "IN-20-364",
+      "primaryCategoryId": "mountain-range",
+      "summary": "Chotanagpur Plateau (Ranchi, JH) — Ancient mineral-rich eastern peninsular plateau carved by the Damodar, Subarnarekha, and Barakar rivers.",
+      "tags": [
+        "Plateau",
+        "Chotanagpur",
+        "Eastern India"
+      ],
+      "keywords": [
+        "chotanagpur",
+        "ranchi",
+        "plateau"
+      ],
+      "details": {
+        "range": "Chotanagpur Plateau",
+        "elevation": "600-1,366 m (Parasnath)",
+        "featureType": "Plateau"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "pageOrSection": "Physiographic divisions",
+          "confidence": "high"
+        }
+      ]
     }
   }
 }

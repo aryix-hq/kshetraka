@@ -1,5 +1,5 @@
 {
-  "coverageMode": "complete",
+  "coverageMode": "partial",
   "categories": {
     "silk": {
       "categoryId": "silk",
