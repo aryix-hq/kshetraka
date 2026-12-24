@@ -79,23 +79,37 @@ export function DynamicLegend({
     "part-c": "Part C States",
     "part-d": "Part D / Territories",
     "union-territory": "Union Territories",
-    "state": "States",
+    state: "States",
     "foreign-enclave": "Foreign Enclaves",
-    "protectorate": "Protectorates",
-    "disputed": "Disputed / Special",
+    protectorate: "Protectorates",
+    disputed: "Disputed / Special",
     "british-province": "British Provinces",
     "princely-state": "Princely States",
-    "empire": "Empires & Kingdoms"
+    empire: "Empires & Kingdoms"
+  };
+
+  const normalizeTier = (raw?: string): string => {
+    if (!raw) return "other";
+    const s = raw.toLowerCase().trim();
+    if (s === "part a state" || s === "part-a") return "part-a";
+    if (s === "part b state" || s === "princely-integrated" || s === "princely integrated") return "princely-integrated";
+    if (s === "part c state" || s === "part-c") return "part-c";
+    if (s === "part d territory" || s === "part-d") return "part-d";
+    if (s === "union territory" || s === "union-territory") return "union-territory";
+    if (s === "foreign enclave" || s === "foreign-enclave") return "foreign-enclave";
+    if (s === "protectorate") return "protectorate";
+    if (s === "state") return "state";
+    return s;
   };
 
   const tierOrder = Object.keys(TIER_LABELS);
-  const distinctCategories = new Set(items.map((i) => i.category).filter(Boolean));
+  const distinctCategories = new Set(items.map((i) => normalizeTier(i.category)).filter((k) => k !== "other"));
   const useGroupedTiers = distinctCategories.size >= 2 && items.length >= 8;
 
   const groupedItems = useGroupedTiers
     ? Array.from(
         items.reduce((acc, item) => {
-          const key = item.category || "other";
+          const key = normalizeTier(item.category);
           const list = acc.get(key) ?? [];
           list.push(item);
           acc.set(key, list);
