@@ -217,7 +217,7 @@ export function InfoPages({ route, onClose }: InfoPagesProps) {
                   rel="noopener noreferrer"
                   className="flex min-h-11 items-center rounded-lg border border-[var(--border-subtle)] bg-surface px-4 text-xs font-medium text-secondary hover:bg-subtle hover:text-primary"
                 >
-                  Star &amp; Sponsor on GitHub →
+                  Star on GitHub →
                 </a>
               </div>
             </>
