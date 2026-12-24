@@ -1,0 +1,31 @@
+{
+  "id": "power-plants",
+  "domain": "power-plants",
+  "temporalMode": "evergreen",
+  "name": "Nuclear, Thermal & Solar Power Plants",
+  "description": "Exact district locations of India operational and under-construction nuclear power stations, super thermal plants, and mega solar parks.",
+  "cardLayout": "thematic-kv",
+  "reviewStatus": "curated",
+  "lastVerifiedAt": "2026-12-24",
+  "keywords": [
+    "power plants",
+    "nuclear",
+    "solar",
+    "thermal",
+    "energy",
+    "under construction"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kshetraka Atlas Curators (NPCIL / CEA / MNRE public references)",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "dpiit-industry",
+      "pageOrSection": "NPCIL / CEA Power Stations",
+      "confidence": "high"
+    }
+  ]
+}

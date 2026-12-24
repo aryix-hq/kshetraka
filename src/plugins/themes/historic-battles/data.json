@@ -1,0 +1,1345 @@
+{
+  "coverageMode": "partial",
+  "categories": {
+    "ancient": {
+      "categoryId": "ancient",
+      "label": "Ancient Battles (≤ 600 CE)",
+      "paletteToken": "marigold-amber"
+    },
+    "medieval": {
+      "categoryId": "medieval",
+      "label": "Medieval Wars (1191–1761)",
+      "paletteToken": "indus-cerulean"
+    },
+    "colonial": {
+      "categoryId": "colonial",
+      "label": "Colonial Campaigns (1757–1803)",
+      "paletteToken": "peacock-teal"
+    },
+    "revolt-1857": {
+      "categoryId": "revolt-1857",
+      "label": "Revolt of 1857 Theatres",
+      "paletteToken": "vermilion-terracotta"
+    },
+    "modern": {
+      "categoryId": "modern",
+      "label": "Modern Wars (1944–1999)",
+      "paletteToken": "ganga-cobalt"
+    }
+  },
+  "stateDefaults": {
+    "IN-06": {
+      "primaryCategoryId": "ancient",
+      "summary": "Battlefield of Kurukshetra (Haryana): Legendary Mahabharata war site and historic sacred battlefield of ancient Kuru.",
+      "tags": [
+        "Kurukshetra",
+        "Ancient"
+      ],
+      "keywords": [
+        "kurukshetra",
+        "ancient"
+      ],
+      "details": {
+        "battle": "Kurukshetra",
+        "year": "Traditional / c. 1000 BCE",
+        "combatants": "Kauravas vs Pandavas"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Ancient India",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-21": {
+      "primaryCategoryId": "ancient",
+      "summary": "Kalinga War (c. 261 BCE, Dhauli/Puri, OD): Decisive Mauryan campaign whose bloodshed transformed Emperor Ashoka toward Dhamma.",
+      "tags": [
+        "Kalinga",
+        "261 BCE",
+        "Maurya"
+      ],
+      "keywords": [
+        "kalinga",
+        "261 bce",
+        "maurya"
+      ],
+      "details": {
+        "battle": "Kalinga War",
+        "year": "261 BCE",
+        "combatants": "Maurya (Ashoka) vs Kalinga"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Ashoka & Kalinga",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08": {
+      "primaryCategoryId": "medieval",
+      "summary": "Battle of Khanwa (1527, Bharatpur, RJ): Babur artillery and tulughma victory over Rana Sanga cemented Mughal supremacy in North India.",
+      "tags": [
+        "Khanwa",
+        "1527",
+        "Mughal"
+      ],
+      "keywords": [
+        "khanwa",
+        "1527",
+        "mughal"
+      ],
+      "details": {
+        "battle": "Battle of Khanwa",
+        "year": "1527 CE",
+        "combatants": "Babur vs Rana Sanga"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Early Mughals",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10": {
+      "primaryCategoryId": "medieval",
+      "summary": "Battle of Chausa (1539) & Battle of Buxar (1764, Buxar, BR): Sher Shah defeated Humayun at Chausa; Company victory at Buxar won Bengal Diwani.",
+      "tags": [
+        "Buxar",
+        "Chausa",
+        "1539",
+        "1764"
+      ],
+      "keywords": [
+        "buxar",
+        "chausa",
+        "1539",
+        "1764"
+      ],
+      "details": {
+        "battle": "Chausa & Buxar",
+        "year": "1539 / 1764",
+        "combatants": "Sher Shah/Humayun; EIC/Mughal-Awadh-Bengal"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Medieval & Colonial Wars",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29": {
+      "primaryCategoryId": "medieval",
+      "summary": "Battle of Talikota (1565, Bijapur/Vijayanagara, KA): Deccan Sultanates alliance defeated Vijayanagara army, leading to Hampi sack.",
+      "tags": [
+        "Talikota",
+        "1565",
+        "Vijayanagara"
+      ],
+      "keywords": [
+        "talikota",
+        "1565",
+        "vijayanagara"
+      ],
+      "details": {
+        "battle": "Battle of Talikota",
+        "year": "1565 CE",
+        "combatants": "Deccan Sultanates vs Vijayanagara"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Vijayanagara",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09": {
+      "primaryCategoryId": "medieval",
+      "summary": "Battle of Samugarh (1658, Agra, UP): Decisive Mughal war-of-succession battle where Aurangzeb defeated Dara Shikoh.",
+      "tags": [
+        "Samugarh",
+        "1658",
+        "Mughal"
+      ],
+      "keywords": [
+        "samugarh",
+        "1658",
+        "mughal"
+      ],
+      "details": {
+        "battle": "Battle of Samugarh",
+        "year": "1658 CE",
+        "combatants": "Aurangzeb vs Dara Shikoh"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Mughal Succession",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19": {
+      "primaryCategoryId": "colonial",
+      "summary": "Battle of Plassey (1757, Nadia, WB): Robert Clive East India Company defeated Nawab Siraj-ud-Daulah, inaugurating British political rule in India.",
+      "tags": [
+        "Plassey",
+        "1757",
+        "EIC"
+      ],
+      "keywords": [
+        "plassey",
+        "1757",
+        "eic"
+      ],
+      "details": {
+        "battle": "Battle of Plassey",
+        "year": "1757 CE",
+        "combatants": "East India Company vs Bengal Nawab"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "British Expansion",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33": {
+      "primaryCategoryId": "colonial",
+      "summary": "Battle of Wandiwash (1760, Vandavasi, Tiruvannamalai, TN): Decisive British victory over French forces ending French colonial ambitions in South India.",
+      "tags": [
+        "Wandiwash",
+        "1760",
+        "Carnatic Wars"
+      ],
+      "keywords": [
+        "wandiwash",
+        "1760",
+        "carnatic wars"
+      ],
+      "details": {
+        "battle": "Battle of Wandiwash",
+        "year": "1760 CE",
+        "combatants": "British vs French EIC"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Carnatic Wars",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27": {
+      "primaryCategoryId": "colonial",
+      "summary": "Battle of Assaye (1803, Jalna, MH): Major Second Anglo–Maratha War clash where Arthur Wellesley defeated Scindia–Bhonsle forces.",
+      "tags": [
+        "Assaye",
+        "1803",
+        "Maratha"
+      ],
+      "keywords": [
+        "assaye",
+        "1803",
+        "maratha"
+      ],
+      "details": {
+        "battle": "Battle of Assaye",
+        "year": "1803 CE",
+        "combatants": "EIC vs Maratha Confederacy"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Anglo-Maratha Wars",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07": {
+      "primaryCategoryId": "revolt-1857",
+      "summary": "Siege of Delhi (1857, DL): Central symbolic theatre of 1857 under Bahadur Shah Zafar before British recapture.",
+      "tags": [
+        "Delhi",
+        "1857"
+      ],
+      "keywords": [
+        "delhi",
+        "1857"
+      ],
+      "details": {
+        "battle": "Siege of Delhi",
+        "year": "1857 CE",
+        "combatants": "Rebel Forces vs EIC"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Revolt of 1857",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13": {
+      "primaryCategoryId": "modern",
+      "summary": "Battle of Kohima (1944, NL): Turning-point WWII battle halting Japanese–INA advance into British India.",
+      "tags": [
+        "Kohima",
+        "1944",
+        "WWII"
+      ],
+      "keywords": [
+        "kohima",
+        "1944",
+        "wwii"
+      ],
+      "details": {
+        "battle": "Battle of Kohima",
+        "year": "1944 CE",
+        "combatants": "Allied Forces vs Japan/INA"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "WWII & INA",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14": {
+      "primaryCategoryId": "modern",
+      "summary": "Battle of Imphal (1944, MN): Decisive WWII campaign alongside Kohima on India eastern frontier.",
+      "tags": [
+        "Imphal",
+        "1944",
+        "WWII"
+      ],
+      "keywords": [
+        "imphal",
+        "1944",
+        "wwii"
+      ],
+      "details": {
+        "battle": "Battle of Imphal",
+        "year": "1944 CE",
+        "combatants": "Allied Forces vs Japan/INA"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "WWII & INA",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-01": {
+      "primaryCategoryId": "modern",
+      "summary": "Kargil War (1999, Dras–Kargil, LA/J&K): High-altitude conflict (Operation Vijay) across Tiger Hill and Tololing ridges.",
+      "tags": [
+        "Kargil",
+        "1999",
+        "Operation Vijay"
+      ],
+      "keywords": [
+        "kargil",
+        "1999",
+        "operation vijay"
+      ],
+      "details": {
+        "battle": "Kargil War",
+        "year": "1999 CE",
+        "combatants": "India vs Pakistan"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "pageOrSection": "Modern Military History",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-02": {
+      "primaryCategoryId": "ancient",
+      "summary": "Exact district-level historic battles & wars of india records for this state/UT are queued for verified curation.",
+      "tags": [
+        "State Overview"
+      ],
+      "details": {
+        "status": "State overview — exact district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII Battles & Campaigns",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-03": {
+      "primaryCategoryId": "ancient",
+      "summary": "Exact district-level historic battles & wars of india records for this state/UT are queued for verified curation.",
+      "tags": [
+        "State Overview"
+      ],
+      "details": {
+        "status": "State overview — exact district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII Battles & Campaigns",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-04": {
+      "primaryCategoryId": "ancient",
+      "summary": "Exact district-level historic battles & wars of india records for this state/UT are queued for verified curation.",
+      "tags": [
+        "State Overview"
+      ],
+      "details": {
+        "status": "State overview — exact district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII Battles & Campaigns",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05": {
+      "primaryCategoryId": "ancient",
+      "summary": "Exact district-level historic battles & wars of india records for this state/UT are queued for verified curation.",
+      "tags": [
+        "State Overview"
+      ],
+      "details": {
+        "status": "State overview — exact district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII Battles & Campaigns",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-11": {
+      "primaryCategoryId": "ancient",
+      "summary": "Exact district-level historic battles & wars of india records for this state/UT are queued for verified curation.",
+      "tags": [
+        "State Overview"
+      ],
+      "details": {
+        "status": "State overview — exact district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII Battles & Campaigns",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-12": {
+      "primaryCategoryId": "ancient",
+      "summary": "Exact district-level historic battles & wars of india records for this state/UT are queued for verified curation.",
+      "tags": [
+        "State Overview"
+      ],
+      "details": {
+        "status": "State overview — exact district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII Battles & Campaigns",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-15": {
+      "primaryCategoryId": "ancient",
+      "summary": "Exact district-level historic battles & wars of india records for this state/UT are queued for verified curation.",
+      "tags": [
+        "State Overview"
+      ],
+      "details": {
+        "status": "State overview — exact district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII Battles & Campaigns",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-16": {
+      "primaryCategoryId": "ancient",
+      "summary": "Exact district-level historic battles & wars of india records for this state/UT are queued for verified curation.",
+      "tags": [
+        "State Overview"
+      ],
+      "details": {
+        "status": "State overview — exact district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII Battles & Campaigns",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-17": {
+      "primaryCategoryId": "ancient",
+      "summary": "Exact district-level historic battles & wars of india records for this state/UT are queued for verified curation.",
+      "tags": [
+        "State Overview"
+      ],
+      "details": {
+        "status": "State overview — exact district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII Battles & Campaigns",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18": {
+      "primaryCategoryId": "ancient",
+      "summary": "Exact district-level historic battles & wars of india records for this state/UT are queued for verified curation.",
+      "tags": [
+        "State Overview"
+      ],
+      "details": {
+        "status": "State overview — exact district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII Battles & Campaigns",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20": {
+      "primaryCategoryId": "ancient",
+      "summary": "Exact district-level historic battles & wars of india records for this state/UT are queued for verified curation.",
+      "tags": [
+        "State Overview"
+      ],
+      "details": {
+        "status": "State overview — exact district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII Battles & Campaigns",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22": {
+      "primaryCategoryId": "ancient",
+      "summary": "Exact district-level historic battles & wars of india records for this state/UT are queued for verified curation.",
+      "tags": [
+        "State Overview"
+      ],
+      "details": {
+        "status": "State overview — exact district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII Battles & Campaigns",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23": {
+      "primaryCategoryId": "ancient",
+      "summary": "Exact district-level historic battles & wars of india records for this state/UT are queued for verified curation.",
+      "tags": [
+        "State Overview"
+      ],
+      "details": {
+        "status": "State overview — exact district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII Battles & Campaigns",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24": {
+      "primaryCategoryId": "ancient",
+      "summary": "Exact district-level historic battles & wars of india records for this state/UT are queued for verified curation.",
+      "tags": [
+        "State Overview"
+      ],
+      "details": {
+        "status": "State overview — exact district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII Battles & Campaigns",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-25": {
+      "primaryCategoryId": "ancient",
+      "summary": "Exact district-level historic battles & wars of india records for this state/UT are queued for verified curation.",
+      "tags": [
+        "State Overview"
+      ],
+      "details": {
+        "status": "State overview — exact district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII Battles & Campaigns",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-26": {
+      "primaryCategoryId": "ancient",
+      "summary": "Exact district-level historic battles & wars of india records for this state/UT are queued for verified curation.",
+      "tags": [
+        "State Overview"
+      ],
+      "details": {
+        "status": "State overview — exact district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII Battles & Campaigns",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-28": {
+      "primaryCategoryId": "ancient",
+      "summary": "Exact district-level historic battles & wars of india records for this state/UT are queued for verified curation.",
+      "tags": [
+        "State Overview"
+      ],
+      "details": {
+        "status": "State overview — exact district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII Battles & Campaigns",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-30": {
+      "primaryCategoryId": "ancient",
+      "summary": "Exact district-level historic battles & wars of india records for this state/UT are queued for verified curation.",
+      "tags": [
+        "State Overview"
+      ],
+      "details": {
+        "status": "State overview — exact district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII Battles & Campaigns",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-31": {
+      "primaryCategoryId": "ancient",
+      "summary": "Exact district-level historic battles & wars of india records for this state/UT are queued for verified curation.",
+      "tags": [
+        "State Overview"
+      ],
+      "details": {
+        "status": "State overview — exact district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII Battles & Campaigns",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-32": {
+      "primaryCategoryId": "ancient",
+      "summary": "Exact district-level historic battles & wars of india records for this state/UT are queued for verified curation.",
+      "tags": [
+        "State Overview"
+      ],
+      "details": {
+        "status": "State overview — exact district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII Battles & Campaigns",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-34": {
+      "primaryCategoryId": "ancient",
+      "summary": "Exact district-level historic battles & wars of india records for this state/UT are queued for verified curation.",
+      "tags": [
+        "State Overview"
+      ],
+      "details": {
+        "status": "State overview — exact district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII Battles & Campaigns",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-35": {
+      "primaryCategoryId": "ancient",
+      "summary": "Exact district-level historic battles & wars of india records for this state/UT are queued for verified curation.",
+      "tags": [
+        "State Overview"
+      ],
+      "details": {
+        "status": "State overview — exact district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII Battles & Campaigns",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-99": {
+      "primaryCategoryId": "ancient",
+      "summary": "Exact district-level historic battles & wars of india records for this state/UT are queued for verified curation.",
+      "tags": [
+        "State Overview"
+      ],
+      "details": {
+        "status": "State overview — exact district record needed"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Classes VI–XII Battles & Campaigns",
+          "confidence": "high"
+        }
+      ]
+    }
+  },
+  "records": {
+    "IN-06-072": {
+      "regionId": "IN-06-072",
+      "primaryCategoryId": "ancient",
+      "summary": "Battlefield of Kurukshetra (Haryana): Legendary Mahabharata war site and historic sacred battlefield of ancient Kuru.",
+      "tags": [
+        "Kurukshetra",
+        "Ancient"
+      ],
+      "keywords": [
+        "kurukshetra",
+        "ancient"
+      ],
+      "details": {
+        "battle": "Kurukshetra",
+        "year": "Traditional / c. 1000 BCE",
+        "combatants": "Kauravas vs Pandavas"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Ancient India",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-21-387": {
+      "regionId": "IN-21-387",
+      "primaryCategoryId": "ancient",
+      "summary": "Kalinga War (c. 261 BCE, Dhauli/Puri, OD): Decisive Mauryan campaign whose bloodshed transformed Emperor Ashoka toward Dhamma.",
+      "tags": [
+        "Kalinga",
+        "261 BCE",
+        "Maurya"
+      ],
+      "keywords": [
+        "kalinga",
+        "261 bce",
+        "maurya"
+      ],
+      "details": {
+        "battle": "Kalinga War",
+        "year": "261 BCE",
+        "combatants": "Maurya (Ashoka) vs Kalinga"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Ashoka & Kalinga",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06-074": {
+      "regionId": "IN-06-074",
+      "primaryCategoryId": "medieval",
+      "summary": "Battles of Tarain (1191 & 1192 CE, Karnal, HR): Pivotal clashes between Prithviraj Chauhan and Muhammad Ghori opening Delhi Sultanate rule.",
+      "tags": [
+        "Tarain",
+        "1191-1192 CE"
+      ],
+      "keywords": [
+        "tarain",
+        "1191-1192 ce"
+      ],
+      "details": {
+        "battle": "First & Second Battles of Tarain",
+        "year": "1191 / 1192 CE",
+        "combatants": "Chauhans vs Ghurids"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Medieval India",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-06-075": {
+      "regionId": "IN-06-075",
+      "primaryCategoryId": "medieval",
+      "summary": "Three Battles of Panipat (1526, 1556, 1761, HR): Founded Mughal rule (Babur), restored Akbar (vs Hemu), and shattered Maratha expansion (vs Abdali).",
+      "tags": [
+        "Panipat",
+        "1526",
+        "1556",
+        "1761"
+      ],
+      "keywords": [
+        "panipat",
+        "1526",
+        "1556",
+        "1761"
+      ],
+      "details": {
+        "battle": "Three Battles of Panipat",
+        "year": "1526 / 1556 / 1761",
+        "combatants": "Mughals/Lodi, Akbar/Hemu, Marathas/Durrani"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Panipat Campaigns",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-105": {
+      "regionId": "IN-08-105",
+      "primaryCategoryId": "medieval",
+      "summary": "Battle of Khanwa (1527, Bharatpur, RJ): Babur artillery and tulughma victory over Rana Sanga cemented Mughal supremacy in North India.",
+      "tags": [
+        "Khanwa",
+        "1527",
+        "Mughal"
+      ],
+      "keywords": [
+        "khanwa",
+        "1527",
+        "mughal"
+      ],
+      "details": {
+        "battle": "Battle of Khanwa",
+        "year": "1527 CE",
+        "combatants": "Babur vs Rana Sanga"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Early Mughals",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-232": {
+      "regionId": "IN-10-232",
+      "primaryCategoryId": "medieval",
+      "summary": "Battle of Chausa (1539) & Battle of Buxar (1764, Buxar, BR): Sher Shah defeated Humayun at Chausa; Company victory at Buxar won Bengal Diwani.",
+      "tags": [
+        "Buxar",
+        "Chausa",
+        "1539",
+        "1764"
+      ],
+      "keywords": [
+        "buxar",
+        "chausa",
+        "1539",
+        "1764"
+      ],
+      "details": {
+        "battle": "Chausa & Buxar",
+        "year": "1539 / 1764",
+        "combatants": "Sher Shah/Humayun; EIC/Mughal-Awadh-Bengal"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Medieval & Colonial Wars",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-123": {
+      "regionId": "IN-08-123",
+      "primaryCategoryId": "medieval",
+      "summary": "Battle of Haldighati (1576, Rajsamand, RJ): Fierce mountain-pass battle between Maharana Pratap of Mewar and Akbar army led by Man Singh.",
+      "tags": [
+        "Haldighati",
+        "1576",
+        "Mewar"
+      ],
+      "keywords": [
+        "haldighati",
+        "1576",
+        "mewar"
+      ],
+      "details": {
+        "battle": "Battle of Haldighati",
+        "year": "1576 CE",
+        "combatants": "Mewar vs Mughal Empire"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Akbar & Rajputs",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-557": {
+      "regionId": "IN-29-557",
+      "primaryCategoryId": "medieval",
+      "summary": "Battle of Talikota (1565, Bijapur/Vijayanagara, KA): Deccan Sultanates alliance defeated Vijayanagara army, leading to Hampi sack.",
+      "tags": [
+        "Talikota",
+        "1565",
+        "Vijayanagara"
+      ],
+      "keywords": [
+        "talikota",
+        "1565",
+        "vijayanagara"
+      ],
+      "details": {
+        "battle": "Battle of Talikota",
+        "year": "1565 CE",
+        "combatants": "Deccan Sultanates vs Vijayanagara"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Vijayanagara",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-146": {
+      "regionId": "IN-09-146",
+      "primaryCategoryId": "medieval",
+      "summary": "Battle of Samugarh (1658, Agra, UP): Decisive Mughal war-of-succession battle where Aurangzeb defeated Dara Shikoh.",
+      "tags": [
+        "Samugarh",
+        "1658",
+        "Mughal"
+      ],
+      "keywords": [
+        "samugarh",
+        "1658",
+        "mughal"
+      ],
+      "details": {
+        "battle": "Battle of Samugarh",
+        "year": "1658 CE",
+        "combatants": "Aurangzeb vs Dara Shikoh"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Mughal Succession",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-336": {
+      "regionId": "IN-19-336",
+      "primaryCategoryId": "colonial",
+      "summary": "Battle of Plassey (1757, Nadia, WB): Robert Clive East India Company defeated Nawab Siraj-ud-Daulah, inaugurating British political rule in India.",
+      "tags": [
+        "Plassey",
+        "1757",
+        "EIC"
+      ],
+      "keywords": [
+        "plassey",
+        "1757",
+        "eic"
+      ],
+      "details": {
+        "battle": "Battle of Plassey",
+        "year": "1757 CE",
+        "combatants": "East India Company vs Bengal Nawab"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "British Expansion",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-606": {
+      "regionId": "IN-33-606",
+      "primaryCategoryId": "colonial",
+      "summary": "Battle of Wandiwash (1760, Vandavasi, Tiruvannamalai, TN): Decisive British victory over French forces ending French colonial ambitions in South India.",
+      "tags": [
+        "Wandiwash",
+        "1760",
+        "Carnatic Wars"
+      ],
+      "keywords": [
+        "wandiwash",
+        "1760",
+        "carnatic wars"
+      ],
+      "details": {
+        "battle": "Battle of Wandiwash",
+        "year": "1760 CE",
+        "combatants": "British vs French EIC"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Carnatic Wars",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-573": {
+      "regionId": "IN-29-573",
+      "primaryCategoryId": "colonial",
+      "summary": "Siege of Seringapatam (1799, Mandya, KA): Fourth Anglo–Mysore War culminated in the death of Tipu Sultan and fall of Mysore fortress.",
+      "tags": [
+        "Seringapatam",
+        "1799",
+        "Tipu Sultan"
+      ],
+      "keywords": [
+        "seringapatam",
+        "1799",
+        "tipu sultan"
+      ],
+      "details": {
+        "battle": "Siege of Srirangapatna",
+        "year": "1799 CE",
+        "combatants": "Mysore vs EIC/Nizam"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Anglo-Mysore Wars",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-514": {
+      "regionId": "IN-27-514",
+      "primaryCategoryId": "colonial",
+      "summary": "Battle of Assaye (1803, Jalna, MH): Major Second Anglo–Maratha War clash where Arthur Wellesley defeated Scindia–Bhonsle forces.",
+      "tags": [
+        "Assaye",
+        "1803",
+        "Maratha"
+      ],
+      "keywords": [
+        "assaye",
+        "1803",
+        "maratha"
+      ],
+      "details": {
+        "battle": "Battle of Assaye",
+        "year": "1803 CE",
+        "combatants": "EIC vs Maratha Confederacy"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Anglo-Maratha Wars",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-138": {
+      "regionId": "IN-09-138",
+      "primaryCategoryId": "revolt-1857",
+      "summary": "Meerut Garrison (10 May 1857, UP): Spark point where sepoys rose in revolt and marched to Delhi, launching the 1857 Rebellion.",
+      "tags": [
+        "Meerut",
+        "1857"
+      ],
+      "keywords": [
+        "meerut",
+        "1857"
+      ],
+      "details": {
+        "battle": "Meerut Uprising",
+        "year": "1857 CE",
+        "combatants": "Rebel Sepoys vs EIC"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Revolt of 1857",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-166": {
+      "regionId": "IN-09-166",
+      "primaryCategoryId": "revolt-1857",
+      "summary": "Siege of Jhansi (1858, UP): Rani Lakshmibai heroic defense of Jhansi fortress during the 1857–58 Rebellion.",
+      "tags": [
+        "Jhansi",
+        "1858",
+        "Lakshmibai"
+      ],
+      "keywords": [
+        "jhansi",
+        "1858",
+        "lakshmibai"
+      ],
+      "details": {
+        "battle": "Siege of Jhansi",
+        "year": "1858 CE",
+        "combatants": "Rani Lakshmibai vs EIC"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Revolt of 1857",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-164": {
+      "regionId": "IN-09-164",
+      "primaryCategoryId": "revolt-1857",
+      "summary": "Kanpur Siege (1857, UP): Major 1857 theatre led by Nana Saheb and Tantya Tope against British forces.",
+      "tags": [
+        "Kanpur",
+        "1857"
+      ],
+      "keywords": [
+        "kanpur",
+        "1857"
+      ],
+      "details": {
+        "battle": "Siege of Kanpur",
+        "year": "1857 CE",
+        "combatants": "Nana Saheb / Tantya Tope vs EIC"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Revolt of 1857",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-157": {
+      "regionId": "IN-09-157",
+      "primaryCategoryId": "revolt-1857",
+      "summary": "Siege of Lucknow Residency (1857, UP): Prolonged 1857 uprising across Awadh led by Begum Hazrat Mahal.",
+      "tags": [
+        "Lucknow",
+        "1857"
+      ],
+      "keywords": [
+        "lucknow",
+        "1857"
+      ],
+      "details": {
+        "battle": "Siege of Lucknow",
+        "year": "1857 CE",
+        "combatants": "Awadh Rebels vs EIC"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Revolt of 1857",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07-095": {
+      "regionId": "IN-07-095",
+      "primaryCategoryId": "revolt-1857",
+      "summary": "Siege of Delhi (1857, DL): Central symbolic theatre of 1857 under Bahadur Shah Zafar before British recapture.",
+      "tags": [
+        "Delhi",
+        "1857"
+      ],
+      "keywords": [
+        "delhi",
+        "1857"
+      ],
+      "details": {
+        "battle": "Siege of Delhi",
+        "year": "1857 CE",
+        "combatants": "Rebel Forces vs EIC"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "Revolt of 1857",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-13-270": {
+      "regionId": "IN-13-270",
+      "primaryCategoryId": "modern",
+      "summary": "Battle of Kohima (1944, NL): Turning-point WWII battle halting Japanese–INA advance into British India.",
+      "tags": [
+        "Kohima",
+        "1944",
+        "WWII"
+      ],
+      "keywords": [
+        "kohima",
+        "1944",
+        "wwii"
+      ],
+      "details": {
+        "battle": "Battle of Kohima",
+        "year": "1944 CE",
+        "combatants": "Allied Forces vs Japan/INA"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "WWII & INA",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-14-277": {
+      "regionId": "IN-14-277",
+      "primaryCategoryId": "modern",
+      "summary": "Battle of Imphal (1944, MN): Decisive WWII campaign alongside Kohima on India eastern frontier.",
+      "tags": [
+        "Imphal",
+        "1944",
+        "WWII"
+      ],
+      "keywords": [
+        "imphal",
+        "1944",
+        "wwii"
+      ],
+      "details": {
+        "battle": "Battle of Imphal",
+        "year": "1944 CE",
+        "combatants": "Allied Forces vs Japan/INA"
+      },
+      "sources": [
+        {
+          "sourceId": "ncert-history",
+          "pageOrSection": "WWII & INA",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-114": {
+      "regionId": "IN-08-114",
+      "primaryCategoryId": "modern",
+      "summary": "Battle of Longewala (1971, Jaisalmer, RJ): Iconic Indo–Pak War desert defense by Indian infantry and IAF Hawker Hunters.",
+      "tags": [
+        "Longewala",
+        "1971"
+      ],
+      "keywords": [
+        "longewala",
+        "1971"
+      ],
+      "details": {
+        "battle": "Battle of Longewala",
+        "year": "1971 CE",
+        "combatants": "India vs Pakistan"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "pageOrSection": "Modern Military History",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-01-004": {
+      "regionId": "IN-01-004",
+      "primaryCategoryId": "modern",
+      "summary": "Kargil War (1999, Dras–Kargil, LA/J&K): High-altitude conflict (Operation Vijay) across Tiger Hill and Tololing ridges.",
+      "tags": [
+        "Kargil",
+        "1999",
+        "Operation Vijay"
+      ],
+      "keywords": [
+        "kargil",
+        "1999",
+        "operation vijay"
+      ],
+      "details": {
+        "battle": "Kargil War",
+        "year": "1999 CE",
+        "combatants": "India vs Pakistan"
+      },
+      "sources": [
+        {
+          "sourceId": "survey-of-india",
+          "pageOrSection": "Modern Military History",
+          "confidence": "high"
+        }
+      ]
+    }
+  }
+}
