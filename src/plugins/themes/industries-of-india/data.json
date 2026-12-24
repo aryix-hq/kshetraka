@@ -1,5 +1,5 @@
 {
-  "coverageMode": "complete",
+  "coverageMode": "partial",
   "categories": {
     "iron-steel-heavy": {
       "categoryId": "iron-steel-heavy",

@@ -191,7 +191,14 @@ export function resolveRegionPaint(
     };
   }
 
-  const record = getCulturalRecord(dataset, regionId, stateCode);
+  // For exact-district ("partial") datasets (dams, power plants, mines, parks, peaks, sites, ports),
+  // NEVER fall back to stateDefaults when painting the map — color only the exact mapped districts.
+  const record =
+    dataset.coverageMode === "partial"
+      ? Object.hasOwn(dataset.records, regionId)
+        ? dataset.records[regionId]
+        : null
+      : getCulturalRecord(dataset, regionId, stateCode);
   if (!record) {
     return { primaryColor: unmappedFill, pattern: "solid" };
   }
