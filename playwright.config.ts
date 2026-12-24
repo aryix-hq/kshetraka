@@ -18,7 +18,21 @@ export default defineConfig({
     {
       name: "mobile-chromium",
       use: { ...devices["Pixel 5"], viewport: { width: 390, height: 844 } }
-    }
+    },
+    ...(process.env.PW_CROSS_BROWSER === "1"
+      ? [
+          {
+            name: "firefox-smoke",
+            testMatch: /smoke\.spec\.ts/,
+            use: { ...devices["Desktop Firefox"], viewport: { width: 1280, height: 800 } }
+          },
+          {
+            name: "webkit-smoke",
+            testMatch: /smoke\.spec\.ts/,
+            use: { ...devices["Desktop Safari"], viewport: { width: 1280, height: 800 } }
+          }
+        ]
+      : [])
   ],
   webServer: {
     command: "npx vite preview --host 127.0.0.1 --port 4173 --strictPort",

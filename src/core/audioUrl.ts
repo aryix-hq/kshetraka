@@ -24,21 +24,29 @@ export function notifyAudioStarted(source: string): void {
   }
 }
 
+const MEDIA_BASE_URL = (
+  (import.meta as { env?: { VITE_MEDIA_BASE_URL?: string } }).env?.VITE_MEDIA_BASE_URL ?? ""
+).replace(/\/+$/, "");
+
+function withMediaBase(url: string): string {
+  if (!MEDIA_BASE_URL || /^https?:\/\//i.test(url)) return url;
+  return `${MEDIA_BASE_URL}${url.startsWith("/") ? "" : "/"}${url}`;
+}
+
 /**
  * Resolves a story/card audio key to its pre-generated Kokoro-82M `.m4a` URL
  * without bundling the full 1,000+ key manifest into the main JS chunk.
- * Returns `undefined` when domain manifests are loaded and lack the key,
- * preventing speculative 404 requests.
+ * Uses optional `VITE_MEDIA_BASE_URL` (for R2 migration) with local fallback.
  */
 export function resolveAudioUrl(
   audioKey?: string | null,
   fallbackKey?: string | null
 ): string | undefined {
   for (const map of loadedDomains.values()) {
-    if (audioKey && map[audioKey]) return map[audioKey];
-    if (fallbackKey && map[fallbackKey]) return map[fallbackKey];
+    if (audioKey && map[audioKey]) return withMediaBase(map[audioKey]);
+    if (fallbackKey && map[fallbackKey]) return withMediaBase(map[fallbackKey]);
   }
   if (loadedDomains.size > 0) return undefined;
   const key = audioKey || fallbackKey;
-  return key ? `/audio/stories/${key}.m4a` : undefined;
+  return key ? withMediaBase(`/audio/stories/${key}.m4a`) : undefined;
 }

@@ -65,8 +65,29 @@ function main() {
     assertLicense(story.licenseMetadata, `story:${story.storyId}`);
   }
 
+  const manifestPath = path.join(ROOT, "public", "data", "media-manifest.json");
+  const mediaManifest = readJson<{
+    audioCount: number;
+    externalImageCount: number;
+    localAudio: Array<{ path: string; sha256: string; bytes: number; mime: string }>;
+    externalImages: Array<{ url: string; status: string }>;
+  }>(manifestPath);
+  if (mediaManifest.localAudio.length !== mediaManifest.audioCount) {
+    throw new Error("media-manifest.json audioCount mismatch");
+  }
+  for (const a of mediaManifest.localAudio) {
+    if (!/^[a-f0-9]{64}$/.test(a.sha256) || a.mime !== "audio/mp4" || a.bytes <= 0) {
+      throw new Error(`Invalid media-manifest entry for ${a.path}`);
+    }
+  }
+  if (mediaManifest.externalImages.length !== recordMediaCount) {
+    throw new Error(
+      `media-manifest.json externalImages (${mediaManifest.externalImages.length}) does not match record media (${recordMediaCount}); re-run scripts/build-media-manifest.ts`
+    );
+  }
+
   console.log(
-    `verify:licenses passed (${pluginDirs.length} plugins, ${Object.keys(mediaLock.assets).length} locked media, ${recordMediaCount} record media)`
+    `verify:licenses passed (${pluginDirs.length} plugins, ${Object.keys(mediaLock.assets).length} locked media, ${recordMediaCount} record media, ${mediaManifest.audioCount} SHA-256 audio clips)`
   );
 }
 
