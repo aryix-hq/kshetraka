@@ -61,6 +61,7 @@ npm run verify:all
 
 ## Licensing
 
-- **Code & Schemas**: [`CC0 1.0 Universal`](./LICENSE-CODE-CC0.txt)
+See the full artifact-by-artifact breakdown in [`LICENSES.md`](./LICENSES.md):
+- **Code, Schemas & Docs**: [`CC0 1.0 Universal`](./LICENSE-CODE-CC0.txt)
 - **Curated Datasets**: [`CC BY 4.0`](./LICENSE-DATA-CC-BY.txt) (or `GODL-India` where applicable)
 - **Isolated Media**: `CC BY-SA 4.0` / `CC BY 4.0` / `CC0 1.0` (`CC BY-NC` excluded)

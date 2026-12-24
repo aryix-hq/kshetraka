@@ -119,9 +119,16 @@ export function InfoPages({ route, onClose }: InfoPagesProps) {
                   in your browser&apos;s <code className="font-mono text-xs">localStorage</code>.
                 </p>
                 <p>
-                  Baseline traffic telemetry uses cookieless Cloudflare Web Analytics. Optional
-                  Google Analytics 4 is gated behind Cookiebot (Google Consent Mode v2) and remains
-                  disabled unless you explicitly grant consent.
+                  Google Tag Manager (<code className="font-mono text-xs">GTM-PZWKHGGG</code>) loads
+                  with <strong>Google Consent Mode v2 denied by default</strong> (
+                  <code className="font-mono text-xs">ad_storage</code>,{" "}
+                  <code className="font-mono text-xs">ad_user_data</code>,{" "}
+                  <code className="font-mono text-xs">ad_personalization</code>, and{" "}
+                  <code className="font-mono text-xs">analytics_storage</code> are all initialized to{" "}
+                  <code className="font-mono text-xs">denied</code> in{" "}
+                  <code className="font-mono text-xs">/gtm-init.js</code>). No consent-management
+                  banner is currently active and no runtime consent-grant event is fired by the
+                  app, so storage remains denied by default.
                 </p>
               </section>
 
