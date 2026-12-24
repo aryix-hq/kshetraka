@@ -33,6 +33,7 @@ interface MapCanvasProps {
   electionFills?: Record<string, string> | null;
   electionMeta?: Record<string, { name: string; stateName: string; stateCode?: string }> | null;
   subcontinentTopology?: Topology | null;
+  extFills?: Record<string, { color: string; label?: string }> | null;
   extSites?: Array<{ id: string; label: string; extId: string; x: number; y: number; domain: string }> | null;
   onSelectRegion: (regionId: string | null) => void;
   onCanvasReady?: (canvas: HTMLCanvasElement | null) => void;
@@ -87,6 +88,7 @@ export function MapCanvas({
   electionFills = null,
   electionMeta = null,
   subcontinentTopology = null,
+  extFills = null,
   extSites = null,
   onSelectRegion,
   onCanvasReady
@@ -350,20 +352,25 @@ export function MapCanvas({
       ctx.save();
       ctx.setLineDash([4 / k, 3 / k]);
       ctx.lineWidth = 0.85 / k;
-      ctx.fillStyle = nbFill;
-      ctx.strokeStyle = nbStroke;
       for (const nb of subcontinentPathsRef.current) {
+        const ef = extFills?.[nb.id];
+        ctx.fillStyle = ef ? ef.color : nbFill;
+        ctx.globalAlpha = ef ? 0.58 : 1;
         ctx.fill(nb.path2d);
+        ctx.globalAlpha = 1;
+        ctx.strokeStyle = ef ? ef.color : nbStroke;
         ctx.stroke(nb.path2d);
       }
       ctx.setLineDash([]);
       ctx.font = `600 ${Math.max(8, 10) / k}px system-ui, -apple-system, sans-serif`;
-      ctx.fillStyle = nbLabel;
       ctx.textAlign = "center";
       ctx.textBaseline = "middle";
       for (const nb of subcontinentPathsRef.current) {
-        if (nb.name && nb.cx > 60 && nb.cx < 1050 && nb.cy > -80 && nb.cy < 920) {
-          ctx.fillText(nb.name, nb.cx, nb.cy);
+        const ef = extFills?.[nb.id];
+        const label = ef?.label ? `${nb.name} · ${ef.label}` : nb.name;
+        if (label && nb.cx > 60 && nb.cx < 1050 && nb.cy > -80 && nb.cy < 920) {
+          ctx.fillStyle = ef ? (theme === "dark" ? "#F3EFE6" : "#1C1915") : nbLabel;
+          ctx.fillText(label, nb.cx, nb.cy);
         }
       }
       ctx.restore();
