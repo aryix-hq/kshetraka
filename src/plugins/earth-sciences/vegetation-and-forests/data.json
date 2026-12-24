@@ -1435,6 +1435,175 @@
           "confidence": "high"
         }
       ]
+    },
+    "IN-35-639": {
+      "regionId": "IN-35-639",
+      "primaryCategoryId": "tropical-evergreen",
+      "summary": "North and Middle Andaman islands harbour towering multi-tiered tropical evergreen rainforests with giant Dipterocarpus, Gurjan, and dense coastal mangrove fringes.",
+      "tags": [
+        "Tropical Evergreen",
+        "Rainforest",
+        "Andaman",
+        "Mangrove"
+      ],
+      "keywords": [
+        "andaman",
+        "tropical evergreen",
+        "rainforest",
+        "gurjan"
+      ],
+      "details": {
+        "forestType": "Tropical Wet Evergreen & Littoral Mangrove",
+        "canopySpecies": "Gurjan, Padauk, Dipterocarpus"
+      },
+      "sources": [
+        {
+          "sourceId": "fsi-india",
+          "pageOrSection": "Champion & Seth Forest Types — Island Evergreen",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-449": {
+      "regionId": "IN-23-449",
+      "primaryCategoryId": "tropical-deciduous",
+      "summary": "Satpura plateau (Hoshangabad–Pachmarhi) showcases classic moist and dry tropical deciduous teak and sal woodlands interwoven with sandstone gorges.",
+      "tags": [
+        "Deciduous Forest",
+        "Satpura",
+        "Teak",
+        "Sal"
+      ],
+      "keywords": [
+        "satpura",
+        "pachmarhi",
+        "hoshangabad",
+        "deciduous forest"
+      ],
+      "details": {
+        "forestType": "Tropical Moist & Dry Deciduous",
+        "canopySpecies": "Teak (Tectona grandis), Sal (Shorea robusta)"
+      },
+      "sources": [
+        {
+          "sourceId": "fsi-india",
+          "pageOrSection": "Central Indian Deciduous Forests",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-446": {
+      "regionId": "IN-23-446",
+      "primaryCategoryId": "tropical-deciduous",
+      "summary": "Vindhyan hills across Raisen and central Madhya Pradesh support tropical dry deciduous teak, tendu, and mahua forests adapted to seasonal monsoon drought.",
+      "tags": [
+        "Deciduous Forest",
+        "Vindhya",
+        "Teak",
+        "Tendu"
+      ],
+      "keywords": [
+        "vindhya",
+        "raisen",
+        "deciduous forest",
+        "dry deciduous"
+      ],
+      "details": {
+        "forestType": "Tropical Dry Deciduous",
+        "canopySpecies": "Teak, Tendu, Mahua, Palash"
+      },
+      "sources": [
+        {
+          "sourceId": "fsi-india",
+          "pageOrSection": "Dry Deciduous Forest Belt",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22-414": {
+      "regionId": "IN-22-414",
+      "primaryCategoryId": "tropical-deciduous",
+      "summary": "Bastar plateau supports some of peninsular India richest moist deciduous sal (sarai) forests alongside bamboo thickets and perennial hill streams.",
+      "tags": [
+        "Deciduous Forest",
+        "Sal Forest",
+        "Bastar",
+        "Bamboo"
+      ],
+      "keywords": [
+        "bastar",
+        "deciduous forest",
+        "sal",
+        "moist deciduous"
+      ],
+      "details": {
+        "forestType": "Tropical Moist Deciduous (Sal Dominant)",
+        "canopySpecies": "Sal, Saja, Haldu, Bamboo"
+      },
+      "sources": [
+        {
+          "sourceId": "fsi-india",
+          "pageOrSection": "Eastern Plateau Sal Forests",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-376": {
+      "regionId": "IN-21-376",
+      "primaryCategoryId": "tropical-deciduous",
+      "summary": "Similipal hills (Mayurbhanj) host dense northern tropical moist deciduous sal forests mixed with semi-evergreen valley pockets and wild orchids.",
+      "tags": [
+        "Deciduous Forest",
+        "Similipal",
+        "Sal",
+        "Semi-Evergreen"
+      ],
+      "keywords": [
+        "similipal",
+        "mayurbhanj",
+        "deciduous forest",
+        "sal"
+      ],
+      "details": {
+        "forestType": "Tropical Moist Deciduous",
+        "canopySpecies": "Sal, Asan, Bijasal, Wild Orchids"
+      },
+      "sources": [
+        {
+          "sourceId": "fsi-india",
+          "pageOrSection": "Odisha Moist Deciduous Forests",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05-060": {
+      "regionId": "IN-05-060",
+      "primaryCategoryId": "tropical-deciduous",
+      "summary": "Shivalik foothills and Doon Valley (Dehradun) feature prominent moist deciduous sal and khair–sissoo belts transitioning upward into subtropical pine slopes.",
+      "tags": [
+        "Deciduous Forest",
+        "Shivalik",
+        "Doon Valley",
+        "Sal"
+      ],
+      "keywords": [
+        "shivalik",
+        "dehradun",
+        "deciduous forest",
+        "sal",
+        "doon"
+      ],
+      "details": {
+        "forestType": "Sub-Himalayan Moist Deciduous",
+        "canopySpecies": "Sal, Khair, Sissoo, Chir Pine (upper)"
+      },
+      "sources": [
+        {
+          "sourceId": "fsi-india",
+          "pageOrSection": "Himalayan Foothills Forest Types",
+          "confidence": "high"
+        }
+      ]
     }
   }
 }
