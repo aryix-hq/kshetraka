@@ -25,11 +25,35 @@ function main() {
   }
 
   const pluginDirs = findPluginDirs();
+  let totalRecords = 0;
+  let totalStateDefaults = 0;
   for (const dir of pluginDirs) {
     const manifest = readJson<PluginManifest>(path.join(dir, "manifest.json"));
     validateCitations(manifest.sources, registry.works, `plugin:${manifest.id}`);
+
+    const data = readJson<{
+      records?: Record<string, { sources?: SourceCitation[] } | Array<{ sources?: SourceCitation[] }>>;
+      stateDefaults?: Record<string, { sources?: SourceCitation[] } | Array<{ sources?: SourceCitation[] }>>;
+    }>(path.join(dir, "data.json"));
+
+    for (const [regionId, raw] of Object.entries(data.records ?? {})) {
+      const items = Array.isArray(raw) ? raw : [raw];
+      for (const item of items) {
+        validateCitations(item.sources, registry.works, `plugin:${manifest.id}#records.${regionId}`);
+        totalRecords++;
+      }
+    }
+    for (const [stateCode, raw] of Object.entries(data.stateDefaults ?? {})) {
+      const items = Array.isArray(raw) ? raw : [raw];
+      for (const item of items) {
+        validateCitations(item.sources, registry.works, `plugin:${manifest.id}#stateDefaults.${stateCode}`);
+        totalStateDefaults++;
+      }
+    }
   }
-  console.log(`verify:sources passed (${Object.keys(registry.works).length} works, ${pluginDirs.length} plugins)`);
+  console.log(
+    `verify:sources passed (${Object.keys(registry.works).length} works, ${pluginDirs.length} plugins, ${totalRecords} records, ${totalStateDefaults} stateDefaults)`
+  );
 }
 
 main();

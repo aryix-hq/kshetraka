@@ -32,11 +32,6 @@
       "categoryId": "regional-north",
       "label": "SP / BSP / JD / RJD / AAP / SAD",
       "paletteToken": "turmeric-gold"
-    },
-    "other-regional": {
-      "categoryId": "other-regional",
-      "label": "State & Independent Parties",
-      "paletteToken": "sandstone-rose"
     }
   },
   "stateDefaults": {

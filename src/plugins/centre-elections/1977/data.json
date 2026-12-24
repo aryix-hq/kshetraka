@@ -3,11 +3,6 @@
   "year": 1977,
   "snapshotDate": "1977-03-24",
   "categories": {
-    "bjp-nda": {
-      "categoryId": "bjp-nda",
-      "label": "BJP / NDA",
-      "paletteToken": "ochre-saffron"
-    },
     "inc-upa": {
       "categoryId": "inc-upa",
       "label": "INC / UPA / INDIA",
@@ -23,20 +18,10 @@
       "label": "DMK / AIADMK / TDP / YSRCP / BRS",
       "paletteToken": "peacock-teal"
     },
-    "regional-east": {
-      "categoryId": "regional-east",
-      "label": "AITC / BJD / JMM / NE Regional",
-      "paletteToken": "cardamom-sage"
-    },
     "regional-north": {
       "categoryId": "regional-north",
       "label": "SP / BSP / JD / RJD / AAP / SAD",
       "paletteToken": "turmeric-gold"
-    },
-    "other-regional": {
-      "categoryId": "other-regional",
-      "label": "State & Independent Parties",
-      "paletteToken": "sandstone-rose"
     }
   },
   "stateDefaults": {

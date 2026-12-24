@@ -112,6 +112,11 @@ export function App() {
   });
   const [flyToRegionId, setFlyToRegionId] = useState<string | null>(null);
   const [stateScope, setStateScope] = useState<{ stateCode: string; stateName: string } | null>(null);
+  const [initialStateParam] = useState<string | null>(() => {
+    const params = new URLSearchParams(window.location.search);
+    const s = params.get("state");
+    return s && /^IN-\d{2}$/.test(s) ? s : null;
+  });
   const [mapCanvasEl, setMapCanvasEl] = useState<HTMLCanvasElement | null>(null);
   const [showStateBorders, setShowStateBorders] = useState<boolean>(() => {
     try {
@@ -190,15 +195,29 @@ export function App() {
   );
 
   useEffect(() => {
+    if (!initialStateParam || !regionsIndex) return;
+    const match = Object.values(regionsIndex.regions).find((r) => r.stateCode === initialStateParam);
+    if (match) {
+      setStateScope({ stateCode: match.stateCode, stateName: match.stateName });
+    }
+  }, [initialStateParam, regionsIndex]);
+
+  useEffect(() => {
     setActiveFilterIds(new Set());
     if (!activePluginId || !activeManifest) {
       setDataset(null);
+      setLoadError(null);
       return;
     }
     let cancelled = false;
+    // Clear stale dataset while the newly selected plugin loads
+    setDataset(null);
     loadPluginDataset(activeManifest)
       .then((loaded) => {
-        if (!cancelled && loaded) setDataset(loaded);
+        if (!cancelled && loaded) {
+          setDataset(loaded);
+          setLoadError(null);
+        }
       })
       .catch((err: Error) => {
         if (!cancelled && err.name !== "AbortError") {

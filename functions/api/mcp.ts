@@ -95,12 +95,34 @@ export async function onRequest(context: { request: Request; env: Env }): Promis
 
   let rawText: string;
   try {
-    rawText = await request.text();
+    if (!request.body) {
+      rawText = "";
+    } else {
+      const reader = request.body.getReader();
+      const chunks: Uint8Array[] = [];
+      let totalBytes = 0;
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        if (value) {
+          totalBytes += value.byteLength;
+          if (totalBytes > MAX_BODY_BYTES) {
+            await reader.cancel().catch(() => {});
+            return rpcErr(null, -32600, "Payload exceeds 8 KB limit", 413);
+          }
+          chunks.push(value);
+        }
+      }
+      const combined = new Uint8Array(totalBytes);
+      let offset = 0;
+      for (const chunk of chunks) {
+        combined.set(chunk, offset);
+        offset += chunk.byteLength;
+      }
+      rawText = new TextDecoder().decode(combined);
+    }
   } catch {
     return rpcErr(null, -32700, "Unable to read request body", 400);
-  }
-  if (new TextEncoder().encode(rawText).byteLength > MAX_BODY_BYTES) {
-    return rpcErr(null, -32600, "Payload exceeds 8 KB limit", 413);
   }
 
   let parsed: unknown;

@@ -1,16 +1,6 @@
 {
   "coverageMode": "complete",
   "categories": {
-    "BJP": {
-      "categoryId": "BJP",
-      "label": "BJP-led State Delegation",
-      "paletteToken": "ochre-saffron"
-    },
-    "INC": {
-      "categoryId": "INC",
-      "label": "INC-led State Delegation",
-      "paletteToken": "indus-cerulean"
-    },
     "Regional / Other": {
       "categoryId": "Regional / Other",
       "label": "Regional Party / Coalition Delegation",

@@ -13,11 +13,6 @@
       "label": "Left / Communist State Milestone",
       "paletteToken": "vermilion-terracotta"
     },
-    "janata-regional": {
-      "categoryId": "janata-regional",
-      "label": "Janata & Left Front Era",
-      "paletteToken": "cardamom-sage"
-    },
     "regional-coalition": {
       "categoryId": "regional-coalition",
       "label": "Regional & SVD Coalitions",
@@ -27,11 +22,6 @@
       "categoryId": "bjp-nda-states",
       "label": "NDA & Regional Bipolar Era",
       "paletteToken": "ochre-saffron"
-    },
-    "federal-mix": {
-      "categoryId": "federal-mix",
-      "label": "Current Federal Multi-Party Landscape",
-      "paletteToken": "turmeric-gold"
     }
   },
   "stateDefaults": {
