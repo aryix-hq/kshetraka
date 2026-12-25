@@ -18,4 +18,27 @@ test("Cross-browser smoke: explore canvas renders and serves pre-generated audio
   expect(manifest.localAudio.length).toBeGreaterThan(2000);
   const sampleRes = await request.head(manifest.localAudio[0].path);
   expect(sampleRes.status()).toBe(200);
+
+  // Verify GTM-PZWKHGGG tag, Consent Mode v2 defaults, and SPA page_view event
+  const gtmSrc = await page.locator('script[src*="googletagmanager.com/gtm.js"]').getAttribute("src");
+  expect(gtmSrc).toContain("id=GTM-PZWKHGGG");
+  const dlCheck = await page.evaluate(() => {
+    const dl = (window as unknown as { dataLayer?: Array<Record<string, unknown>> }).dataLayer ?? [];
+    const hasGtmStart = dl.some((e) => e && typeof e === "object" && e.event === "gtm.js");
+    const hasPageView = dl.some((e) => e && typeof e === "object" && e.event === "page_view");
+    const consentEntry = dl.find((e) => e && (e as unknown as unknown[])[0] === "consent") as
+      | unknown[]
+      | undefined;
+    const consentCfg = consentEntry?.[2] as Record<string, string> | undefined;
+    return {
+      hasGtmStart,
+      hasPageView,
+      analyticsStorage: consentCfg?.analytics_storage,
+      adStorage: consentCfg?.ad_storage
+    };
+  });
+  expect(dlCheck.hasGtmStart).toBe(true);
+  expect(dlCheck.hasPageView).toBe(true);
+  expect(dlCheck.analyticsStorage).toBe("granted");
+  expect(dlCheck.adStorage).toBe("denied");
 });
