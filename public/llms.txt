@@ -11,9 +11,21 @@
 - [Request a Data Correction](https://www.kshetraka.in/correct-data): Submit factual corrections or missing district records.
 - [MCP Server & Usage Guide](https://www.kshetraka.in/mcp): Stateless JSON-RPC 2.0 Model Context Protocol endpoint (`https://www.kshetraka.in/api/mcp`) and tool reference (`CC BY 4.0`).
 
-## Datasets
+## Datasets (88 Active Plugins)
 - [Regional Art Forms & Performing Arts](https://www.kshetraka.in/layer/art-forms): Evergreen cultural layer (`CC BY 4.0`).
 - [Heritage Sites & Landmarks](https://www.kshetraka.in/layer/landmarks): Evergreen cultural layer (`CC BY 4.0`).
+- [Regional Food & Culinary Traditions](https://www.kshetraka.in/layer/food): Evergreen cultural layer (`CC BY 4.0`).
+- [Archaeological Sites](https://www.kshetraka.in/layer/archaeological-sites): Harappan to medieval sites (`CC BY 4.0`).
+- [Historic Battles](https://www.kshetraka.in/layer/historic-battles): Key battles across Indian history (`CC BY 4.0`).
+- [Ports & Trade Routes](https://www.kshetraka.in/layer/ports-and-trade-routes): Ancient and modern maritime hubs (`CC BY 4.0`).
 - [Major Spoken Languages (2011 Census)](https://www.kshetraka.in/layer/languages-2011): Time-series linguistic layer (`CC BY 4.0`).
-- [Dominion of India & Princely Accessions (1947)](https://www.kshetraka.in/year/1947): Time-series historical snapshot (`CC BY 4.0`).
-- [States Reorganisation (1956)](https://www.kshetraka.in/year/1956): Time-series historical snapshot (`CC BY 4.0`).
+- [Physiography & Mountain Passes](https://www.kshetraka.in/layer/physiography-and-passes): Ranges, peaks, plateaus, and passes (`CC BY 4.0`).
+- [Climate & Monsoon](https://www.kshetraka.in/layer/climate-and-monsoon): Monsoon belts and rain-shadow zones (`CC BY 4.0`).
+- [Dams & Hydroelectric](https://www.kshetraka.in/layer/dams-and-hydro): Exact-district hydro infrastructure (`CC BY 4.0`).
+- [Power Plants](https://www.kshetraka.in/layer/power-plants): Thermal, nuclear, solar, and wind plants (`CC BY 4.0`).
+- [Major Mines](https://www.kshetraka.in/layer/major-mines): Coal, iron, copper, gold, and bauxite mines (`CC BY 4.0`).
+- [Major Factories](https://www.kshetraka.in/layer/major-factories): Steel, auto, rail, and industrial plants (`CC BY 4.0`).
+- [Lok Sabha Elections (2024)](https://www.kshetraka.in/layer/centre-elections-2024): General election results (`1952–2024`, `CC BY 4.0`).
+- [Rajya Sabha Composition](https://www.kshetraka.in/layer/rajya-sabha): State/UT Council of States delegations (`CC BY 4.0`).
+- [Dominion of India & Princely Accessions (1947)](https://www.kshetraka.in/year/1947): Historical snapshot (`CC BY 4.0`).
+- [States Reorganisation (1956)](https://www.kshetraka.in/year/1956): Historical snapshot (`CC BY 4.0`).
