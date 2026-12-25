@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import type { Topology } from "topojson-specification";
 import { trackPageView } from "./core/analytics";
 import { AttributionBar } from "./core/AttributionBar";
@@ -203,6 +203,7 @@ export function App() {
     }
   }, [initialStateParam, regionsIndex]);
 
+  const lastTrackedPathRef = useRef<string | null>(null);
   useEffect(() => {
     const pagePath = infoRoute
       ? `/${infoRoute}`
@@ -211,6 +212,8 @@ export function App() {
         : inMapView
           ? `${window.location.pathname}${window.location.search}`
           : "/";
+    if (lastTrackedPathRef.current === pagePath) return;
+    lastTrackedPathRef.current = pagePath;
     trackPageView(pagePath, activeManifest ? `${activeManifest.name} — Kshetraka Atlas` : document.title);
   }, [inMapView, infoRoute, quizOpen, activePluginId, activeManifest]);
 
