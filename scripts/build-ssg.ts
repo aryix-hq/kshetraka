@@ -42,9 +42,13 @@ function buildShell(
     <meta property="og:title" content="${safeTitle}" />
     <meta property="og:description" content="${safeDesc}" />
     <meta property="og:url" content="${canonicalUrl}" />
+    <meta property="og:image" content="https://www.kshetraka.in/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="${safeTitle}" />
     <meta name="twitter:description" content="${safeDesc}" />
+    <meta name="twitter:image" content="https://www.kshetraka.in/og-image.png" />
     ${gscMeta}
     <script type="application/ld+json">${escapeJsonLd(opts.jsonLd)}</script>
   `;
@@ -54,6 +58,7 @@ function buildShell(
     .replace(/<meta\s+name="robots"[^>]*>\s*/gi, "")
     .replace(/<meta\s+property="og:[^"]+"[^>]*>\s*/gi, "")
     .replace(/<meta\s+name="twitter:[^"]+"[^>]*>\s*/gi, "")
+    .replace(/<script\s+type="application\/ld\+json">[\s\S]*?<\/script>\s*/gi, "")
     .replace(/<title>.*?<\/title>/, () => `<title>${safeTitle}</title>`)
     .replace(/<meta\s+name="description"[^>]*>/, () => `<meta name="description" content="${safeDesc}" />`)
     .replace("</head>", () => `${extraHead}\n  </head>`);
