@@ -5,8 +5,19 @@ declare global {
   }
 }
 
+export function trackPageView(pagePath: string, pageTitle?: string): void {
+  if (typeof window === "undefined") return;
+  const dataLayer = (window.dataLayer = window.dataLayer || []);
+  dataLayer.push({
+    event: "page_view",
+    page_path: pagePath,
+    page_location: window.location.href,
+    page_title: pageTitle ?? document.title
+  });
+}
+
 /**
- * Initializes Google Consent Mode v2 (denied by default per DPDP 2023)
+ * Initializes Google Consent Mode v2 (ad signals denied, aggregate analytics granted)
  * and boots Google Tag Manager (gtm.start) when VITE_GTM_ID is configured.
  */
 export function initAnalyticsAndConsent(): void {
@@ -23,7 +34,7 @@ export function initAnalyticsAndConsent(): void {
     ad_storage: "denied",
     ad_user_data: "denied",
     ad_personalization: "denied",
-    analytics_storage: "denied",
+    analytics_storage: "granted",
     wait_for_update: 500
   });
 

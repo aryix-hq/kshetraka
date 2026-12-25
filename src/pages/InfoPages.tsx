@@ -119,16 +119,16 @@ export function InfoPages({ route, onClose }: InfoPagesProps) {
                   in your browser&apos;s <code className="font-mono text-xs">localStorage</code>.
                 </p>
                 <p>
-                  Google Tag Manager (<code className="font-mono text-xs">GTM-PZWKHGGG</code>) loads
-                  with <strong>Google Consent Mode v2 denied by default</strong> (
-                  <code className="font-mono text-xs">ad_storage</code>,{" "}
-                  <code className="font-mono text-xs">ad_user_data</code>,{" "}
-                  <code className="font-mono text-xs">ad_personalization</code>, and{" "}
-                  <code className="font-mono text-xs">analytics_storage</code> are all initialized to{" "}
+                  Google Tag Manager (<code className="font-mono text-xs">GTM-PZWKHGGG</code>) uses{" "}
+                  <strong>Google Consent Mode v2</strong> with all advertising and personalization
+                  signals denied (<code className="font-mono text-xs">ad_storage</code>,{" "}
+                  <code className="font-mono text-xs">ad_user_data</code>, and{" "}
+                  <code className="font-mono text-xs">ad_personalization</code> set to{" "}
                   <code className="font-mono text-xs">denied</code> in{" "}
-                  <code className="font-mono text-xs">/gtm-init.js</code>). No consent-management
-                  banner is currently active and no runtime consent-grant event is fired by the
-                  app, so storage remains denied by default.
+                  <code className="font-mono text-xs">/gtm-init.js</code>) and aggregate{" "}
+                  <code className="font-mono text-xs">analytics_storage</code> enabled solely to
+                  measure page views and dataset usage. No user accounts or personal profiles are
+                  collected.
                 </p>
               </section>
 

@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import type { Topology } from "topojson-specification";
+import { trackPageView } from "./core/analytics";
 import { AttributionBar } from "./core/AttributionBar";
 import { preloadDomainAudio } from "./core/audioUrl";
 import { DynamicLegend } from "./core/DynamicLegend";
@@ -201,6 +202,17 @@ export function App() {
       setStateScope({ stateCode: match.stateCode, stateName: match.stateName });
     }
   }, [initialStateParam, regionsIndex]);
+
+  useEffect(() => {
+    const pagePath = infoRoute
+      ? `/${infoRoute}`
+      : quizOpen
+        ? "/quiz"
+        : inMapView
+          ? `${window.location.pathname}${window.location.search}`
+          : "/";
+    trackPageView(pagePath, activeManifest ? `${activeManifest.name} — Kshetraka Atlas` : document.title);
+  }, [inMapView, infoRoute, quizOpen, activePluginId, activeManifest]);
 
   useEffect(() => {
     setActiveFilterIds(new Set());

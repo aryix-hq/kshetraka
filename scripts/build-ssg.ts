@@ -29,18 +29,31 @@ function buildShell(
   const gscMeta = opts.gscToken
     ? `<meta name="google-site-verification" content="${escapeHtml(opts.gscToken)}" />`
     : "";
+  const robotsMeta =
+    opts.canonicalPath === "/404"
+      ? `<meta name="robots" content="noindex, nofollow" />`
+      : `<meta name="robots" content="index, follow" />`;
   const extraHead = `
     <link rel="canonical" href="${canonicalUrl}" />
+    ${robotsMeta}
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Kshetraka Atlas" />
+    <meta property="og:locale" content="en_IN" />
     <meta property="og:title" content="${safeTitle}" />
     <meta property="og:description" content="${safeDesc}" />
     <meta property="og:url" content="${canonicalUrl}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="${safeTitle}" />
+    <meta name="twitter:description" content="${safeDesc}" />
     ${gscMeta}
     <script type="application/ld+json">${escapeJsonLd(opts.jsonLd)}</script>
   `;
 
   return templateHtml
     .replace(/<link\s+rel="canonical"[^>]*>\s*/i, "")
+    .replace(/<meta\s+name="robots"[^>]*>\s*/gi, "")
+    .replace(/<meta\s+property="og:[^"]+"[^>]*>\s*/gi, "")
+    .replace(/<meta\s+name="twitter:[^"]+"[^>]*>\s*/gi, "")
     .replace(/<title>.*?<\/title>/, () => `<title>${safeTitle}</title>`)
     .replace(/<meta\s+name="description"[^>]*>/, () => `<meta name="description" content="${safeDesc}" />`)
     .replace("</head>", () => `${extraHead}\n  </head>`);
