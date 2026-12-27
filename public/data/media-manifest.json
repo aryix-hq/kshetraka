@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "audioCount": 2468,
-  "externalImageCount": 232,
+  "audioCount": 2528,
+  "externalImageCount": 253,
   "localAudio": [
     {
       "path": "/audio/stories/centre-elections-1952.m4a",
@@ -9724,9 +9724,81 @@
       "mime": "audio/mp4"
     },
     {
+      "path": "/audio/stories/stop-historic-battles-IN-01-002.m4a",
+      "sha256": "cf8d2e75c8367d66505de0f312d17250b56e550952956b181a94a81df55e9039",
+      "bytes": 69466,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-01-003.m4a",
+      "sha256": "5f944b7fc529ba61412ee6135821eb7a051710b4ece078d2f31df87287e61032",
+      "bytes": 73926,
+      "mime": "audio/mp4"
+    },
+    {
       "path": "/audio/stories/stop-historic-battles-IN-01-004.m4a",
       "sha256": "243daae5e6403300459d9795af57f65a8c8a5213d2fb31d839c8b81650a8c1c8",
       "bytes": 32951,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-01-010.m4a",
+      "sha256": "4e15a8e17be917452104b33b6bb059c9a7c64ac704fdfd339739bd4c93ab00fe",
+      "bytes": 61468,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-01-014.m4a",
+      "sha256": "f490bea62ca44befaca89fda5b513cf176fd0c00b1a758ad3899fd81816cd88d",
+      "bytes": 129552,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-01-022.m4a",
+      "sha256": "415bd628c696dda06d12e325892587c569b1eb79f9b31b74b243234b07f090ea",
+      "bytes": 60506,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-03-037.m4a",
+      "sha256": "a2bda6e603396f199f8f11d6fb6b7329f2002dfce271b3c455dd5ef7c3403375",
+      "bytes": 42693,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-03-040.m4a",
+      "sha256": "ecc4fb6b07b8f818cd909d5b80d4a1ca7682adef042a9cc04668d813efea69cd",
+      "bytes": 49318,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-03-041.m4a",
+      "sha256": "b31dbcc72296e5afabdef89a22f78a04d6e3e3221dcedcd9663ebbab63412fe1",
+      "bytes": 120145,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-03-043.m4a",
+      "sha256": "2c4594645a527a461e5878c470b17ec8c093a54a4fc9f8623e2e696a9d82eccf",
+      "bytes": 179066,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-03-049.m4a",
+      "sha256": "93b54befb3618bf867aa49059e1538d82482d5e01691e4a41b7b8ca67b0d8fa2",
+      "bytes": 143553,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-03-050.m4a",
+      "sha256": "e9dc9c1087c36a1e078a9e33dd8c463be9f53a0fb72cb12cbe2e252a8da0c6c2",
+      "bytes": 56338,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-03-051.m4a",
+      "sha256": "c9b91dca4039c0993e407c3844453aee1e998af4f1aec82d625a1e9df0239257",
+      "bytes": 60794,
       "mime": "audio/mp4"
     },
     {
@@ -9748,9 +9820,27 @@
       "mime": "audio/mp4"
     },
     {
+      "path": "/audio/stories/stop-historic-battles-IN-07-090.m4a",
+      "sha256": "9b5aa9da68810d718e77976c0409afed80c60ea056281145f42b50f70765e4e0",
+      "bytes": 68302,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-07-091.m4a",
+      "sha256": "29e0427f22c7f3519d154b56955f1d82a23e2cca8d09756c3af9e36143cb343c",
+      "bytes": 185893,
+      "mime": "audio/mp4"
+    },
+    {
       "path": "/audio/stories/stop-historic-battles-IN-07-095.m4a",
       "sha256": "cf6db14ab95a40e0b2081362d3d0b888e63a9d5f1eb173e20bef99f4bd589c86",
       "bytes": 65868,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-08-104.m4a",
+      "sha256": "6ef2b3ba79621fc6f93c25446a8aaba5561f36d3ec20e27037e6d090ce3d4eb4",
+      "bytes": 62953,
       "mime": "audio/mp4"
     },
     {
@@ -9766,9 +9856,33 @@
       "mime": "audio/mp4"
     },
     {
+      "path": "/audio/stories/stop-historic-battles-IN-08-118.m4a",
+      "sha256": "6242290567e3d7977b13323c3adf483eb578ef45221125f8e1e5eaf6d14c8f29",
+      "bytes": 64875,
+      "mime": "audio/mp4"
+    },
+    {
       "path": "/audio/stories/stop-historic-battles-IN-08-123.m4a",
       "sha256": "18ebd61a331712e6810ef0992ae850cb9ec8b77c33e870bfe9e6e85a5e7acded",
       "bytes": 68972,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-08-126.m4a",
+      "sha256": "6edac1a99672e0cd80c051cbb60d4319db76554ff301dfabc5627e52b117dca4",
+      "bytes": 144416,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-08-129.m4a",
+      "sha256": "811373bec8c5511d7453645d425603942e4548511713c157248badb9d5defd1b",
+      "bytes": 53329,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-08-130.m4a",
+      "sha256": "2dfe1bcd18088b7187df50dbd1d34e24fd7439d5e799f769ddd6aca130bcf456",
+      "bytes": 54848,
       "mime": "audio/mp4"
     },
     {
@@ -9784,9 +9898,21 @@
       "mime": "audio/mp4"
     },
     {
+      "path": "/audio/stories/stop-historic-battles-IN-09-147.m4a",
+      "sha256": "7151f039006e5810325c61d5cb70f889eea41aa7f1982194501ce3975b166e6a",
+      "bytes": 67683,
+      "mime": "audio/mp4"
+    },
+    {
       "path": "/audio/stories/stop-historic-battles-IN-09-157.m4a",
       "sha256": "69cdb2e1e3b04ee16259558085c99e250ede60780487041f7167d61270a7699c",
       "bytes": 63079,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-09-160.m4a",
+      "sha256": "99a773d9d1593c7a5a71405138af85f217e5344bf77835c64e871213ccf0ea4a",
+      "bytes": 52242,
       "mime": "audio/mp4"
     },
     {
@@ -9802,9 +9928,27 @@
       "mime": "audio/mp4"
     },
     {
+      "path": "/audio/stories/stop-historic-battles-IN-09-169.m4a",
+      "sha256": "18ab2e075e7b72380f1144cefbf113fa47f28a997682d4823c00db118daa987e",
+      "bytes": 74354,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-10-219.m4a",
+      "sha256": "3562d0e671037e6f883657fccbd86d761bab5dc12a9bdeb5364efb94d9771286",
+      "bytes": 60866,
+      "mime": "audio/mp4"
+    },
+    {
       "path": "/audio/stories/stop-historic-battles-IN-10-232.m4a",
       "sha256": "9785ec695e6dfeb472cfc538885af095cce7a1000d087b923fa040f9b4e8f105",
       "bytes": 81665,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-12-260.m4a",
+      "sha256": "4b6d006794ddb89dc2d99c55f87ec1133c1c78018c596c491562196e6901442e",
+      "bytes": 54799,
       "mime": "audio/mp4"
     },
     {
@@ -9820,9 +9964,33 @@
       "mime": "audio/mp4"
     },
     {
+      "path": "/audio/stories/stop-historic-battles-IN-18-305.m4a",
+      "sha256": "b9ff9cba525c519fecf5dcda8dbb2319fb1c560915d705330ccc3a1c6cba228b",
+      "bytes": 42134,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-18-322.m4a",
+      "sha256": "e65e8e3e8275a950dd7f74cc23cce0beb117dc43890b319baf0c8f0128a8950e",
+      "bytes": 132999,
+      "mime": "audio/mp4"
+    },
+    {
       "path": "/audio/stories/stop-historic-battles-IN-19-336.m4a",
       "sha256": "58dd1b5a4cffc1fb8a94873d0023034da64c2719d155e1f7e0f75f11e684e8f9",
       "bytes": 42723,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-19-344.m4a",
+      "sha256": "1c7373dc20b3d3c1d6857fa0598d16dc81e6230656331d97e1bfe8d44ff8504c",
+      "bytes": 70707,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-21-386.m4a",
+      "sha256": "2646a100dc01993cd5cbbe1606fe5fea498bea8bc30d71256bad3bb4ed0a4e27",
+      "bytes": 74941,
       "mime": "audio/mp4"
     },
     {
@@ -9832,9 +10000,141 @@
       "mime": "audio/mp4"
     },
     {
+      "path": "/audio/stories/stop-historic-battles-IN-23-435.m4a",
+      "sha256": "0dab5528a00dd9c86b3f75334cb40b46ff61d42ac0f32c856e09a3df38fdceac",
+      "bytes": 119972,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-23-442.m4a",
+      "sha256": "29edaae809871db38840a85dfb0f1efcc809917da12def0b24330d29c1658a39",
+      "bytes": 69525,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-23-444.m4a",
+      "sha256": "9c7110933fb7ea1f51157d4f75ead4b878faba971a3afe8edfd3966e81831e99",
+      "bytes": 67841,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-23-459.m4a",
+      "sha256": "6d316370e889167cb96fb2f285d6842a037a9d4945e58dfac82bf64da31f89ba",
+      "bytes": 51669,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-24-486.m4a",
+      "sha256": "f6867ba14df2308337fa1adf994608362a2fb6dc614e65b9d1c2b3d9dd26ae8a",
+      "bytes": 69513,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-24-488.m4a",
+      "sha256": "fda4739fdf99dd145a83478720f214b87279d2e657c0c71fa1544d4134c00eb9",
+      "bytes": 90912,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-25-494.m4a",
+      "sha256": "95bdd28265a7b93ef41f7e056757d0fa96cad070d2c301f766efd390e752947f",
+      "bytes": 75319,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-27-500.m4a",
+      "sha256": "32931dc39b43b58524f2ac1b622e12fa2ed2400218503d44a41841b6a7a166bd",
+      "bytes": 65565,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-27-501.m4a",
+      "sha256": "1b165ca475c7a73abda9a5ce7befe64292c04a6d36ec4991c1e3b2cd74d8c312",
+      "bytes": 73692,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-27-505.m4a",
+      "sha256": "2c77bce9e3c2d3d65e3e0c4f1fc7f952145563843f1874fb69f22e5020114561",
+      "bytes": 47910,
+      "mime": "audio/mp4"
+    },
+    {
       "path": "/audio/stories/stop-historic-battles-IN-27-514.m4a",
       "sha256": "e29d1185c4e81c239c9c3cb8362a4fc82697d5bf84e39cf33ebcba09401aca3f",
       "bytes": 60846,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-27-515.m4a",
+      "sha256": "605b409fc7343629cd6ba218a37227226ab6ae629a11dc6a67abd14fa7f491f4",
+      "bytes": 69553,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-27-516.m4a",
+      "sha256": "275d932a43a0fc506a31bd5c29206177cdb87ebec4fb793da87a58cbe0114867",
+      "bytes": 50042,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-27-517.m4a",
+      "sha256": "f72565362f3a7c374cee016d2ccecf0b18eb029c1a2b829e3c6d49b6d89706e5",
+      "bytes": 57442,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-27-521.m4a",
+      "sha256": "2de500ce5c358fe2d9ad76705624c5f8a98b3ca1e4f8819e3cf1e09f063572b2",
+      "bytes": 176042,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-27-522.m4a",
+      "sha256": "f46df7bed552374d3839a1d777a526ab05115471ac491e7b23e27eb8ab280bc9",
+      "bytes": 60797,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-27-524.m4a",
+      "sha256": "e386af9a801a3efbd7320f1f5545310b2f29708ceca189bdbafc8b1d8fe1b5cc",
+      "bytes": 56521,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-27-527.m4a",
+      "sha256": "ddafaa3decb72c7746b121da1c7f44085f0ef92047e5a019ef764df72974f1ff",
+      "bytes": 63103,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-27-529.m4a",
+      "sha256": "dd8c411e8f226286ec589c10e891dbaaaf8d9143b2a07714f0c0b4f5725d2300",
+      "bytes": 77657,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-27-530.m4a",
+      "sha256": "179222c7320dfd9b9fef0b3d2a6532cd4e760f979ef88462f95f16c561dac21d",
+      "bytes": 77081,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-28-543.m4a",
+      "sha256": "49cf5c86e2bb44130d222b58406ab18eec30790f3e49fc691cf61ddf17fc051a",
+      "bytes": 69353,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-29-555.m4a",
+      "sha256": "5d4191223c0dc277e2aea53be944e75c0b3ae1d55d989f2a9b7b1211992f5c8b",
+      "bytes": 84330,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-29-556.m4a",
+      "sha256": "6b0a30d86db29edcdbbbb6d676fa1620b22a191150d56ed3032cdae80b096374",
+      "bytes": 73649,
       "mime": "audio/mp4"
     },
     {
@@ -9844,15 +10144,75 @@
       "mime": "audio/mp4"
     },
     {
+      "path": "/audio/stories/stop-historic-battles-IN-29-559.m4a",
+      "sha256": "599746e7250ef0a0a3e46d79e4c9e049bf80f77e35dd025b1d7906ff4fc679fc",
+      "bytes": 83180,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-29-564.m4a",
+      "sha256": "3a040520374401008cba6955f43dad41bd8b152de67fdbc85effa111078c9152",
+      "bytes": 59588,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-29-572.m4a",
+      "sha256": "6f49fad913f8c63736411c9d26f88df22ee3e2ee1ba5773dce8addd615c7267c",
+      "bytes": 69600,
+      "mime": "audio/mp4"
+    },
+    {
       "path": "/audio/stories/stop-historic-battles-IN-29-573.m4a",
       "sha256": "65c5497310d9e087760a49489b295a2d5ab47d008286d7c99e89538d4cb96907",
       "bytes": 67790,
       "mime": "audio/mp4"
     },
     {
+      "path": "/audio/stories/stop-historic-battles-IN-33-604.m4a",
+      "sha256": "84f488092d13f9f322a761ff3da7c33edc0b0519afce8025e4bdf29e1c21a272",
+      "bytes": 311286,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-33-605.m4a",
+      "sha256": "d444828b67eabcf4f33d0be152f2a6e464fee3cce4173e4dcd51f72d7844a68f",
+      "bytes": 209115,
+      "mime": "audio/mp4"
+    },
+    {
       "path": "/audio/stories/stop-historic-battles-IN-33-606.m4a",
       "sha256": "6af111bd050f940725fadb29a518e52887c7d778f0ff37825e3c9e1f68646ead",
       "bytes": 77024,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-33-617.m4a",
+      "sha256": "cba3da0c4ed86fe6248adbdcd089d25c652d5d5d46c30370fba2a1381121224e",
+      "bytes": 72164,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-33-619.m4a",
+      "sha256": "93690d3810b34cbcee7847c0fc583d9b96a47cefef033aceb00bf9380d1bb92c",
+      "bytes": 72161,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-33-620.m4a",
+      "sha256": "c00609806420759be6cb649faabab0fb2d00c1f596ad0effb3476e3b068c77a3",
+      "bytes": 79696,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-33-628.m4a",
+      "sha256": "6eb63d82b9cc061eb705ccf39b43a5e551e37b552b270ded3a1dfc94967744ad",
+      "bytes": 44491,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-historic-battles-IN-33-629.m4a",
+      "sha256": "9876ef0d6a26ac26ebaffcb7bf3ce49a8dd3b4002e0decce146d5e28f386ff8a",
+      "bytes": 78510,
       "mime": "audio/mp4"
     },
     {
@@ -15585,6 +15945,195 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bronze_art,swamimalai,tamilnadu_-_panoramio.jpg",
       "licenseCode": "CC-BY-4.0",
       "creator": "rajaraman sundaram",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-01-010",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Lt_Gen_DP_Pandey.jpg/960px-Lt_Gen_DP_Pandey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lt_Gen_DP_Pandey.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Lt Gen DP Pandey",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-01-014",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Siege_of_Lohkot_1015.png/960px-Siege_of_Lohkot_1015.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siege_of_Lohkot_1015.png",
+      "licenseCode": "CC0-1.0",
+      "creator": "Wikimedia Commons contributor",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-03-040",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Battle_of_Sirhind_%281710%29.png/960px-Battle_of_Sirhind_%281710%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battle_of_Sirhind_(1710).png",
+      "licenseCode": "CC0-1.0",
+      "creator": "Unknown authorUnknown author",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-06-072",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Angkor_Wat-West-Galerie-Kurukshetra-18-2007-gje.jpg/960px-Angkor_Wat-West-Galerie-Kurukshetra-18-2007-gje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_Wat-West-Galerie-Kurukshetra-18-2007-gje.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Gerd Eichmann",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-06-074",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Lascar_Intricate_fa%C3%A7ade_patterns_-_Qutb_complex_%284502008276%29.jpg/960px-Lascar_Intricate_fa%C3%A7ade_patterns_-_Qutb_complex_%284502008276%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lascar_Intricate_fa%C3%A7ade_patterns_-_Qutb_complex_(4502008276).jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Jorge Láscar from Australia",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-08-105",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Ajja_jhala_statue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ajja_jhala_statue.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "R2dra",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-08-130",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Dewair_Battle_Ground.jpg/960px-Dewair_Battle_Ground.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dewair_Battle_Ground.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Georgethedragonslayer",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-09-160",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Coin_of_Samudragupta%2C_Battle_axe_type%2C_Kannauj.jpg/960px-Coin_of_Samudragupta%2C_Battle_axe_type%2C_Kannauj.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coin_of_Samudragupta,_Battle_axe_type,_Kannauj.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "Unknown authorUnknown author",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-09-166",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/The_Rani_of_Jhansi_leads_dressed_as_a_man_fights_the_British_cavalry.jpg/960px-The_Rani_of_Jhansi_leads_dressed_as_a_man_fights_the_British_cavalry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Rani_of_Jhansi_leads_dressed_as_a_man_fights_the_British_cavalry.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "AnonymousUnknown author",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-13-270",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/IND_003698_Garrison_Hill_Kohima.jpg/960px-IND_003698_Garrison_Hill_Kohima.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IND_003698_Garrison_Hill_Kohima.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "Official photographer of No.9 Army Film and Photographic Unit.",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-14-277",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/25th_Bombardment_Squadron_-_B-29_Superfortress.jpg/960px-25th_Bombardment_Squadron_-_B-29_Superfortress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:25th_Bombardment_Squadron_-_B-29_Superfortress.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "United States Army Air Forces",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-18-322",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Victory_Pillar%2C_Battle_of_Saraighat_in_Sukreshwar_park%2C_Guwahati_02.jpg/960px-Victory_Pillar%2C_Battle_of_Saraighat_in_Sukreshwar_park%2C_Guwahati_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Victory_Pillar,_Battle_of_Saraighat_in_Sukreshwar_park,_Guwahati_02.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Pinakpani",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-19-336",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Lord_Clive_meeting_with_Mir_Jafar_after_the_Battle_of_Plassey.jpg/960px-Lord_Clive_meeting_with_Mir_Jafar_after_the_Battle_of_Plassey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lord_Clive_meeting_with_Mir_Jafar_after_the_Battle_of_Plassey.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "Francis Hayman",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-21-386",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/AU-Qld-Kalinga-Park-Avenue_of_Honour-2021.jpg/960px-AU-Qld-Kalinga-Park-Avenue_of_Honour-2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AU-Qld-Kalinga-Park-Avenue_of_Honour-2021.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Q8682",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-25-494",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Battle_of_Diu_1509_Diagram.png/960px-Battle_of_Diu_1509_Diagram.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battle_of_Diu_1509_Diagram.png",
+      "licenseCode": "CC0-1.0",
+      "creator": "Crenelator (talk · contribs)",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-27-517",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Map_to_illustrate_Northern_theatre_of_Luso-Maratha_War%2C_1737-39.jpg/960px-Map_to_illustrate_Northern_theatre_of_Luso-Maratha_War%2C_1737-39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Map_to_illustrate_Northern_theatre_of_Luso-Maratha_War,_1737-39.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "गजानन गोविंद नाईक &amp; दत्ताराम श्रीक्रीष्णा पाटील",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-27-529",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Francis_Holman%2C_Commodore_James_in_the_Protector%2C_with_the_Revenge_and_the_grab_Bombay_in_the_bay_off_the_fort_at_Gheriah%2C_India%2C_April_1755_%2818th_century%29.jpg/960px-Francis_Holman%2C_Commodore_James_in_the_Protector%2C_with_the_Revenge_and_the_grab_Bombay_in_the_bay_off_the_fort_at_Gheriah%2C_India%2C_April_1755_%2818th_century%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Francis_Holman,_Commodore_James_in_the_Protector,_with_the_Revenge_and_the_grab_Bombay_in_the_bay_off_the_fort_at_Gheriah,_India,_April_1755_(18th_century).jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "Francis Holman",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-29-559",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Raichur_Fort_1.jpg/960px-Raichur_Fort_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raichur_Fort_1.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Madhu B M",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-29-573",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Plan_of_the_attack_upon_the_NW_angle_of_Seringapatam%2C_1799.jpg/960px-Plan_of_the_attack_upon_the_NW_angle_of_Seringapatam%2C_1799.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plan_of_the_attack_upon_the_NW_angle_of_Seringapatam,_1799.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "AnonymousUnknown author",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-33-605",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Nandi_mantapa_pillar_with_depictions_from_the_battle_of_Takkolam_in_relief_in_the_Arakeshwara_temple_at_Hole_Alur_2.JPG/960px-Nandi_mantapa_pillar_with_depictions_from_the_battle_of_Takkolam_in_relief_in_the_Arakeshwara_temple_at_Hole_Alur_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nandi_mantapa_pillar_with_depictions_from_the_battle_of_Takkolam_in_relief_in_the_Arakeshwara_temple_at_Hole_Alur_2.JPG",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Dineshkannambadi",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-33-617",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Battle_of_Porto_Novo%2C_1781.JPG/960px-Battle_of_Porto_Novo%2C_1781.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battle_of_Porto_Novo,_1781.JPG",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "WestCoastMusketeer",
       "status": "external-unmirrored"
     },
     {
