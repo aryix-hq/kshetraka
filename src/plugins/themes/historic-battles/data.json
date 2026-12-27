@@ -901,6 +901,22 @@
           "pageOrSection": "Military history & regional campaigns",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "assetId": "battle-in-03-041",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Post-urban_Harappan_sites_near_Haryana_1.png/960px-Post-urban_Harappan_sites_near_Haryana_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Post-urban_Harappan_sites_near_Haryana_1.png",
+          "creator": "Merikanto",
+          "caption": "Battle of Baddowal",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Merikanto via Wikimedia Commons (CC-BY-4.0)",
+            "shareAlikeRequired": false
+          }
+        }
       ]
     },
     "IN-03-043": {
@@ -929,6 +945,22 @@
           "sourceId": "ncert-history",
           "pageOrSection": "Military history & regional campaigns",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "battle-in-03-043",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Bataille_de_Mudki_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bataille_de_Mudki_1.jpg",
+          "creator": "Henry Martens",
+          "caption": "Battle of Mudki",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC0-1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution": "Henry Martens via Wikimedia Commons (CC0-1.0)",
+            "shareAlikeRequired": false
+          }
         }
       ]
     },
@@ -961,7 +993,23 @@
       "secondaryCategoryIds": [
         "modern-wars"
       ],
-      "editorialNote": "Historic undivided-India battles now in present-day Pakistan: Hydaspes (326 BCE), Peshawar (1001 CE), Ramnagar (1848), Chillianwala (1849), Gujrat (1849)."
+      "editorialNote": "Historic undivided-India battles now in present-day Pakistan: Hydaspes (326 BCE), Peshawar (1001 CE), Ramnagar (1848), Chillianwala (1849), Gujrat (1849).",
+      "media": [
+        {
+          "assetId": "battle-in-03-049",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Bharadwaja.jpg/960px-Bharadwaja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bharadwaja.jpg",
+          "creator": "Company School",
+          "caption": "Battle of the Ten Kings",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC0-1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution": "Company School via Wikimedia Commons (CC0-1.0)",
+            "shareAlikeRequired": false
+          }
+        }
+      ]
     },
     "IN-03-050": {
       "primaryCategoryId": "modern-wars",
@@ -985,6 +1033,22 @@
           "sourceId": "ncert-history",
           "pageOrSection": "Military history & regional campaigns",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "battle-in-03-050",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Martyr_statue%2C_Battle_of_Asal_Uttar%2C_Punjab.jpg/960px-Martyr_statue%2C_Battle_of_Asal_Uttar%2C_Punjab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Martyr_statue,_Battle_of_Asal_Uttar,_Punjab.jpg",
+          "creator": "Bhaskea",
+          "caption": "Battle of Asal Uttar",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Bhaskea via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
         }
       ]
     },
@@ -1186,6 +1250,22 @@
       ],
       "secondaryCategoryIds": [
         "colonial-wars"
+      ],
+      "media": [
+        {
+          "assetId": "battle-in-07-091",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Geldrop_Kili_seen_from_Peregrijn.jpg/960px-Geldrop_Kili_seen_from_Peregrijn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geldrop_Kili_seen_from_Peregrijn.jpg",
+          "creator": "Ymblanter",
+          "caption": "Battle of Kili",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Ymblanter via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
       ]
     },
     "IN-08-104": {
@@ -1210,6 +1290,22 @@
           "sourceId": "ncert-history",
           "pageOrSection": "Military history & regional campaigns",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "battle-in-08-104",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Battle_of_Laswari_%282%29.jpg/960px-Battle_of_Laswari_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battle_of_Laswari_(2).jpg",
+          "creator": "Major H. Helsham Jones, R.E.",
+          "caption": "Battle of Laswari",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC0-1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution": "Major H. Helsham Jones, R.E. via Wikimedia Commons (CC0-1.0)",
+            "shareAlikeRequired": false
+          }
         }
       ]
     },
@@ -1327,6 +1423,22 @@
           "pageOrSection": "Military history & regional campaigns",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "assetId": "battle-in-08-123",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Haldighati_-_valley_with_orange_sand.JPG/960px-Haldighati_-_valley_with_orange_sand.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haldighati_-_valley_with_orange_sand.JPG",
+          "creator": "Vijay Bhadani",
+          "caption": "Battle of Haldighati",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Vijay Bhadani via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
       ]
     },
     "IN-08-126": {
@@ -1357,6 +1469,22 @@
       ],
       "secondaryCategoryIds": [
         "mughal-maratha-ahom"
+      ],
+      "media": [
+        {
+          "assetId": "battle-in-08-126",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Citta_primarie_d%27Italia_-_loro_popolazione_e_divisione_dei_singoli_stati._Milano%2C_Presso_l%27_editore._F._Corbetta_Lit._%28to_%28IA_dr_citta-primarie-ditalia-loro-popolazione-e-divisione-dei-singoli-stati-m-11506008%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citta_primarie_d%27Italia_-_loro_popolazione_e_divisione_dei_singoli_stati._Milano,_Presso_l%27_editore._F._Corbetta_Lit._(to_(IA_dr_citta-primarie-ditalia-loro-popolazione-e-divisione-dei-singoli-stati-m-11506008).jpg",
+          "creator": "Corbetta, F.\nCivelli, Giuseppe\nBezzera, Paolo",
+          "caption": "Battle of Singoli",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC0-1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution": "Corbetta, F.\nCivelli, Giuseppe\nBezzera, Paolo via Wikimedia Commons (CC0-1.0)",
+            "shareAlikeRequired": false
+          }
+        }
       ]
     },
     "IN-08-129": {
@@ -1381,6 +1509,22 @@
           "sourceId": "ncert-history",
           "pageOrSection": "Military history & regional campaigns",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "battle-in-08-129",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Gagron_Fort_Jhalawar_Rajasthan_DSC_2153.jpg/960px-Gagron_Fort_Jhalawar_Rajasthan_DSC_2153.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gagron_Fort_Jhalawar_Rajasthan_DSC_2153.jpg",
+          "creator": "Siddharth 36",
+          "caption": "Battle of Gagron",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Siddharth 36 via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
         }
       ]
     },
@@ -1605,6 +1749,22 @@
           "pageOrSection": "Military history & regional campaigns",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "assetId": "battle-in-09-169",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Indian_Tent_Turtle%2C_Jaitpur_Chambal%2C_Madhya_Pradesh%2C_India_imported_from_iNaturalist_photo_469830641.jpg/960px-Indian_Tent_Turtle%2C_Jaitpur_Chambal%2C_Madhya_Pradesh%2C_India_imported_from_iNaturalist_photo_469830641.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_Tent_Turtle,_Jaitpur_Chambal,_Madhya_Pradesh,_India_imported_from_iNaturalist_photo_469830641.jpg",
+          "creator": "(c) Ramit Singal, some rights reserved (CC BY)",
+          "caption": "Battle of Jaitpur (Bundelkhand)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "(c) Ramit Singal, some rights reserved (CC BY) via Wikimedia Commons (CC-BY-4.0)",
+            "shareAlikeRequired": false
+          }
+        }
       ]
     },
     "IN-10-219": {
@@ -1684,6 +1844,22 @@
           "sourceId": "ncert-history",
           "pageOrSection": "Military history & regional campaigns",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "battle-in-12-260",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Black-headed_Greenfinch%2C_Walong%2C_Anjaw%2C_Arunachal_Pradesh%2C_India_1.jpg/960px-Black-headed_Greenfinch%2C_Walong%2C_Anjaw%2C_Arunachal_Pradesh%2C_India_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black-headed_Greenfinch,_Walong,_Anjaw,_Arunachal_Pradesh,_India_1.jpg",
+          "creator": "rohanmenzies",
+          "caption": "Battle of Walong",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "rohanmenzies via Wikimedia Commons (CC-BY-4.0)",
+            "shareAlikeRequired": false
+          }
         }
       ]
     },
@@ -1901,6 +2077,22 @@
           "pageOrSection": "Military history & regional campaigns",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "assetId": "battle-in-19-344",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Battle_formation_of_Battle_of_Tukaroi%2C1575%21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battle_formation_of_Battle_of_Tukaroi,1575!.jpg",
+          "creator": "Professor Dr. Abdul Karim",
+          "caption": "Battle of Tukaroi",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Professor Dr. Abdul Karim via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
       ]
     },
     "IN-21-386": {
@@ -2071,6 +2263,22 @@
           "pageOrSection": "Military history & regional campaigns",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "assetId": "battle-in-24-486",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/A_city_pillar%2C_Dabhoi_Gujarat.jpg/960px-A_city_pillar%2C_Dabhoi_Gujarat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_city_pillar,_Dabhoi_Gujarat.jpg",
+          "creator": "Ms Sarah Welch",
+          "caption": "Battle of Dabhoi",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC0-1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution": "Ms Sarah Welch via Wikimedia Commons (CC0-1.0)",
+            "shareAlikeRequired": false
+          }
+        }
       ]
     },
     "IN-24-488": {
@@ -2094,6 +2302,22 @@
           "sourceId": "ncert-history",
           "pageOrSection": "Military history & regional campaigns",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "battle-in-24-488",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/River_Narmada_from_Maheshwar_Fort.jpg/960px-River_Narmada_from_Maheshwar_Fort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:River_Narmada_from_Maheshwar_Fort.jpg",
+          "creator": "Sumit Surai",
+          "caption": "Battle of the Narmada",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Sumit Surai via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
         }
       ]
     },
@@ -2186,6 +2410,22 @@
           "pageOrSection": "Military history & regional campaigns",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "assetId": "battle-in-27-501",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Battle_of_Argaon_Marathi_map.jpg/960px-Battle_of_Argaon_Marathi_map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battle_of_Argaon_Marathi_map.jpg",
+          "creator": "AnonymousUnknown author",
+          "caption": "Battle of Argaon (Adgaon)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC0-1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution": "AnonymousUnknown author via Wikimedia Commons (CC0-1.0)",
+            "shareAlikeRequired": false
+          }
+        }
       ]
     },
     "IN-27-505": {
@@ -2236,6 +2476,22 @@
           "pageOrSection": "Military history & regional campaigns",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "assetId": "battle-in-27-514",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Battle_Map_of_Assaye%2C_1803.jpg/960px-Battle_Map_of_Assaye%2C_1803.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battle_Map_of_Assaye,_1803.jpg",
+          "creator": "AnonymousUnknown author",
+          "caption": "Battle of Assaye",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC0-1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution": "AnonymousUnknown author via Wikimedia Commons (CC0-1.0)",
+            "shareAlikeRequired": false
+          }
+        }
       ]
     },
     "IN-27-515": {
@@ -2283,6 +2539,22 @@
           "sourceId": "ncert-history",
           "pageOrSection": "Military history & regional campaigns",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "battle-in-27-516",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Almighty_Salher.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Almighty_Salher.jpg",
+          "creator": "Wind Hashira",
+          "caption": "Battle of Salher",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Wind Hashira via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
         }
       ]
     },
@@ -2431,6 +2703,22 @@
           "pageOrSection": "Military history & regional campaigns",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "assetId": "battle-in-27-527",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Pratapgad_Fort%2C_1913.jpg/960px-Pratapgad_Fort%2C_1913.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pratapgad_Fort,_1913.jpg",
+          "creator": "https://archive.org/details/indianhistorical00rawl/page/n155/mode/1up",
+          "caption": "Battle of Pratapgad",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC0-1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution": "https://archive.org/details/indianhistorical00rawl/page/n155/mode/1up via Wikimedia Commons (CC0-1.0)",
+            "shareAlikeRequired": false
+          }
+        }
       ]
     },
     "IN-27-529": {
@@ -2547,6 +2835,22 @@
           "pageOrSection": "Military history & regional campaigns",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "assetId": "battle-in-29-555",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Koppam%2C_Pattambi.jpg/960px-Koppam%2C_Pattambi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Koppam,_Pattambi.jpg",
+          "creator": "Prof tpms",
+          "caption": "Battle of Koppam",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Prof tpms via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
       ]
     },
     "IN-29-556": {
@@ -2596,6 +2900,22 @@
           "sourceId": "ncert-history",
           "pageOrSection": "Military history & regional campaigns",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "battle-in-29-557",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Battle_of_Talikota_complete_panorama.png/960px-Battle_of_Talikota_complete_panorama.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battle_of_Talikota_complete_panorama.png",
+          "creator": "Unknown",
+          "caption": "Battle of Talikota (Rakshasi–Tangadi)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Unknown via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
         }
       ]
     },
@@ -2836,6 +3156,22 @@
           "pageOrSection": "Military history & regional campaigns",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "assetId": "battle-in-33-606",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Battle_of_Wandewash.jpg/960px-Battle_of_Wandewash.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battle_of_Wandewash.jpg",
+          "creator": "AnonymousUnknown author",
+          "caption": "Battle of Wandiwash (Vandavasi)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC0-1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution": "AnonymousUnknown author via Wikimedia Commons (CC0-1.0)",
+            "shareAlikeRequired": false
+          }
+        }
       ]
     },
     "IN-33-617": {
@@ -2927,6 +3263,22 @@
           "pageOrSection": "Military history & regional campaigns",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "assetId": "battle-in-33-620",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Thirupurambiyam_%281%29.jpg/960px-Thirupurambiyam_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thirupurambiyam_(1).jpg",
+          "creator": "Ssriram mt",
+          "caption": "Battle of Thirupurambiyam",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Ssriram mt via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
       ]
     },
     "IN-33-628": {
@@ -2976,6 +3328,22 @@
           "sourceId": "ncert-history",
           "pageOrSection": "Military history & regional campaigns",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "battle-in-33-629",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Colachel_harbour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colachel_harbour.jpg",
+          "creator": "Risvan Mohammed S",
+          "caption": "Battle of Colachel",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Risvan Mohammed S via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
         }
       ]
     }

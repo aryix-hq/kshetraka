@@ -260,7 +260,7 @@ export function InfoPages({ route, onClose }: InfoPagesProps) {
               </section>
 
               <section className="space-y-2 border-t border-[var(--border-subtle)] pt-3">
-                <h2 className="text-base font-semibold text-primary">Available Tools (3)</h2>
+                <h2 className="text-base font-semibold text-primary">Available Tools (4)</h2>
                 <ul className="space-y-2">
                   <li className="rounded-lg border border-[var(--border-subtle)] bg-elevated p-3">
                     <code className="font-mono text-xs font-semibold text-accent">list_layers</code>
@@ -293,6 +293,19 @@ export function InfoPages({ route, onClose }: InfoPagesProps) {
                       <code className="font-mono">regionId</code> (regex{" "}
                       <code className="font-mono">IN-XX</code> or{" "}
                       <code className="font-mono">IN-XX-XXX</code>).
+                    </p>
+                  </li>
+                  <li className="rounded-lg border border-[var(--border-subtle)] bg-elevated p-3">
+                    <code className="font-mono text-xs font-semibold text-accent">
+                      get_era_snapshot
+                    </code>
+                    <p className="mt-1 text-xs text-secondary">
+                      Returns a historical India polity snapshot (<code className="font-mono">snapshotDate</code>,{" "}
+                      <code className="font-mono">eraLabel</code>, polities list, and override counts)
+                      for a milestone <code className="font-mono">year</code> (e.g.{" "}
+                      <code className="font-mono">1947</code>,{" "}
+                      <code className="font-mono">1953</code>,{" "}
+                      <code className="font-mono">2026</code>).
                     </p>
                   </li>
                 </ul>

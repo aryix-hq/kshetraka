@@ -849,6 +849,22 @@
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-01-021",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Front_Door_of_Raghunath_Mandir_Main_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Front_Door_of_Raghunath_Mandir_Main_Temple.jpg",
+          "creator": "Prem Kumar Karmakar",
+          "caption": "Raghunath Mandir (Jammu)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Prem Kumar Karmakar via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
       ]
     },
     "IN-02-023": {
@@ -915,6 +931,22 @@
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-02-024",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/20191209_Pos%C4%85g_w_%C5%9Awi%C4%85tyni_Maa_Jwalamukhi_Devi_w_D%C5%BAodhpurze_1628_7702.jpg/960px-20191209_Pos%C4%85g_w_%C5%9Awi%C4%85tyni_Maa_Jwalamukhi_Devi_w_D%C5%BAodhpurze_1628_7702.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20191209_Pos%C4%85g_w_%C5%9Awi%C4%85tyni_Maa_Jwalamukhi_Devi_w_D%C5%BAodhpurze_1628_7702.jpg",
+          "creator": "Jakub Hałun",
+          "caption": "Jwalamukhi, Bajreshwari, Chamunda, Masrur & Baijnath",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Jakub Hałun via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
       ]
     },
     "IN-02-026": {
@@ -947,6 +979,22 @@
           "sourceId": "ncert-history",
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-02-026",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Hidimba_Devi_Temple%2C_Dhungri_Manali.jpg/960px-Hidimba_Devi_Temple%2C_Dhungri_Manali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hidimba_Devi_Temple,_Dhungri_Manali.jpg",
+          "creator": "Ganesh Mohan T",
+          "caption": "Hidimba Devi, Raghunath, Bijli Mahadev & Manikaran",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Ganesh Mohan T via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
         }
       ]
     },
@@ -1111,6 +1159,22 @@
           "sourceId": "ncert-history",
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-02-033",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Flowers_at_Jakhu_Temple_-_Shimla_-_Himachal_Pradesh_-_India_%2826515342846%29.jpg/960px-Flowers_at_Jakhu_Temple_-_Shimla_-_Himachal_Pradesh_-_India_%2826515342846%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flowers_at_Jakhu_Temple_-_Shimla_-_Himachal_Pradesh_-_India_(26515342846).jpg",
+          "creator": "Adam Jones from Kelowna, BC, Canada",
+          "caption": "Jakhu, Kali Bari, Tara Devi & Sankat Mochan (Shimla)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Adam Jones from Kelowna, BC, Canada via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
         }
       ]
     },
@@ -1346,6 +1410,22 @@
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-05-068",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Lumbini_Maya_Devi_Temple_1.jpg/960px-Lumbini_Maya_Devi_Temple_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lumbini_Maya_Devi_Temple_1.jpg",
+          "creator": "Rangan Datta Wiki",
+          "caption": "Maya Devi Temple (Haridwar)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Rangan Datta Wiki via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
       ]
     },
     "IN-06-069": {
@@ -1379,6 +1459,22 @@
           "sourceId": "ncert-history",
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-06-069",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/MATA_MANSA_DEVI-PANCHKULA%2C_HARYANA_outer_view_of_temple_on_top.jpg/960px-MATA_MANSA_DEVI-PANCHKULA%2C_HARYANA_outer_view_of_temple_on_top.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:MATA_MANSA_DEVI-PANCHKULA,_HARYANA_outer_view_of_temple_on_top.jpg",
+          "creator": "Aerorahulraj",
+          "caption": "Mata Mansa Devi & Chandi Mandir (Panchkula)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Aerorahulraj via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
         }
       ]
     },
@@ -1581,6 +1677,22 @@
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-08-119",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Brahma_Temple%2C_Pushkar%2C_RJ.jpg/960px-Brahma_Temple%2C_Pushkar%2C_RJ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brahma_Temple,_Pushkar,_RJ.jpg",
+          "creator": "Adityavijayavargia",
+          "caption": "Brahma Temple (Pushkar)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Adityavijayavargia via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
       ]
     },
     "IN-08-130": {
@@ -1664,6 +1776,22 @@
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-09-145",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/MTJ_-_Mathura_Junction_Railway_Station_2.jpg/960px-MTJ_-_Mathura_Junction_Railway_Station_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:MTJ_-_Mathura_Junction_Railway_Station_2.jpg",
+          "creator": "Apurba Biswas",
+          "caption": "Mathura & Vrindavan Sacred Braj Shrines",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC0-1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution": "Apurba Biswas via Wikimedia Commons (CC0-1.0)",
+            "shareAlikeRequired": false
+          }
+        }
       ]
     },
     "IN-09-177": {
@@ -1697,6 +1825,22 @@
           "sourceId": "ncert-history",
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-09-177",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Shri_Ram_Ghat_03.jpg/960px-Shri_Ram_Ghat_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shri_Ram_Ghat_03.jpg",
+          "creator": "Bernard Gagnon",
+          "caption": "Shri Ram Janmabhoomi Mandir & Hanumangarhi (Ayodhya)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Bernard Gagnon via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
         }
       ]
     },
@@ -1898,6 +2042,22 @@
           "sourceId": "ncert-history",
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-10-236",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Decorative_Panels_on_Votive_Stupas_-_Mahabodhi_Temple_Complex_%281%29.jpg/960px-Decorative_Panels_on_Votive_Stupas_-_Mahabodhi_Temple_Complex_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Decorative_Panels_on_Votive_Stupas_-_Mahabodhi_Temple_Complex_(1).jpg",
+          "creator": "Sumitsurai",
+          "caption": "Mahabodhi Temple & Vishnupad Mandir (Gaya)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Sumitsurai via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
         }
       ]
     },
@@ -2115,6 +2275,22 @@
           "sourceId": "ncert-history",
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-18-313",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Negheriting_Shiva_Doul_10.jpg/960px-Negheriting_Shiva_Doul_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Negheriting_Shiva_Doul_10.jpg",
+          "creator": "পাপৰি বৰা",
+          "caption": "Negheriting Shiva Doul & Hatimura",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "পাপৰি বৰা via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
         }
       ]
     },
@@ -2351,6 +2527,22 @@
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-21-386",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Lingaraja_Temple_01.jpg/960px-Lingaraja_Temple_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lingaraja_Temple_01.jpg",
+          "creator": "Bernard Gagnon",
+          "caption": "Lingaraja Temple (Bhubaneswar)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Bernard Gagnon via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
       ]
     },
     "IN-21-387": {
@@ -2384,6 +2576,22 @@
           "sourceId": "ncert-history",
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-21-387",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Lord_Jagannath_temple_at_night.jpg/960px-Lord_Jagannath_temple_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lord_Jagannath_temple_at_night.jpg",
+          "creator": "Kalyanpuranand",
+          "caption": "Jagannath Temple & Konark Sun Temple (Puri)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Kalyanpuranand via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
         }
       ]
     },
@@ -2685,6 +2893,22 @@
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-23-421",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Saas-bahu_Temple_%28Gwalior%29.jpg/960px-Saas-bahu_Temple_%28Gwalior%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saas-bahu_Temple_(Gwalior).jpg",
+          "creator": "Kshitiz Sikka",
+          "caption": "Sas-Bahu Temple (Gwalior)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Kshitiz Sikka via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
       ]
     },
     "IN-23-422": {
@@ -2967,6 +3191,22 @@
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-23-439",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Khajrana_Ganesh_Mandir.jpg/960px-Khajrana_Ganesh_Mandir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khajrana_Ganesh_Mandir.jpg",
+          "creator": "PoojaChoudhary201297",
+          "caption": "Khajrana Ganesh & Bijasan Mata (Indore)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "PoojaChoudhary201297 via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
       ]
     },
     "IN-23-444": {
@@ -3050,6 +3290,22 @@
           "sourceId": "ncert-history",
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-23-466",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Omkareshwar_Temple_-_Sculpture.jpg/960px-Omkareshwar_Temple_-_Sculpture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Omkareshwar_Temple_-_Sculpture.jpg",
+          "creator": "Bernard Gagnon",
+          "caption": "Omkareshwar Temple (Mandhata Island)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Bernard Gagnon via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
         }
       ]
     },
@@ -3565,6 +3821,22 @@
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-27-519",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Shree_Siddhivinayak_Mandir.jpg/960px-Shree_Siddhivinayak_Mandir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shree_Siddhivinayak_Mandir.jpg",
+          "creator": "User:L1CENSET0K1LL",
+          "caption": "Siddhivinayak & Babulnath Temples (Mumbai)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC0-1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution": "User:L1CENSET0K1LL via Wikimedia Commons (CC0-1.0)",
+            "shareAlikeRequired": false
+          }
+        }
       ]
     },
     "IN-27-520": {
@@ -3944,6 +4216,22 @@
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-28-544",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Lakshmi_Narasimha_Swamy_temple%2C_Dharmapuri_Telangana_-_5.jpg/960px-Lakshmi_Narasimha_Swamy_temple%2C_Dharmapuri_Telangana_-_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lakshmi_Narasimha_Swamy_temple,_Dharmapuri_Telangana_-_5.jpg",
+          "creator": "P. Madhusudan",
+          "caption": "Varaha Lakshmi Narasimha Temple (Simhachalam)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC0-1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution": "P. Madhusudan via Wikimedia Commons (CC0-1.0)",
+            "shareAlikeRequired": false
+          }
+        }
       ]
     },
     "IN-28-545": {
@@ -3976,6 +4264,22 @@
           "sourceId": "ncert-history",
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-28-545",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/A_Hindu_temple_at_Annavaram_Andhra_Pradesh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Hindu_temple_at_Annavaram_Andhra_Pradesh.jpg",
+          "creator": "Raj from Chennai, INDIA",
+          "caption": "Satyanarayana Temple (Annavaram)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Raj from Chennai, INDIA via Wikimedia Commons (CC-BY-4.0)",
+            "shareAlikeRequired": false
+          }
         }
       ]
     },
@@ -4044,6 +4348,22 @@
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-28-547",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Bezawada_Kanaka_Durga_temple.jpg/960px-Bezawada_Kanaka_Durga_temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bezawada_Kanaka_Durga_temple.jpg",
+          "creator": "EnrichIndegi",
+          "caption": "Kanaka Durga Temple (Vijayawada)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "EnrichIndegi via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
       ]
     },
     "IN-28-548": {
@@ -4077,6 +4397,22 @@
           "sourceId": "ncert-history",
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-28-548",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Hampi_-_Lakshmi_Narasimha_Temple%2C_Badavilinga_Temple.jpg/960px-Hampi_-_Lakshmi_Narasimha_Temple%2C_Badavilinga_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi_-_Lakshmi_Narasimha_Temple,_Badavilinga_Temple.jpg",
+          "creator": "Ingo Mehling",
+          "caption": "Lakshmi Narasimha Temple (Mangalagiri)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Ingo Mehling via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
         }
       ]
     },
@@ -4275,6 +4611,22 @@
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-29-556",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Cave_Temple_3%2C_Badami.JPG/960px-Cave_Temple_3%2C_Badami.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cave_Temple_3,_Badami.JPG",
+          "creator": "Dey.sandip",
+          "caption": "Badami Cave Temples, Bhutanatha & Aihole Durga",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Dey.sandip via Wikimedia Commons (CC-BY-4.0)",
+            "shareAlikeRequired": false
+          }
+        }
       ]
     },
     "IN-29-563": {
@@ -4308,6 +4660,22 @@
           "sourceId": "ncert-history",
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-29-563",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Murudeshwar_2.jpg/960px-Murudeshwar_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Murudeshwar_2.jpg",
+          "creator": "Apoorva poojay",
+          "caption": "Murudeshwara & Sirsi Marikamba Temples",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Apoorva poojay via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
         }
       ]
     },
@@ -4457,6 +4825,22 @@
           "sourceId": "ncert-history",
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-29-572",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Channakeshava_temple_%2C_Belur_%2C_hasan_%2Ckarnataka_india.jpg/960px-Channakeshava_temple_%2C_Belur_%2C_hasan_%2Ckarnataka_india.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Channakeshava_temple_,_Belur_,_hasan_,karnataka_india.jpg",
+          "creator": "Sunilkumar Ganiger",
+          "caption": "Bengaluru Heritage Temples & Ghati Subramanya",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Sunilkumar Ganiger via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
         }
       ]
     },
@@ -4840,6 +5224,22 @@
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-32-595",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Ernakulam_Hanuman_Temple.jpg/960px-Ernakulam_Hanuman_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ernakulam_Hanuman_Temple.jpg",
+          "creator": "Dileep Kumar",
+          "caption": "Ernakulam Shiva Temple",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Dileep Kumar via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
       ]
     },
     "IN-32-598": {
@@ -4874,6 +5274,22 @@
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-32-598",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Ambalappuzha-Sri-Krishna-Temple.jpg/960px-Ambalappuzha-Sri-Krishna-Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ambalappuzha-Sri-Krishna-Temple.jpg",
+          "creator": "Hareesh N. Nampoothiri",
+          "caption": "Ambalappuzha Sri Krishna Temple",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Hareesh N. Nampoothiri via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
       ]
     },
     "IN-32-599": {
@@ -4907,6 +5323,22 @@
           "sourceId": "ncert-history",
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-32-599",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Dense_forest_of_the_Periyar_tiger_reserve_around_the_Sabarimala_temple.jpg/960px-Dense_forest_of_the_Periyar_tiger_reserve_around_the_Sabarimala_temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dense_forest_of_the_Periyar_tiger_reserve_around_the_Sabarimala_temple.jpg",
+          "creator": "Shantham11",
+          "caption": "Sabarimala & Aranmula Parthasarathy",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Shantham11 via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
         }
       ]
     },
@@ -4992,6 +5424,22 @@
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-33-602",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Bless_full_img_of_our_THIRUTHANI_murugan_temple_raja_gopuram.jpg/960px-Bless_full_img_of_our_THIRUTHANI_murugan_temple_raja_gopuram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bless_full_img_of_our_THIRUTHANI_murugan_temple_raja_gopuram.jpg",
+          "creator": "SRI KUMARAN M",
+          "caption": "Thiruthani Murugan Temple (Arupadai Veedu)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC0-1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution": "SRI KUMARAN M via Wikimedia Commons (CC0-1.0)",
+            "shareAlikeRequired": false
+          }
+        }
       ]
     },
     "IN-33-604": {
@@ -5024,6 +5472,22 @@
           "sourceId": "ncert-history",
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-33-604",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ekambareswarar_Temple_2.jpg/960px-Ekambareswarar_Temple_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ekambareswarar_Temple_2.jpg",
+          "creator": "Luistxo",
+          "caption": "Ekambareswarar, Kamakshi Amman & Shore Temple",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Luistxo via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
         }
       ]
     },
@@ -5108,6 +5572,22 @@
           "sourceId": "ncert-history",
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "temple-in-33-612",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Arulmigu_Dhandayuthapani_Swamy_Temple_in_Palany_hill.jpg/960px-Arulmigu_Dhandayuthapani_Swamy_Temple_in_Palany_hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arulmigu_Dhandayuthapani_Swamy_Temple_in_Palany_hill.jpg",
+          "creator": "Challiyan",
+          "caption": "Palani Murugan Temple (Arupadai Veedu)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Challiyan via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
         }
       ]
     },
