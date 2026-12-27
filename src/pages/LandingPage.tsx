@@ -22,10 +22,30 @@ const DISCOVERY_CHIPS = [
 ];
 
 const ERA_STOPS = [
-  { year: "300 CE", pluginId: "polities-300", label: "Gupta, Vakataka & Kushan frontier" },
-  { year: "1526", pluginId: "polities-1526", label: "First Battle of Panipat & early Mughals" },
-  { year: "1947", pluginId: "polities-1947", label: "Independence & princely accessions" },
-  { year: "2026", pluginId: "polities-2026", label: "28 States (incl. Keralam) & 8 UTs" }
+  {
+    year: "300 CE",
+    pluginId: "polities-300",
+    svgUrl: "/hero/polities-300.svg",
+    label: "Gupta, Vakataka & Kushan frontier"
+  },
+  {
+    year: "1526",
+    pluginId: "polities-1526",
+    svgUrl: "/hero/polities-1526.svg",
+    label: "First Battle of Panipat & early Mughals"
+  },
+  {
+    year: "1947",
+    pluginId: "polities-1947",
+    svgUrl: "/hero/polities-1947.svg",
+    label: "Independence & princely accessions"
+  },
+  {
+    year: "2026",
+    pluginId: "polities-2026",
+    svgUrl: "/hero/polities-2026.svg",
+    label: "28 States (incl. Keralam) & 8 UTs"
+  }
 ];
 
 const LENS_CARDS = [
@@ -88,6 +108,8 @@ export function LandingPage({
   onOpenQuiz
 }: LandingPageProps) {
   const [copiedMcp, setCopiedMcp] = useState(false);
+  const [activeEraId, setActiveEraId] = useState<string>("polities-1947");
+  const activeEra = ERA_STOPS.find((e) => e.pluginId === activeEraId) ?? ERA_STOPS[2];
 
   const handleCopyMcp = async () => {
     try {
@@ -202,28 +224,61 @@ export function LandingPage({
 
           <aside
             aria-label="Quick era preview switcher"
-            className="rounded-xl border border-[var(--border-subtle)] bg-elevated p-4 md:col-span-5"
+            className="flex flex-col gap-3 rounded-xl border border-[var(--border-subtle)] bg-elevated p-4 md:col-span-5"
           >
-            <p className="font-mono text-[11px] font-semibold uppercase tracking-wider text-muted">
-              Jump straight to an era
-            </p>
-            <div className="mt-3 space-y-2">
-              {ERA_STOPS.map((era) => (
-                <button
-                  key={era.pluginId}
-                  type="button"
-                  onClick={() => onExplore(era.pluginId)}
-                  className="flex min-h-11 w-full items-center justify-between gap-3 rounded-lg border border-[var(--border-subtle)] bg-surface px-3.5 py-2 text-left transition hover:border-[var(--accent-primary)]"
-                >
-                  <span className="font-mono text-sm font-semibold tabular-nums text-accent">
+            <div className="flex items-center justify-between gap-2">
+              <p className="font-mono text-[11px] font-semibold uppercase tracking-wider text-muted">
+                Interactive Era Preview
+              </p>
+              <span className="font-mono text-[11px] font-semibold tabular-nums text-accent">
+                {activeEra.year}
+              </span>
+            </div>
+
+            <div className="relative aspect-[7/8] w-full overflow-hidden rounded-lg border border-[var(--border-subtle)] bg-[#141210] p-2">
+              <img
+                src={activeEra.svgUrl}
+                alt={`India polities map preview for ${activeEra.year}: ${activeEra.label}`}
+                width={709}
+                height={812}
+                className="h-full w-full object-contain transition-opacity duration-200"
+              />
+            </div>
+
+            <div
+              role="group"
+              aria-label="Select preview era"
+              className="grid grid-cols-4 gap-1.5"
+            >
+              {ERA_STOPS.map((era) => {
+                const isActive = era.pluginId === activeEra.pluginId;
+                return (
+                  <button
+                    key={era.pluginId}
+                    type="button"
+                    aria-pressed={isActive}
+                    onClick={() => setActiveEraId(era.pluginId)}
+                    className={`min-h-11 rounded-lg border px-1 font-mono text-[11px] font-semibold tabular-nums transition ${
+                      isActive
+                        ? "border-[var(--accent-primary)] bg-[var(--accent-primary)] text-[var(--text-inverse)]"
+                        : "border-[var(--border-subtle)] bg-surface text-secondary hover:border-[var(--accent-primary)] hover:text-primary"
+                    }`}
+                  >
                     {era.year}
-                  </span>
-                  <span className="flex-1 truncate text-xs text-secondary">{era.label}</span>
-                  <span aria-hidden="true" className="text-xs text-muted">
-                    →
-                  </span>
-                </button>
-              ))}
+                  </button>
+                );
+              })}
+            </div>
+
+            <div className="flex items-center justify-between gap-3 pt-0.5">
+              <p className="min-w-0 flex-1 truncate text-xs text-secondary">{activeEra.label}</p>
+              <button
+                type="button"
+                onClick={() => onExplore(activeEra.pluginId)}
+                className="min-h-11 shrink-0 rounded-lg border border-[var(--border-strong)] bg-surface px-3 text-xs font-semibold text-accent hover:border-[var(--accent-primary)] hover:bg-subtle"
+              >
+                Open {activeEra.year} in Map →
+              </button>
             </div>
           </aside>
         </section>

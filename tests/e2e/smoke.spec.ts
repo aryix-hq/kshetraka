@@ -53,3 +53,21 @@ test("gi-tags state-default region drawer renders without crashing or audio shar
   await expect(page.getByText(/GI-tagged heritage hub/i)).toBeVisible();
   expect(errors).toEqual([]);
 });
+
+test("Landing hero 4-stop SVG era preview switches cleanly with 200 responses", async ({ page, request }) => {
+  await page.goto("/");
+  const preview = page.locator('aside[aria-label="Quick era preview switcher"] img');
+  await expect(preview).toBeVisible();
+  await expect(preview).toHaveAttribute("src", "/hero/polities-1947.svg");
+
+  for (const year of ["300", "1526", "1947", "2026"]) {
+    const res = await request.get(`/hero/polities-${year}.svg`);
+    expect(res.status()).toBe(200);
+    const body = await res.body();
+    expect(body.byteLength).toBeLessThan(100 * 1024);
+  }
+
+  await page.getByRole("button", { name: "2026", exact: true }).first().click();
+  await expect(preview).toHaveAttribute("src", "/hero/polities-2026.svg");
+  await expect(page.getByRole("button", { name: /Open 2026 in Map/i })).toBeVisible();
+});
