@@ -42,3 +42,14 @@ test("Cross-browser smoke: explore canvas renders and serves pre-generated audio
   expect(dlCheck.analyticsStorage).toBe("granted");
   expect(dlCheck.adStorage).toBe("denied");
 });
+
+test("gi-tags state-default region drawer renders without crashing or audio shard 404", async ({ page }) => {
+  const errors: string[] = [];
+  page.on("pageerror", (err) => errors.push(err.message));
+  const audioShard = page.waitForResponse((r) => r.url().includes("/data/audio/gi-tags.json"));
+  await page.goto("/explore?region=IN-29-557&theme=gi-tags");
+  expect((await audioShard).status()).toBe(200);
+  await expect(page.getByRole("heading", { name: "Bijapur" })).toBeVisible();
+  await expect(page.getByText(/GI-tagged heritage hub/i)).toBeVisible();
+  expect(errors).toEqual([]);
+});

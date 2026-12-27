@@ -11,7 +11,8 @@
 - [Request a Data Correction](https://www.kshetraka.in/correct-data): Submit factual corrections or missing district records.
 - [MCP Server & Usage Guide](https://www.kshetraka.in/mcp): Stateless JSON-RPC 2.0 Model Context Protocol endpoint (`https://www.kshetraka.in/api/mcp`) and tool reference (`CC BY 4.0`).
 
-## Datasets (88 Active Plugins)
+## Datasets (89 Active Plugins)
+- [GI-Tagged Products of India](https://www.kshetraka.in/layer/gi-tags): 92 Geographical Indication items across 83 exact districts (`CC BY 4.0`).
 - [Regional Art Forms & Performing Arts](https://www.kshetraka.in/layer/art-forms): Evergreen cultural layer (`CC BY 4.0`).
 - [Heritage Sites & Landmarks](https://www.kshetraka.in/layer/landmarks): Evergreen cultural layer (`CC BY 4.0`).
 - [Regional Food & Culinary Traditions](https://www.kshetraka.in/layer/food): Evergreen cultural layer (`CC BY 4.0`).
