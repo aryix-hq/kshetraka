@@ -1,18 +1,13 @@
 import fs from "node:fs";
 import path from "node:path";
-import { merge, mesh } from "topojson-client";
-import type {
-  Topology,
-  GeometryCollection,
-  Polygon as TopoPolygon,
-  MultiPolygon as TopoMultiPolygon
-} from "topojson-specification";
-import type { MultiPolygon, Position } from "geojson";
+import { feature, mesh } from "topojson-client";
+import type { Topology, GeometryCollection } from "topojson-specification";
+import type { Position } from "geojson";
 import { resolvePaletteHex } from "../src/core/palettes";
 
 const ERA_YEARS = ["300", "1526", "1947", "2026"] as const;
 const MAX_SVG_BYTES = 100 * 1024;
-const SIMPLIFY_MIN_DIST_SQ = 1.6 * 1.6; // ~1.6px in ~709x812 viewBox (sub-pixel when rendered at ~340px)
+const SIMPLIFY_MIN_DIST_SQ = 3.8 * 3.8;
 
 interface DistrictProps {
   regionId?: string;
@@ -64,20 +59,26 @@ function simplifyRing(ring: Position[]): Array<[number, number]> {
   return out.length >= 3 ? out : [];
 }
 
-function multiPolygonToPath(geom: MultiPolygon): string {
+function geometryToPaths(geom: GeoJSON.Geometry): string[] {
   const parts: string[] = [];
-  for (const poly of geom.coordinates) {
+  const polys =
+    geom.type === "Polygon"
+      ? [geom.coordinates]
+      : geom.type === "MultiPolygon"
+        ? geom.coordinates
+        : [];
+  for (const poly of polys) {
     for (const ring of poly) {
       const pts = simplifyRing(ring);
       if (pts.length < 3) continue;
       let d = `M${pts[0][0]},${pts[0][1]}`;
       for (let i = 1; i < pts.length; i++) {
-        d += `L${pts[i][0]},${pts[i][1]}`;
+        d += `l${pts[i][0] - pts[i - 1][0]},${pts[i][1] - pts[i - 1][1]}`;
       }
       parts.push(`${d}Z`);
     }
   }
-  return parts.join("");
+  return parts;
 }
 
 function multiLineToPath(coords: Position[][]): string {
@@ -138,6 +139,21 @@ function main() {
   const vw = Math.ceil(bbox[2] - bbox[0] + pad * 2);
   const vh = Math.ceil(bbox[3] - bbox[1] + pad * 2);
 
+  // Extract individual district polygons directly (never use topojson.merge(), which can
+  // introduce diagonal stitching spikes / black triangles under evenodd winding).
+  const fc = feature(topo, topo.objects.districts) as unknown as GeoJSON.FeatureCollection;
+  const districtPaths = new Map<string, string[]>();
+  for (const feat of fc.features) {
+    if (!feat.geometry) continue;
+    const props = (feat.properties ?? {}) as DistrictProps;
+    const regionId = props.regionId ?? String(feat.id ?? "");
+    if (!regionId) continue;
+    const paths = geometryToPaths(feat.geometry);
+    if (paths.length > 0) {
+      districtPaths.set(regionId, paths);
+    }
+  }
+
   // Outer national silhouette computed once
   const outerMesh = mesh(topo, topo.objects.districts, (a, b) => a === b);
   const outerPath = multiLineToPath(outerMesh.coordinates);
@@ -146,27 +162,30 @@ function main() {
     const dataPath = path.join(root, `src/plugins/polities/${year}/data.json`);
     const dataset = JSON.parse(fs.readFileSync(dataPath, "utf8")) as PolityDataset;
 
-    const groups = new Map<string, Array<TopoPolygon<DistrictProps> | TopoMultiPolygon<DistrictProps>>>();
-    for (const geom of topo.objects.districts.geometries) {
-      if (geom.type !== "Polygon" && geom.type !== "MultiPolygon") continue;
-      const props = (geom.properties ?? {}) as DistrictProps;
-      const regionId = props.regionId ?? String(geom.id ?? "");
+    const groups = new Map<string, string[]>();
+    for (const [regionId, paths] of districtPaths.entries()) {
       const polityId = resolvePrimaryPolityId(dataset, regionId);
       if (!polityId) continue;
       const list = groups.get(polityId) ?? [];
-      list.push(geom);
+      list.push(...paths);
       groups.set(polityId, list);
     }
 
     const pathEls: string[] = [];
-    for (const [polityId, geoms] of groups.entries()) {
-      const merged = merge(topo, geoms);
-      const d = multiPolygonToPath(merged);
-      if (!d) continue;
+    for (const [polityId, dList] of groups.entries()) {
+      if (dList.length === 0) continue;
       const meta = dataset.polities[polityId];
       const fill = resolvePaletteHex(meta?.paletteToken ?? "deccan-slate", "dark");
-      const safeTitle = (meta?.name ?? polityId).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-      pathEls.push(`<path d="${d}" fill="${fill}" fill-rule="evenodd" stroke="#181613" stroke-width="0.9" stroke-linejoin="round"><title>${safeTitle}</title></path>`);
+      const safeTitle = (meta?.name ?? polityId)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+      // Matching fill stroke hides subpixel anti-aliasing seams between adjacent districts
+      // while avoiding any merged-ring winding artifacts.
+      pathEls.push(
+        `<path d="${dList.join("")}" fill="${fill}" stroke="${fill}" stroke-width="0.65" stroke-linejoin="round"><title>${safeTitle}</title></path>`
+      );
     }
 
     if (pathEls.length === 0) {
@@ -176,7 +195,7 @@ function main() {
     const labelYear = year === "300" ? "300 CE" : year;
     const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${vx} ${vy} ${vw} ${vh}" role="img" aria-label="India polities map preview for ${labelYear}">
 <g>${pathEls.join("")}</g>
-<path d="${outerPath}" fill="none" stroke="rgba(245,238,220,0.42)" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="${outerPath}" fill="none" stroke="rgba(245,238,220,0.45)" stroke-width="1.2" stroke-linejoin="round"/>
 </svg>\n`;
 
     const outPath = path.join(outDir, `polities-${year}.svg`);
@@ -185,7 +204,9 @@ function main() {
     if (size > MAX_SVG_BYTES) {
       throw new Error(`Hero SVG for ${year} exceeds 100 KB limit: ${size} bytes`);
     }
-    console.log(`Generated ${path.relative(root, outPath)}: ${pathEls.length} polities, ${(size / 1024).toFixed(1)} KB`);
+    console.log(
+      `Generated ${path.relative(root, outPath)}: ${pathEls.length} polities, ${(size / 1024).toFixed(1)} KB`
+    );
   }
 }
 

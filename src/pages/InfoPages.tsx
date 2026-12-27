@@ -260,7 +260,7 @@ export function InfoPages({ route, onClose }: InfoPagesProps) {
               </section>
 
               <section className="space-y-2 border-t border-[var(--border-subtle)] pt-3">
-                <h2 className="text-base font-semibold text-primary">Available Tools (4)</h2>
+                <h2 className="text-base font-semibold text-primary">Available Tools (5)</h2>
                 <ul className="space-y-2">
                   <li className="rounded-lg border border-[var(--border-subtle)] bg-elevated p-3">
                     <code className="font-mono text-xs font-semibold text-accent">list_layers</code>
@@ -308,7 +308,48 @@ export function InfoPages({ route, onClose }: InfoPagesProps) {
                       <code className="font-mono">2026</code>).
                     </p>
                   </li>
+                  <li className="rounded-lg border border-[var(--border-subtle)] bg-elevated p-3">
+                    <code className="font-mono text-xs font-semibold text-accent">
+                      rank_districts
+                    </code>
+                    <p className="mt-1 text-xs text-secondary">
+                      Ranks states or categories by mapped district record count in any plugin.
+                      Parameters: <code className="font-mono">pluginId</code> (required),{" "}
+                      <code className="font-mono">groupBy</code> (<code className="font-mono">&quot;state&quot;</code> |{" "}
+                      <code className="font-mono">&quot;category&quot;</code>),{" "}
+                      <code className="font-mono">limit</code> (1–36, default 10).
+                    </p>
+                  </li>
                 </ul>
+              </section>
+
+              <section className="space-y-2 border-t border-[var(--border-subtle)] pt-3">
+                <h2 className="text-base font-semibold text-primary">Open Data Downloads (CSV &amp; JSON)</h2>
+                <p className="text-xs text-secondary">
+                  All datasets are CC BY 4.0 and downloadable directly without API keys or rate limits.
+                </p>
+                <div className="flex flex-wrap gap-2">
+                  {[
+                    { label: "Catalog (CSV)", href: "/data/exports/catalog.csv" },
+                    { label: "GI Tags (CSV)", href: "/data/exports/gi-tags.csv" },
+                    { label: "UNESCO Sites (CSV)", href: "/data/exports/unesco-heritage.csv" },
+                    { label: "Temples (CSV)", href: "/data/exports/temples-and-shrines.csv" },
+                    { label: "Battles (CSV)", href: "/data/exports/historic-battles.csv" },
+                    { label: "Food (CSV)", href: "/data/exports/food.csv" },
+                    { label: "District Crosswalk (JSON)", href: "/data/district-crosswalk.json" },
+                    { label: "Media Manifest (JSON)", href: "/data/media-manifest.json" },
+                    { label: "Plugins Catalog (JSON)", href: "/data/plugins-catalog.json" }
+                  ].map((item) => (
+                    <a
+                      key={item.href}
+                      href={item.href}
+                      download
+                      className="min-h-11 inline-flex items-center rounded-lg border border-[var(--border-strong)] bg-elevated px-3 font-mono text-[11px] font-medium text-accent hover:border-[var(--accent-primary)] hover:bg-subtle"
+                    >
+                      ↓ {item.label}
+                    </a>
+                  ))}
+                </div>
               </section>
 
               <section className="space-y-2 border-t border-[var(--border-subtle)] pt-3">

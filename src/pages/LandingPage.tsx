@@ -494,10 +494,11 @@ export function LandingPage({
               </h2>
               <p className="mt-2 text-xs leading-relaxed text-secondary md:text-sm">
                 Stateless JSON-RPC 2.0 MCP endpoint at <code className="font-mono">/api/mcp</code>{" "}
-                with 4 read-only tools (<code className="font-mono">list_layers</code>,{" "}
+                with 5 read-only tools (<code className="font-mono">list_layers</code>,{" "}
                 <code className="font-mono">search_india_atlas</code>,{" "}
                 <code className="font-mono">get_region_record</code>,{" "}
-                <code className="font-mono">get_era_snapshot</code>), provenance envelopes, and zero
+                <code className="font-mono">get_era_snapshot</code>,{" "}
+                <code className="font-mono">rank_districts</code>), provenance envelopes, and zero
                 API keys.
               </p>
             </div>

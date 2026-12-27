@@ -73,7 +73,13 @@ export async function onRequest(context: { request: Request; env: Env }): Promis
         protocol: "2024-11-05",
         transport: "streamable-http",
         license: "CC BY 4.0",
-        tools: ["list_layers", "search_india_atlas", "get_region_record", "get_era_snapshot"]
+        tools: [
+          "list_layers",
+          "search_india_atlas",
+          "get_region_record",
+          "get_era_snapshot",
+          "rank_districts"
+        ]
       }),
       {
         headers: {
@@ -198,6 +204,24 @@ export async function onRequest(context: { request: Request; env: Env }): Promis
             },
             required: ["year"]
           }
+        },
+        {
+          name: "rank_districts",
+          description:
+            "Rank states or categories by mapped district record count in any Kshetraka dataset plugin (e.g. 'gi-tags', 'unesco-heritage', 'temples-and-shrines', 'historic-battles', 'food').",
+          inputSchema: {
+            type: "object",
+            properties: {
+              pluginId: { type: "string", description: "Plugin ID from list_layers (e.g. 'gi-tags', 'food')" },
+              groupBy: {
+                type: "string",
+                enum: ["state", "category"],
+                description: "Group counts by state code or categoryId (default 'state')"
+              },
+              limit: { type: "number", description: "Max groups to return (1–36, default 10)" }
+            },
+            required: ["pluginId"]
+          }
         }
       ]
     });
@@ -306,6 +330,49 @@ const PROVENANCE_META = {
               districtOverrideCount: Object.keys(dataset.records ?? {}).length,
               stateDefaultCount: Object.keys(dataset.stateDefaults ?? {}).length,
               polities: dataset.polities ?? {}
+            })
+          }
+        ]
+      });
+    }
+
+    if (name === "rank_districts") {
+      const pluginId = String(args.pluginId ?? "").replace(/[^a-z0-9-]/g, "");
+      if (!pluginId) {
+        return rpcErr(body.id, -32602, "pluginId is required");
+      }
+      const groupBy = args.groupBy === "category" ? "category" : "state";
+      const rawLimit = Number(args.limit ?? 10);
+      const limit = Number.isFinite(rawLimit) ? Math.min(Math.max(Math.trunc(rawLimit), 1), 36) : 10;
+      const res = await env.ASSETS.fetch(new Request(`${origin}/data/plugins/${pluginId}.json`));
+      if (!res.ok) return rpcErr(body.id, -32602, `Unknown pluginId: ${pluginId}`);
+      const dataset = (await res.json()) as {
+        records?: Record<string, unknown>;
+      };
+      const counts = new Map<string, number>();
+      let totalDistricts = 0;
+      for (const [rid, rec] of Object.entries(dataset.records ?? {})) {
+        totalDistricts++;
+        let key = rid.slice(0, 5);
+        if (groupBy === "category" && rec && typeof rec === "object" && !Array.isArray(rec)) {
+          key = String((rec as { categoryId?: string }).categoryId ?? "uncategorized");
+        }
+        counts.set(key, (counts.get(key) ?? 0) + 1);
+      }
+      const ranking = Array.from(counts.entries())
+        .map(([key, count]) => ({ key, count }))
+        .sort((a, b) => b.count - a.count || a.key.localeCompare(b.key))
+        .slice(0, limit);
+      return rpcOk(body.id, {
+        content: [
+          {
+            type: "text",
+            text: JSON.stringify({
+              ...PROVENANCE_META,
+              pluginId,
+              groupBy,
+              totalDistricts,
+              ranking
             })
           }
         ]
