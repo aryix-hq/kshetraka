@@ -133,6 +133,25 @@ footer {
 @media print {
   body { background: #fff; padding: 0; margin: 0; }
   .toolbar, .cta { display: none !important; }
-  .note { border: 0; border-radius: 0; margin: 0; padding: 16mm 18mm; max-width: none; box-shadow: none; }
-  @page { size: A4; margin: 0; }
+  .note {
+    border: 0;
+    border-radius: 0;
+    margin: 0;
+    padding: 0;
+    max-width: none;
+    box-shadow: none;
+  }
+  h1, h2, h3 {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+  section, table, tr, .lore, .mcq, li, footer {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  ul, ol { orphans: 2; widows: 2; }
+  @page {
+    size: A4;
+    margin: 16mm 16mm;
+  }
 }
