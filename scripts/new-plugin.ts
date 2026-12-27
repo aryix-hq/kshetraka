@@ -44,6 +44,11 @@ function main() {
   fs.writeFileSync(path.join(targetDir, "manifest.json"), JSON.stringify(manifest, null, 2));
   fs.writeFileSync(path.join(targetDir, "data.json"), JSON.stringify(data, null, 2));
   console.log(`new:plugin scaffolded src/plugins/themes/${slug}/ (pure JSON)`);
+  console.log(`\nNew Plugin Checklist:`);
+  console.log(`  1. Populate manifest.json & data.json with valid Census 2011 regionIds and citations.`);
+  console.log(`  2. Generate Study Notes via n8n (automation/n8n-universal-exam-notes.json) into src/data/study-notes/${slug}__<item>.json.`);
+  console.log(`  3. Run: npm run verify:notes && npm run verify:all && npm run qa:themes`);
+  console.log(`  4. Confirm new /layer/${slug} and /notes/${slug}/* entries appear in dist/sitemap.xml.`);
 }
 
 main();
