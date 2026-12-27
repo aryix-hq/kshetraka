@@ -129,7 +129,7 @@ export function CulturalDetailCard({ dataset, record }: CulturalCardProps) {
         <p className="mt-1 text-sm leading-relaxed text-primary">{record.summary}</p>
       </div>
 
-      {record.tags.length > 0 && (
+      {Array.isArray(record.tags) && record.tags.length > 0 && (
         <div className="flex flex-wrap gap-1.5">
           {record.tags.map((tag) => (
             <span
@@ -142,7 +142,7 @@ export function CulturalDetailCard({ dataset, record }: CulturalCardProps) {
         </div>
       )}
 
-      {Object.keys(record.details).length > 0 && (
+      {record.details && Object.keys(record.details).length > 0 && (
         <dl className="grid grid-cols-1 gap-2 border-t border-[var(--border-subtle)] pt-2 text-xs">
           {Object.entries(record.details).map(([k, v]) => (
             <div key={k} className="flex flex-col gap-0.5">
