@@ -85,7 +85,14 @@ export CLOUDFLARE_ACCOUNT_ID
 export CLOUDFLARE_API_TOKEN
 
 # Pre-flight single-file upload test so bad credentials fail fast in 1 request
-FIRST_FILE="$(find "$AUDIO_DIR" -maxdepth 1 -name '*.m4a' | sort | head -n 1)"
+shopt -s nullglob
+ALL_FILES=("$AUDIO_DIR"/*.m4a)
+shopt -u nullglob
+if [[ ${#ALL_FILES[@]} -eq 0 ]]; then
+  echo "Error: No .m4a files found in $AUDIO_DIR" >&2
+  exit 1
+fi
+FIRST_FILE="${ALL_FILES[0]}"
 FIRST_NAME="$(basename "$FIRST_FILE")"
 echo "    Pre-flight auth check with audio/stories/${FIRST_NAME}..."
 if ! npx --yes wrangler r2 object put "${R2_BUCKET}/audio/stories/${FIRST_NAME}" \
@@ -107,7 +114,7 @@ EOF
 fi
 echo "  + audio/stories/${FIRST_NAME} (pre-flight OK)"
 
-find "$AUDIO_DIR" -maxdepth 1 -name '*.m4a' | sort | tail -n +2 | \
+printf '%s\n' "${ALL_FILES[@]:1}" | \
   xargs -P "$CONCURRENCY" -I{} bash -c '
     set -euo pipefail
     file="$1"
