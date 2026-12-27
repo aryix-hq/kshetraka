@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.0.0",
   "pluginId": "unesco-heritage",
-  "regionId": "IN-18-314",
+  "regionId": "IN-18-305",
   "reviewStatus": "poc-draft-pending-signoff",
   "header": {
     "title": "Kaziranga National Park",
     "category": "UNESCO Natural World Heritage Site",
     "location": "Golaghat & Nagaon districts (Brahmaputra floodplains), Assam",
     "designation": "Inscribed 1985 · Criteria (ix), (x) · Tiger Reserve & Important Bird Area",
-    "liveMapUrl": "https://www.kshetraka.in/explore?theme=unesco-heritage&region=IN-18-314"
+    "liveMapUrl": "https://www.kshetraka.in/explore?theme=unesco-heritage&region=IN-18-305"
   },
   "quickFacts": {
     "Status": "Proposed Reserve Forest (1905) → Reserve Forest (1908) → National Park (1974) → UNESCO (1985) → Tiger Reserve (2006)",
