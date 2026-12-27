@@ -228,7 +228,7 @@ const QUESTION_BANK: QuizQuestion[] = [
     answerIndex: 1,
     explanation: "Kaziranga's Brahmaputra floodplains protect over two-thirds of the world's Greater One-Horned Rhinoceroses.",
     exploreTheme: "wildlife-and-fauna",
-    exploreRegion: "IN-18-314"
+    exploreRegion: "IN-18-305"
   },
   {
     id: "q-great-indian-bustard",

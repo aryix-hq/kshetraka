@@ -296,23 +296,7 @@ export function RegionDrawer({
           <h2 className="font-display text-xl font-semibold text-primary">
             {region.name}
           </h2>
-          {(() => {
-            const matchedNote = activeManifest
-              ? notesIndex?.find(
-                  (n) => n.pluginId === activeManifest.id && n.regionId === region.regionId
-                )
-              : null;
-            if (!matchedNote) return null;
-            return (
-              <a
-                href={matchedNote.url}
-                className="mt-2 inline-flex min-h-9 items-center gap-1 rounded-lg bg-[var(--accent-primary)] px-3 py-1 text-xs font-semibold text-[var(--text-inverse)] hover:bg-[var(--accent-primary-hover)]"
-              >
-                Read Study Notes / PDF →
-              </a>
-            );
-          })()}
-          <p className="mt-1 text-xs text-secondary">
+          <p className="mt-0.5 text-xs text-secondary">
             {region.stateName} ·{" "}
             <span className="font-mono text-muted">{region.regionId}</span> ·{" "}
             <span className="font-mono text-muted">
@@ -391,6 +375,22 @@ export function RegionDrawer({
                 {dataset.records[region.regionId] ? "District Record" : "State Overview · District data needed"}
               </span>
             )}
+            {(() => {
+              const matchedNote = activeManifest
+                ? notesIndex?.find(
+                    (n) => n.pluginId === activeManifest.id && n.regionId === region.regionId
+                  )
+                : null;
+              if (!matchedNote) return null;
+              return (
+                <a
+                  href={matchedNote.url}
+                  className="ml-auto inline-flex min-h-8 items-center gap-1 rounded-full border border-[var(--accent-primary)]/60 bg-elevated px-3 py-0.5 text-[11px] font-semibold text-accent transition hover:bg-subtle"
+                >
+                  Read Study Notes / PDF →
+                </a>
+              );
+            })()}
           </div>
         )}
 
@@ -549,19 +549,19 @@ export function RegionDrawer({
         )}
       </div>
 
-      <div className="mt-3 flex items-center gap-2 border-t border-[var(--border-subtle)] pt-3">
+      <div className="mt-3 grid grid-cols-3 gap-2 border-t border-[var(--border-subtle)] pt-3">
         <button
           type="button"
           onClick={() => toggleSaved(region.regionId)}
           aria-pressed={savedIds.includes(region.regionId)}
-          className="min-h-11 rounded-lg border border-[var(--border-strong)] bg-elevated px-3 text-xs font-medium text-primary hover:bg-subtle"
+          className="flex min-h-10 items-center justify-center whitespace-nowrap rounded-lg border border-[var(--border-strong)] bg-elevated px-2.5 text-xs font-medium text-primary hover:bg-subtle"
         >
           {savedIds.includes(region.regionId) ? "★ Saved" : "☆ Save"}
         </button>
         <button
           type="button"
           onClick={copyLink}
-          className="min-h-11 flex-1 rounded-lg border border-[var(--border-strong)] bg-elevated px-3 text-xs font-medium text-primary hover:bg-subtle"
+          className="flex min-h-10 items-center justify-center whitespace-nowrap rounded-lg border border-[var(--border-strong)] bg-elevated px-2.5 text-xs font-medium text-primary hover:bg-subtle"
         >
           {copied ? "Copied ✓" : "Copy Link"}
         </button>
@@ -569,9 +569,9 @@ export function RegionDrawer({
           href={issueUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex min-h-11 flex-1 items-center justify-center rounded-lg bg-[var(--accent-primary)] px-3 text-xs font-semibold text-[var(--text-inverse)] hover:bg-[var(--accent-primary-hover)]"
+          className="flex min-h-10 items-center justify-center whitespace-nowrap rounded-lg border border-[var(--border-strong)] bg-elevated px-2.5 text-xs font-medium text-accent hover:border-[var(--accent-primary)] hover:bg-subtle"
         >
-          Help Map This District →
+          Correct Data
         </a>
       </div>
     </aside>
