@@ -1,7 +1,10 @@
 import { useMemo, useState } from "react";
 
+type QuizCategory = "all" | "history" | "heritage" | "geography" | "elections";
+
 interface QuizQuestion {
   id: string;
+  category: Exclude<QuizCategory, "all">;
   topic: string;
   prompt: string;
   options: string[];
@@ -11,9 +14,18 @@ interface QuizQuestion {
   exploreRegion?: string;
 }
 
+const TOPIC_FILTERS: Array<{ id: QuizCategory; label: string }> = [
+  { id: "all", label: "All (Daily 5)" },
+  { id: "history", label: "Polities & History" },
+  { id: "heritage", label: "Heritage & GI" },
+  { id: "geography", label: "Geography & Science" },
+  { id: "elections", label: "Elections" }
+];
+
 const QUESTION_BANK: QuizQuestion[] = [
   {
     id: "q-makrana-marble",
+    category: "geography",
     topic: "Stones & Rocks (GSI)",
     prompt: "Which Rajasthan district is home to Makrana Marble, recognised by GSI as a Global Heritage Stone Resource?",
     options: ["Nagaur", "Jaisalmer", "Udaipur", "Kota"],
@@ -24,6 +36,7 @@ const QUESTION_BANK: QuizQuestion[] = [
   },
   {
     id: "q-lalbagh-gneiss",
+    category: "geography",
     topic: "Stones & Rocks (GSI)",
     prompt: "How old is the Archaean Peninsular Gneiss National Geological Monument at Bengaluru's Lalbagh Hill?",
     options: ["66 million years", "500 million years", "3.0 billion years", "12,000 years"],
@@ -34,6 +47,7 @@ const QUESTION_BANK: QuizQuestion[] = [
   },
   {
     id: "q-panna-diamond",
+    category: "geography",
     topic: "Mines & Minerals (GSI)",
     prompt: "Which district hosts India's only active primary diamond-bearing kimberlite/lamproite pipe (Majhgawan)?",
     options: ["Dhanbad", "Panna", "Ballari", "Kolar"],
@@ -44,6 +58,7 @@ const QUESTION_BANK: QuizQuestion[] = [
   },
   {
     id: "q-jharia-coal",
+    category: "geography",
     topic: "Mines & Minerals (GSI)",
     prompt: "Dhanbad's Jharia Coalfield in the Damodar Valley is India's premier source of which mineral?",
     options: ["Prime Coking Coal", "Lignite", "Bauxite", "Magnesite"],
@@ -54,6 +69,7 @@ const QUESTION_BANK: QuizQuestion[] = [
   },
   {
     id: "q-mysuru-pak",
+    category: "heritage",
     topic: "Culinary Heritage",
     prompt: "In which palace kitchen was the GI-tagged confection Mysuru Pak originally created?",
     options: ["Amber Palace", "Mysore Palace", "Laxmi Vilas Palace", "City Palace Udaipur"],
@@ -64,6 +80,7 @@ const QUESTION_BANK: QuizQuestion[] = [
   },
   {
     id: "q-godavari-origin",
+    category: "geography",
     topic: "Rivers & Basins",
     prompt: "Where does the 1,465 km Godavari River originate before flowing eastward to the Bay of Bengal?",
     options: ["Trimbakeshwar, Nashik", "Amarkantak Plateau", "Brahmagiri, Kodagu", "Gangotri Glacier"],
@@ -74,6 +91,7 @@ const QUESTION_BANK: QuizQuestion[] = [
   },
   {
     id: "q-andhra-1953",
+    category: "history",
     topic: "Constitutional History",
     prompt: "Which state became India's first linguistic state when it was carved out of Madras State on October 1, 1953?",
     options: ["Karnataka", "Kerala", "Andhra State", "Maharashtra"],
@@ -83,6 +101,7 @@ const QUESTION_BANK: QuizQuestion[] = [
   },
   {
     id: "q-nalanda-mahavihara",
+    category: "heritage",
     topic: "Heritage & Landmarks",
     prompt: "In which Indian state is the UNESCO World Heritage ancient university complex of Nalanda Mahavihara located?",
     options: ["Uttar Pradesh", "Bihar", "Odisha", "Madhya Pradesh"],
@@ -93,6 +112,7 @@ const QUESTION_BANK: QuizQuestion[] = [
   },
   {
     id: "q-1950-part-b",
+    category: "history",
     topic: "Constitutional History",
     prompt: "Under the First Schedule of the Constitution of India (1950), which of these was classified as a Part B State?",
     options: ["Assam", "PEPSU", "Delhi", "Coorg"],
@@ -103,6 +123,7 @@ const QUESTION_BANK: QuizQuestion[] = [
   },
   {
     id: "q-1956-reorg",
+    category: "history",
     topic: "Constitutional History",
     prompt: "How many States and Union Territories were created by the States Reorganisation Act of November 1, 1956?",
     options: ["14 States & 6 UTs", "16 States & 4 UTs", "22 States & 9 UTs", "28 States & 8 UTs"],
@@ -112,6 +133,7 @@ const QUESTION_BANK: QuizQuestion[] = [
   },
   {
     id: "q-1957-kerala",
+    category: "elections",
     topic: "State Elections",
     prompt: "Which state elected India's first non-Congress (CPI) state ministry under E. M. S. Namboodiripad in 1957?",
     options: ["West Bengal", "Tripura", "Kerala", "Tamil Nadu"],
@@ -122,6 +144,7 @@ const QUESTION_BANK: QuizQuestion[] = [
   },
   {
     id: "q-1967-dmk",
+    category: "elections",
     topic: "State Elections",
     prompt: "Which regional party swept Madras State in 1967, inaugurating an unbroken era of Dravidian governance in Tamil Nadu?",
     options: ["DMK", "TDP", "AGP", "SAD"],
@@ -132,6 +155,7 @@ const QUESTION_BANK: QuizQuestion[] = [
   },
   {
     id: "q-1984-lok-sabha",
+    category: "elections",
     topic: "Centre Elections",
     prompt: "How many Lok Sabha seats did the Indian National Congress win in the 1984 general election—an all-time parliamentary record?",
     options: ["282", "352", "414", "303"],
@@ -142,6 +166,7 @@ const QUESTION_BANK: QuizQuestion[] = [
   },
   {
     id: "q-kaveri-origin",
+    category: "geography",
     topic: "Rivers & Basins",
     prompt: "In which Karnataka district does the Kaveri River originate at Talakaveri in the Brahmagiri hills?",
     options: ["Mysuru", "Kodagu", "Hassan", "Chikkamagaluru"],
@@ -152,6 +177,7 @@ const QUESTION_BANK: QuizQuestion[] = [
   },
   {
     id: "q-manipuri-script",
+    category: "heritage",
     topic: "Languages & Scripts",
     prompt: "What is the indigenous script used to write Meitei (Manipuri), a classical Scheduled Language of India?",
     options: ["Ol Chiki", "Meitei Mayek", "Modi", "Grantha"],
@@ -162,6 +188,7 @@ const QUESTION_BANK: QuizQuestion[] = [
   },
   {
     id: "q-kathakali",
+    category: "heritage",
     topic: "Performing Arts",
     prompt: "Which classical dance-drama tradition of Kerala is renowned for its elaborate hand-painted makeup (vesham) and mudras?",
     options: ["Kuchipudi", "Kathakali", "Sattriya", "Manipuri"],
@@ -172,6 +199,7 @@ const QUESTION_BANK: QuizQuestion[] = [
   },
   {
     id: "q-regur-soil",
+    category: "geography",
     topic: "Soils of India",
     prompt: "Black cotton soil (Regur), known for moisture retention across the Deccan Plateau, is predominantly derived from which rock?",
     options: ["Alluvial silt", "Deccan Trap Basalt", "Laterite", "Himalayan granite"],
@@ -182,6 +210,7 @@ const QUESTION_BANK: QuizQuestion[] = [
   },
   {
     id: "q-darjeeling-tea",
+    category: "heritage",
     topic: "Crops & Agriculture",
     prompt: "Which Himalayan hill district's tea became India's very first Geographical Indication (GI) tagged product in 2004?",
     options: ["Kangra", "Darjeeling", "Nilgiris", "Idukki"],
@@ -192,6 +221,7 @@ const QUESTION_BANK: QuizQuestion[] = [
   },
   {
     id: "q-kaziranga-rhino",
+    category: "geography",
     topic: "Wildlife & Fauna",
     prompt: "Kaziranga National Park in Assam is world-famous for harbouring the largest population of which endangered mammal?",
     options: ["Asiatic Lion", "Greater One-Horned Rhinoceros", "Snow Leopard", "Nilgiri Tahr"],
@@ -202,6 +232,7 @@ const QUESTION_BANK: QuizQuestion[] = [
   },
   {
     id: "q-great-indian-bustard",
+    category: "geography",
     topic: "Birds of India",
     prompt: "In which arid grassland region of Rajasthan is the critically endangered Great Indian Bustard primarily conserved?",
     options: ["Keoladeo Ghana", "Desert National Park, Jaisalmer", "Ranthambore", "Sariska"],
@@ -209,6 +240,72 @@ const QUESTION_BANK: QuizQuestion[] = [
     explanation: "Desert National Park in Jaisalmer and Barmer districts is the last major stronghold of the Great Indian Bustard.",
     exploreTheme: "birds-of-india",
     exploreRegion: "IN-08-114"
+  },
+  {
+    id: "q-unesco-sarnath-2026",
+    category: "heritage",
+    topic: "UNESCO World Heritage",
+    prompt: "Which ancient site was inscribed in July 2026 as India's 45th UNESCO World Heritage Site?",
+    options: ["Sarnath", "Lothal", "Sanchi", "Dholavira"],
+    answerIndex: 0,
+    explanation: "The Ancient Buddhist Site of Sarnath (Varanasi) was inscribed on July 25, 2026 at the 48th World Heritage Committee session.",
+    exploreTheme: "unesco-heritage",
+    exploreRegion: "IN-09-197"
+  },
+  {
+    id: "q-maratha-forts-2025",
+    category: "heritage",
+    topic: "UNESCO World Heritage",
+    prompt: "Besides 11 forts in Maharashtra, which Tamil Nadu fort is part of the Maratha Military Landscapes UNESCO serial inscription (2025)?",
+    options: ["Vellore Fort", "Gingee Fort", "Dindigul Fort", "Fort St. George"],
+    answerIndex: 1,
+    explanation: "Gingee Fort (Villupuram district, Tamil Nadu) is the 12th component of the Maratha Military Landscapes inscribed in 2025.",
+    exploreTheme: "unesco-heritage",
+    exploreRegion: "IN-33-607"
+  },
+  {
+    id: "q-gi-bidriware",
+    category: "heritage",
+    topic: "GI-Tagged Crafts",
+    prompt: "Bidriware—blackened zinc-copper metalwork inlaid with pure silver—holds a GI tag from which Karnataka district?",
+    options: ["Mysuru", "Bidar", "Bagalkot", "Dharwad"],
+    answerIndex: 1,
+    explanation: "Bidriware originates in Bidar district, Karnataka, dating back to the Bahmani Sultanate era.",
+    exploreTheme: "gi-tags",
+    exploreRegion: "IN-29-558"
+  },
+  {
+    id: "q-battle-talikota",
+    category: "history",
+    topic: "Historic Battles",
+    prompt: "The decisive 1565 Battle of Talikota (Rakshasi–Tangadi) led to the decline of which empire?",
+    options: ["Vijayanagara Empire", "Chola Empire", "Gupta Empire", "Ahom Kingdom"],
+    answerIndex: 0,
+    explanation: "A coalition of Deccan Sultanates defeated Vijayanagara at Talikota on January 23, 1565.",
+    exploreTheme: "historic-battles",
+    exploreRegion: "IN-29-557"
+  },
+  {
+    id: "q-kerala-rename-2026",
+    category: "history",
+    topic: "Constitutional History",
+    prompt: "By what official name was Kerala altered in August 2026 under Act No. 18 of 2026?",
+    options: ["Malabar", "Keralam", "Travancore", "Cheranadu"],
+    answerIndex: 1,
+    explanation: "The Kerala (Alteration of Name) Act, 2026 (MHA S.O. 4712(E)) officially renamed Kerala to Keralam effective August 25, 2026.",
+    exploreTheme: "polities-2026",
+    exploreRegion: "IN-32-595"
+  },
+  {
+    id: "q-panipat-three",
+    category: "history",
+    topic: "Historic Battles",
+    prompt: "In which Haryana town were three decisive battles fought in 1526, 1556, and 1761?",
+    options: ["Karnal", "Tarain", "Panipat", "Kurukshetra"],
+    answerIndex: 2,
+    explanation: "Panipat witnessed Babur vs. Lodi (1526), Akbar vs. Hemu (1556), and Abdali vs. Marathas (1761).",
+    exploreTheme: "historic-battles",
+    exploreRegion: "IN-06-075"
   }
 ];
 
@@ -228,15 +325,26 @@ export function QuizPage({
   onClose: () => void;
   onExploreTopic: (theme: string, regionId?: string) => void;
 }) {
+  const [activeCategory, setActiveCategory] = useState<QuizCategory>(() => {
+    const param = new URLSearchParams(window.location.search).get("topic");
+    if (param === "history" || param === "heritage" || param === "geography" || param === "elections") {
+      return param;
+    }
+    return "all";
+  });
+
   const dailyQuestions = useMemo(() => {
     const seed = getDailySeed();
-    const copy = [...QUESTION_BANK];
-    for (let i = copy.length - 1; i > 0; i--) {
+    const pool =
+      activeCategory === "all"
+        ? [...QUESTION_BANK]
+        : QUESTION_BANK.filter((q) => q.category === activeCategory);
+    for (let i = pool.length - 1; i > 0; i--) {
       const j = (seed + i * 7) % (i + 1);
-      [copy[i], copy[j]] = [copy[j], copy[i]];
+      [pool[i], pool[j]] = [pool[j], pool[i]];
     }
-    return copy.slice(0, 5);
-  }, []);
+    return pool.slice(0, 5);
+  }, [activeCategory]);
 
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [sharedScore, setSharedScore] = useState(false);
@@ -301,6 +409,31 @@ export function QuizPage({
               Close
             </button>
           </div>
+        </div>
+
+        <div className="mb-4 flex flex-wrap gap-1.5" role="group" aria-label="Quiz topic filter">
+          {TOPIC_FILTERS.map((f) => {
+            const isActive = activeCategory === f.id;
+            return (
+              <button
+                key={f.id}
+                type="button"
+                aria-pressed={isActive}
+                onClick={() => {
+                  setActiveCategory(f.id);
+                  setAnswers({});
+                  setSharedScore(false);
+                }}
+                className={`min-h-11 rounded-full border px-3 text-xs font-medium transition ${
+                  isActive
+                    ? "border-[var(--accent-primary)] bg-[var(--accent-primary)] text-[var(--text-inverse)]"
+                    : "border-[var(--border-subtle)] bg-elevated text-secondary hover:border-[var(--accent-primary)] hover:text-primary"
+                }`}
+              >
+                {f.label}
+              </button>
+            );
+          })}
         </div>
 
         <div className="space-y-4">
@@ -370,7 +503,13 @@ export function QuizPage({
                 const grid = dailyQuestions
                   .map((q) => (answers[q.id] === q.answerIndex ? "🟩" : "⬜"))
                   .join("");
-                const text = `Kshetraka Daily Atlas Quiz: ${correctCount}/${dailyQuestions.length} ${grid}\nhttps://www.kshetraka.in/quiz`;
+                const shareUrl =
+                  activeCategory === "all"
+                    ? "https://www.kshetraka.in/quiz"
+                    : `https://www.kshetraka.in/quiz?topic=${activeCategory}`;
+                const topicLabel =
+                  TOPIC_FILTERS.find((f) => f.id === activeCategory)?.label ?? "Daily Atlas";
+                const text = `Kshetraka Quiz (${topicLabel}): ${correctCount}/${dailyQuestions.length} ${grid}\n${shareUrl}`;
                 try {
                   await navigator.clipboard.writeText(text);
                   setSharedScore(true);
