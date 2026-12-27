@@ -115,3 +115,12 @@ test("Phase 4 crosswalk alias search resolves modern district name and shows dra
   await hit.click();
   await expect(page.getByText(/Post-2011:.*Yadadri Bhuvanagiri/i)).toBeVisible();
 });
+
+test("Phase 5 Quiz topic filter pills switch question sets cleanly", async ({ page }) => {
+  await page.goto("/quiz");
+  await expect(page.getByRole("group", { name: "Quiz topic filter" })).toBeVisible();
+  await page.getByRole("button", { name: "Heritage & GI", exact: true }).click();
+  await expect(page.getByRole("button", { name: "Heritage & GI", exact: true })).toHaveAttribute("aria-pressed", "true");
+  await page.getByRole("button", { name: "Polities & History", exact: true }).click();
+  await expect(page.getByRole("button", { name: "Polities & History", exact: true })).toHaveAttribute("aria-pressed", "true");
+});
