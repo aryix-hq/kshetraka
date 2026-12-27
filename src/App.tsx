@@ -64,11 +64,15 @@ export function App() {
   const [regionsIndex, setRegionsIndex] = useState<RegionsIndexFile | null>(null);
   const [catalog, setCatalog] = useState<PluginsCatalogFile | null>(null);
   const [activePluginId, setActivePluginId] = useState<string | null>(() => {
+    const LEGACY_REDIRECTS: Record<string, string> = {
+      "major-mines": "mines-and-minerals",
+      "major-factories": "industries-of-india"
+    };
     const params = new URLSearchParams(window.location.search);
     const themeParam = params.get("theme");
-    if (themeParam) return themeParam;
+    if (themeParam) return LEGACY_REDIRECTS[themeParam] ?? themeParam;
     const matchLayer = window.location.pathname.match(/^\/layer\/([a-z0-9-]+)/);
-    if (matchLayer) return matchLayer[1];
+    if (matchLayer) return LEGACY_REDIRECTS[matchLayer[1]] ?? matchLayer[1];
     const matchYear = window.location.pathname.match(/^\/year\/(-?\d{1,4}|[0-9]+bce)/i);
     if (matchYear) return `polities-${matchYear[1]}`;
     return null;

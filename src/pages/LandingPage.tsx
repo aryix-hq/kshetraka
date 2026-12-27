@@ -294,7 +294,7 @@ export function LandingPage({
           </div>
           <div>
             <p className="font-mono text-lg font-semibold tabular-nums text-primary">
-              {plugins.length || 91} Datasets
+              {plugins.length || 89} Datasets
             </p>
             <p className="text-xs text-muted">Verified citations per record</p>
           </div>

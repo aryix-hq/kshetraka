@@ -1497,6 +1497,224 @@
           "confidence": "high"
         }
       ]
+    },
+    "IN-20-354": {
+      "primaryCategoryId": "coal-lignite",
+      "summary": "Jharia Coalfield (Dhanbad, JH): India premier prime coking coal belt supplying steel blast furnaces.",
+      "tags": [
+        "Jharia",
+        "Coal"
+      ],
+      "keywords": [
+        "jharia",
+        "coal"
+      ],
+      "details": {
+        "mine": "Jharia Coalfield",
+        "mineral": "Coking Coal",
+        "status": "Operational"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "pageOrSection": "Coal Deposits",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22-404": {
+      "primaryCategoryId": "coal-lignite",
+      "summary": "Korba Coalfield — Gevra & Kusmunda (Korba, CG): Asia largest open-cast thermal coal mines powering pit-head utilities.",
+      "tags": [
+        "Korba",
+        "Coal"
+      ],
+      "keywords": [
+        "korba",
+        "coal"
+      ],
+      "details": {
+        "mine": "Gevra / Kusmunda",
+        "mineral": "Thermal Coal",
+        "status": "Operational"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "pageOrSection": "Coal Deposits",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-384": {
+      "primaryCategoryId": "coal-lignite",
+      "summary": "Talcher Coalfield (Angul, OD): Major Gondwana coal basin fueling power and aluminium smelters.",
+      "tags": [
+        "Talcher",
+        "Coal"
+      ],
+      "keywords": [
+        "talcher",
+        "coal"
+      ],
+      "details": {
+        "mine": "Talcher Coalfield",
+        "mineral": "Thermal Coal",
+        "status": "Operational"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "pageOrSection": "Coal Deposits",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20-361": {
+      "primaryCategoryId": "coal-lignite",
+      "summary": "Ramgarh & Bokaro Coal Belt (Ramgarh, JH): Damodar Valley coking and non-coking coal mines.",
+      "tags": [
+        "Ramgarh",
+        "Coal"
+      ],
+      "keywords": [
+        "ramgarh",
+        "coal"
+      ],
+      "details": {
+        "mine": "Ramgarh Coalfield",
+        "mineral": "Coal",
+        "status": "Operational"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "pageOrSection": "Coal Deposits",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-375": {
+      "primaryCategoryId": "iron-manganese",
+      "summary": "Keonjhar / Barbil–Joda Iron Belt (Kendujhar, OD): India single largest iron-ore producing district.",
+      "tags": [
+        "Keonjhar",
+        "Iron Ore"
+      ],
+      "keywords": [
+        "keonjhar",
+        "iron ore"
+      ],
+      "details": {
+        "mine": "Barbil–Joda Belt",
+        "mineral": "Iron Ore",
+        "status": "Operational"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "pageOrSection": "Iron Ore",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-23-457": {
+      "primaryCategoryId": "iron-manganese",
+      "summary": "Balaghat Manganese & Malanjkhand Copper (MP): Houses India largest open-pit copper mine and high-grade manganese reserves.",
+      "tags": [
+        "Balaghat",
+        "Manganese",
+        "Copper"
+      ],
+      "keywords": [
+        "balaghat",
+        "manganese",
+        "copper"
+      ],
+      "details": {
+        "mine": "Bharweli / Malanjkhand",
+        "mineral": "Manganese & Copper",
+        "status": "Operational"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "pageOrSection": "Manganese & Copper",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-559": {
+      "primaryCategoryId": "precious-base-metals",
+      "summary": "Hutti Gold Mines (Raichur, KA): India primary actively producing underground gold mine.",
+      "tags": [
+        "Hutti",
+        "Gold"
+      ],
+      "keywords": [
+        "hutti",
+        "gold"
+      ],
+      "details": {
+        "mine": "Hutti Gold Mines",
+        "mineral": "Gold",
+        "status": "Operational"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "pageOrSection": "Gold Deposits",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-103": {
+      "primaryCategoryId": "bauxite-alumina",
+      "summary": "Khetri Copper Complex (Jhunjhunun, RJ): Historic Aravalli underground copper mining and smelting belt.",
+      "tags": [
+        "Khetri",
+        "Copper"
+      ],
+      "keywords": [
+        "khetri",
+        "copper"
+      ],
+      "details": {
+        "mine": "Khetri Copper Complex",
+        "mineral": "Copper",
+        "status": "Operational"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "pageOrSection": "Copper Deposits",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-115": {
+      "primaryCategoryId": "bauxite-alumina",
+      "summary": "Mangala / Barmer Oil Field (Barmer, RJ): Major onshore crude oil discovery supplying western Indian refineries.",
+      "tags": [
+        "Barmer Oil",
+        "Petroleum"
+      ],
+      "keywords": [
+        "barmer oil",
+        "petroleum"
+      ],
+      "details": {
+        "mine": "Mangala Oil Field",
+        "mineral": "Crude Oil",
+        "status": "Operational"
+      },
+      "sources": [
+        {
+          "sourceId": "gsi-home",
+          "pageOrSection": "Hydrocarbons",
+          "confidence": "high"
+        }
+      ]
     }
   }
 }
