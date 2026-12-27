@@ -19,7 +19,7 @@
 - [Heritage Sites & Landmarks](https://www.kshetraka.in/layer/landmarks): Evergreen cultural layer (`CC BY 4.0`).
 - [Regional Food & Culinary Traditions](https://www.kshetraka.in/layer/food): Evergreen cultural layer (`CC BY 4.0`).
 - [Archaeological Sites](https://www.kshetraka.in/layer/archaeological-sites): Harappan to medieval sites (`CC BY 4.0`).
-- [Historic Battles](https://www.kshetraka.in/layer/historic-battles): Key battles across Indian history (`CC BY 4.0`).
+- [Historic Battles](https://www.kshetraka.in/layer/historic-battles): 103 decisive battles across 78 districts (Vedic era → 1999 Kargil War, `CC BY 4.0`).
 - [Ports & Trade Routes](https://www.kshetraka.in/layer/ports-and-trade-routes): Ancient and modern maritime hubs (`CC BY 4.0`).
 - [Major Spoken Languages (2011 Census)](https://www.kshetraka.in/layer/languages-2011): Time-series linguistic layer (`CC BY 4.0`).
 - [Physiography & Mountain Passes](https://www.kshetraka.in/layer/physiography-and-passes): Ranges, peaks, plateaus, and passes (`CC BY 4.0`).
