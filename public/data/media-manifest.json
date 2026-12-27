@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "audioCount": 2106,
-  "externalImageCount": 111,
+  "audioCount": 2225,
+  "externalImageCount": 144,
   "localAudio": [
     {
       "path": "/audio/stories/centre-elections-1952.m4a",
@@ -2323,6 +2323,222 @@
       "path": "/audio/stories/state-food-IN-99.m4a",
       "sha256": "bee0a388bafe3358f280baac75fb7e71dfccd0d8f8c8a9c8eefce8e9e93273ac",
       "bytes": 26503,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-01.m4a",
+      "sha256": "194b9fa9cf93e8d1ee642159bfe3feaaeb6057cfa06bee147a64ac9cc6119892",
+      "bytes": 35860,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-02.m4a",
+      "sha256": "0812260ff2929dc232b5a77d949d26a1e3ab0b7cf0e54591baecdc6a8c119877",
+      "bytes": 35617,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-03.m4a",
+      "sha256": "73d151f2ce8552c1e0c5b5e5e17b23489ed3657fd7c0bfc3c9eed732540d9c9f",
+      "bytes": 56094,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-04.m4a",
+      "sha256": "f1cf0a9237357af2b758513198602c307037a6c2560302eaf2f2a6d47bf6a16c",
+      "bytes": 55771,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-05.m4a",
+      "sha256": "9d8c59be0d918c394bf2d4afa4b97000d95008d7ae9b18686e5ea66316e6fcb8",
+      "bytes": 55388,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-06.m4a",
+      "sha256": "dea43cb705ffaae7018d6f7b78295e3d29082341169ba65704e7b7dcfb3351c5",
+      "bytes": 55990,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-07.m4a",
+      "sha256": "3761458b2ec97fbbae04bf7b45106fa82ff5ef99d2063e8fdf924cafec3b2d9c",
+      "bytes": 56260,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-08.m4a",
+      "sha256": "0f0e948f088773a4020d5bf5fa8fda1b4abe3e3a8ff2df76ab36dd8663670f26",
+      "bytes": 35863,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-09.m4a",
+      "sha256": "46cd4864d1b448d7ef9b69dab5b7f97919125a07a51a24e2d7e6d79ce5cbc804",
+      "bytes": 38035,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-10.m4a",
+      "sha256": "afa975135b1ae6c561f4880a163960e06431b95cd5817c7c5da4c0a0cbcf769b",
+      "bytes": 37740,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-11.m4a",
+      "sha256": "e3b4e3fdd0a5b101d9f3c744c1c60a0c445a0031534fe30f5b545cf6078b8255",
+      "bytes": 35471,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-12.m4a",
+      "sha256": "13df9d59a15659352b9e112d971ad8bf389332312f493d81066b77a0cdd586a2",
+      "bytes": 43180,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-13.m4a",
+      "sha256": "6ce6898c53af5fcadfd57b6bce1d448a8732c1a1f818e77daf70f316309bd00a",
+      "bytes": 39639,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-14.m4a",
+      "sha256": "97b5a1374b918baf8534bfc1879584da9893065e082e3f25ee10d52192f9c3f8",
+      "bytes": 36626,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-15.m4a",
+      "sha256": "df371586cd2c80ff28ed21d9843de99f975bf58c6000a929186b77f0356b364e",
+      "bytes": 32628,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-16.m4a",
+      "sha256": "b650edd588e1b263780d23a2b0ed040cc77ac0ce12da7ae5a1f840386cabb0df",
+      "bytes": 38586,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-17.m4a",
+      "sha256": "d8fc91b7dae7d576def75114763b983edecfb4764d10565021c1981f747d38cf",
+      "bytes": 33495,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-18.m4a",
+      "sha256": "6e5438cc8e469646683ac93941692e1d7018e5bc971c4a591bd195ccf5ac6ae4",
+      "bytes": 37059,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-19.m4a",
+      "sha256": "33f719667d5125c163c01ffb2577bc85cb58698cbfb09f71d136d51583937a3e",
+      "bytes": 33814,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-20.m4a",
+      "sha256": "eda89c68492ee723c59b2a58dae51ee00205ddd4b1ea7198ea5be0289b34a137",
+      "bytes": 36576,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-21.m4a",
+      "sha256": "8af1ee8ffab3402333421f9eebf93278cb3e9c4cb75b405820fd6b6f9dc57fe9",
+      "bytes": 47476,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-22.m4a",
+      "sha256": "f25a3c0d43179db46c5f2bf549802e9e1c86578fe0888d067b18d9f1e20c3859",
+      "bytes": 44029,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-23.m4a",
+      "sha256": "386b1e59915d0e03b93b37c6fe627c4d34044a5dccdc390ef6da68d125af22d0",
+      "bytes": 33904,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-24.m4a",
+      "sha256": "203cf2fa127109b7a2a6bca6a180177980c488c1034458bf0beea73f9ed58e47",
+      "bytes": 34975,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-25.m4a",
+      "sha256": "fb1150a8714f9311c768a60972af9c28742312897f138a1210048ec6a76e5b42",
+      "bytes": 55500,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-26.m4a",
+      "sha256": "635f6de1bb36e6460218befec68ae95459ddf83a70c6df62671d17fba47af526",
+      "bytes": 55444,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-27.m4a",
+      "sha256": "db06b71184e50b6dbe96231cd3335a8b01d2bfd614b898c5feff3701e413f8fe",
+      "bytes": 35450,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-28.m4a",
+      "sha256": "79e83cc60247051014b8fe5a95360dfc54848421a214591c3bd95441d513167d",
+      "bytes": 38800,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-29.m4a",
+      "sha256": "023d65e2a1dfd266e65292ea542cada6454963f55ba673c1c332db43d12e06df",
+      "bytes": 41949,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-30.m4a",
+      "sha256": "0eb97abc916f681c3bbecbafee1ccd574ff723dfa1d20e2942c5076df73fb01e",
+      "bytes": 33245,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-31.m4a",
+      "sha256": "44be255fa4752b2800f3e58fee5f490f4eb078dfb9508c5d1249a5dd84a62653",
+      "bytes": 56327,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-32.m4a",
+      "sha256": "39e8a6329225a0b6d884301d88499191415d497837f7cfb8caeab0ff12330d84",
+      "bytes": 39893,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-33.m4a",
+      "sha256": "39358b1fbc9cb11588aab326d4f103b303acb55a922a9694d6816bb4b87d9b0a",
+      "bytes": 35451,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-34.m4a",
+      "sha256": "ffbdb4484a2225a40ee88b27fb40ab0457a372881f778b94296ce6215bd8ff72",
+      "bytes": 56075,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-35.m4a",
+      "sha256": "251ba23e39f8f7c62dce4cab669982d7c790716998b3a7ac403b594710a40aae",
+      "bytes": 55783,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-gi-tags-IN-99.m4a",
+      "sha256": "dd594776caa8d9fe5c96184082f70b89becb290e1dc5f63f66b7ecd2c612d1cc",
+      "bytes": 55500,
       "mime": "audio/mp4"
     },
     {
@@ -8578,6 +8794,504 @@
       "mime": "audio/mp4"
     },
     {
+      "path": "/audio/stories/stop-gi-tags-IN-01-007.m4a",
+      "sha256": "21f8ce3bba68580ba95b858d4f4155f905388d70dfdca7b65bf171cd3ddfd959",
+      "bytes": 45316,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-01-010.m4a",
+      "sha256": "783201251955c30b1e244694b1803f3bae1073559deeaf8b7bc903bb2fa3a0d2",
+      "bytes": 88781,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-01-012.m4a",
+      "sha256": "eea1421545deb6b47e7b9793a884d7998e81f15ed31f5c4eeea17b9fe0b90539",
+      "bytes": 40555,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-02-024.m4a",
+      "sha256": "faf898608df1278bbf667e43992da81818276620bd4662418ee3f11d5f44a40f",
+      "bytes": 38770,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-02-026.m4a",
+      "sha256": "83441381e19dffb215ac3fb4f422e67e61cbc3b166771aa6a450fb5f2ef8b5bd",
+      "bytes": 35834,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-02-034.m4a",
+      "sha256": "82e32c7e490fd7b7db9c0abcebacaff31cee8c7bd7fcdddecc792ec33b2ca78a",
+      "bytes": 29885,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-08-101.m4a",
+      "sha256": "6ff6d731014ec014756c1c84292aa7b241f28cbf530159b84eb6c1a0e44e2a1a",
+      "bytes": 43328,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-08-110.m4a",
+      "sha256": "7a6067590a1c9b51f515e0ee9d5466e06a244f3536996abea11bc97a424f5cc8",
+      "bytes": 39425,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-08-113.m4a",
+      "sha256": "13a831aceded0ef7ae51c2466c29fca6f43327289879a021976fdbea7c7635ac",
+      "bytes": 37817,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-08-130.m4a",
+      "sha256": "fc6d7ac4a8445702b6ccb3cb22cfb387aa845ea81aa420699b71ae7e4d1f24f3",
+      "bytes": 47521,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-09-132.m4a",
+      "sha256": "90b046849dc23a01dcf8cc6728af1fd42401393d24a50cd21d7139c2908ef0e7",
+      "bytes": 34011,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-09-135.m4a",
+      "sha256": "8f0f7d0eec71fa5d484e71a26a7f0e36189b82bab86bd4721c914f0e731c6ec5",
+      "bytes": 39323,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-09-142.m4a",
+      "sha256": "6ccb6cc271e91aa9847a446174de5e8f50e20315b35ab5b9107506b8c26a10e4",
+      "bytes": 41678,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-09-143.m4a",
+      "sha256": "d3af632d767e4ff31b2a3e74d1ce25668151a4d58f2e76c3acd6bd60c7ca5a40",
+      "bytes": 36904,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-09-147.m4a",
+      "sha256": "75ff4e9bbd83dd70b53d3f5f8dc3477862c998775abf4fb441571c19ae47368d",
+      "bytes": 37176,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-09-157.m4a",
+      "sha256": "869059bf083ac075db6de883b8ed4a2b14725dd9be27e1c0a03b8c5652a44cc5",
+      "bytes": 40861,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-09-160.m4a",
+      "sha256": "f259c7c80dcdd75afdc118f80abdd41a343f057ff2ad9ab339e1876b05599bfd",
+      "bytes": 38861,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-09-197.m4a",
+      "sha256": "99635c4ed7d0e84ebea27aec25e8af8b5d8adce4096d883a5b3f47cb5f555096",
+      "bytes": 45103,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-09-198.m4a",
+      "sha256": "8a5bbdbf66d1415d9ed1bdef99bc8b4756d18878920d519f1c99e12047a380ad",
+      "bytes": 38480,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-10-207.m4a",
+      "sha256": "ecde9c9e8e59b34006e5329daa24d6064c40ea88f05f85ee976b2a27d6004e43",
+      "bytes": 56474,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-10-224.m4a",
+      "sha256": "ee61f80017fea7bb8466a9d9e68bc34de4702f5726cff99ab90be7d38fd19eb8",
+      "bytes": 36568,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-10-229.m4a",
+      "sha256": "bcf8218b5c88b162204acb5ba2b82db5b818c1a3164be21ca170bb0fe4bedd04",
+      "bytes": 36799,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-11-244.m4a",
+      "sha256": "624cbd8fc9699b02f55e954136a893f7f9c6dc3b6d49a6e858ba34a3c558d951",
+      "bytes": 31370,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-12-245.m4a",
+      "sha256": "8f3ad6a75d79b29ed82e5cbd9e2685c2a173018e069038d61067f2a08fd4e0bd",
+      "bytes": 37235,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-13-270.m4a",
+      "sha256": "09303393e7d3ef2bd93a7af7e16763a113c8c8319f2cb8538bbc3250594dc9ce",
+      "bytes": 37100,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-14-277.m4a",
+      "sha256": "b56c4a1dd0b44434cbe2d4b20ed8d2d99a0ca27e8dc8b2ae6b45351cd675c5da",
+      "bytes": 32833,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-15-283.m4a",
+      "sha256": "2d4e5ccb91a088b930c66bf16ee4bb61012dd42f504bc75411989f4baed4e40a",
+      "bytes": 36256,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-16-289.m4a",
+      "sha256": "a232a0876998384693d16ca87f6662b60417f2d01f7574afaccefd9ede02920f",
+      "bytes": 35527,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-17-298.m4a",
+      "sha256": "a523bbd4537decad0e35ae0a5b5daec2e693724f4d07950275d1fe96c4e06548",
+      "bytes": 32150,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-18-321.m4a",
+      "sha256": "5fbb28f6c381e10dc101ad8b31e8bb1268bf7ddab9380236f8bfc287056579ee",
+      "bytes": 46949,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-19-327.m4a",
+      "sha256": "0249b099c82f40f655dc3e485a926652354dabbb2177527a784ff4ee09bd97b8",
+      "bytes": 52823,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-19-332.m4a",
+      "sha256": "edabb90b30caee5eb939189a91153729349093f164ed2cfa7125e4af2a59b22b",
+      "bytes": 36924,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-19-333.m4a",
+      "sha256": "b4cf1319b0c203f9721aee62ff433f421ba1cb866a7fa4aba4948ebd152c071c",
+      "bytes": 36792,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-19-335.m4a",
+      "sha256": "059474bd9c589d88ab91b1f31004bcbe2ae956b666ebcde03e8a4fc00bad30f4",
+      "bytes": 39971,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-19-339.m4a",
+      "sha256": "c5679642e0f7fdf50e84dbf17876cb6a35e48077f35df47e4575ac9416d35fb8",
+      "bytes": 49414,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-19-343.m4a",
+      "sha256": "a64dd998cd1ed76921d95a3541b42b976d0aca553fdd6bfda5abe0cf04098f30",
+      "bytes": 37278,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-20-360.m4a",
+      "sha256": "ed3d3a77914300ca9ccd0277259924b1470e9949efeeb6afd5742edd7889dfbc",
+      "bytes": 42889,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-21-370.m4a",
+      "sha256": "a4d02d5cfe4f1ee16b054a6b49be9c60837013c4a6a68d887eb6fb6b29b31996",
+      "bytes": 45848,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-21-372.m4a",
+      "sha256": "31fb575515514778726ea66b7a461f1fb29bef3aad338d6b3e511c214af0be53",
+      "bytes": 45248,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-21-387.m4a",
+      "sha256": "3c44cbf43643146a2a6ef3518f3d499a2ca2f52249e807f9c039b3840d15f424",
+      "bytes": 48840,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-22-414.m4a",
+      "sha256": "62353a1b7b02831ff207f2e444f2a584564caeaa190bfc2e4bdd10f987c56b99",
+      "bytes": 77602,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-23-419.m4a",
+      "sha256": "82b995c0bb539f64742941630c31d9c64fb26e772becd7539aea3c5151bf7c6c",
+      "bytes": 34938,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-23-434.m4a",
+      "sha256": "74f4132e1d999d092127a4bf2d0ffcb243656b5e34d54137996b3628c471342e",
+      "bytes": 53220,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-23-440.m4a",
+      "sha256": "96718a8e12a9f691e16cd94dd5f793166e6e0f08238869486555c83251936ba9",
+      "bytes": 61693,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-23-453.m4a",
+      "sha256": "d018abc2d84b2c0bbac25e61bf01c52d99d0faed1b5bb4509521e278179ffe2c",
+      "bytes": 54713,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-23-459.m4a",
+      "sha256": "04eb38f1a7da6c5d4024346981accc61b0d0554533fbe2e1b10cedae89927d94",
+      "bytes": 45445,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-24-470.m4a",
+      "sha256": "1b904095b93e6b72d842a93aa21f1556710ee3b046de132634f346dedf2d3677",
+      "bytes": 39173,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-27-505.m4a",
+      "sha256": "24b447b4fcb492c256e3b76fa176591998158143c8f3b578000435b9cf4db2df",
+      "bytes": 34162,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-27-515.m4a",
+      "sha256": "7eaed44b496a3ac407bf85b4e5a3928be74f3f8c8ce7e52efe7ad70abba03881",
+      "bytes": 71211,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-27-516.m4a",
+      "sha256": "df2dacb1de5b2c5494ea257dee3c0f46f4c6b2f63af992f4bbc9ddbbe5acb9d7",
+      "bytes": 50389,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-27-517.m4a",
+      "sha256": "14c56672d232f2ad9f9e27e0814d1147a52cf4faef0131d44f4a58647e80f448",
+      "bytes": 65767,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-27-526.m4a",
+      "sha256": "69669df24e78df6483ca28e0e1e689e4b8022066580283af6e119d67aa6d8dc8",
+      "bytes": 33071,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-27-527.m4a",
+      "sha256": "09ed0d696ba6565079d491a1c4df52792fc033fcbd5fc8c2675f405d7b0eef49",
+      "bytes": 45160,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-27-530.m4a",
+      "sha256": "effa824b17ca6b68bcd60ed8bc713162e2c6d269169c62fad96300ca31e1515f",
+      "bytes": 29601,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-28-532.m4a",
+      "sha256": "8051e16d67a78784cb0a43c990a7c2f2a61f2ee2fd62f7d790f58a3f6b0bc6fb",
+      "bytes": 59006,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-28-534.m4a",
+      "sha256": "d7991c2f8bb126f964662910f7a14b9e97e16a93f60a9029ae6a413f6431ea84",
+      "bytes": 40430,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-28-535.m4a",
+      "sha256": "8c9d1541a3943b1454849c57457c1c4a8d2666cf2909ea00425f67c7c22d25fa",
+      "bytes": 60957,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-28-536.m4a",
+      "sha256": "069c9fc75274af321cc490e7d9ed59454beae4c7502ecb1d2562acd5fd32d827",
+      "bytes": 55765,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-28-539.m4a",
+      "sha256": "e20eee6f1068fd0eff50f2fbe32f389a5b9d550ac4cd9e3c9ac9fca45a313b8c",
+      "bytes": 86110,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-28-540.m4a",
+      "sha256": "1c74a74c139a95edf81472284753d9a4c614262791a380f5c056367f76d79a73",
+      "bytes": 53413,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-28-542.m4a",
+      "sha256": "d127ce4f2bffcc29651c3d818c9a11474bf5c3d7d5d10570af28edd0369530a5",
+      "bytes": 49193,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-28-544.m4a",
+      "sha256": "d8727318d8f2565f28bdf2fbf6adc155d2a9a418ac0dabc22ed4a45347082154",
+      "bytes": 62675,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-28-545.m4a",
+      "sha256": "773da2cce81791b0b36de0904b7fc5355194b29ebeed52a57f9c4b19887c1228",
+      "bytes": 70279,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-28-547.m4a",
+      "sha256": "3f619f6e5fe1556cf47bd700042ae4ed6985c3d02fd55d254d9f756e18e8ce3d",
+      "bytes": 103273,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-28-548.m4a",
+      "sha256": "ddc02068a1f171ba7c7569e88535d173dafa0a63cdc4cb1dd412d7b821133f30",
+      "bytes": 36902,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-28-554.m4a",
+      "sha256": "68d041fbe62a24ce667de29939c799000f2021872fdee2b7e9ec7dc29e03de0b",
+      "bytes": 131534,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-29-556.m4a",
+      "sha256": "bf87012a438e25e0b6cf15a50ad5720d735987750eef191f86fdab4ae912ffe9",
+      "bytes": 81279,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-29-558.m4a",
+      "sha256": "3ef4181c6ccc8420f2d1506b3a40636d0f88c353fc9354d249596f9f045fdc85",
+      "bytes": 38295,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-29-562.m4a",
+      "sha256": "eb1ae7d8ea668357e3c704cabd01e1df5e416e929d9695be2d764090232ce982",
+      "bytes": 42432,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-29-576.m4a",
+      "sha256": "c2b202a5c59a78a469d60cdd64250b63533a236538cebd36030186d887657e5b",
+      "bytes": 40047,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-29-577.m4a",
+      "sha256": "c9f58108ace54e508a9f5e47792cfd47a6d91bc2255411c2341a1ff4cc7f56ce",
+      "bytes": 87671,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-29-584.m4a",
+      "sha256": "a28b5a9a37325f62e8c1ed45e110703bb1f62cd6cbefa18698c51f83e712c2b4",
+      "bytes": 54853,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-30-585.m4a",
+      "sha256": "3734f3c880297f90c7639a92409595e90035b38ab62c6027382495f82838ceca",
+      "bytes": 35574,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-32-590.m4a",
+      "sha256": "723ecfe3a2c7b639916cc1f9be5d64454a7509b8533141e09dd332946a8c27c5",
+      "bytes": 39636,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-32-599.m4a",
+      "sha256": "e8362bca54c9b0519a6b4beee4a54cdcb77a286ad752697d4c6803dbe46fea90",
+      "bytes": 53219,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-33-604.m4a",
+      "sha256": "c62bf7bfa02dd72382f37a62653ab591cf8ed200913efe6dd6a308dbfd4df9fd",
+      "bytes": 39079,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-33-607.m4a",
+      "sha256": "1ba1949a5a1346fbbc4f77a8946b9e64f3c136b0510b13b76e17c3d71d9aa50a",
+      "bytes": 61155,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-33-610.m4a",
+      "sha256": "f7ff04f000fd2a44460a92ba98bf3b98991619bcfdaab48a509e244b805acbef",
+      "bytes": 30355,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-33-612.m4a",
+      "sha256": "a39b10c48d537a8e7d758a5495c06e0ebf8517d9eb378482b4995152c5a02de3",
+      "bytes": 43063,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-33-615.m4a",
+      "sha256": "dd875b8aa756f84b2cb389af719bdcc076c029102157812861915dd36769d582",
+      "bytes": 41867,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-33-620.m4a",
+      "sha256": "e158022fb49a96982bbea1c773b9f9f82e1244a6c598e85b235db042b11248b2",
+      "bytes": 159424,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-33-625.m4a",
+      "sha256": "229550c277bdd2443e944cb3eff312c87e1a67ea8ff1f22ef130e1505557042f",
+      "bytes": 35389,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-gi-tags-IN-33-627.m4a",
+      "sha256": "04a05334d36f1e8d9bf552713ab31ae530c6858f8ff9ee0d48fe5b51d9866fa3",
+      "bytes": 32727,
+      "mime": "audio/mp4"
+    },
+    {
       "path": "/audio/stories/stop-historic-battles-IN-01-004.m4a",
       "sha256": "243daae5e6403300459d9795af57f65a8c8a5213d2fb31d839c8b81650a8c1c8",
       "bytes": 32951,
@@ -13116,6 +13830,303 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ven_pongal_with_sambar_and_chutney.jpg",
       "licenseCode": "CC-BY-SA-4.0",
       "creator": "Shafana jasmine",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-01-007",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Dancing_Bhadrakali%2C_adored_by_the_Gods._Basohli._India.1660-70.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dancing_Bhadrakali,_adored_by_the_Gods._Basohli._India.1660-70.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "Kripal of Nurpur",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-01-010",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Handwoven-kashmir-pashmina.jpg/960px-Handwoven-kashmir-pashmina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Handwoven-kashmir-pashmina.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "AG",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-01-012",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/SS_pure_kashmir_saffron.4.jpg/960px-SS_pure_kashmir_saffron.4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SS_pure_kashmir_saffron.4.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Kasmiri saffron",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-02-024",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Empress_Noor_Jehan%2C_painted_in_the_19th_century%2C_Kangra_School_of_Painting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Empress_Noor_Jehan,_painted_in_the_19th_century,_Kangra_School_of_Painting.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "SpeakingArch",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-08-101",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Bhel.jpg/960px-Bhel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhel.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Purvesh Patel",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-08-110",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Blue_Pottery%2C_Jaipur_School_of_Art.jpg/960px-Blue_Pottery%2C_Jaipur_School_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Pottery,_Jaipur_School_of_Art.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Neek-Theri",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-09-157",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Craft_Artisans_of_India_02.jpg/960px-Craft_Artisans_of_India_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Craft_Artisans_of_India_02.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "CraftArtisansofIndia",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-09-160",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Camel_skin_Perfume_Bottles_from_Kannauj.jpg/960px-Camel_skin_Perfume_Bottles_from_Kannauj.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camel_skin_Perfume_Bottles_from_Kannauj.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "David Prasad",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-09-197",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/%27Sari%27_from_Varanasi_%28north-central_India%29%2C_silk_and_gold-wrapped_silk_yarn_with_supplementary_weft_brocade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%27Sari%27_from_Varanasi_(north-central_India),_silk_and_gold-wrapped_silk_yarn_with_supplementary_weft_brocade.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "Unknown authorUnknown author",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-10-207",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Jadupatua_paintings_and_Madhubani_paintings.JPG/960px-Jadupatua_paintings_and_Madhubani_paintings.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jadupatua_paintings_and_Madhubani_paintings.JPG",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Rohini",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-10-224",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Kali_Puja_Shobhana_at_Bhagalpur.jpg/960px-Kali_Puja_Shobhana_at_Bhagalpur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kali_Puja_Shobhana_at_Bhagalpur.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "Jai Anga",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-11-244",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Dalle_Khursani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dalle_Khursani.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Lamaguys",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-18-321",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/An_authentic_Assam_Muga_silk.jpg/960px-An_authentic_Assam_Muga_silk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_authentic_Assam_Muga_silk.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "পাপৰি বৰা",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-19-332",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Fazli_Mango_of_Malda_district_of_West_Bengal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fazli_Mango_of_Malda_district_of_West_Bengal.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Auli Raha ( অলি রাহা)",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-19-335",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Mihidana_-_Saktigarh_2014-06-29_5578.JPG/960px-Mihidana_-_Saktigarh_2014-06-29_5578.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mihidana_-_Saktigarh_2014-06-29_5578.JPG",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Biswarup Ganguly",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-21-387",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Jagannatha%2C_Balabhadra%2C_and_Subhadra_in_the_Jagganatha_Temple_LACMA_M.82.107.jpg/960px-Jagannatha%2C_Balabhadra%2C_and_Subhadra_in_the_Jagganatha_Temple_LACMA_M.82.107.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jagannatha,_Balabhadra,_and_Subhadra_in_the_Jagganatha_Temple_LACMA_M.82.107.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "Wikimedia Commons contributor",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-24-470",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Antique_Patan_Patola_Double_Ikat_Trade_Textile_courtesy_Wovensouls_Collection%2C_Singapore.jpg/960px-Antique_Patan_Patola_Double_Ikat_Trade_Textile_courtesy_Wovensouls_Collection%2C_Singapore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antique_Patan_Patola_Double_Ikat_Trade_Textile_courtesy_Wovensouls_Collection,_Singapore.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Jainamishra",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-27-505",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Handwriting_of_Raghuji_Bhonsle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Handwriting_of_Raghuji_Bhonsle.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "Raghuji Bhonsle",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-27-515",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Parrot_Peacock_border_paithani_saree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parrot_Peacock_border_paithani_saree.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "NBMSSILKSAREE",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-27-516",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Parrot_Peacock_border_paithani_saree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parrot_Peacock_border_paithani_saree.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "NBMSSILKSAREE",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-27-517",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Warli_art_at_Borivali_Stn_01.jpg/960px-Warli_art_at_Borivali_Stn_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Warli_art_at_Borivali_Stn_01.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "PratishKhedekar",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-27-530",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Kolhapuri_Chappals_in_roadside_shop_in_Kolhapur2.jpg/960px-Kolhapuri_Chappals_in_roadside_shop_in_Kolhapur2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kolhapuri_Chappals_in_roadside_shop_in_Kolhapur2.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "सुबोध कुलकर्णी",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-28-534",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Silver-filigree-of-karimnagar-peacock-h_%281%29.jpg/960px-Silver-filigree-of-karimnagar-peacock-h_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silver-filigree-of-karimnagar-peacock-h_(1).jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "Unknown authorUnknown author",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-28-539",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Hermann_Linde_-_Girl_standing_in_a_veranda_wearing_a_Pochampalli_sari_%28ca.1895%29.jpg/960px-Hermann_Linde_-_Girl_standing_in_a_veranda_wearing_a_Pochampalli_sari_%28ca.1895%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hermann_Linde_-_Girl_standing_in_a_veranda_wearing_a_Pochampalli_sari_(ca.1895).jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "Hermann Linde",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-28-540",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Copper_object_with_copper_oxide.jpg/960px-Copper_object_with_copper_oxide.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Copper_object_with_copper_oxide.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Pruthvi.vallabh",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-28-544",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Alangium_salvifolium_%28L.f.%29Wang._-_Flickr_-_lalithamba.jpg/960px-Alangium_salvifolium_%28L.f.%29Wang._-_Flickr_-_lalithamba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alangium_salvifolium_(L.f.)Wang._-_Flickr_-_lalithamba.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Lalithamba from India",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-28-545",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Pootharekulu_dry_fruits.jpg/960px-Pootharekulu_dry_fruits.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pootharekulu_dry_fruits.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Balajijagadesh",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-29-556",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Ilkal_saree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ilkal_saree.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "T B Dinesh",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-29-558",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Bidriware_%28Bidri_craft%29_ewer_%28also_lid_jug%29_17th_century%2C_Hyderabad_Deccan._now_displayed_at_Victoria_%26_Albert_Museum%2C_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bidriware_(Bidri_craft)_ewer_(also_lid_jug)_17th_century,_Hyderabad_Deccan._now_displayed_at_Victoria_%26_Albert_Museum,_London.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Victoria &amp; Albert Museum",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-29-562",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Dharwad_peda.jpg/960px-Dharwad_peda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dharwad_peda.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "Wikimedia Commons contributor",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-29-576",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Coffee_tree_fruit_Coorg.jpg/960px-Coffee_tree_fruit_Coorg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coffee_tree_fruit_Coorg.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Dcrjsr",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-32-590",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Coffea_canephora_-_Coffee_robusta_leaves_at_Wayanad.jpg/960px-Coffea_canephora_-_Coffee_robusta_leaves_at_Wayanad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coffea_canephora_-_Coffee_robusta_leaves_at_Wayanad.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Vinayaraj",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-33-620",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Bronze_art%2Cswamimalai%2Ctamilnadu_-_panoramio.jpg/960px-Bronze_art%2Cswamimalai%2Ctamilnadu_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bronze_art,swamimalai,tamilnadu_-_panoramio.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "rajaraman sundaram",
       "status": "external-unmirrored"
     },
     {

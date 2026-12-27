@@ -151,6 +151,30 @@
       "author": "National Council of Educational Research and Training (NCERT)",
       "publication": "NCERT, Government of India",
       "url": "https://ncert.nic.in/textbook.php"
+    },
+    "ip-india-gi": {
+      "sourceId": "ip-india-gi",
+      "tier": "tier-1-primary",
+      "title": "Geographical Indications (GI) Registry — Public Search",
+      "author": "Controller General of Patents, Designs and Trade Marks (DPIIT)",
+      "publication": "Intellectual Property India, Government of India",
+      "url": "https://search.ipindia.gov.in/GIRPublicSearch/"
+    },
+    "dc-handlooms": {
+      "sourceId": "dc-handlooms",
+      "tier": "tier-1-primary",
+      "title": "Registered GI Handloom Products of India",
+      "author": "Office of the Development Commissioner (Handlooms)",
+      "publication": "Ministry of Textiles, Government of India",
+      "url": "https://handlooms.gov.in/"
+    },
+    "bhuvan-gi": {
+      "sourceId": "bhuvan-gi",
+      "tier": "tier-1-primary",
+      "title": "Bhuvan Geographical Indications Portal",
+      "author": "ISRO National Remote Sensing Centre (NRSC)",
+      "publication": "Department of Space, Government of India",
+      "url": "https://bhuvan-app1.nrsc.gov.in/geographicalindication/"
     }
   }
 }
