@@ -249,7 +249,25 @@ export function LandingPage({
           </div>
           <div>
             <p className="font-mono text-lg font-semibold text-primary">CC BY 4.0</p>
-            <p className="text-xs text-muted">Open data · DataMeet CC BY 2.5 IN</p>
+            <p className="text-xs text-muted">
+              <a
+                href="https://github.com/aryix-hq/kshetraka/blob/main/ATTRIBUTION.md"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline hover:text-primary"
+              >
+                Attribution
+              </a>{" "}
+              ·{" "}
+              <a
+                href="https://github.com/aryix-hq/kshetraka/blob/main/LICENSES.md"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline hover:text-primary"
+              >
+                Licenses
+              </a>
+            </p>
           </div>
         </section>
 
