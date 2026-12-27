@@ -1505,6 +1505,246 @@
           "confidence": "high"
         }
       ]
+    },
+    "IN-22-409": {
+      "primaryCategoryId": "iron-steel-heavy",
+      "summary": "Bhilai Steel Plant (Durg, CG): Flagship SAIL integrated steelworks producing India longest railway rails.",
+      "tags": [
+        "Bhilai Steel",
+        "SAIL"
+      ],
+      "keywords": [
+        "bhilai steel",
+        "sail"
+      ],
+      "details": {
+        "facility": "Bhilai Steel Plant",
+        "sector": "Integrated Steel",
+        "status": "Operational"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "pageOrSection": "Steel Plants",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-20-355": {
+      "primaryCategoryId": "iron-steel-heavy",
+      "summary": "Bokaro Steel Plant (Bokaro, JH): Public-sector integrated steel plant specializing in flat steel for automotive & appliances.",
+      "tags": [
+        "Bokaro Steel",
+        "SAIL"
+      ],
+      "keywords": [
+        "bokaro steel",
+        "sail"
+      ],
+      "details": {
+        "facility": "Bokaro Steel Plant",
+        "sector": "Integrated Steel",
+        "status": "Operational"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "pageOrSection": "Steel Plants",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-22-403": {
+      "primaryCategoryId": "iron-steel-heavy",
+      "summary": "JSPL Raigarh Steel Complex (Raigarh, CG): Major integrated private steel and heavy-structurals manufacturing hub.",
+      "tags": [
+        "Raigarh Steel",
+        "Steel"
+      ],
+      "keywords": [
+        "raigarh steel",
+        "steel"
+      ],
+      "details": {
+        "facility": "Raigarh Integrated Steel",
+        "sector": "Steel",
+        "status": "Operational"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "pageOrSection": "Steel Plants",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05-068": {
+      "primaryCategoryId": "iron-steel-heavy",
+      "summary": "BHEL Heavy Electrical Equipment Plant (Hardwar, UK): Manufactures steam/hydro turbines, generators, and nuclear power equipment.",
+      "tags": [
+        "BHEL Hardwar",
+        "Heavy Electrical"
+      ],
+      "keywords": [
+        "bhel hardwar",
+        "heavy electrical"
+      ],
+      "details": {
+        "facility": "BHEL HEEP",
+        "sector": "Heavy Electricals",
+        "status": "Operational"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "pageOrSection": "Heavy Engineering",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-345": {
+      "primaryCategoryId": "petrochem-pharma",
+      "summary": "Haldia Petrochemicals & Refinery (Purba Medinipur, WB): Major eastern Indian port-based cracker, polymer, and refining hub.",
+      "tags": [
+        "Haldia Petrochem",
+        "Petrochemicals"
+      ],
+      "keywords": [
+        "haldia petrochem",
+        "petrochemicals"
+      ],
+      "details": {
+        "facility": "Haldia Petrochemicals",
+        "sector": "Petrochemicals",
+        "status": "Operational"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "pageOrSection": "Petrochemicals",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-486": {
+      "primaryCategoryId": "petrochem-pharma",
+      "summary": "Koyali Refinery & Petrochemicals (Vadodara, GJ): Major IOCL refining and chemical manufacturing belt serving western India.",
+      "tags": [
+        "Vadodara Refinery",
+        "Petrochemicals"
+      ],
+      "keywords": [
+        "vadodara refinery",
+        "petrochemicals"
+      ],
+      "details": {
+        "facility": "IOCL Koyali Refinery",
+        "sector": "Refining & Chemicals",
+        "status": "Operational"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "pageOrSection": "Refineries",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-19-335": {
+      "primaryCategoryId": "auto-aerospace",
+      "summary": "Chittaranjan Locomotive Works (Barddhaman, WB): One of the world largest electric locomotive manufacturing plants.",
+      "tags": [
+        "CLW",
+        "Locomotive"
+      ],
+      "keywords": [
+        "clw",
+        "locomotive"
+      ],
+      "details": {
+        "facility": "Chittaranjan Locomotive Works",
+        "sector": "Rail Manufacturing",
+        "status": "Operational"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "pageOrSection": "Railways",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-632": {
+      "primaryCategoryId": "auto-aerospace",
+      "summary": "Coimbatore Pump, Textile & Precision Engineering (TN): Major precision engineering, motor, and pump manufacturing capital of South India.",
+      "tags": [
+        "Coimbatore",
+        "Engineering"
+      ],
+      "keywords": [
+        "coimbatore",
+        "engineering"
+      ],
+      "details": {
+        "facility": "Coimbatore Engineering Hub",
+        "sector": "Precision Engineering",
+        "status": "Operational"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "pageOrSection": "Manufacturing Clusters",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-09-141": {
+      "primaryCategoryId": "it-electronics",
+      "summary": "Noida–Greater Noida Electronics & Mobile Cluster (GB Nagar, UP): India largest smartphone assembly and electronics manufacturing corridor.",
+      "tags": [
+        "Noida Electronics",
+        "Mobile"
+      ],
+      "keywords": [
+        "noida electronics",
+        "mobile"
+      ],
+      "details": {
+        "facility": "Noida Electronics Corridor",
+        "sector": "Electronics Assembly",
+        "status": "Operational"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "pageOrSection": "Electronics",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-27-505": {
+      "primaryCategoryId": "auto-aerospace",
+      "summary": "MIHAN MRO & Defence Manufacturing (Nagpur, MH): Aviation maintenance, aerospace assembly, and logistics industrial hub.",
+      "tags": [
+        "MIHAN Nagpur",
+        "Aerospace"
+      ],
+      "keywords": [
+        "mihan nagpur",
+        "aerospace"
+      ],
+      "details": {
+        "facility": "MIHAN Aerospace Hub",
+        "sector": "Aviation & Defence",
+        "status": "Operational + Expansion"
+      },
+      "sources": [
+        {
+          "sourceId": "dpiit-industry",
+          "pageOrSection": "Aerospace",
+          "confidence": "high"
+        }
+      ]
     }
   }
 }

@@ -22,6 +22,56 @@ function readRecentIds(): string[] {
   }
 }
 
+const LENS_GROUPS: Array<{ id: string; label: string; domains: string[] }> = [
+  {
+    id: "history",
+    label: "History & Polities",
+    domains: ["polities", "historic-battles", "archaeological-sites", "ports-and-trade-routes"]
+  },
+  {
+    id: "elections",
+    label: "Elections",
+    domains: ["centre-elections", "state-elections", "rajya-sabha"]
+  },
+  {
+    id: "earth",
+    label: "Earth & Ecology",
+    domains: [
+      "rivers",
+      "soils-of-india",
+      "stones-and-rocks",
+      "climate-and-monsoon",
+      "physiography-and-passes",
+      "biodiversity",
+      "wildlife-and-fauna",
+      "birds-of-india",
+      "vegetation-and-forests"
+    ]
+  },
+  {
+    id: "energy",
+    label: "Energy & Industry",
+    domains: ["dams-and-hydro", "power-plants", "mines-and-minerals", "industries-of-india"]
+  },
+  {
+    id: "culture",
+    label: "Culture & Food",
+    domains: ["languages", "food", "crops", "textiles", "art-forms", "gi-tags"]
+  },
+  {
+    id: "heritage",
+    label: "Heritage & Shrines",
+    domains: ["unesco-heritage", "temples-and-shrines", "landmarks"]
+  }
+];
+
+function groupForDomain(domain: string): string {
+  for (const g of LENS_GROUPS) {
+    if (g.domains.includes(domain)) return g.id;
+  }
+  return "culture";
+}
+
 export function AtlasBrowser({
   plugins,
   activePluginId,
@@ -54,8 +104,8 @@ export function AtlasBrowser({
   }, []);
 
   // Roll up time-series plugins by domain when not explicitly searching a year
-  const { domains, displayItems } = useMemo(() => {
-    const domainCounts = new Map<string, number>();
+  const { groups, displayItems } = useMemo(() => {
+    const groupCounts = new Map<string, number>();
     const seriesByDomain = new Map<string, CatalogEntry[]>();
     const evergreen: CatalogEntry[] = [];
 
@@ -66,11 +116,13 @@ export function AtlasBrowser({
         seriesByDomain.set(p.domain, list);
       } else {
         evergreen.push(p);
-        domainCounts.set(p.domain, (domainCounts.get(p.domain) ?? 0) + 1);
+        const gid = groupForDomain(p.domain);
+        groupCounts.set(gid, (groupCounts.get(gid) ?? 0) + 1);
       }
     }
     for (const [d] of seriesByDomain) {
-      domainCounts.set(d, (domainCounts.get(d) ?? 0) + 1);
+      const gid = groupForDomain(d);
+      groupCounts.set(gid, (groupCounts.get(gid) ?? 0) + 1);
     }
 
     const q = query.trim().toLowerCase();
@@ -86,7 +138,7 @@ export function AtlasBrowser({
     // When searching with a query, search individual plugins (including specific years like "1956")
     if (q) {
       for (const p of plugins) {
-        if (domainFilter !== "all" && p.domain !== domainFilter) continue;
+        if (domainFilter !== "all" && groupForDomain(p.domain) !== domainFilter) continue;
         if (temporalFilter !== "all" && p.temporalMode !== temporalFilter) continue;
         const hay = `${p.name} ${p.description} ${p.domain} ${p.year ?? ""} ${(p.keywords ?? []).join(" ")}`.toLowerCase();
         if (!hay.includes(q)) continue;
@@ -99,7 +151,7 @@ export function AtlasBrowser({
       }
     } else {
       for (const p of evergreen) {
-        if (domainFilter !== "all" && p.domain !== domainFilter) continue;
+        if (domainFilter !== "all" && groupForDomain(p.domain) !== domainFilter) continue;
         if (temporalFilter !== "all" && temporalFilter !== "evergreen") continue;
         cards.push({
           key: p.id,
@@ -109,7 +161,7 @@ export function AtlasBrowser({
         });
       }
       for (const [domain, list] of seriesByDomain) {
-        if (domainFilter !== "all" && domain !== domainFilter) continue;
+        if (domainFilter !== "all" && groupForDomain(domain) !== domainFilter) continue;
         if (temporalFilter !== "all" && temporalFilter !== "time-series") continue;
         const sorted = [...list].sort((a, b) => (a.year ?? 0) - (b.year ?? 0));
         const latest = sorted[sorted.length - 1];
@@ -130,7 +182,7 @@ export function AtlasBrowser({
     }
 
     return {
-      domains: Array.from(domainCounts.entries()).sort((a, b) => a[0].localeCompare(b[0])),
+      groups: LENS_GROUPS.map((g) => ({ ...g, count: groupCounts.get(g.id) ?? 0 })).filter((g) => g.count > 0),
       displayItems: cards
     };
   }, [plugins, query, domainFilter, temporalFilter]);
@@ -217,18 +269,18 @@ export function AtlasBrowser({
             >
               All ({plugins.length})
             </button>
-            {domains.map(([d, count]) => (
+            {groups.map((g) => (
               <button
-                key={d}
+                key={g.id}
                 type="button"
-                onClick={() => setDomainFilter(d)}
-                className={`min-h-11 rounded-full px-3 text-xs font-medium capitalize transition ${
-                  domainFilter === d
+                onClick={() => setDomainFilter(g.id)}
+                className={`min-h-11 rounded-full px-3 text-xs font-medium transition ${
+                  domainFilter === g.id
                     ? "bg-[var(--accent-primary)] text-[var(--text-inverse)]"
                     : "bg-surface text-secondary hover:bg-subtle"
                 }`}
               >
-                {d.replace(/-/g, " ")} ({count})
+                {g.label} ({g.count})
               </button>
             ))}
           </div>
