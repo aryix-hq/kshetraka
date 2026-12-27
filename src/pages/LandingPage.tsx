@@ -549,6 +549,9 @@ export function LandingPage({
             </a>
           </p>
           <div className="flex flex-wrap items-center gap-4">
+            <a href="/notes" className="min-h-11 inline-flex items-center hover:text-primary">
+              Study Notes
+            </a>
             <button type="button" onClick={() => onOpenInfo("sources")} className="min-h-11 hover:text-primary">
               Sources
             </button>

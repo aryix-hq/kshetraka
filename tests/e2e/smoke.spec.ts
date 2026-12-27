@@ -129,3 +129,18 @@ test("Phase 5 Quiz topic filter pills switch question sets cleanly", async ({ pa
   await page.getByRole("button", { name: "Polities & History", exact: true }).click();
   await expect(page.getByRole("button", { name: "Polities & History", exact: true })).toHaveAttribute("aria-pressed", "true");
 });
+
+test("Study Notes directory, UNESCO Ajanta note page, and drawer link work", async ({ page }) => {
+  await page.goto("/notes");
+  await expect(page.getByRole("heading", { name: /Study Notes/i })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Ajanta Caves/i })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Kaziranga National Park/i })).toBeVisible();
+
+  await page.goto("/notes/unesco-heritage/ajanta-caves");
+  await expect(page.getByRole("heading", { name: "Ajanta Caves" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Print / Save as PDF" })).toBeVisible();
+  await expect(page.getByText(/NOT TESTED AS MODERN HISTORICAL FACT/i)).toBeVisible();
+
+  await page.goto("/explore?theme=unesco-heritage&region=IN-27-515");
+  await expect(page.getByRole("link", { name: /Read Study Notes \/ PDF/i })).toBeVisible();
+});

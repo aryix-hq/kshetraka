@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "1.0.0",
+  "pluginId": "unesco-heritage",
+  "regionId": "IN-09-197",
+  "reviewStatus": "poc-draft-pending-signoff",
+  "header": {
+    "title": "Ancient Buddhist Site of Sarnath",
+    "category": "UNESCO Cultural World Heritage Site (India's 45th)",
+    "location": "Sarnath, Varanasi district, Uttar Pradesh",
+    "designation": "Inscribed July 25, 2026 (48th WHC Session) · Serial (2 protected zones)",
+    "liveMapUrl": "https://www.kshetraka.in/explore?theme=unesco-heritage&region=IN-09-197"
+  },
+  "quickFacts": {
+    "Period": "5th c. BCE (Buddha's First Sermon) – 12th c. CE (flourishing monastic complex)",
+    "Patronage": "Mauryan (Ashoka), Kushan, Gupta, Pala & Gahadavala dynasties",
+    "Tradition": "Buddhist (birthplace of the Sangha) — later associated with Jain Tirthankara Shreyansanatha nearby",
+    "Serial Zones": "2 components: (1) Archaeological Remains incl. Dhamek & Dharmarajika Stupas; (2) Chaukhandi Stupa",
+    "Key Discovery": "Ashokan Lion Capital (National Emblem of India, c. 250 BCE) & Sarnath Gupta Buddha",
+    "Custodian": "Archaeological Survey of India (ASI)"
+  },
+  "executiveSummary": [
+    "Site of Gautama Buddha's First Sermon (Dhammacakkappavattana — turning the Wheel of Dharma) and the founding of the Buddhist Sangha.",
+    "Home to the Mauryan Lion Capital of Ashoka (India's National Emblem) and the iconic sandstone Gupta Sarnath Buddha (5th c. CE).",
+    "Inscribed on July 25, 2026 as India's 45th UNESCO World Heritage Site (37th Cultural), highlighting continuous devotional and archaeological heritage."
+  ],
+  "historyTimeline": [
+    { "era": "c. 5th c. BCE", "event": "Buddha delivers the Dhammacakkappavattana Sutta at Rishipatana (Mrigadava / Deer Park) to the five ascetics." },
+    { "era": "c. 250 BCE", "event": "Emperor Ashoka erects the polished Chunar sandstone pillar topped by the four-lion capital and Dharmarajika Stupa." },
+    { "era": "4th–6th c. CE", "event": "Gupta golden age: Dhamek Stupa rebuilt in stone/brick with intricate floral carvings; classic Sarnath sculptural school peaks." },
+    { "era": "7th c. CE", "event": "Chinese pilgrim Xuanzang documents massive monasteries, 1,500 monks, and the towering golden stupa." },
+    { "era": "July 25, 2026", "event": "Inscribed as India's 45th UNESCO World Heritage Site at the 48th World Heritage Committee session." }
+  ],
+  "deepDive": {
+    "label": "Monumental Architecture & Sculpture",
+    "points": [
+      "Dhamek Stupa (~43.6 m high): massive cylindrical drum with intricate Gupta geometric, floral, and bird reliefs.",
+      "Dharmarajika Stupa: originally built by Ashoka to enshrine Buddha's relics, enlarged multiple times through the 12th century.",
+      "Chaukhandi Stupa: terraced brick mound marking where Buddha met his five former companions; topped by a Mughal-era octagonal tower (Govardhan, 1588) commemorating Humayun's visit.",
+      "Sarnath School of Art (Gupta): buff Chunar sandstone, wet-drapery folds (transparent robe), serene downcast eyes, ornate halo — contrasted with Mathura's spotted red sandstone."
+    ]
+  },
+  "comparisonTable": [
+    { "Feature": "Site Significance", "Sarnath": "First Sermon (Dharmachakra)", "Bodh Gaya": "Enlightenment", "Kushinagar": "Mahaparinirvana" },
+    { "Feature": "UNESCO Year", "Sarnath": "2026 (45th site)", "Bodh Gaya": "2002", "Kushinagar": "Not inscribed" },
+    { "Feature": "Key Stupa", "Sarnath": "Dhamek & Chaukhandi", "Bodh Gaya": "Mahabodhi Temple", "Kushinagar": "Ramabhar Stupa" }
+  ],
+  "folkloreTraditions": {
+    "isHistoricalFact": false,
+    "disclaimer": "FOLKLORE, LITERARY & ORAL TRADITION — NOT TESTED AS MODERN HISTORICAL FACT",
+    "entries": [
+      "The Deer Park (Mrigadava) name traces to the Nigrodhamiga Jataka, in which a compassionate golden deer offers its own life to save a doe.",
+      "Pilgrim traditions link the Mulagandhakuti area to the fragrance of the chamber where Buddha resided during rainy retreats (vassa)."
+    ]
+  },
+  "conservationAndCurrentAffairs": [
+    "2026 UNESCO inscription brings heightened international visibility, strict buffer-zone protection, and ASI conservation coordination around Varanasi's expanding urban edge."
+  ],
+  "examTakeaways": {
+    "rapidRecall": [
+      "India's 45th UNESCO site (July 25, 2026) — 2 serial zones: Archaeological Remains + Chaukhandi Stupa.",
+      "First Sermon (Dhammacakkappavattana) delivered here at Mrigadava (Deer Park).",
+      "Ashokan Lion Capital found at Sarnath → adopted as India's National Emblem (Jan 26, 1950).",
+      "Mughal octagonal tower atop Chaukhandi Stupa built for Akbar (1588) marking Humayun's visit.",
+      "Sarnath Gupta sculpture uses Chunar buff sandstone with sheer drapery."
+    ],
+    "traps": [
+      "Do not confuse Sarnath's 45th inscription (2026) with Moidams (43rd, 2024) or Maratha Military Landscapes (44th, 2025).",
+      "Do not mix Sarnath (Chunar sandstone, calm drapery) with Gandhara (grey schist, Greco-Roman folds)."
+    ],
+    "prelimsMcqs": [
+      { "q": "Which two zones comprise the Ancient Buddhist Site of Sarnath UNESCO serial property (2026)?", "options": ["Dhamek/Archaeological Remains & Chaukhandi Stupa", "Sarnath & Kashi Vishwanath", "Dhamek & Bodh Gaya", "Chaukhandi & Sanchi"], "answer": "Dhamek/Archaeological Remains & Chaukhandi Stupa" },
+      { "q": "The Sarnath School of Gupta sculpture is carved primarily from which stone?", "options": ["Grey schist", "Spotted red sandstone", "Chunar buff sandstone", "Black granite"], "answer": "Chunar buff sandstone" },
+      { "q": "Which Mughal emperor's visit is commemorated by the octagonal tower atop Chaukhandi Stupa?", "options": ["Babur", "Humayun", "Aurangzeb", "Shah Jahan"], "answer": "Humayun" }
+    ],
+    "mainsPrompt": "Discuss the historical significance of Sarnath in the evolution of Buddhist institutions and Indian state symbolism. (150 words)"
+  },
+  "sources": [
+    { "name": "UNESCO World Heritage Centre", "url": "https://whc.unesco.org/en/statesparties/in/" },
+    { "name": "Press Information Bureau (PIB) — India UNESCO 2026", "url": "https://pib.gov.in/" },
+    { "name": "Archaeological Survey of India (ASI)", "url": "https://asi.nic.in/" }
+  ],
+  "videoReferences": [
+    { "title": "Sarnath — Cradle of Buddhism", "channel": "Sansad TV / DD National", "note": "2026 UNESCO inscription context & archaeological overview", "searchUrl": "https://www.youtube.com/results?search_query=Sansad+TV+Sarnath+UNESCO" },
+    { "title": "Stories of Sarnath & Ashoka's Pillar", "channel": "The EPIC Channel / History TV18", "note": "Visual narrative (verify dates against ASI/PIB)", "searchUrl": "https://www.youtube.com/results?search_query=EPIC+History+TV18+Sarnath+Ashoka" }
+  ]
+}

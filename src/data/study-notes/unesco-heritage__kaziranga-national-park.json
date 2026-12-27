@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "1.0.0",
+  "pluginId": "unesco-heritage",
+  "regionId": "IN-18-314",
+  "reviewStatus": "poc-draft-pending-signoff",
+  "header": {
+    "title": "Kaziranga National Park",
+    "category": "UNESCO Natural World Heritage Site",
+    "location": "Golaghat & Nagaon districts (Brahmaputra floodplains), Assam",
+    "designation": "Inscribed 1985 · Criteria (ix), (x) · Tiger Reserve & Important Bird Area",
+    "liveMapUrl": "https://www.kshetraka.in/explore?theme=unesco-heritage&region=IN-18-314"
+  },
+  "quickFacts": {
+    "Status": "Proposed Reserve Forest (1905) → Reserve Forest (1908) → National Park (1974) → UNESCO (1985) → Tiger Reserve (2006)",
+    "Flagship Species": "Greater One-Horned Rhinoceros (world's largest population, >2/3 global share)",
+    "Ecosystem": "Brahmaputra floodplain tall elephant grass, marshland, tropical broadleaf forests",
+    "Rivers": "Brahmaputra (northern boundary) & Diphlu / Mora Diphlu channels",
+    "Big Five": "One-horned Rhino, Royal Bengal Tiger, Asian Elephant, Wild Water Buffalo, Swamp Deer (Barasingha)",
+    "Custodian": "Assam Forest Department & MoEFCC (NTCA)"
+  },
+  "executiveSummary": [
+    "Harbours over two-thirds of the world's Greater One-Horned Rhinoceroses (Rhinoceros unicornis) — one of global conservation's greatest recovery stories.",
+    "Dynamic annual Brahmaputra flooding renews nutrient-rich alluvial grasslands while driving seasonal wildlife migration south toward Karbi Anglong hills.",
+    "Also holds one of the highest Royal Bengal Tiger densities among protected areas worldwide."
+  ],
+  "historyTimeline": [
+    { "era": "1905–1908", "event": "Mary Curzon's visit and advocacy by Lord Curzon prompt Kaziranga's designation as a Reserve Forest to protect vanishing rhinos." },
+    { "era": "1950", "event": "Renamed Kaziranga Wildlife Sanctuary." },
+    { "era": "1974", "event": "Notified as Kaziranga National Park." },
+    { "era": "1985", "event": "Inscribed as a UNESCO Natural World Heritage Site (Ref. 337)." },
+    { "era": "2006", "event": "Declared a Tiger Reserve under Project Tiger (NTCA)." }
+  ],
+  "deepDive": {
+    "label": "Ecology, Floodplain Dynamics & Conservation",
+    "points": [
+      "Three-tier habitat mosaic: tall wet alluvial elephant grass (Saccharum/Phragmites), shallow beels (oxbow wetlands), and semi-evergreen broadleaf forest.",
+      "Annual monsoon floods (June–September) force fauna across NH-37/NH-715 animal corridors into the elevated Karbi Anglong hills.",
+      "Species highlight: Eastern Swamp Deer (Barasingha), Hoolock Gibbon (India's only ape), Gangetic River Dolphin in adjacent Brahmaputra channels, and migratory waterfowl."
+    ]
+  },
+  "comparisonTable": [
+    { "Feature": "Flagship Species", "Kaziranga (AS)": "One-Horned Rhino", "Manas (AS)": "Pygmy Hog & Golden Langur", "Sundarbans (WB)": "Estuarine Tiger & Mangroves" },
+    { "Feature": "Biome", "Kaziranga (AS)": "Alluvial floodplain grass", "Manas (AS)": "Terai-Bhabar foothills", "Sundarbans (WB)": "Intertidal mangrove delta" },
+    { "Feature": "UNESCO Year", "Kaziranga (AS)": "1985", "Manas (AS)": "1985", "Sundarbans (WB)": "1987" }
+  ],
+  "folkloreTraditions": {
+    "isHistoricalFact": false,
+    "disclaimer": "FOLKLORE, LITERARY & ORAL TRADITION — NOT TESTED AS MODERN HISTORICAL FACT",
+    "entries": [
+      "Local Assamese folklore explains the name 'Kaziranga' through a tragic love story of a girl named Kazi and a Karbi youth named Ranga who vanished into the wilds.",
+      "Another popular local etymology derives it from Karbi 'Kajir-a-rang', meaning 'the land of green goats' (or red goats/deer)."
+    ]
+  },
+  "conservationAndCurrentAffairs": [
+    "Key pressures: NH-715 highway collisions during floods, invasive Mimosa species, riverbank erosion, and poaching threats (sharply reduced by anti-poaching camps & technology).",
+    "Supreme Court & Assam corridor initiatives protect the 9 identified animal corridors linking Kaziranga to Karbi Anglong."
+  ],
+  "examTakeaways": {
+    "rapidRecall": [
+      "Assam (Golaghat & Nagaon districts), Brahmaputra floodplains.",
+      "Largest population of Greater One-Horned Rhinoceros (VU on IUCN Red List).",
+      "Home to 'Big Five': Rhino, Tiger, Asian Elephant, Wild Water Buffalo, Eastern Swamp Deer.",
+      "National Highway 715 (old NH-37) cuts between park grasslands & Karbi Anglong hills.",
+      "Inscribed 1985; Tiger Reserve since 2006."
+    ],
+    "traps": [
+      "Greater One-Horned Rhino is Vulnerable (VU) on IUCN — NOT Critically Endangered.",
+      "Annual floods are ecologically ESSENTIAL for Kaziranga's grassland renewal (not purely a disaster)."
+    ],
+    "prelimsMcqs": [
+      { "q": "Which hill range serves as the elevated refuge for Kaziranga wildlife during annual Brahmaputra floods?", "options": ["Garo Hills", "Karbi Anglong Hills", "Naga Hills", "Mizo Hills"], "answer": "Karbi Anglong Hills" },
+      { "q": "What is the current IUCN Red List status of the Greater One-Horned Rhinoceros?", "options": ["Critically Endangered", "Endangered", "Vulnerable", "Near Threatened"], "answer": "Vulnerable" },
+      { "q": "Which highway poses a seasonal wildlife-crossing hazard south of Kaziranga?", "options": ["NH-44", "NH-715 (old NH-37)", "NH-16", "NH-27"], "answer": "NH-715 (old NH-37)" }
+    ],
+    "mainsPrompt": "Explain how annual Brahmaputra flood dynamics sustain Kaziranga's biodiversity while creating modern corridor-conservation challenges. (150 words)"
+  },
+  "sources": [
+    { "name": "UNESCO World Heritage Centre (Ref. 337)", "url": "https://whc.unesco.org/en/list/337/" },
+    { "name": "MoEFCC / NTCA India", "url": "https://ntca.gov.in/" },
+    { "name": "IUCN Red List — Rhinoceros unicornis", "url": "https://www.iucnredlist.org/" }
+  ],
+  "videoReferences": [
+    { "title": "Kaziranga — Land of the One-Horned Rhino", "channel": "Discovery Channel India", "note": "Floodplain ecology & Big Five orientation", "searchUrl": "https://www.youtube.com/results?search_query=Discovery+Channel+India+Kaziranga" },
+    { "title": "Kaziranga Conservation & Corridors", "channel": "Sansad TV", "note": "UPSC Environment & NH-715 corridor policy", "searchUrl": "https://www.youtube.com/results?search_query=Sansad+TV+Kaziranga+conservation" }
+  ]
+}

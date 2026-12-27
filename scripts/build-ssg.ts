@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import type { PluginsCatalogFile } from "../src/types/plugin";
+import { buildStudyNotes } from "./build-notes";
 import { readJson, ROOT } from "./shared";
 
 function escapeHtml(str: string): string {
@@ -202,6 +203,14 @@ function main() {
     fs.writeFileSync(outPath, buildShell(templateHtml, { ...r, gscToken }));
     if (r.file !== "404.html") {
       urls.push(`https://www.kshetraka.in${r.canonicalPath}`);
+    }
+  }
+
+  const noteEntries = buildStudyNotes(distDir);
+  if (noteEntries.length > 0) {
+    urls.push("https://www.kshetraka.in/notes");
+    for (const n of noteEntries) {
+      urls.push(`https://www.kshetraka.in${n.url}`);
     }
   }
 

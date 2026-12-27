@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "1.0.0",
+  "pluginId": "unesco-heritage",
+  "regionId": "IN-27-515",
+  "reviewStatus": "poc-draft-pending-signoff",
+  "header": {
+    "title": "Ajanta Caves",
+    "category": "UNESCO Cultural World Heritage Site",
+    "location": "Chhatrapati Sambhajinagar (erstwhile Aurangabad), Maharashtra",
+    "designation": "Inscribed 1983 · Criteria (i), (ii), (iii), (vi)",
+    "liveMapUrl": "https://www.kshetraka.in/explore?theme=unesco-heritage&region=IN-27-515"
+  },
+  "quickFacts": {
+    "Period": "2nd c. BCE – 1st c. CE (Satavahana) & c. 460–480 CE (Vakataka)",
+    "Patronage": "Satavahana era; Vakataka Emperor Harishena & courtiers (Varahadeva, Upendragupta, Buddhabhadra)",
+    "Tradition": "Exclusively Buddhist (Theravada/Hinayana → Mahayana)",
+    "Scale": "30 rock-cut caves (5 Chaitya-grihas + 25 Viharas)",
+    "Setting": "Horse-shoe gorge of the Waghora River, Sahyadri range (Deccan Trap basalt)",
+    "Custodian": "Archaeological Survey of India (ASI)"
+  },
+  "executiveSummary": [
+    "Preserves the finest surviving corpus of ancient Indian rock-cut Buddhist architecture, sculpture, and mural painting across two phases spanning ~600–700 years.",
+    "Fresco-secco murals (Padmapani, Vajrapani in Cave 1; Dying Princess in Cave 16) shaped Buddhist painting from Sigiriya to Dunhuang.",
+    "Unlike Ellora (Buddhist, Hindu & Jain), Ajanta is 100% Buddhist and carved along a secluded river gorge."
+  ],
+  "historyTimeline": [
+    { "era": "2nd c. BCE – 1st c. CE", "event": "Phase I (Hinayana/Theravada): Caves 9, 10 (chaityas) and 8, 12, 13, 15A (viharas) excavated along trans-Deccan trade routes." },
+    { "era": "c. 460–480 CE", "event": "Phase II (Mahayana): Vakataka Emperor Harishena's court commissions Caves 1, 2, 16, 17, 19 & 26 with rich murals and Buddha shrines." },
+    { "era": "April 1819", "event": "Re-documented by British cavalry officer John Smith guided by local Bhil residents; later conserved under Hyderabad State & ASI." },
+    { "era": "1983", "event": "Inscribed among India's first four UNESCO World Heritage Sites (Ref. 242)." }
+  ],
+  "deepDive": {
+    "label": "Architecture, Art & Mural Technique",
+    "points": [
+      "Chaitya-grihas (Caves 9, 10, 19, 26, 29) are apsidal barrel-vaulted prayer halls with a stupa; Caves 9 & 10 replicate timber ribs in basalt.",
+      "Murals use tempera / fresco-secco (pigments bound onto DRY lime plaster over clay-husk-dung base), NOT wet buon fresco.",
+      "Imported lapis lazuli from Badakhshan (Afghanistan) supplied bright blue pigment, proving active Silk Road & Deccan trade networks.",
+      "Cave 1: Bodhisattva Padmapani & Vajrapani; Cave 16: Dying Princess; Cave 17: Vessantara Jataka & Flying Gandharvas; Cave 26: 7 m reclining Mahaparinirvana Buddha."
+    ]
+  },
+  "comparisonTable": [
+    { "Feature": "Tradition", "Ajanta": "Buddhist only", "Ellora": "Buddhist, Hindu & Jain", "Bagh (MP)": "Buddhist only" },
+    { "Feature": "River / Rock", "Ajanta": "Waghora / Basalt", "Ellora": "Charanandri / Basalt", "Bagh (MP)": "Baghani / Sandstone" },
+    { "Feature": "Standout", "Ajanta": "Ancient murals", "Ellora": "Monolithic Kailasa (Cave 16)", "Bagh (MP)": "Gupta courtly murals" }
+  ],
+  "folkloreTraditions": {
+    "isHistoricalFact": false,
+    "disclaimer": "FOLKLORE, LITERARY & ORAL TRADITION — NOT TESTED AS MODERN HISTORICAL FACT",
+    "entries": [
+      "Jataka moral narratives painted on cave walls visualize stories of the Buddha's previous births (e.g., Shaddanta Jataka, Hamsa Jataka).",
+      "Chinese pilgrim Xuanzang (7th c. CE) recorded a vivid description of a secluded Maharashtra rock monastery commonly linked to Ajanta.",
+      "Local Fardapur oral accounts recall Bhil guides leading John Smith through dense jungle in April 1819."
+    ]
+  },
+  "conservationAndCurrentAffairs": [
+    "Humidity and CO2 fluctuations from heavy footfall threaten mineral pigments; ASI enforces low-lux cold LED lighting and visitor caps.",
+    "High-resolution digital scanning and buffer-zone interpretation centre at Fardapur reduce direct cave wear."
+  ],
+  "examTakeaways": {
+    "rapidRecall": [
+      "Sahyadri hills, Waghora River, Chhatrapati Sambhajinagar district, Maharashtra.",
+      "30 caves: 5 Chaityas + 25 Viharas; exclusively Buddhist.",
+      "Phase II patronage: Vakataka king Harishena (NOT direct Gupta rule).",
+      "Technique: fresco-secco / tempera on DRY plaster (not buon fresco).",
+      "Inscribed 1983 (first batch of Indian UNESCO sites)."
+    ],
+    "traps": [
+      "Do not confuse Ajanta (Buddhist only) with Ellora (Buddhist, Hindu & Jain).",
+      "Do not label Ajanta murals as Italian buon fresco (wet plaster)."
+    ],
+    "prelimsMcqs": [
+      { "q": "Which river carved the horse-shoe gorge of the Ajanta Caves?", "options": ["Godavari", "Waghora", "Narmada", "Tapi"], "answer": "Waghora" },
+      { "q": "Which Vakataka ruler is associated with Ajanta's Phase II Mahayana patronage?", "options": ["Harishena", "Pulakeshin II", "Samudragupta", "Gautamiputra Satakarni"], "answer": "Harishena" },
+      { "q": "Which cave houses the colossal reclining Mahaparinirvana Buddha?", "options": ["Cave 1", "Cave 16", "Cave 19", "Cave 26"], "answer": "Cave 26" }
+    ],
+    "mainsPrompt": "Evaluate how the transition from Hinayana to Mahayana patronage transformed the architecture and painting traditions of the Ajanta Caves. (150 words)"
+  },
+  "sources": [
+    { "name": "UNESCO World Heritage Centre (Ref. 242)", "url": "https://whc.unesco.org/en/list/242/" },
+    { "name": "Archaeological Survey of India (ASI)", "url": "https://asi.nic.in/" },
+    { "name": "NCERT Class XI — An Introduction to Indian Art", "url": "https://ncert.nic.in/" }
+  ],
+  "videoReferences": [
+    { "title": "Ajanta Caves Heritage Overview", "channel": "UNESCO / ASI", "note": "Visual layout & UNESCO criteria orientation", "searchUrl": "https://www.youtube.com/results?search_query=UNESCO+Ajanta+Caves" },
+    { "title": "Hidden Architecture of Ajanta", "channel": "History TV18 / The EPIC Channel", "note": "Documentary storytelling (cross-check dates with UNESCO/ASI)", "searchUrl": "https://www.youtube.com/results?search_query=EPIC+channel+History+TV18+Ajanta+Caves" },
+    { "title": "Art & Architecture of Ajanta & Ellora", "channel": "Sansad TV / NCERT", "note": "UPSC-aligned breakdown of chaityas & murals", "searchUrl": "https://www.youtube.com/results?search_query=Sansad+TV+Ajanta+Ellora+architecture" }
+  ]
+}
