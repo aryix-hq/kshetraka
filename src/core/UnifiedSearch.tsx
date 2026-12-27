@@ -46,9 +46,55 @@ export function UnifiedSearch({ activeDomain, plugins = [], onSelectEntry }: Uni
     if (!baseEntries && !loading) {
       setLoading(true);
       try {
-        const res = await fetch("/data/search-core.json");
+        const [res, cwRes] = await Promise.all([
+          fetch("/data/search-core.json"),
+          fetch("/data/district-crosswalk.json").catch(() => null)
+        ]);
         if (res.ok) {
           baseEntries = (await res.json()) as SearchIndexEntry[];
+          if (cwRes && cwRes.ok) {
+            const cw = (await cwRes.json()) as {
+              districtCrosswalk?: Array<{
+                modernName: string;
+                state: string;
+                parentRegionId: string;
+                parentName2011: string;
+                change: string;
+                year: number;
+              }>;
+              stateChanges?: Array<{
+                stateCode: string;
+                legacyName: string;
+                officialName: string;
+                effectiveDate: string;
+              }>;
+            };
+            const aliasEntries: SearchIndexEntry[] = [];
+            for (const item of cw.districtCrosswalk ?? []) {
+              aliasEntries.push({
+                id: `cw:${item.parentRegionId}:${fold(item.modernName)}`,
+                kind: "region",
+                title: item.modernName,
+                subtitle: `${item.state} · ${item.change === "rename" ? "Renamed from" : "Split from"} ${item.parentName2011} (${item.year})`,
+                keywords: [fold(item.modernName), fold(item.parentName2011), fold(item.state)],
+                targetRegionId: item.parentRegionId
+              });
+            }
+            for (const sc of cw.stateChanges ?? []) {
+              if (sc.stateCode === "IN-32") {
+                aliasEntries.push({
+                  id: `cw-state:${sc.stateCode}`,
+                  kind: "region",
+                  title: sc.officialName,
+                  subtitle: `Renamed from ${sc.legacyName} (${sc.effectiveDate.slice(0, 4)})`,
+                  keywords: [fold(sc.officialName), fold(sc.legacyName)],
+                  targetStateCode: sc.stateCode,
+                  targetStateName: sc.officialName
+                });
+              }
+            }
+            baseEntries = [...baseEntries, ...aliasEntries];
+          }
           setEntries(baseEntries);
         }
       } finally {

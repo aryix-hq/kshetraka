@@ -28,6 +28,42 @@ interface RegionDrawerProps {
   onSelectPlugin: (pluginId: string) => void;
 }
 
+interface CrosswalkEntry {
+  modernName: string;
+  state: string;
+  parentRegionId: string;
+  parentName2011: string;
+  change: string;
+  year: number;
+}
+
+interface CrosswalkFile {
+  districtCrosswalk: CrosswalkEntry[];
+  stateChanges: Array<{
+    stateCode: string;
+    legacyName: string;
+    officialName: string;
+    effectiveDate: string;
+  }>;
+}
+
+let crosswalkCache: CrosswalkFile | null = null;
+let crosswalkPromise: Promise<CrosswalkFile | null> | null = null;
+
+function loadCrosswalk(): Promise<CrosswalkFile | null> {
+  if (crosswalkCache) return Promise.resolve(crosswalkCache);
+  if (!crosswalkPromise) {
+    crosswalkPromise = fetch("/data/district-crosswalk.json")
+      .then((r) => (r.ok ? (r.json() as Promise<CrosswalkFile>) : null))
+      .then((data) => {
+        crosswalkCache = data;
+        return data;
+      })
+      .catch(() => null);
+  }
+  return crosswalkPromise;
+}
+
 export function RegionDrawer({
   region,
   activeManifest,
@@ -52,6 +88,18 @@ export function RegionDrawer({
   const closeBtnRef = useRef<HTMLButtonElement | null>(null);
   const previousFocusRef = useRef<HTMLElement | null>(null);
   const [timelineLoading, setTimelineLoading] = useState(false);
+  const [crosswalk, setCrosswalk] = useState<CrosswalkFile | null>(crosswalkCache);
+
+  useEffect(() => {
+    if (!region || crosswalk) return;
+    let cancelled = false;
+    loadCrosswalk().then((data) => {
+      if (!cancelled && data) setCrosswalk(data);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [region?.regionId, crosswalk]);
 
   useEffect(() => {
     if (region) {
@@ -222,6 +270,24 @@ export function RegionDrawer({
               km²
             </span>
           </p>
+          {(() => {
+            const matches = crosswalk?.districtCrosswalk.filter(
+              (c) => c.parentRegionId === region.regionId
+            ) ?? [];
+            const stateRename = crosswalk?.stateChanges.find(
+              (s) => s.stateCode === region.stateCode
+            );
+            if (matches.length === 0 && !stateRename) return null;
+            return (
+              <p className="mt-1.5 inline-block rounded bg-subtle px-2 py-0.5 text-[11px] text-secondary">
+                {stateRename ? `${stateRename.officialName} (formerly ${stateRename.legacyName}, ${stateRename.effectiveDate.slice(0, 4)})` : ""}
+                {stateRename && matches.length > 0 ? " · " : ""}
+                {matches.length > 0
+                  ? `Post-2011: ${matches.map((m) => `${m.modernName} (${m.change}, ${m.year})`).join(", ")}`
+                  : ""}
+              </p>
+            );
+          })()}
         </div>
         <button
           ref={closeBtnRef}

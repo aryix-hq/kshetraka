@@ -119,6 +119,27 @@ function validateHeroSvgs(): number {
   return svgFiles.length;
 }
 
+function validateDistrictCrosswalk(): number {
+  const cwPath = path.join(ROOT, "public", "data", "district-crosswalk.json");
+  const idxPath = path.join(ROOT, "public", "geo", "regions-index.json");
+  if (!fs.existsSync(cwPath) || !fs.existsSync(idxPath)) return 0;
+  const cw = JSON.parse(fs.readFileSync(cwPath, "utf-8")) as {
+    districtCrosswalk: Array<{ modernName: string; parentRegionId: string; parentName2011: string; change: string; year: number }>;
+  };
+  const idx = JSON.parse(fs.readFileSync(idxPath, "utf-8")) as {
+    regions: Record<string, { name: string; stateName: string }>;
+  };
+  for (const entry of cw.districtCrosswalk) {
+    const reg = idx.regions[entry.parentRegionId];
+    if (!reg) {
+      throw new Error(
+        `Crosswalk entry "${entry.modernName}" references unknown parentRegionId "${entry.parentRegionId}"`
+      );
+    }
+  }
+  return cw.districtCrosswalk.length;
+}
+
 function main() {
   const geoDir = path.join(ROOT, "public", "geo");
   if (!fs.existsSync(geoDir)) {
@@ -148,8 +169,9 @@ function main() {
     }
   }
   const heroCount = validateHeroSvgs();
+  const crosswalkCount = validateDistrictCrosswalk();
   console.log(
-    `verify:geo passed (${files.length} TopoJSON files + ${heroCount} hero SVGs geometry-checked, 0 unclosed/spikes)`
+    `verify:geo passed (${files.length} TopoJSON files + ${heroCount} hero SVGs + ${crosswalkCount} crosswalk aliases checked, 0 unclosed/spikes)`
   );
 }
 

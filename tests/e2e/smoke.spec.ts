@@ -104,3 +104,14 @@ test("MCP docs advertise rank_districts and open CSV exports return 200", async 
     expect(text.split("\n").length).toBeGreaterThan(20);
   }
 });
+
+test("Phase 4 crosswalk alias search resolves modern district name and shows drawer badge", async ({ page }) => {
+  await page.goto("/explore");
+  await page.getByRole("button", { name: "Open unified search" }).click();
+  const input = page.getByLabel("Search districts, themes, polities, or queries");
+  await input.fill("Yadadri Bhuvanagiri");
+  const hit = page.getByRole("option").filter({ hasText: "Yadadri Bhuvanagiri" }).first();
+  await expect(hit).toBeVisible();
+  await hit.click();
+  await expect(page.getByText(/Post-2011:.*Yadadri Bhuvanagiri/i)).toBeVisible();
+});

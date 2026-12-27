@@ -1,8 +1,8 @@
 {
-  "version": "1.0.0",
+  "version": "2.0.0",
   "geometryEpoch": "census-2011-641",
   "updatedAt": "2026-12-27",
-  "note": "Maps modern renamed or split districts/states onto canonical Census 2011 regionId polygons for accurate cross-era joins.",
+  "note": "Maps modern renamed or split districts/states onto canonical Census 2011 regionId polygons for accurate cross-era joins. LGD numeric codes are omitted where not independently verified from lgdirectory.gov.in.",
   "stateChanges": [
     {
       "stateCode": "IN-32",
@@ -28,22 +28,90 @@
   ],
   "districtCrosswalk": [
     { "modernName": "Yadadri Bhuvanagiri", "state": "Telangana", "parentRegionId": "IN-28-539", "parentName2011": "Nalgonda", "change": "split", "year": 2016 },
+    { "modernName": "Suryapet", "state": "Telangana", "parentRegionId": "IN-28-539", "parentName2011": "Nalgonda", "change": "split", "year": 2016 },
     { "modernName": "Jangaon", "state": "Telangana", "parentRegionId": "IN-28-540", "parentName2011": "Warangal", "change": "split", "year": 2016 },
     { "modernName": "Mulugu", "state": "Telangana", "parentRegionId": "IN-28-540", "parentName2011": "Warangal", "change": "split", "year": 2019 },
+    { "modernName": "Jayashankar Bhupalpally", "state": "Telangana", "parentRegionId": "IN-28-540", "parentName2011": "Warangal", "change": "split", "year": 2016 },
+    { "modernName": "Mahabubabad", "state": "Telangana", "parentRegionId": "IN-28-540", "parentName2011": "Warangal", "change": "split", "year": 2016 },
+    { "modernName": "Hanumakonda", "state": "Telangana", "parentRegionId": "IN-28-540", "parentName2011": "Warangal", "change": "rename", "year": 2021 },
     { "modernName": "Siddipet", "state": "Telangana", "parentRegionId": "IN-28-535", "parentName2011": "Medak", "change": "split", "year": 2016 },
+    { "modernName": "Sangareddy", "state": "Telangana", "parentRegionId": "IN-28-535", "parentName2011": "Medak", "change": "split", "year": 2016 },
     { "modernName": "Nirmal", "state": "Telangana", "parentRegionId": "IN-28-532", "parentName2011": "Adilabad", "change": "split", "year": 2016 },
-    { "modernName": "Vijayanagara", "state": "Karnataka", "parentRegionId": "IN-29-565", "parentName2011": "Bellary", "change": "split", "year": 2021 },
-    { "modernName": "Bengaluru South", "state": "Karnataka", "parentRegionId": "IN-29-584", "parentName2011": "Ramanagara", "change": "rename", "year": 2025 },
+    { "modernName": "Mancherial", "state": "Telangana", "parentRegionId": "IN-28-532", "parentName2011": "Adilabad", "change": "split", "year": 2016 },
+    { "modernName": "Komaram Bheem Asifabad", "state": "Telangana", "parentRegionId": "IN-28-532", "parentName2011": "Adilabad", "change": "split", "year": 2016 },
+    { "modernName": "Kamareddy", "state": "Telangana", "parentRegionId": "IN-28-533", "parentName2011": "Nizamabad", "change": "split", "year": 2016 },
+    { "modernName": "Peddapalli", "state": "Telangana", "parentRegionId": "IN-28-534", "parentName2011": "Karimnagar", "change": "split", "year": 2016 },
+    { "modernName": "Rajanna Sircilla", "state": "Telangana", "parentRegionId": "IN-28-534", "parentName2011": "Karimnagar", "change": "split", "year": 2016 },
+    { "modernName": "Jagtial", "state": "Telangana", "parentRegionId": "IN-28-534", "parentName2011": "Karimnagar", "change": "split", "year": 2016 },
+    { "modernName": "Medchal-Malkajgiri", "state": "Telangana", "parentRegionId": "IN-28-537", "parentName2011": "Rangareddy", "change": "split", "year": 2016 },
+    { "modernName": "Vikarabad", "state": "Telangana", "parentRegionId": "IN-28-537", "parentName2011": "Rangareddy", "change": "split", "year": 2016 },
+    { "modernName": "Nagarkurnool", "state": "Telangana", "parentRegionId": "IN-28-538", "parentName2011": "Mahbubnagar", "change": "split", "year": 2016 },
+    { "modernName": "Wanaparthy", "state": "Telangana", "parentRegionId": "IN-28-538", "parentName2011": "Mahbubnagar", "change": "split", "year": 2016 },
+    { "modernName": "Jogulamba Gadwal", "state": "Telangana", "parentRegionId": "IN-28-538", "parentName2011": "Mahbubnagar", "change": "split", "year": 2016 },
+    { "modernName": "Narayanpet", "state": "Telangana", "parentRegionId": "IN-28-538", "parentName2011": "Mahbubnagar", "change": "split", "year": 2019 },
+    { "modernName": "Bhadradri Kothagudem", "state": "Telangana", "parentRegionId": "IN-28-541", "parentName2011": "Khammam", "change": "split", "year": 2016 },
+
     { "modernName": "NTR", "state": "Andhra Pradesh", "parentRegionId": "IN-28-547", "parentName2011": "Krishna", "change": "split", "year": 2022 },
     { "modernName": "Anakapalli", "state": "Andhra Pradesh", "parentRegionId": "IN-28-544", "parentName2011": "Visakhapatnam", "change": "split", "year": 2022 },
+    { "modernName": "Alluri Sitharama Raju", "state": "Andhra Pradesh", "parentRegionId": "IN-28-544", "parentName2011": "Visakhapatnam", "change": "split", "year": 2022 },
     { "modernName": "Konaseema", "state": "Andhra Pradesh", "parentRegionId": "IN-28-545", "parentName2011": "East Godavari", "change": "split", "year": 2022 },
+    { "modernName": "Kakinada", "state": "Andhra Pradesh", "parentRegionId": "IN-28-545", "parentName2011": "East Godavari", "change": "split", "year": 2022 },
+    { "modernName": "Eluru", "state": "Andhra Pradesh", "parentRegionId": "IN-28-546", "parentName2011": "West Godavari", "change": "split", "year": 2022 },
+    { "modernName": "Palnadu", "state": "Andhra Pradesh", "parentRegionId": "IN-28-548", "parentName2011": "Guntur", "change": "split", "year": 2022 },
+    { "modernName": "Bapatla", "state": "Andhra Pradesh", "parentRegionId": "IN-28-548", "parentName2011": "Guntur", "change": "split", "year": 2022 },
+    { "modernName": "Nandyal", "state": "Andhra Pradesh", "parentRegionId": "IN-28-552", "parentName2011": "Kurnool", "change": "split", "year": 2022 },
+    { "modernName": "Sri Sathya Sai", "state": "Andhra Pradesh", "parentRegionId": "IN-28-553", "parentName2011": "Anantapur", "change": "split", "year": 2022 },
     { "modernName": "Tirupati", "state": "Andhra Pradesh", "parentRegionId": "IN-28-554", "parentName2011": "Chittoor", "change": "split", "year": 2022 },
-    { "modernName": "Charaideo", "state": "Assam", "parentRegionId": "IN-18-311", "parentName2011": "Sivasagar", "change": "split", "year": 2015 },
+    { "modernName": "Parvathipuram Manyam", "state": "Andhra Pradesh", "parentRegionId": "IN-28-543", "parentName2011": "Vizianagaram", "change": "split", "year": 2022 },
+
+    { "modernName": "Vijayanagara", "state": "Karnataka", "parentRegionId": "IN-29-565", "parentName2011": "Bellary", "change": "split", "year": 2021 },
+    { "modernName": "Bengaluru South", "state": "Karnataka", "parentRegionId": "IN-29-584", "parentName2011": "Ramanagara", "change": "rename", "year": 2025 },
+    { "modernName": "Belagavi", "state": "Karnataka", "parentRegionId": "IN-29-555", "parentName2011": "Belgaum", "change": "rename", "year": 2014 },
+    { "modernName": "Vijayapura", "state": "Karnataka", "parentRegionId": "IN-29-557", "parentName2011": "Bijapur", "change": "rename", "year": 2014 },
+    { "modernName": "Kalaburagi", "state": "Karnataka", "parentRegionId": "IN-29-579", "parentName2011": "Gulbarga", "change": "rename", "year": 2014 },
+    { "modernName": "Shivamogga", "state": "Karnataka", "parentRegionId": "IN-29-568", "parentName2011": "Shimoga", "change": "rename", "year": 2014 },
+    { "modernName": "Tumakuru", "state": "Karnataka", "parentRegionId": "IN-29-571", "parentName2011": "Tumkur", "change": "rename", "year": 2014 },
+    { "modernName": "Mysuru", "state": "Karnataka", "parentRegionId": "IN-29-577", "parentName2011": "Mysore", "change": "rename", "year": 2014 },
+
     { "modernName": "Kallakurichi", "state": "Tamil Nadu", "parentRegionId": "IN-33-607", "parentName2011": "Viluppuram", "change": "split", "year": 2019 },
     { "modernName": "Chengalpattu", "state": "Tamil Nadu", "parentRegionId": "IN-33-604", "parentName2011": "Kancheepuram", "change": "split", "year": 2019 },
+    { "modernName": "Ranipet", "state": "Tamil Nadu", "parentRegionId": "IN-33-605", "parentName2011": "Vellore", "change": "split", "year": 2019 },
+    { "modernName": "Tirupathur", "state": "Tamil Nadu", "parentRegionId": "IN-33-605", "parentName2011": "Vellore", "change": "split", "year": 2019 },
+    { "modernName": "Tenkasi", "state": "Tamil Nadu", "parentRegionId": "IN-33-628", "parentName2011": "Tirunelveli", "change": "split", "year": 2019 },
+
     { "modernName": "Palghar", "state": "Maharashtra", "parentRegionId": "IN-27-517", "parentName2011": "Thane", "change": "split", "year": 2014 },
     { "modernName": "Chhatrapati Sambhajinagar", "state": "Maharashtra", "parentRegionId": "IN-27-515", "parentName2011": "Aurangabad", "change": "rename", "year": 2023 },
+    { "modernName": "Dharashiv", "state": "Maharashtra", "parentRegionId": "IN-27-525", "parentName2011": "Osmanabad", "change": "rename", "year": 2023 },
     { "modernName": "Ahilyanagar", "state": "Maharashtra", "parentRegionId": "IN-27-522", "parentName2011": "Ahmadnagar", "change": "rename", "year": 2024 },
-    { "modernName": "Devbhumi Dwarka", "state": "Gujarat", "parentRegionId": "IN-24-477", "parentName2011": "Jamnagar", "change": "split", "year": 2013 }
+
+    { "modernName": "Prayagraj", "state": "Uttar Pradesh", "parentRegionId": "IN-09-175", "parentName2011": "Allahabad", "change": "rename", "year": 2018 },
+    { "modernName": "Ayodhya", "state": "Uttar Pradesh", "parentRegionId": "IN-09-177", "parentName2011": "Faizabad", "change": "rename", "year": 2018 },
+
+    { "modernName": "Gurugram", "state": "Haryana", "parentRegionId": "IN-06-086", "parentName2011": "Gurgaon", "change": "rename", "year": 2016 },
+    { "modernName": "Nuh", "state": "Haryana", "parentRegionId": "IN-06-087", "parentName2011": "Mewat", "change": "rename", "year": 2016 },
+
+    { "modernName": "Charaideo", "state": "Assam", "parentRegionId": "IN-18-311", "parentName2011": "Sivasagar", "change": "split", "year": 2015 },
+    { "modernName": "Majuli", "state": "Assam", "parentRegionId": "IN-18-312", "parentName2011": "Jorhat", "change": "split", "year": 2016 },
+    { "modernName": "Hojai", "state": "Assam", "parentRegionId": "IN-18-305", "parentName2011": "Nagaon", "change": "split", "year": 2015 },
+    { "modernName": "Biswanath", "state": "Assam", "parentRegionId": "IN-18-306", "parentName2011": "Sonitpur", "change": "split", "year": 2015 },
+    { "modernName": "South Salmara-Mankachar", "state": "Assam", "parentRegionId": "IN-18-301", "parentName2011": "Dhubri", "change": "split", "year": 2016 },
+
+    { "modernName": "Purba Bardhaman", "state": "West Bengal", "parentRegionId": "IN-19-335", "parentName2011": "Barddhaman", "change": "split", "year": 2017 },
+    { "modernName": "Paschim Bardhaman", "state": "West Bengal", "parentRegionId": "IN-19-335", "parentName2011": "Barddhaman", "change": "split", "year": 2017 },
+    { "modernName": "Alipurduar", "state": "West Bengal", "parentRegionId": "IN-19-328", "parentName2011": "Jalpaiguri", "change": "split", "year": 2014 },
+    { "modernName": "Kalimpong", "state": "West Bengal", "parentRegionId": "IN-19-327", "parentName2011": "Darjiling", "change": "split", "year": 2017 },
+
+    { "modernName": "Devbhumi Dwarka", "state": "Gujarat", "parentRegionId": "IN-24-477", "parentName2011": "Jamnagar", "change": "split", "year": 2013 },
+    { "modernName": "Gir Somnath", "state": "Gujarat", "parentRegionId": "IN-24-479", "parentName2011": "Junagadh", "change": "split", "year": 2013 },
+    { "modernName": "Morbi", "state": "Gujarat", "parentRegionId": "IN-24-476", "parentName2011": "Rajkot", "change": "split", "year": 2013 },
+    { "modernName": "Chhota Udaipur", "state": "Gujarat", "parentRegionId": "IN-24-486", "parentName2011": "Vadodara", "change": "split", "year": 2013 },
+    { "modernName": "Botad", "state": "Gujarat", "parentRegionId": "IN-24-476", "parentName2011": "Rajkot", "change": "split", "year": 2013 },
+
+    { "modernName": "Narmadapuram", "state": "Madhya Pradesh", "parentRegionId": "IN-23-449", "parentName2011": "Hoshangabad", "change": "rename", "year": 2022 },
+    { "modernName": "Niwari", "state": "Madhya Pradesh", "parentRegionId": "IN-23-424", "parentName2011": "Tikamgarh", "change": "split", "year": 2018 },
+    { "modernName": "Pandhurna", "state": "Madhya Pradesh", "parentRegionId": "IN-23-455", "parentName2011": "Chhindwara", "change": "split", "year": 2023 },
+
+    { "modernName": "Fazilka", "state": "Punjab", "parentRegionId": "IN-03-043", "parentName2011": "Firozpur", "change": "split", "year": 2011 },
+    { "modernName": "Pathankot", "state": "Punjab", "parentRegionId": "IN-03-035", "parentName2011": "Gurdaspur", "change": "split", "year": 2011 }
   ]
 }
