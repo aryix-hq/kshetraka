@@ -35,6 +35,7 @@ interface MapCanvasProps {
   subcontinentTopology?: Topology | null;
   extFills?: Record<string, { color: string; label?: string }> | null;
   extSites?: Array<{ id: string; label: string; extId: string; x: number; y: number; domain: string }> | null;
+  compareDiffIds?: Set<string> | null;
   onSelectRegion: (regionId: string | null) => void;
   onCanvasReady?: (canvas: HTMLCanvasElement | null) => void;
 }
@@ -90,6 +91,7 @@ export function MapCanvas({
   subcontinentTopology = null,
   extFills = null,
   extSites = null,
+  compareDiffIds = null,
   onSelectRegion,
   onCanvasReady
 }: MapCanvasProps) {
@@ -402,14 +404,23 @@ export function MapCanvas({
           );
       const rState = r.stateCode === "IN-99" ? "IN-01" : r.stateCode;
       const dimmedByState = Boolean(normScope && rState !== normScope);
+      const dimmedByCompare = Boolean(compareDiffIds && !compareDiffIds.has(r.regionId));
       ctx.fillStyle = paint.primaryColor;
-      if (isRiversLayer || dimmedByState) {
+      if (isRiversLayer || dimmedByState || dimmedByCompare) {
         ctx.save();
-        ctx.globalAlpha = dimmedByState ? 0.18 : 0.28;
+        ctx.globalAlpha = dimmedByState ? 0.18 : dimmedByCompare ? 0.22 : 0.28;
         ctx.fill(r.path2d);
         ctx.restore();
       } else {
         ctx.fill(r.path2d);
+      }
+
+      if (compareDiffIds && compareDiffIds.has(r.regionId)) {
+        ctx.save();
+        ctx.strokeStyle = theme === "dark" ? "#FBBF24" : "#B45309";
+        ctx.lineWidth = 0.85 / k;
+        ctx.stroke(r.path2d);
+        ctx.restore();
       }
 
       if (paint.pattern === "split" && paint.sliceStops && paint.sliceStops.length > 1) {
@@ -722,7 +733,7 @@ export function MapCanvas({
 
   useEffect(() => {
     scheduleDraw();
-  }, [dataset, theme, activeFilterIds, showStateBorders, showDistrictBorders, stateScopeCode, electionFills]);
+  }, [dataset, theme, activeFilterIds, showStateBorders, showDistrictBorders, stateScopeCode, electionFills, compareDiffIds]);
 
   useEffect(() => {
     const el = containerRef.current;

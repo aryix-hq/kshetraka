@@ -71,3 +71,21 @@ test("Landing hero 4-stop SVG era preview switches cleanly with 200 responses", 
   await expect(preview).toHaveAttribute("src", "/hero/polities-2026.svg");
   await expect(page.getByRole("button", { name: /Open 2026 in Map/i })).toBeVisible();
 });
+
+test("Era Compare toggle highlights changed districts and swaps eras", async ({ page }) => {
+  await page.goto("/explore?theme=polities-1947");
+  const compareBtn = page.getByRole("button", { name: "Compare", exact: true });
+  await expect(compareBtn).toBeVisible();
+  await compareBtn.click();
+
+  const status = page.getByRole("status", { name: "Era comparison summary" });
+  await expect(status).toBeVisible();
+  await expect(status).toContainText(/1947 vs 2026/);
+  await expect(status).toContainText(/districts changed/);
+
+  await page.getByRole("button", { name: "Swap", exact: true }).click();
+  await expect(status).toContainText(/2026 vs 1947/);
+
+  await page.getByRole("button", { name: "Exit compare mode" }).click();
+  await expect(status).toBeHidden();
+});

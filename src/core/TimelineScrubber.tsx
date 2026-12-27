@@ -6,12 +6,16 @@ interface TimelineScrubberProps {
   activeManifest: PluginManifest | null;
   availableTimeSeries: Array<PluginManifest & { dataUrl: string }>;
   onSelectYearPlugin: (pluginId: string) => void;
+  comparePluginId?: string | null;
+  onCompareChange?: (pluginId: string | null) => void;
 }
 
 export function TimelineScrubber({
   activeManifest,
   availableTimeSeries,
-  onSelectYearPlugin
+  onSelectYearPlugin,
+  comparePluginId = null,
+  onCompareChange
 }: TimelineScrubberProps) {
   const [playing, setPlaying] = useState(false);
   const activeBtnRef = useRef<HTMLButtonElement | null>(null);
@@ -98,7 +102,50 @@ export function TimelineScrubber({
         })}
       </div>
 
-      {activeManifest.snapshotDate && (
+      {activeManifest.domain === "polities" && sameDomain.length > 1 && onCompareChange && (
+        <div className="flex shrink-0 items-center gap-1 border-l border-[var(--border-subtle)] pl-2">
+          <button
+            type="button"
+            aria-pressed={Boolean(comparePluginId)}
+            onClick={() => {
+              if (comparePluginId) {
+                onCompareChange(null);
+              } else {
+                const fallback =
+                  sameDomain.find((p) => p.year === 2026 && p.id !== activeManifest.id) ??
+                  sameDomain.find((p) => p.year === 1947 && p.id !== activeManifest.id) ??
+                  sameDomain.find((p) => p.id !== activeManifest.id);
+                onCompareChange(fallback?.id ?? null);
+              }
+            }}
+            className={`min-h-11 rounded-full px-3 text-xs font-semibold transition ${
+              comparePluginId
+                ? "bg-[var(--accent-primary)] text-[var(--text-inverse)]"
+                : "text-accent hover:bg-subtle"
+            }`}
+          >
+            {comparePluginId ? "Comparing" : "Compare"}
+          </button>
+          {comparePluginId && (
+            <select
+              aria-label="Compare era"
+              value={comparePluginId}
+              onChange={(e) => onCompareChange(e.target.value)}
+              className="min-h-11 rounded-full border border-[var(--border-strong)] bg-surface px-2.5 font-mono text-xs font-semibold text-primary"
+            >
+              {sameDomain
+                .filter((p) => p.id !== activeManifest.id)
+                .map((p) => (
+                  <option key={p.id} value={p.id}>
+                    vs {p.year}
+                  </option>
+                ))}
+            </select>
+          )}
+        </div>
+      )}
+
+      {activeManifest.snapshotDate && !comparePluginId && (
         <span className="hidden shrink-0 pr-2 font-mono text-[11px] text-muted md:inline">
           {activeManifest.snapshotDate}
         </span>

@@ -134,6 +134,8 @@ export function App() {
     }
   });
   const [loadError, setLoadError] = useState<string | null>(null);
+  const [comparePluginId, setComparePluginId] = useState<string | null>(null);
+  const [compareDataset, setCompareDataset] = useState<LoadedDataset | null>(null);
 
   useEffect(() => {
     try {
@@ -615,6 +617,73 @@ export function App() {
     }
   }, [isElectionDomain]);
 
+  useEffect(() => {
+    if (!activeManifest || activeManifest.domain !== "polities") {
+      setComparePluginId(null);
+      setCompareDataset(null);
+      return;
+    }
+    if (!comparePluginId || comparePluginId === activeManifest.id) {
+      setCompareDataset(null);
+      return;
+    }
+    const target = pluginsList.find((p) => p.id === comparePluginId);
+    if (!target) {
+      setCompareDataset(null);
+      return;
+    }
+    let cancelled = false;
+    loadPluginDataset(target)
+      .then((loaded) => {
+        if (!cancelled && loaded) setCompareDataset(loaded);
+      })
+      .catch(() => {
+        if (!cancelled) setCompareDataset(null);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [comparePluginId, activeManifest?.id, activeManifest?.domain, pluginsList]);
+
+  const compareManifest = useMemo(
+    () => (comparePluginId ? pluginsList.find((p) => p.id === comparePluginId) ?? null : null),
+    [comparePluginId, pluginsList]
+  );
+
+  const compareDiffIds = useMemo<Set<string> | null>(() => {
+    if (
+      !comparePluginId ||
+      !dataset ||
+      !compareDataset ||
+      !regionsIndex ||
+      activeManifest?.domain !== "polities"
+    ) {
+      return null;
+    }
+    const primaryOf = (ds: LoadedDataset, rid: string): string | null => {
+      if (!("stateDefaults" in ds) || !("records" in ds)) return null;
+      const sc = regionsIndex.regions[rid]?.stateCode ?? rid.slice(0, 5);
+      const recs = (ds.records as Record<string, unknown>)[rid];
+      const defs = (ds.stateDefaults as Record<string, unknown>)[sc];
+      const arr = (Array.isArray(recs) ? recs : Array.isArray(defs) ? defs : null) as
+        | Array<{ polityId?: string; areaShareBps?: number }>
+        | null;
+      if (!arr || arr.length === 0) return null;
+      let best = arr[0];
+      for (const a of arr) {
+        if ((a.areaShareBps ?? 0) > (best.areaShareBps ?? 0)) best = a;
+      }
+      return best.polityId ?? null;
+    };
+    const changed = new Set<string>();
+    for (const rid of Object.keys(regionsIndex.regions)) {
+      const a = primaryOf(dataset, rid);
+      const b = primaryOf(compareDataset, rid);
+      if (a !== b) changed.add(rid);
+    }
+    return changed;
+  }, [comparePluginId, dataset, compareDataset, regionsIndex, activeManifest?.domain]);
+
   if (!inMapView) {
     return (
       <>
@@ -659,21 +728,28 @@ export function App() {
           electionTopology={
             isElectionDomain
               ? electionOverlay.topology
-              : polityOverlay?.topology ?? domainOverlay?.topology ?? null
+              : compareDiffIds
+                ? null
+                : polityOverlay?.topology ?? domainOverlay?.topology ?? null
           }
           electionFills={
             isElectionDomain
               ? electionOverlay.fills
-              : polityOverlay?.fills ?? domainOverlay?.fills ?? null
+              : compareDiffIds
+                ? null
+                : polityOverlay?.fills ?? domainOverlay?.fills ?? null
           }
           electionMeta={
             isElectionDomain
               ? electionOverlay.meta
-              : polityOverlay?.meta ?? domainOverlay?.meta ?? null
+              : compareDiffIds
+                ? null
+                : polityOverlay?.meta ?? domainOverlay?.meta ?? null
           }
           subcontinentTopology={showSubcontinentNeighbors ? subcontinentTopo : null}
           extFills={activeExtFills}
           extSites={activeExtSites}
+          compareDiffIds={compareDiffIds}
           onSelectRegion={handleSelectRegion}
           onCanvasReady={setMapCanvasEl}
         />
@@ -967,10 +1043,45 @@ export function App() {
             selectedRegion ? "md:right-[400px]" : "md:right-20"
           }`}
         >
+          {compareDiffIds && compareManifest && activeManifest && (
+            <div
+              role="status"
+              aria-label="Era comparison summary"
+              className="pointer-events-auto flex items-center gap-2 rounded-full border border-[var(--border-strong)] bg-elevated/95 px-3.5 py-1.5 text-xs shadow-lg"
+            >
+              <span className="font-mono font-semibold text-accent">
+                {activeManifest.year} vs {compareManifest.year}
+              </span>
+              <span className="text-secondary">
+                {compareDiffIds.size} districts changed
+              </span>
+              <button
+                type="button"
+                onClick={() => {
+                  const prevActive = activeManifest.id;
+                  setComparePluginId(prevActive);
+                  handleSelectPlugin(compareManifest.id);
+                }}
+                className="min-h-8 rounded-full border border-[var(--border-subtle)] bg-surface px-2.5 text-[11px] font-medium text-primary hover:border-[var(--accent-primary)]"
+              >
+                Swap
+              </button>
+              <button
+                type="button"
+                aria-label="Exit compare mode"
+                onClick={() => setComparePluginId(null)}
+                className="min-h-8 rounded-full px-2 text-[11px] font-medium text-muted hover:bg-subtle hover:text-primary"
+              >
+                ×
+              </button>
+            </div>
+          )}
           <TimelineScrubber
             activeManifest={activeManifest}
             availableTimeSeries={timeSeriesPlugins}
             onSelectYearPlugin={(id) => handleSelectPlugin(id)}
+            comparePluginId={comparePluginId}
+            onCompareChange={setComparePluginId}
           />
           {activeManifest?.temporalMode === "time-series" && activeManifest.domain === "polities" && (
             <p className="rounded bg-surface/90 px-2.5 py-0.5 text-xs text-muted shadow">
