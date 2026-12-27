@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "snapshotDate": "2026-01-01",
+  "snapshotDate": "2026-08-25",
   "eraLabel": "Republic of India — 28 States & 8 Union Territories (2026)",
   "geoScope": "republic-india",
   "coverageMode": "complete",
@@ -217,7 +217,7 @@
     },
     "entity-state-of-kerala": {
       "polityId": "entity-state-of-kerala",
-      "name": "State of Kerala",
+      "name": "State of Keralam (formerly Kerala)",
       "category": "State",
       "sovereignPower": "Republic of India",
       "paletteToken": "malabar-olive"
@@ -722,14 +722,15 @@
       {
         "polityId": "entity-state-of-kerala",
         "sovereigntyStatus": "direct",
-        "rulingEntity": "State of Kerala",
+        "rulingEntity": "State of Keralam (formerly Kerala)",
         "areaShareBps": 10000,
         "sources": [
           {
             "sourceId": "survey-of-india",
             "confidence": "high"
           }
-        ]
+        ],
+        "transitionNote": "Officially renamed from Kerala to Keralam effective August 25, 2026 under The Kerala (Alteration of Name) Act, 2026 (Act No. 18 of 2026) and MHA Notification S.O. 4712(E)."
       }
     ],
     "IN-33": [

@@ -1,0 +1,49 @@
+{
+  "version": "1.0.0",
+  "geometryEpoch": "census-2011-641",
+  "updatedAt": "2026-12-27",
+  "note": "Maps modern renamed or split districts/states onto canonical Census 2011 regionId polygons for accurate cross-era joins.",
+  "stateChanges": [
+    {
+      "stateCode": "IN-32",
+      "legacyName": "Kerala",
+      "officialName": "Keralam",
+      "effectiveDate": "2026-08-25",
+      "authority": "The Kerala (Alteration of Name) Act, 2026 (Act No. 18 of 2026); MHA Notification S.O. 4712(E)"
+    },
+    {
+      "stateCode": "IN-25/IN-26",
+      "legacyName": "Daman & Diu + Dadra & Nagar Haveli",
+      "officialName": "Dadra and Nagar Haveli and Daman and Diu",
+      "effectiveDate": "2020-01-26",
+      "authority": "Dadra and Nagar Haveli and Daman and Diu (Merger of Union Territories) Act, 2019"
+    },
+    {
+      "stateCode": "IN-28/IN-36",
+      "legacyName": "Andhra Pradesh (Hyderabad joint capital)",
+      "officialName": "Telangana (Hyderabad sole capital)",
+      "effectiveDate": "2024-06-02",
+      "authority": "Andhra Pradesh Reorganisation Act, 2014 (10-year joint capital sunset)"
+    }
+  ],
+  "districtCrosswalk": [
+    { "modernName": "Yadadri Bhuvanagiri", "state": "Telangana", "parentRegionId": "IN-28-539", "parentName2011": "Nalgonda", "change": "split", "year": 2016 },
+    { "modernName": "Jangaon", "state": "Telangana", "parentRegionId": "IN-28-540", "parentName2011": "Warangal", "change": "split", "year": 2016 },
+    { "modernName": "Mulugu", "state": "Telangana", "parentRegionId": "IN-28-540", "parentName2011": "Warangal", "change": "split", "year": 2019 },
+    { "modernName": "Siddipet", "state": "Telangana", "parentRegionId": "IN-28-535", "parentName2011": "Medak", "change": "split", "year": 2016 },
+    { "modernName": "Nirmal", "state": "Telangana", "parentRegionId": "IN-28-532", "parentName2011": "Adilabad", "change": "split", "year": 2016 },
+    { "modernName": "Vijayanagara", "state": "Karnataka", "parentRegionId": "IN-29-565", "parentName2011": "Bellary", "change": "split", "year": 2021 },
+    { "modernName": "Bengaluru South", "state": "Karnataka", "parentRegionId": "IN-29-584", "parentName2011": "Ramanagara", "change": "rename", "year": 2025 },
+    { "modernName": "NTR", "state": "Andhra Pradesh", "parentRegionId": "IN-28-547", "parentName2011": "Krishna", "change": "split", "year": 2022 },
+    { "modernName": "Anakapalli", "state": "Andhra Pradesh", "parentRegionId": "IN-28-544", "parentName2011": "Visakhapatnam", "change": "split", "year": 2022 },
+    { "modernName": "Konaseema", "state": "Andhra Pradesh", "parentRegionId": "IN-28-545", "parentName2011": "East Godavari", "change": "split", "year": 2022 },
+    { "modernName": "Tirupati", "state": "Andhra Pradesh", "parentRegionId": "IN-28-554", "parentName2011": "Chittoor", "change": "split", "year": 2022 },
+    { "modernName": "Charaideo", "state": "Assam", "parentRegionId": "IN-18-311", "parentName2011": "Sivasagar", "change": "split", "year": 2015 },
+    { "modernName": "Kallakurichi", "state": "Tamil Nadu", "parentRegionId": "IN-33-607", "parentName2011": "Viluppuram", "change": "split", "year": 2019 },
+    { "modernName": "Chengalpattu", "state": "Tamil Nadu", "parentRegionId": "IN-33-604", "parentName2011": "Kancheepuram", "change": "split", "year": 2019 },
+    { "modernName": "Palghar", "state": "Maharashtra", "parentRegionId": "IN-27-517", "parentName2011": "Thane", "change": "split", "year": 2014 },
+    { "modernName": "Chhatrapati Sambhajinagar", "state": "Maharashtra", "parentRegionId": "IN-27-515", "parentName2011": "Aurangabad", "change": "rename", "year": 2023 },
+    { "modernName": "Ahilyanagar", "state": "Maharashtra", "parentRegionId": "IN-27-522", "parentName2011": "Ahmadnagar", "change": "rename", "year": 2024 },
+    { "modernName": "Devbhumi Dwarka", "state": "Gujarat", "parentRegionId": "IN-24-477", "parentName2011": "Jamnagar", "change": "split", "year": 2013 }
+  ]
+}

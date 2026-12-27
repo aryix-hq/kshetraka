@@ -191,6 +191,14 @@ export async function onRequest(context: { request: Request; env: Env }): Promis
     });
   }
 
+const PROVENANCE_META = {
+  dataVersion: "2026-12-27",
+  geometryEpoch: "census-2011-641",
+  license: "CC BY 4.0 (base boundaries: DataMeet CC BY 2.5 IN)",
+  attributionUrl: "https://github.com/aryix-hq/kshetraka/blob/main/ATTRIBUTION.md",
+  crosswalkUrl: "https://www.kshetraka.in/data/district-crosswalk.json"
+};
+
   if (body.method === "tools/call") {
     const name = String(body.params?.name ?? "");
     const args = (body.params?.arguments ?? {}) as Record<string, unknown>;
@@ -199,7 +207,9 @@ export async function onRequest(context: { request: Request; env: Env }): Promis
       const res = await env.ASSETS.fetch(new Request(`${origin}/data/plugins-catalog.json`));
       if (!res.ok) return rpcErr(body.id, -32603, "Catalog asset unavailable");
       const data = await res.json();
-      return rpcOk(body.id, { content: [{ type: "text", text: JSON.stringify(data) }] });
+      return rpcOk(body.id, {
+        content: [{ type: "text", text: JSON.stringify({ ...PROVENANCE_META, catalog: data }) }]
+      });
     }
 
     if (name === "search_india_atlas") {
@@ -217,7 +227,9 @@ export async function onRequest(context: { request: Request; env: Env }): Promis
           return tokens.every((tok) => hay.includes(tok));
         })
         .slice(0, limit);
-      return rpcOk(body.id, { content: [{ type: "text", text: JSON.stringify(hits) }] });
+      return rpcOk(body.id, {
+        content: [{ type: "text", text: JSON.stringify({ ...PROVENANCE_META, query: q, results: hits }) }]
+      });
     }
 
     if (name === "get_region_record") {
@@ -236,9 +248,21 @@ export async function onRequest(context: { request: Request; env: Env }): Promis
         stateDefaults?: Record<string, unknown>;
       };
       const stateCode = regionId.split("-").slice(0, 2).join("-");
+      const isDistrictRecord = Boolean(dataset.records?.[regionId]);
       const record = dataset.records?.[regionId] ?? dataset.stateDefaults?.[stateCode] ?? null;
       return rpcOk(body.id, {
-        content: [{ type: "text", text: JSON.stringify({ pluginId, regionId, record }) }]
+        content: [
+          {
+            type: "text",
+            text: JSON.stringify({
+              ...PROVENANCE_META,
+              pluginId,
+              regionId,
+              resolution: isDistrictRecord ? "district" : record ? "state-default" : "unmapped",
+              record
+            })
+          }
+        ]
       });
     }
 
