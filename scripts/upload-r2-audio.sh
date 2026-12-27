@@ -78,8 +78,38 @@ export CLOUDFLARE_API_TOKEN
 
 echo
 echo "3/3 Uploading $OK_COUNT audio objects to r2://${R2_BUCKET}/audio/stories/ (concurrency=$CONCURRENCY)..."
-find "$AUDIO_DIR" -maxdepth 1 -name '*.m4a' | sort | \
+# Trim accidental paste whitespace
+CLOUDFLARE_ACCOUNT_ID="$(printf '%s' "$CLOUDFLARE_ACCOUNT_ID" | tr -d '[:space:]')"
+CLOUDFLARE_API_TOKEN="$(printf '%s' "$CLOUDFLARE_API_TOKEN" | tr -d '[:space:]')"
+export CLOUDFLARE_ACCOUNT_ID
+export CLOUDFLARE_API_TOKEN
+
+# Pre-flight single-file upload test so bad credentials fail fast in 1 request
+FIRST_FILE="$(find "$AUDIO_DIR" -maxdepth 1 -name '*.m4a' | sort | head -n 1)"
+FIRST_NAME="$(basename "$FIRST_FILE")"
+echo "    Pre-flight auth check with audio/stories/${FIRST_NAME}..."
+if ! npx --yes wrangler r2 object put "${R2_BUCKET}/audio/stories/${FIRST_NAME}" \
+  --file "$FIRST_FILE" \
+  --content-type "audio/mp4" \
+  --cache-control "public, max-age=31536000, immutable" \
+  --remote; then
+  cat >&2 <<'EOF'
+
+Auth check failed (403 / code 10000). Verify your Cloudflare API Token:
+  1. Go to Cloudflare Dashboard -> My Profile -> API Tokens -> Create Token
+  2. Create a Custom Token with permission:
+       Account | Workers R2 Storage | Edit
+     (Note: R2 S3 Access Key/Secret will NOT work with wrangler -- use an API Token.)
+  3. Under Account Resources, include your account (and bucket if scoped).
+  4. Re-run ./scripts/upload-r2-audio.sh
+EOF
+  exit 1
+fi
+echo "  + audio/stories/${FIRST_NAME} (pre-flight OK)"
+
+find "$AUDIO_DIR" -maxdepth 1 -name '*.m4a' | sort | tail -n +2 | \
   xargs -P "$CONCURRENCY" -I{} bash -c '
+    set -euo pipefail
     file="$1"
     bucket="$2"
     name="$(basename "$file")"
