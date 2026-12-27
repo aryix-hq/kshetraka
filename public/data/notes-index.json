@@ -1,0 +1,32 @@
+{
+  "updatedAt": "2026-12-27",
+  "notes": [
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-27-515",
+      "slug": "ajanta-caves",
+      "title": "Ajanta Caves",
+      "category": "UNESCO Cultural World Heritage Site",
+      "location": "Chhatrapati Sambhajinagar (erstwhile Aurangabad), Maharashtra",
+      "url": "/notes/unesco-heritage/ajanta-caves"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-18-314",
+      "slug": "kaziranga-national-park",
+      "title": "Kaziranga National Park",
+      "category": "UNESCO Natural World Heritage Site",
+      "location": "Golaghat & Nagaon districts (Brahmaputra floodplains), Assam",
+      "url": "/notes/unesco-heritage/kaziranga-national-park"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-09-197",
+      "slug": "sarnath",
+      "title": "Ancient Buddhist Site of Sarnath",
+      "category": "UNESCO Cultural World Heritage Site (India's 45th)",
+      "location": "Sarnath, Varanasi district, Uttar Pradesh",
+      "url": "/notes/unesco-heritage/sarnath"
+    }
+  ]
+}

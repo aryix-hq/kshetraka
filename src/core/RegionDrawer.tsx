@@ -47,6 +47,31 @@ interface CrosswalkFile {
   }>;
 }
 
+interface NotesIndexEntry {
+  pluginId: string;
+  regionId: string;
+  slug: string;
+  title: string;
+  url: string;
+}
+
+let notesIndexCache: NotesIndexEntry[] | null = null;
+let notesIndexPromise: Promise<NotesIndexEntry[]> | null = null;
+
+function loadNotesIndex(): Promise<NotesIndexEntry[]> {
+  if (notesIndexCache) return Promise.resolve(notesIndexCache);
+  if (!notesIndexPromise) {
+    notesIndexPromise = fetch("/data/notes-index.json")
+      .then((r) => (r.ok ? (r.json() as Promise<{ notes?: NotesIndexEntry[] }>) : { notes: [] }))
+      .then((d) => {
+        notesIndexCache = d.notes ?? [];
+        return notesIndexCache;
+      })
+      .catch(() => []);
+  }
+  return notesIndexPromise;
+}
+
 let crosswalkCache: CrosswalkFile | null = null;
 let crosswalkPromise: Promise<CrosswalkFile | null> | null = null;
 
@@ -89,6 +114,18 @@ export function RegionDrawer({
   const previousFocusRef = useRef<HTMLElement | null>(null);
   const [timelineLoading, setTimelineLoading] = useState(false);
   const [crosswalk, setCrosswalk] = useState<CrosswalkFile | null>(crosswalkCache);
+  const [notesIndex, setNotesIndex] = useState<NotesIndexEntry[] | null>(notesIndexCache);
+
+  useEffect(() => {
+    if (!region || notesIndex) return;
+    let cancelled = false;
+    loadNotesIndex().then((list) => {
+      if (!cancelled) setNotesIndex(list);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [region?.regionId, notesIndex]);
 
   useEffect(() => {
     if (!region || crosswalk) return;
@@ -259,7 +296,23 @@ export function RegionDrawer({
           <h2 className="font-display text-xl font-semibold text-primary">
             {region.name}
           </h2>
-          <p className="text-xs text-secondary">
+          {(() => {
+            const matchedNote = activeManifest
+              ? notesIndex?.find(
+                  (n) => n.pluginId === activeManifest.id && n.regionId === region.regionId
+                )
+              : null;
+            if (!matchedNote) return null;
+            return (
+              <a
+                href={matchedNote.url}
+                className="mt-2 inline-flex min-h-9 items-center gap-1 rounded-lg bg-[var(--accent-primary)] px-3 py-1 text-xs font-semibold text-[var(--text-inverse)] hover:bg-[var(--accent-primary-hover)]"
+              >
+                Read Study Notes / PDF →
+              </a>
+            );
+          })()}
+          <p className="mt-1 text-xs text-secondary">
             {region.stateName} ·{" "}
             <span className="font-mono text-muted">{region.regionId}</span> ·{" "}
             <span className="font-mono text-muted">
