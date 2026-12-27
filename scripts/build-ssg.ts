@@ -140,18 +140,49 @@ function main() {
   ];
 
   for (const p of catalog.plugins) {
+    const csvExists = fs.existsSync(path.join(ROOT, "public", "data", "exports", `${p.id}.csv`));
+    const distributions: Array<Record<string, string>> = [
+      {
+        "@type": "DataDownload",
+        encodingFormat: "application/json",
+        contentUrl: `https://www.kshetraka.in/data/plugins/${p.id}.json`
+      }
+    ];
+    if (csvExists) {
+      distributions.push({
+        "@type": "DataDownload",
+        encodingFormat: "text/csv",
+        contentUrl: `https://www.kshetraka.in/data/exports/${p.id}.csv`
+      });
+    }
+    const baseDataset = (canonicalPath: string): Record<string, unknown> => ({
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      name: p.name,
+      description: p.description,
+      url: `https://www.kshetraka.in${canonicalPath}`,
+      license: p.licenseMetadata.licenseUrl,
+      isAccessibleForFree: true,
+      creator: {
+        "@type": "Organization",
+        name: "ARYIX",
+        url: "https://www.aryix.co.in/"
+      },
+      spatialCoverage: {
+        "@type": "Place",
+        name: "India"
+      },
+      ...(p.year ? { temporalCoverage: String(p.year) } : {}),
+      ...(p.keywords && p.keywords.length > 0 ? { keywords: p.keywords } : {}),
+      distribution: distributions
+    });
+
     routes.push({
       file: path.join("layer", `${p.id}.html`),
       canonicalPath: `/layer/${p.id}`,
       title: `${p.name} — Kshetraka Atlas`,
       description: p.description,
-      jsonLd: {
-        "@context": "https://schema.org",
-        "@type": "Dataset",
-        name: p.name,
-        description: p.description,
-        license: p.licenseMetadata.licenseUrl
-      }
+      jsonLd: baseDataset(`/layer/${p.id}`)
     });
     if (p.domain === "polities" && p.year) {
       routes.push({
@@ -159,13 +190,7 @@ function main() {
         canonicalPath: `/year/${p.year}`,
         title: `${p.name} — Kshetraka Atlas`,
         description: p.description,
-        jsonLd: {
-          "@context": "https://schema.org",
-          "@type": "Dataset",
-          name: p.name,
-          description: p.description,
-          license: p.licenseMetadata.licenseUrl
-        }
+        jsonLd: baseDataset(`/year/${p.year}`)
       });
     }
   }
