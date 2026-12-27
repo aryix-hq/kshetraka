@@ -11,7 +11,9 @@
 - [Request a Data Correction](https://www.kshetraka.in/correct-data): Submit factual corrections or missing district records.
 - [MCP Server & Usage Guide](https://www.kshetraka.in/mcp): Stateless JSON-RPC 2.0 Model Context Protocol endpoint (`https://www.kshetraka.in/api/mcp`) and tool reference (`CC BY 4.0`).
 
-## Datasets (89 Active Plugins)
+## Datasets (91 Active Plugins)
+- [UNESCO World Heritage Sites in India (45)](https://www.kshetraka.in/layer/unesco-heritage): All 45 sites (37 Cultural, 7 Natural, 1 Mixed) including Maratha Military Landscapes (2025) and Sarnath (2026) (`CC BY 4.0`).
+- [Temples & Sacred Shrines of India](https://www.kshetraka.in/layer/temples-and-shrines): 12 Jyotirlingas, Char Dham, Shakti Peethas, Pancha Bhoota, Arupadai Veedu, Ashtavinayak & regional shrines (`CC BY 4.0`).
 - [GI-Tagged Products of India](https://www.kshetraka.in/layer/gi-tags): 92 Geographical Indication items across 83 exact districts (`CC BY 4.0`).
 - [Regional Art Forms & Performing Arts](https://www.kshetraka.in/layer/art-forms): Evergreen cultural layer (`CC BY 4.0`).
 - [Heritage Sites & Landmarks](https://www.kshetraka.in/layer/landmarks): Evergreen cultural layer (`CC BY 4.0`).

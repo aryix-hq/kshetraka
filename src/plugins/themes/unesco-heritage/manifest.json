@@ -1,0 +1,44 @@
+{
+  "id": "unesco-heritage",
+  "domain": "unesco-heritage",
+  "temporalMode": "evergreen",
+  "name": "UNESCO World Heritage Sites in India (45)",
+  "description": "All 45 UNESCO World Heritage Sites in India as of December 2026 — 37 Cultural, 7 Natural, and 1 Mixed — including serial components, history, inscriptions (1983–2026), and Ancient Buddhist Site of Sarnath (2026).",
+  "cardLayout": "thematic-landmarks",
+  "keywords": [
+    "unesco",
+    "world heritage",
+    "heritage sites",
+    "sarnath",
+    "maratha forts",
+    "taj mahal",
+    "ajanta",
+    "ellora",
+    "hampi",
+    "kaziranga",
+    "asi"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kshetraka Atlas Curators (factual references: UNESCO WHC, ASI, PIB India)",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "unesco-whc",
+      "pageOrSection": "India — World Heritage List (1983–2026)",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "asi-india",
+      "pageOrSection": "World Heritage Monuments",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "pib-india",
+      "pageOrSection": "Maratha Military Landscapes (2025) & Sarnath (2026)",
+      "confidence": "high"
+    }
+  ]
+}

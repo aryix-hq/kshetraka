@@ -175,6 +175,30 @@
       "author": "ISRO National Remote Sensing Centre (NRSC)",
       "publication": "Department of Space, Government of India",
       "url": "https://bhuvan-app1.nrsc.gov.in/geographicalindication/"
+    },
+    "unesco-whc": {
+      "sourceId": "unesco-whc",
+      "tier": "tier-1-primary",
+      "title": "UNESCO World Heritage Convention — India",
+      "author": "UNESCO World Heritage Centre",
+      "publication": "United Nations Educational, Scientific and Cultural Organization",
+      "url": "https://whc.unesco.org/en/statesparties/in/"
+    },
+    "asi-india": {
+      "sourceId": "asi-india",
+      "tier": "tier-1-primary",
+      "title": "Archaeological Survey of India — World Heritage Monuments",
+      "author": "Archaeological Survey of India (ASI)",
+      "publication": "Ministry of Culture, Government of India",
+      "url": "https://www.asi.nic.in/pages/World-Heritage/HQ"
+    },
+    "pib-india": {
+      "sourceId": "pib-india",
+      "tier": "tier-1-primary",
+      "title": "Press Information Bureau — Official Releases (Heritage & Culture)",
+      "author": "Press Information Bureau (PIB)",
+      "publication": "Government of India",
+      "url": "https://pib.gov.in/"
     }
   }
 }
