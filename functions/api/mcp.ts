@@ -73,7 +73,7 @@ export async function onRequest(context: { request: Request; env: Env }): Promis
         protocol: "2024-11-05",
         transport: "streamable-http",
         license: "CC BY 4.0",
-        tools: ["list_layers", "search_india_atlas", "get_region_record"]
+        tools: ["list_layers", "search_india_atlas", "get_region_record", "get_era_snapshot"]
       }),
       {
         headers: {
@@ -186,6 +186,18 @@ export async function onRequest(context: { request: Request; env: Env }): Promis
             },
             required: ["pluginId", "regionId"]
           }
+        },
+        {
+          name: "get_era_snapshot",
+          description:
+            "Retrieve a historical India polity snapshot (polities list, snapshotDate, eraLabel) for a milestone year (e.g. 1025, 1947, 1953, 1956, 2026).",
+          inputSchema: {
+            type: "object",
+            properties: {
+              year: { type: "number", description: "Milestone year from polities-* layers (e.g. 1953, 1956, 2026)" }
+            },
+            required: ["year"]
+          }
         }
       ]
     });
@@ -260,6 +272,40 @@ const PROVENANCE_META = {
               regionId,
               resolution: isDistrictRecord ? "district" : record ? "state-default" : "unmapped",
               record
+            })
+          }
+        ]
+      });
+    }
+
+    if (name === "get_era_snapshot") {
+      const year = Math.trunc(Number(args.year));
+      if (!Number.isFinite(year) || year < 300 || year > 2030) {
+        return rpcErr(body.id, -32602, "year must be a valid milestone integer (300–2030)");
+      }
+      const res = await env.ASSETS.fetch(new Request(`${origin}/data/plugins/polities-${year}.json`));
+      if (!res.ok) return rpcErr(body.id, -32602, `No polity snapshot available for year ${year}`);
+      const dataset = (await res.json()) as {
+        year?: number;
+        snapshotDate?: string;
+        eraLabel?: string;
+        polities?: Record<string, unknown>;
+        records?: Record<string, unknown>;
+        stateDefaults?: Record<string, unknown>;
+      };
+      return rpcOk(body.id, {
+        content: [
+          {
+            type: "text",
+            text: JSON.stringify({
+              ...PROVENANCE_META,
+              year: dataset.year ?? year,
+              snapshotDate: dataset.snapshotDate ?? null,
+              eraLabel: dataset.eraLabel ?? null,
+              polityCount: Object.keys(dataset.polities ?? {}).length,
+              districtOverrideCount: Object.keys(dataset.records ?? {}).length,
+              stateDefaultCount: Object.keys(dataset.stateDefaults ?? {}).length,
+              polities: dataset.polities ?? {}
             })
           }
         ]

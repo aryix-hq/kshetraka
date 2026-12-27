@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "audioCount": 2528,
-  "externalImageCount": 253,
+  "externalImageCount": 325,
   "localAudio": [
     {
       "path": "/audio/stories/centre-elections-1952.m4a",
@@ -15733,6 +15733,15 @@
     },
     {
       "pluginId": "gi-tags",
+      "regionId": "IN-09-198",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Farwayart-handmade-felt-rug3.jpg/960px-Farwayart-handmade-felt-rug3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Farwayart-handmade-felt-rug3.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Sr3207",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
       "regionId": "IN-10-207",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Jadupatua_paintings_and_Madhubani_paintings.JPG/960px-Jadupatua_paintings_and_Madhubani_paintings.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jadupatua_paintings_and_Madhubani_paintings.JPG",
@@ -15756,6 +15765,15 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dalle_Khursani.jpg",
       "licenseCode": "CC-BY-SA-4.0",
       "creator": "Lamaguys",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-13-270",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Capsicum_chinense_%27Naga_morich%27_-_MHNT_Borderouge.jpg/960px-Capsicum_chinense_%27Naga_morich%27_-_MHNT_Borderouge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capsicum_chinense_%27Naga_morich%27_-_MHNT_Borderouge.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "PierreSelim",
       "status": "external-unmirrored"
     },
     {
@@ -15787,11 +15805,38 @@
     },
     {
       "pluginId": "gi-tags",
+      "regionId": "IN-19-339",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Baluchari_Saree_making.jpg/960px-Baluchari_Saree_making.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baluchari_Saree_making.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "PRITAMDUTTA20",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-21-372",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Sambalpuri_bandha.jpg/960px-Sambalpuri_bandha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sambalpuri_bandha.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Nayansatya",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
       "regionId": "IN-21-387",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Jagannatha%2C_Balabhadra%2C_and_Subhadra_in_the_Jagganatha_Temple_LACMA_M.82.107.jpg/960px-Jagannatha%2C_Balabhadra%2C_and_Subhadra_in_the_Jagganatha_Temple_LACMA_M.82.107.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jagannatha,_Balabhadra,_and_Subhadra_in_the_Jagganatha_Temple_LACMA_M.82.107.jpg",
       "licenseCode": "CC0-1.0",
       "creator": "Wikimedia Commons contributor",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-23-459",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/A_man_weaving_the_famous_handloom_Chanderi_Saree.jpg/960px-A_man_weaving_the_famous_handloom_Chanderi_Saree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_man_weaving_the_famous_handloom_Chanderi_Saree.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Monali0906",
       "status": "external-unmirrored"
     },
     {
@@ -15837,6 +15882,15 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Warli_art_at_Borivali_Stn_01.jpg",
       "licenseCode": "CC-BY-SA-4.0",
       "creator": "PratishKhedekar",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
+      "regionId": "IN-27-527",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Flawess_Strawberry_Shake_-Mahabaleshwar-Maharashtra-3.jpg/960px-Flawess_Strawberry_Shake_-Mahabaleshwar-Maharashtra-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flawess_Strawberry_Shake_-Mahabaleshwar-Maharashtra-3.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Vinayprasadv",
       "status": "external-unmirrored"
     },
     {
@@ -15895,6 +15949,15 @@
     },
     {
       "pluginId": "gi-tags",
+      "regionId": "IN-28-548",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Chilly_ap.JPG/960px-Chilly_ap.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chilly_ap.JPG",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Sivahari",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
       "regionId": "IN-29-556",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Ilkal_saree.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ilkal_saree.jpg",
@@ -15940,6 +16003,15 @@
     },
     {
       "pluginId": "gi-tags",
+      "regionId": "IN-33-607",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/A_depiction_of_Common_Facility_Sercice_Centre_for_wood_carving_Artisans.JPG/960px-A_depiction_of_Common_Facility_Sercice_Centre_for_wood_carving_Artisans.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_depiction_of_Common_Facility_Sercice_Centre_for_wood_carving_Artisans.JPG",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Thamizhpparithi Maari",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "gi-tags",
       "regionId": "IN-33-620",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Bronze_art%2Cswamimalai%2Ctamilnadu_-_panoramio.jpg/960px-Bronze_art%2Cswamimalai%2Ctamilnadu_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bronze_art,swamimalai,tamilnadu_-_panoramio.jpg",
@@ -15976,6 +16048,42 @@
     },
     {
       "pluginId": "historic-battles",
+      "regionId": "IN-03-041",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Post-urban_Harappan_sites_near_Haryana_1.png/960px-Post-urban_Harappan_sites_near_Haryana_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Post-urban_Harappan_sites_near_Haryana_1.png",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Merikanto",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-03-043",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Bataille_de_Mudki_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bataille_de_Mudki_1.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "Henry Martens",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-03-049",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Bharadwaja.jpg/960px-Bharadwaja.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bharadwaja.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "Company School",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-03-050",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Martyr_statue%2C_Battle_of_Asal_Uttar%2C_Punjab.jpg/960px-Martyr_statue%2C_Battle_of_Asal_Uttar%2C_Punjab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Martyr_statue,_Battle_of_Asal_Uttar,_Punjab.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Bhaskea",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
       "regionId": "IN-06-072",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Angkor_Wat-West-Galerie-Kurukshetra-18-2007-gje.jpg/960px-Angkor_Wat-West-Galerie-Kurukshetra-18-2007-gje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angkor_Wat-West-Galerie-Kurukshetra-18-2007-gje.jpg",
@@ -15994,11 +16102,56 @@
     },
     {
       "pluginId": "historic-battles",
+      "regionId": "IN-07-091",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Geldrop_Kili_seen_from_Peregrijn.jpg/960px-Geldrop_Kili_seen_from_Peregrijn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geldrop_Kili_seen_from_Peregrijn.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Ymblanter",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-08-104",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Battle_of_Laswari_%282%29.jpg/960px-Battle_of_Laswari_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battle_of_Laswari_(2).jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "Major H. Helsham Jones, R.E.",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
       "regionId": "IN-08-105",
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Ajja_jhala_statue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ajja_jhala_statue.jpg",
       "licenseCode": "CC0-1.0",
       "creator": "R2dra",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-08-123",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Haldighati_-_valley_with_orange_sand.JPG/960px-Haldighati_-_valley_with_orange_sand.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haldighati_-_valley_with_orange_sand.JPG",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Vijay Bhadani",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-08-126",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Citta_primarie_d%27Italia_-_loro_popolazione_e_divisione_dei_singoli_stati._Milano%2C_Presso_l%27_editore._F._Corbetta_Lit._%28to_%28IA_dr_citta-primarie-ditalia-loro-popolazione-e-divisione-dei-singoli-stati-m-11506008%29.jpg/960px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citta_primarie_d%27Italia_-_loro_popolazione_e_divisione_dei_singoli_stati._Milano,_Presso_l%27_editore._F._Corbetta_Lit._(to_(IA_dr_citta-primarie-ditalia-loro-popolazione-e-divisione-dei-singoli-stati-m-11506008).jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "Corbetta, F.\nCivelli, Giuseppe\nBezzera, Paolo",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-08-129",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Gagron_Fort_Jhalawar_Rajasthan_DSC_2153.jpg/960px-Gagron_Fort_Jhalawar_Rajasthan_DSC_2153.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gagron_Fort_Jhalawar_Rajasthan_DSC_2153.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Siddharth 36",
       "status": "external-unmirrored"
     },
     {
@@ -16026,6 +16179,24 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Rani_of_Jhansi_leads_dressed_as_a_man_fights_the_British_cavalry.jpg",
       "licenseCode": "CC0-1.0",
       "creator": "AnonymousUnknown author",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-09-169",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Indian_Tent_Turtle%2C_Jaitpur_Chambal%2C_Madhya_Pradesh%2C_India_imported_from_iNaturalist_photo_469830641.jpg/960px-Indian_Tent_Turtle%2C_Jaitpur_Chambal%2C_Madhya_Pradesh%2C_India_imported_from_iNaturalist_photo_469830641.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_Tent_Turtle,_Jaitpur_Chambal,_Madhya_Pradesh,_India_imported_from_iNaturalist_photo_469830641.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "(c) Ramit Singal, some rights reserved (CC BY)",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-12-260",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Black-headed_Greenfinch%2C_Walong%2C_Anjaw%2C_Arunachal_Pradesh%2C_India_1.jpg/960px-Black-headed_Greenfinch%2C_Walong%2C_Anjaw%2C_Arunachal_Pradesh%2C_India_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black-headed_Greenfinch,_Walong,_Anjaw,_Arunachal_Pradesh,_India_1.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "rohanmenzies",
       "status": "external-unmirrored"
     },
     {
@@ -16066,11 +16237,38 @@
     },
     {
       "pluginId": "historic-battles",
+      "regionId": "IN-19-344",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Battle_formation_of_Battle_of_Tukaroi%2C1575%21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battle_formation_of_Battle_of_Tukaroi,1575!.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Professor Dr. Abdul Karim",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
       "regionId": "IN-21-386",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/AU-Qld-Kalinga-Park-Avenue_of_Honour-2021.jpg/960px-AU-Qld-Kalinga-Park-Avenue_of_Honour-2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:AU-Qld-Kalinga-Park-Avenue_of_Honour-2021.jpg",
       "licenseCode": "CC-BY-SA-4.0",
       "creator": "Q8682",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-24-486",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/A_city_pillar%2C_Dabhoi_Gujarat.jpg/960px-A_city_pillar%2C_Dabhoi_Gujarat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_city_pillar,_Dabhoi_Gujarat.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "Ms Sarah Welch",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-24-488",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/River_Narmada_from_Maheshwar_Fort.jpg/960px-River_Narmada_from_Maheshwar_Fort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:River_Narmada_from_Maheshwar_Fort.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Sumit Surai",
       "status": "external-unmirrored"
     },
     {
@@ -16084,6 +16282,33 @@
     },
     {
       "pluginId": "historic-battles",
+      "regionId": "IN-27-501",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Battle_of_Argaon_Marathi_map.jpg/960px-Battle_of_Argaon_Marathi_map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battle_of_Argaon_Marathi_map.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "AnonymousUnknown author",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-27-514",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Battle_Map_of_Assaye%2C_1803.jpg/960px-Battle_Map_of_Assaye%2C_1803.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battle_Map_of_Assaye,_1803.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "AnonymousUnknown author",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-27-516",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Almighty_Salher.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Almighty_Salher.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Wind Hashira",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
       "regionId": "IN-27-517",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Map_to_illustrate_Northern_theatre_of_Luso-Maratha_War%2C_1737-39.jpg/960px-Map_to_illustrate_Northern_theatre_of_Luso-Maratha_War%2C_1737-39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Map_to_illustrate_Northern_theatre_of_Luso-Maratha_War,_1737-39.jpg",
@@ -16093,11 +16318,38 @@
     },
     {
       "pluginId": "historic-battles",
+      "regionId": "IN-27-527",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Pratapgad_Fort%2C_1913.jpg/960px-Pratapgad_Fort%2C_1913.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pratapgad_Fort,_1913.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "https://archive.org/details/indianhistorical00rawl/page/n155/mode/1up",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
       "regionId": "IN-27-529",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Francis_Holman%2C_Commodore_James_in_the_Protector%2C_with_the_Revenge_and_the_grab_Bombay_in_the_bay_off_the_fort_at_Gheriah%2C_India%2C_April_1755_%2818th_century%29.jpg/960px-Francis_Holman%2C_Commodore_James_in_the_Protector%2C_with_the_Revenge_and_the_grab_Bombay_in_the_bay_off_the_fort_at_Gheriah%2C_India%2C_April_1755_%2818th_century%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Francis_Holman,_Commodore_James_in_the_Protector,_with_the_Revenge_and_the_grab_Bombay_in_the_bay_off_the_fort_at_Gheriah,_India,_April_1755_(18th_century).jpg",
       "licenseCode": "CC0-1.0",
       "creator": "Francis Holman",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-29-555",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Koppam%2C_Pattambi.jpg/960px-Koppam%2C_Pattambi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Koppam,_Pattambi.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Prof tpms",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-29-557",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Battle_of_Talikota_complete_panorama.png/960px-Battle_of_Talikota_complete_panorama.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battle_of_Talikota_complete_panorama.png",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Unknown",
       "status": "external-unmirrored"
     },
     {
@@ -16129,11 +16381,38 @@
     },
     {
       "pluginId": "historic-battles",
+      "regionId": "IN-33-606",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Battle_of_Wandewash.jpg/960px-Battle_of_Wandewash.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battle_of_Wandewash.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "AnonymousUnknown author",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
       "regionId": "IN-33-617",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Battle_of_Porto_Novo%2C_1781.JPG/960px-Battle_of_Porto_Novo%2C_1781.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Battle_of_Porto_Novo,_1781.JPG",
       "licenseCode": "CC-BY-SA-4.0",
       "creator": "WestCoastMusketeer",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-33-620",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Thirupurambiyam_%281%29.jpg/960px-Thirupurambiyam_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thirupurambiyam_(1).jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Ssriram mt",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "historic-battles",
+      "regionId": "IN-33-629",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Colachel_harbour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colachel_harbour.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Risvan Mohammed S",
       "status": "external-unmirrored"
     },
     {
@@ -16507,6 +16786,33 @@
     },
     {
       "pluginId": "temples-and-shrines",
+      "regionId": "IN-01-021",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Front_Door_of_Raghunath_Mandir_Main_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Front_Door_of_Raghunath_Mandir_Main_Temple.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Prem Kumar Karmakar",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-02-024",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/20191209_Pos%C4%85g_w_%C5%9Awi%C4%85tyni_Maa_Jwalamukhi_Devi_w_D%C5%BAodhpurze_1628_7702.jpg/960px-20191209_Pos%C4%85g_w_%C5%9Awi%C4%85tyni_Maa_Jwalamukhi_Devi_w_D%C5%BAodhpurze_1628_7702.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20191209_Pos%C4%85g_w_%C5%9Awi%C4%85tyni_Maa_Jwalamukhi_Devi_w_D%C5%BAodhpurze_1628_7702.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Jakub Hałun",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-02-026",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Hidimba_Devi_Temple%2C_Dhungri_Manali.jpg/960px-Hidimba_Devi_Temple%2C_Dhungri_Manali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hidimba_Devi_Temple,_Dhungri_Manali.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Ganesh Mohan T",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
       "regionId": "IN-02-030",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Maa_Naina_Devi_Temple%2C_Mallital%2C_Nainital%2C_Uttarakhand%2C_India.jpg/960px-Maa_Naina_Devi_Temple%2C_Mallital%2C_Nainital%2C_Uttarakhand%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maa_Naina_Devi_Temple,_Mallital,_Nainital,_Uttarakhand,_India.jpg",
@@ -16521,6 +16827,15 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solan_collage.jpg",
       "licenseCode": "CC-BY-SA-4.0",
       "creator": "Bhanu Sharma Solan",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-02-033",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Flowers_at_Jakhu_Temple_-_Shimla_-_Himachal_Pradesh_-_India_%2826515342846%29.jpg/960px-Flowers_at_Jakhu_Temple_-_Shimla_-_Himachal_Pradesh_-_India_%2826515342846%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flowers_at_Jakhu_Temple_-_Shimla_-_Himachal_Pradesh_-_India_(26515342846).jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Adam Jones from Kelowna, BC, Canada",
       "status": "external-unmirrored"
     },
     {
@@ -16561,6 +16876,24 @@
     },
     {
       "pluginId": "temples-and-shrines",
+      "regionId": "IN-05-068",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Lumbini_Maya_Devi_Temple_1.jpg/960px-Lumbini_Maya_Devi_Temple_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lumbini_Maya_Devi_Temple_1.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Rangan Datta Wiki",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-06-069",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/MATA_MANSA_DEVI-PANCHKULA%2C_HARYANA_outer_view_of_temple_on_top.jpg/960px-MATA_MANSA_DEVI-PANCHKULA%2C_HARYANA_outer_view_of_temple_on_top.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MATA_MANSA_DEVI-PANCHKULA,_HARYANA_outer_view_of_temple_on_top.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Aerorahulraj",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
       "regionId": "IN-07-093",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/020_UN_Robbinsville_Oct07_23.jpg/960px-020_UN_Robbinsville_Oct07_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:020_UN_Robbinsville_Oct07_23.jpg",
@@ -16579,11 +16912,38 @@
     },
     {
       "pluginId": "temples-and-shrines",
+      "regionId": "IN-08-119",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Brahma_Temple%2C_Pushkar%2C_RJ.jpg/960px-Brahma_Temple%2C_Pushkar%2C_RJ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brahma_Temple,_Pushkar,_RJ.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Adityavijayavargia",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
       "regionId": "IN-08-130",
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Eklingji_%282002%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eklingji_(2002)_01.jpg",
       "licenseCode": "CC-BY-SA-4.0",
       "creator": "LBM1948",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-09-145",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/MTJ_-_Mathura_Junction_Railway_Station_2.jpg/960px-MTJ_-_Mathura_Junction_Railway_Station_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MTJ_-_Mathura_Junction_Railway_Station_2.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "Apurba Biswas",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-09-177",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Shri_Ram_Ghat_03.jpg/960px-Shri_Ram_Ghat_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shri_Ram_Ghat_03.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Bernard Gagnon",
       "status": "external-unmirrored"
     },
     {
@@ -16602,6 +16962,15 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-12-45sdvgfff.jpg",
       "licenseCode": "CC0-1.0",
       "creator": "Harshyadavji",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-10-236",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Decorative_Panels_on_Votive_Stupas_-_Mahabodhi_Temple_Complex_%281%29.jpg/960px-Decorative_Panels_on_Votive_Stupas_-_Mahabodhi_Temple_Complex_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Decorative_Panels_on_Votive_Stupas_-_Mahabodhi_Temple_Complex_(1).jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Sumitsurai",
       "status": "external-unmirrored"
     },
     {
@@ -16633,6 +17002,15 @@
     },
     {
       "pluginId": "temples-and-shrines",
+      "regionId": "IN-18-313",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Negheriting_Shiva_Doul_10.jpg/960px-Negheriting_Shiva_Doul_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Negheriting_Shiva_Doul_10.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "পাপৰি বৰা",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
       "regionId": "IN-18-322",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Kamakhya_Temple_on_the_Ambubachi_Mela%2C_2023.jpg/960px-Kamakhya_Temple_on_the_Ambubachi_Mela%2C_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kamakhya_Temple_on_the_Ambubachi_Mela,_2023.jpg",
@@ -16647,6 +17025,24 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalighat_Kali_Temple.jpg",
       "licenseCode": "CC-BY-SA-4.0",
       "creator": "Bernard Gagnon",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-21-386",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Lingaraja_Temple_01.jpg/960px-Lingaraja_Temple_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lingaraja_Temple_01.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Bernard Gagnon",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-21-387",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Lord_Jagannath_temple_at_night.jpg/960px-Lord_Jagannath_temple_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lord_Jagannath_temple_at_night.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Kalyanpuranand",
       "status": "external-unmirrored"
     },
     {
@@ -16687,6 +17083,15 @@
     },
     {
       "pluginId": "temples-and-shrines",
+      "regionId": "IN-23-421",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Saas-bahu_Temple_%28Gwalior%29.jpg/960px-Saas-bahu_Temple_%28Gwalior%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saas-bahu_Temple_(Gwalior).jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Kshitiz Sikka",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
       "regionId": "IN-23-424",
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Raja_ram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raja_ram.jpg",
@@ -16714,9 +17119,27 @@
     },
     {
       "pluginId": "temples-and-shrines",
+      "regionId": "IN-23-439",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Khajrana_Ganesh_Mandir.jpg/960px-Khajrana_Ganesh_Mandir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khajrana_Ganesh_Mandir.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "PoojaChoudhary201297",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
       "regionId": "IN-23-444",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Lakshmi_Narayan_Temple_01.jpg/960px-Lakshmi_Narayan_Temple_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lakshmi_Narayan_Temple_01.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Bernard Gagnon",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-23-466",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Omkareshwar_Temple_-_Sculpture.jpg/960px-Omkareshwar_Temple_-_Sculpture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Omkareshwar_Temple_-_Sculpture.jpg",
       "licenseCode": "CC-BY-SA-4.0",
       "creator": "Bernard Gagnon",
       "status": "external-unmirrored"
@@ -16804,6 +17227,15 @@
     },
     {
       "pluginId": "temples-and-shrines",
+      "regionId": "IN-27-519",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Shree_Siddhivinayak_Mandir.jpg/960px-Shree_Siddhivinayak_Mandir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shree_Siddhivinayak_Mandir.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "User:L1CENSET0K1LL",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
       "regionId": "IN-27-522",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Shirdi_Sai_Mandir_Namchi_Sikkim.jpg/960px-Shirdi_Sai_Mandir_Namchi_Sikkim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shirdi_Sai_Mandir_Namchi_Sikkim.jpg",
@@ -16849,6 +17281,42 @@
     },
     {
       "pluginId": "temples-and-shrines",
+      "regionId": "IN-28-544",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Lakshmi_Narasimha_Swamy_temple%2C_Dharmapuri_Telangana_-_5.jpg/960px-Lakshmi_Narasimha_Swamy_temple%2C_Dharmapuri_Telangana_-_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lakshmi_Narasimha_Swamy_temple,_Dharmapuri_Telangana_-_5.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "P. Madhusudan",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-28-545",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/A_Hindu_temple_at_Annavaram_Andhra_Pradesh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Hindu_temple_at_Annavaram_Andhra_Pradesh.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Raj from Chennai, INDIA",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-28-547",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Bezawada_Kanaka_Durga_temple.jpg/960px-Bezawada_Kanaka_Durga_temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bezawada_Kanaka_Durga_temple.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "EnrichIndegi",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-28-548",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Hampi_-_Lakshmi_Narasimha_Temple%2C_Badavilinga_Temple.jpg/960px-Hampi_-_Lakshmi_Narasimha_Temple%2C_Badavilinga_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi_-_Lakshmi_Narasimha_Temple,_Badavilinga_Temple.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Ingo Mehling",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
       "regionId": "IN-28-552",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Basaralu_Mallikarjuna_Temple.jpg/960px-Basaralu_Mallikarjuna_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basaralu_Mallikarjuna_Temple.jpg",
@@ -16876,11 +17344,38 @@
     },
     {
       "pluginId": "temples-and-shrines",
+      "regionId": "IN-29-556",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Cave_Temple_3%2C_Badami.JPG/960px-Cave_Temple_3%2C_Badami.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cave_Temple_3,_Badami.JPG",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Dey.sandip",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-29-563",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Murudeshwar_2.jpg/960px-Murudeshwar_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Murudeshwar_2.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Apoorva poojay",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
       "regionId": "IN-29-565",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Hampi_-_Hemakuta_Hill%2C_Virupaksha_Temple.jpg/960px-Hampi_-_Hemakuta_Hill%2C_Virupaksha_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi_-_Hemakuta_Hill,_Virupaksha_Temple.jpg",
       "licenseCode": "CC-BY-SA-4.0",
       "creator": "Ingo Mehling",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-29-572",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Channakeshava_temple_%2C_Belur_%2C_hasan_%2Ckarnataka_india.jpg/960px-Channakeshava_temple_%2C_Belur_%2C_hasan_%2Ckarnataka_india.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Channakeshava_temple_,_Belur_,_hasan_,karnataka_india.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Sunilkumar Ganiger",
       "status": "external-unmirrored"
     },
     {
@@ -16930,6 +17425,33 @@
     },
     {
       "pluginId": "temples-and-shrines",
+      "regionId": "IN-32-595",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Ernakulam_Hanuman_Temple.jpg/960px-Ernakulam_Hanuman_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ernakulam_Hanuman_Temple.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Dileep Kumar",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-32-598",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Ambalappuzha-Sri-Krishna-Temple.jpg/960px-Ambalappuzha-Sri-Krishna-Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ambalappuzha-Sri-Krishna-Temple.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Hareesh N. Nampoothiri",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-32-599",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Dense_forest_of_the_Periyar_tiger_reserve_around_the_Sabarimala_temple.jpg/960px-Dense_forest_of_the_Periyar_tiger_reserve_around_the_Sabarimala_temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dense_forest_of_the_Periyar_tiger_reserve_around_the_Sabarimala_temple.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Shantham11",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
       "regionId": "IN-32-601",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Padmanabhaswamy_Temple_Thiruvananthapuram.jpg/960px-Padmanabhaswamy_Temple_Thiruvananthapuram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Padmanabhaswamy_Temple_Thiruvananthapuram.jpg",
@@ -16939,11 +17461,38 @@
     },
     {
       "pluginId": "temples-and-shrines",
+      "regionId": "IN-33-602",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Bless_full_img_of_our_THIRUTHANI_murugan_temple_raja_gopuram.jpg/960px-Bless_full_img_of_our_THIRUTHANI_murugan_temple_raja_gopuram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bless_full_img_of_our_THIRUTHANI_murugan_temple_raja_gopuram.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "SRI KUMARAN M",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-33-604",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ekambareswarar_Temple_2.jpg/960px-Ekambareswarar_Temple_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ekambareswarar_Temple_2.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Luistxo",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
       "regionId": "IN-33-606",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/ARUNACHALESWARAR_-_panoramio.jpg/960px-ARUNACHALESWARAR_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:ARUNACHALESWARAR_-_panoramio.jpg",
       "licenseCode": "CC-BY-4.0",
       "creator": "raguleo",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-33-612",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Arulmigu_Dhandayuthapani_Swamy_Temple_in_Palany_hill.jpg/960px-Arulmigu_Dhandayuthapani_Swamy_Temple_in_Palany_hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arulmigu_Dhandayuthapani_Swamy_Temple_in_Palany_hill.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Challiyan",
       "status": "external-unmirrored"
     },
     {
@@ -17083,11 +17632,38 @@
     },
     {
       "pluginId": "unesco-heritage",
+      "regionId": "IN-07-098",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Bottom_view_of_Qutb_Minar.jpg/960px-Bottom_view_of_Qutb_Minar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bottom_view_of_Qutb_Minar.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Pallabi.poddar96",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
       "regionId": "IN-08-105",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg/960px-004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg",
       "licenseCode": "CC-BY-SA-4.0",
       "creator": "Giles Laurent",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-08-110",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Doors_of_Jantar_Mantar.jpg/960px-Doors_of_Jantar_Mantar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Doors_of_Jantar_Mantar.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Sudipta Maulik",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-08-114",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/View_of_Amer_Fort.jpg/960px-View_of_Amer_Fort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Amer_Fort.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Baunduleekjan",
       "status": "external-unmirrored"
     },
     {
@@ -17146,6 +17722,15 @@
     },
     {
       "pluginId": "unesco-heritage",
+      "regionId": "IN-18-303",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/MANAS_WILDLIFE_SANCTUARY%2C_ASSAM%2C_INDIA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MANAS_WILDLIFE_SANCTUARY,_ASSAM,_INDIA.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Avermaram",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
       "regionId": "IN-18-305",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Asian_Barred_Owlet_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_01.jpg/960px-Asian_Barred_Owlet_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asian_Barred_Owlet_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_01.jpg",
@@ -17191,6 +17776,15 @@
     },
     {
       "pluginId": "unesco-heritage",
+      "regionId": "IN-19-343",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Blue-tailed_Bee-eater_in_Sundarbans_National_Park_July_2025_by_Tisha_Mukherjee_03.jpg/960px-Blue-tailed_Bee-eater_in_Sundarbans_National_Park_July_2025_by_Tisha_Mukherjee_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue-tailed_Bee-eater_in_Sundarbans_National_Park_July_2025_by_Tisha_Mukherjee_03.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Tisha Mukherjee",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
       "regionId": "IN-21-387",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/13th_Century_sculptures_at_Konark_Sun_Temple_Puri_district%2C_Odisha%2C_India.jpg/960px-13th_Century_sculptures_at_Konark_Sun_Temple_Puri_district%2C_Odisha%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:13th_Century_sculptures_at_Konark_Sun_Temple_Puri_district,_Odisha,_India.jpg",
@@ -17205,6 +17799,24 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khajuraho_group_of_monuments_3.jpg",
       "licenseCode": "CC0-1.0",
       "creator": "Dudva",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-24-468",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Late_Harappan_sites_near_Haryana.png/960px-Late_Harappan_sites_near_Haryana.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Late_Harappan_sites_near_Haryana.png",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Merikanto",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-24-474",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Jain_temple_at_Ahmadabad_-_Page_327_-_History_of_India_Vol_1_%281906%29.jpg/960px-Jain_temple_at_Ahmadabad_-_Page_327_-_History_of_India_Vol_1_%281906%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jain_temple_at_Ahmadabad_-_Page_327_-_History_of_India_Vol_1_(1906).jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "R. C. Dutta",
       "status": "external-unmirrored"
     },
     {
@@ -17299,6 +17911,33 @@
     },
     {
       "pluginId": "unesco-heritage",
+      "regionId": "IN-28-540",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Beautifully_carved_gate_of_the_Kakatiya_Rudreshwara_Ramappa_Temple.jpg/960px-Beautifully_carved_gate_of_the_Kakatiya_Rudreshwara_Ramappa_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beautifully_carved_gate_of_the_Kakatiya_Rudreshwara_Ramappa_Temple.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Sharvarism",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-29-556",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/7th_-_9th_century_Hindu_and_Jain_temples%2C_Pattadakal_monuments_Karnataka_7.jpg/960px-7th_-_9th_century_Hindu_and_Jain_temples%2C_Pattadakal_monuments_Karnataka_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:7th_-_9th_century_Hindu_and_Jain_temples,_Pattadakal_monuments_Karnataka_7.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Ms Sarah Welch",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-29-565",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Hampi%2C_India%2C_Rocky_landscape_of_Hampi%2C_Granite_rocks_of_Matanga_Hill.jpg/960px-Hampi%2C_India%2C_Rocky_landscape_of_Hampi%2C_Granite_rocks_of_Matanga_Hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi,_India,_Rocky_landscape_of_Hampi,_Granite_rocks_of_Matanga_Hill.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Vyacheslav Argenberg",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
       "regionId": "IN-29-574",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Channakeshava_Temple%2C_Belur_2026.jpg/960px-Channakeshava_Temple%2C_Belur_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Channakeshava_Temple,_Belur_2026.jpg",
@@ -17322,6 +17961,15 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Churches_and_Convents_of_Goa_vrvbgoa2k24_(2).jpg",
       "licenseCode": "CC-BY-SA-4.0",
       "creator": "Vinayaraj",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-32-596",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Amba_Ghat_North_Western_Ghats_IMG_002.jpg/960px-Amba_Ghat_North_Western_Ghats_IMG_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amba_Ghat_North_Western_Ghats_IMG_002.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Phadke09",
       "status": "external-unmirrored"
     },
     {
