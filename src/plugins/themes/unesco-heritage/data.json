@@ -740,6 +740,21 @@
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "mediaId": "unesco-heritage-capitol-complex-chandigarh",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Palace_of_Assembly_Chandigarh_2006.jpg/960px-Palace_of_Assembly_Chandigarh_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palace_of_Assembly_Chandigarh_2006.jpg",
+          "creator": "duncid",
+          "caption": "Chandigarh Capitol Complex",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlikeRequired": true,
+            "attribution": "duncid via Wikimedia Commons"
+          }
+        }
       ]
     },
     "IN-05-057": {
@@ -825,6 +840,21 @@
           "sourceId": "pib-india",
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "mediaId": "unesco-heritage-red-fort",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Delhi_fort.jpg/960px-Delhi_fort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delhi_fort.jpg",
+          "creator": "PerSona77",
+          "caption": "Red Fort",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlikeRequired": true,
+            "attribution": "PerSona77 via Wikimedia Commons"
+          }
         }
       ]
     },
@@ -996,6 +1026,21 @@
           "sourceId": "pib-india",
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "mediaId": "unesco-heritage-hill-forts-of-rajasthan-india",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Wall_of_Amber_fort.jpg/960px-Wall_of_Amber_fort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wall_of_Amber_fort.jpg",
+          "creator": "CR Shelare",
+          "caption": "Hill Forts of Rajasthan India",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlikeRequired": true,
+            "attribution": "CR Shelare via Wikimedia Commons"
+          }
         }
       ]
     },
@@ -1975,6 +2020,21 @@
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "mediaId": "unesco-heritage-buddhist-monuments-at-sanchi-india",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Great_Budhha_Sanchi_Stupa.jpg/960px-Great_Budhha_Sanchi_Stupa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Budhha_Sanchi_Stupa.jpg",
+          "creator": "Suyash Dwivedi",
+          "caption": "Buddhist Monuments at Sanchi India",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlikeRequired": true,
+            "attribution": "Suyash Dwivedi via Wikimedia Commons"
+          }
+        }
       ]
     },
     "IN-24-468": {
@@ -2058,6 +2118,21 @@
           "sourceId": "pib-india",
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "mediaId": "unesco-heritage-rani-ki-vav",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Rani_ki_vav_02.jpg/960px-Rani_ki_vav_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rani_ki_vav_02.jpg",
+          "creator": "Bernard Gagnon",
+          "caption": "Rani ki Vav",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlikeRequired": true,
+            "attribution": "Bernard Gagnon via Wikimedia Commons"
+          }
         }
       ]
     },
@@ -2857,6 +2932,21 @@
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
         }
+      ],
+      "media": [
+        {
+          "mediaId": "unesco-heritage-western-ghats-india",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Tea_Western_Ghats_Calvary_Mount_Idukki_Kerala_Mar22_R16_05624.jpg/960px-Tea_Western_Ghats_Calvary_Mount_Idukki_Kerala_Mar22_R16_05624.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tea_Western_Ghats_Calvary_Mount_Idukki_Kerala_Mar22_R16_05624.jpg",
+          "creator": "This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as ",
+          "caption": "Western Ghats India",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlikeRequired": true,
+            "attribution": "This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as  via Wikimedia Commons"
+          }
+        }
       ]
     },
     "IN-29-577": {
@@ -3196,6 +3286,21 @@
           "sourceId": "pib-india",
           "pageOrSection": "Official list / factual reference",
           "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "mediaId": "unesco-heritage-gangaikonda-cholapuram",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/GangaiKonda_Cholapuram%28Front_View%29.JPG/960px-GangaiKonda_Cholapuram%28Front_View%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:GangaiKonda_Cholapuram(Front_View).JPG",
+          "creator": "Ssriraman",
+          "caption": "Gangaikonda Cholapuram",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "shareAlikeRequired": true,
+            "attribution": "Ssriraman via Wikimedia Commons"
+          }
         }
       ]
     },
