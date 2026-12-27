@@ -1,0 +1,3078 @@
+{
+  "coverageMode": "partial",
+  "categories": {
+    "cultural": {
+      "categoryId": "cultural",
+      "label": "Cultural Sites (37)",
+      "paletteToken": "ochre-saffron"
+    },
+    "natural": {
+      "categoryId": "natural",
+      "label": "Natural Sites (7)",
+      "paletteToken": "cardamom-sage"
+    },
+    "mixed": {
+      "categoryId": "mixed",
+      "label": "Mixed Site (1)",
+      "paletteToken": "peacock-teal"
+    }
+  },
+  "stateDefaults": {
+    "IN-01": {
+      "primaryCategoryId": "cultural",
+      "summary": "No inscribed UNESCO World Heritage Site plotted in this state/UT yet.",
+      "tags": [],
+      "keywords": [],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "National overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-02": {
+      "primaryCategoryId": "natural",
+      "summary": "Mapped heritage location(s) in this state: Great Himalayan National Park Conservation Area.",
+      "tags": [
+        "Great Himalayan National Park Conservation Area"
+      ],
+      "keywords": [
+        "great himalayan national park conservation area"
+      ],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "State overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-03": {
+      "primaryCategoryId": "cultural",
+      "summary": "No inscribed UNESCO World Heritage Site plotted in this state/UT yet.",
+      "tags": [],
+      "keywords": [],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "National overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-04": {
+      "primaryCategoryId": "cultural",
+      "summary": "Mapped heritage location(s) in this state: The Architectural Work of Le Corbusier (Capitol Complex).",
+      "tags": [
+        "The Architectural Work of Le Corbusier (Capitol Complex)"
+      ],
+      "keywords": [
+        "the architectural work of le corbusier (capitol complex)"
+      ],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "State overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-05": {
+      "primaryCategoryId": "natural",
+      "summary": "Mapped heritage location(s) in this state: Nanda Devi and Valley of Flowers National Parks.",
+      "tags": [
+        "Nanda Devi and Valley of Flowers National Parks"
+      ],
+      "keywords": [
+        "nanda devi and valley of flowers national parks"
+      ],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "State overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-06": {
+      "primaryCategoryId": "cultural",
+      "summary": "No inscribed UNESCO World Heritage Site plotted in this state/UT yet.",
+      "tags": [],
+      "keywords": [],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "National overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-07": {
+      "primaryCategoryId": "cultural",
+      "summary": "Mapped heritage location(s) in this state: Red Fort Complex.",
+      "tags": [
+        "Red Fort Complex"
+      ],
+      "keywords": [
+        "red fort complex"
+      ],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "State overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-08": {
+      "primaryCategoryId": "natural",
+      "summary": "Mapped heritage location(s) in this state: Keoladeo National Park.",
+      "tags": [
+        "Keoladeo National Park"
+      ],
+      "keywords": [
+        "keoladeo national park"
+      ],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "State overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-09": {
+      "primaryCategoryId": "cultural",
+      "summary": "Mapped heritage location(s) in this state: Agra Fort; Taj Mahal; Fatehpur Sikri.",
+      "tags": [
+        "Agra Fort",
+        "Taj Mahal",
+        "Fatehpur Sikri"
+      ],
+      "keywords": [
+        "agra fort",
+        "taj mahal",
+        "fatehpur sikri"
+      ],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "State overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-10": {
+      "primaryCategoryId": "cultural",
+      "summary": "Mapped heritage location(s) in this state: Archaeological Site of Nalanda Mahavihara.",
+      "tags": [
+        "Archaeological Site of Nalanda Mahavihara"
+      ],
+      "keywords": [
+        "archaeological site of nalanda mahavihara"
+      ],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "State overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-11": {
+      "primaryCategoryId": "mixed",
+      "summary": "Mapped heritage location(s) in this state: Khangchendzonga National Park.",
+      "tags": [
+        "Khangchendzonga National Park"
+      ],
+      "keywords": [
+        "khangchendzonga national park"
+      ],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "State overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-12": {
+      "primaryCategoryId": "cultural",
+      "summary": "No inscribed UNESCO World Heritage Site plotted in this state/UT yet.",
+      "tags": [],
+      "keywords": [],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "National overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-13": {
+      "primaryCategoryId": "cultural",
+      "summary": "No inscribed UNESCO World Heritage Site plotted in this state/UT yet.",
+      "tags": [],
+      "keywords": [],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "National overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-14": {
+      "primaryCategoryId": "cultural",
+      "summary": "No inscribed UNESCO World Heritage Site plotted in this state/UT yet.",
+      "tags": [],
+      "keywords": [],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "National overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-15": {
+      "primaryCategoryId": "cultural",
+      "summary": "No inscribed UNESCO World Heritage Site plotted in this state/UT yet.",
+      "tags": [],
+      "keywords": [],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "National overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-16": {
+      "primaryCategoryId": "cultural",
+      "summary": "No inscribed UNESCO World Heritage Site plotted in this state/UT yet.",
+      "tags": [],
+      "keywords": [],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "National overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-17": {
+      "primaryCategoryId": "cultural",
+      "summary": "No inscribed UNESCO World Heritage Site plotted in this state/UT yet.",
+      "tags": [],
+      "keywords": [],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "National overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-18": {
+      "primaryCategoryId": "natural",
+      "summary": "Mapped heritage location(s) in this state: Manas Wildlife Sanctuary.",
+      "tags": [
+        "Manas Wildlife Sanctuary"
+      ],
+      "keywords": [
+        "manas wildlife sanctuary"
+      ],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "State overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-19": {
+      "primaryCategoryId": "cultural",
+      "summary": "Mapped heritage location(s) in this state: Mountain Railways of India (Darjeeling Himalayan).",
+      "tags": [
+        "Mountain Railways of India (Darjeeling Himalayan)"
+      ],
+      "keywords": [
+        "mountain railways of india (darjeeling himalayan)"
+      ],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "State overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-20": {
+      "primaryCategoryId": "cultural",
+      "summary": "No inscribed UNESCO World Heritage Site plotted in this state/UT yet.",
+      "tags": [],
+      "keywords": [],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "National overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-21": {
+      "primaryCategoryId": "cultural",
+      "summary": "Mapped heritage location(s) in this state: Sun Temple, Konark.",
+      "tags": [
+        "Sun Temple, Konark"
+      ],
+      "keywords": [
+        "sun temple, konark"
+      ],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "State overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-22": {
+      "primaryCategoryId": "cultural",
+      "summary": "No inscribed UNESCO World Heritage Site plotted in this state/UT yet.",
+      "tags": [],
+      "keywords": [],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "National overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-23": {
+      "primaryCategoryId": "cultural",
+      "summary": "Mapped heritage location(s) in this state: Khajuraho Group of Monuments.",
+      "tags": [
+        "Khajuraho Group of Monuments"
+      ],
+      "keywords": [
+        "khajuraho group of monuments"
+      ],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "State overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-24": {
+      "primaryCategoryId": "cultural",
+      "summary": "Mapped heritage location(s) in this state: Dholavira: a Harappan City.",
+      "tags": [
+        "Dholavira: a Harappan City"
+      ],
+      "keywords": [
+        "dholavira: a harappan city"
+      ],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "State overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-25": {
+      "primaryCategoryId": "cultural",
+      "summary": "No inscribed UNESCO World Heritage Site plotted in this state/UT yet.",
+      "tags": [],
+      "keywords": [],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "National overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-26": {
+      "primaryCategoryId": "cultural",
+      "summary": "No inscribed UNESCO World Heritage Site plotted in this state/UT yet.",
+      "tags": [],
+      "keywords": [],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "National overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-27": {
+      "primaryCategoryId": "cultural",
+      "summary": "Mapped heritage location(s) in this state: Ajanta Caves; Ellora Caves.",
+      "tags": [
+        "Ajanta Caves",
+        "Ellora Caves"
+      ],
+      "keywords": [
+        "ajanta caves",
+        "ellora caves"
+      ],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "State overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-28": {
+      "primaryCategoryId": "cultural",
+      "summary": "Mapped heritage location(s) in this state: Kakatiya Rudreshwara (Ramappa) Temple.",
+      "tags": [
+        "Kakatiya Rudreshwara (Ramappa) Temple"
+      ],
+      "keywords": [
+        "kakatiya rudreshwara (ramappa) temple"
+      ],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "State overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-29": {
+      "primaryCategoryId": "cultural",
+      "summary": "Mapped heritage location(s) in this state: Group of Monuments at Pattadakal.",
+      "tags": [
+        "Group of Monuments at Pattadakal"
+      ],
+      "keywords": [
+        "group of monuments at pattadakal"
+      ],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "State overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-30": {
+      "primaryCategoryId": "cultural",
+      "summary": "Mapped heritage location(s) in this state: Churches and Convents of Goa.",
+      "tags": [
+        "Churches and Convents of Goa"
+      ],
+      "keywords": [
+        "churches and convents of goa"
+      ],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "State overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-31": {
+      "primaryCategoryId": "cultural",
+      "summary": "No inscribed UNESCO World Heritage Site plotted in this state/UT yet.",
+      "tags": [],
+      "keywords": [],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "National overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-32": {
+      "primaryCategoryId": "natural",
+      "summary": "Mapped heritage location(s) in this state: Western Ghats (Periyar / Kerala cluster).",
+      "tags": [
+        "Western Ghats (Periyar / Kerala cluster)"
+      ],
+      "keywords": [
+        "western ghats (periyar / kerala cluster)"
+      ],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "State overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-33": {
+      "primaryCategoryId": "cultural",
+      "summary": "Mapped heritage location(s) in this state: Group of Monuments at Mahabalipuram.",
+      "tags": [
+        "Group of Monuments at Mahabalipuram"
+      ],
+      "keywords": [
+        "group of monuments at mahabalipuram"
+      ],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "State overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-34": {
+      "primaryCategoryId": "cultural",
+      "summary": "No inscribed UNESCO World Heritage Site plotted in this state/UT yet.",
+      "tags": [],
+      "keywords": [],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "National overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-35": {
+      "primaryCategoryId": "cultural",
+      "summary": "No inscribed UNESCO World Heritage Site plotted in this state/UT yet.",
+      "tags": [],
+      "keywords": [],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "National overview",
+          "confidence": "medium"
+        }
+      ]
+    },
+    "IN-99": {
+      "primaryCategoryId": "cultural",
+      "summary": "No inscribed UNESCO World Heritage Site plotted in this state/UT yet.",
+      "tags": [],
+      "keywords": [],
+      "details": {},
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "National overview",
+          "confidence": "medium"
+        }
+      ]
+    }
+  },
+  "records": {
+    "IN-02-026": {
+      "primaryCategoryId": "natural",
+      "summary": "Great Himalayan National Park Conservation Area (2014): High-altitude temperate and alpine sanctuary in Kullu district.",
+      "tags": [
+        "Great Himalayan National Park Conservation Area"
+      ],
+      "keywords": [
+        "great himalayan national park conservation area"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Great Himalayan National Park Conservation Area",
+        "inscriptionYears": "2014",
+        "categories": "natural"
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-02-026",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Butterflies_in_GHNP-2.jpg/960px-Butterflies_in_GHNP-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Butterflies_in_GHNP-2.jpg",
+          "creator": "Ankitwadhwa10",
+          "caption": "Great Himalayan National Park Conservation Area",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Ankitwadhwa10 via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-02-033": {
+      "primaryCategoryId": "cultural",
+      "summary": "Mountain Railways of India (Kalka–Shimla) (2008): 1903 narrow-gauge alpine railway linking Kalka to Shimla inscribed in 2008.",
+      "tags": [
+        "Mountain Railways of India (Kalka–Shimla)"
+      ],
+      "keywords": [
+        "mountain railways of india (kalka–shimla)"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Mountain Railways of India (Kalka–Shimla)",
+        "inscriptionYears": "2008",
+        "categories": "cultural",
+        "historyAndLegend": "The Mountain railways of India refer to railway lines operating in the mountainous regions of India. These include narrow-gauge railways that connect to select hill stations, and some of the broad-gauge lines running across mountainous terrain."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-02-033",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Darjeeling%2C_India%2C_Darjeeling_Himalayan_Railway%2C_Mountain_railways_of_India.jpg/960px-Darjeeling%2C_India%2C_Darjeeling_Himalayan_Railway%2C_Mountain_railways_of_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Darjeeling,_India,_Darjeeling_Himalayan_Railway,_Mountain_railways_of_India.jpg",
+          "creator": "Vyacheslav Argenberg",
+          "caption": "Mountain Railways of India (Kalka–Shimla)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Vyacheslav Argenberg via Wikimedia Commons (CC-BY-4.0)",
+            "shareAlikeRequired": false
+          }
+        }
+      ]
+    },
+    "IN-04-055": {
+      "primaryCategoryId": "cultural",
+      "summary": "The Architectural Work of Le Corbusier (Capitol Complex) (2016): Modernist civic complex in Chandigarh (transnational serial inscription).",
+      "tags": [
+        "The Architectural Work of Le Corbusier (Capitol Complex)"
+      ],
+      "keywords": [
+        "the architectural work of le corbusier (capitol complex)"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "The Architectural Work of Le Corbusier (Capitol Complex)",
+        "inscriptionYears": "2016",
+        "categories": "cultural",
+        "historyAndLegend": "The Architectural Work of Le Corbusier is a World Heritage Site consisting of a selection of 17 building projects in seven countries by the Franco-Swiss architect Le Corbusier. These sites demonstrate how modern movement architecture was applied to respond to the needs of society and show the global reach of an archite"
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-05-057": {
+      "primaryCategoryId": "natural",
+      "summary": "Nanda Devi and Valley of Flowers National Parks (1988): High-altitude Himalayan biosphere expanded in 2005 to include the alpine Valley of Flowers.",
+      "tags": [
+        "Nanda Devi and Valley of Flowers National Parks"
+      ],
+      "keywords": [
+        "nanda devi and valley of flowers national parks"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Nanda Devi and Valley of Flowers National Parks",
+        "inscriptionYears": "1988",
+        "categories": "natural",
+        "historyAndLegend": "The Nanda Devi National Park and Valley of Flowers National Parks is a UNESCO World Heritage Site in Uttarakhand, India. It possesses of two core areas about 20 km apart, made up by the Nanda Devi National Park and the Valley of Flowers National Park, plus an encompassing Combined Buffer Zone."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-05-057",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Flowers_Blossom_at_Nanda_Devi_Valley_of_flowers_National_Park_and_Hemkund_Sahib%2C_India_in_The_month_of_May_and_June.jpg/960px-Flowers_Blossom_at_Nanda_Devi_Valley_of_flowers_National_Park_and_Hemkund_Sahib%2C_India_in_The_month_of_May_and_June.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flowers_Blossom_at_Nanda_Devi_Valley_of_flowers_National_Park_and_Hemkund_Sahib,_India_in_The_month_of_May_and_June.jpg",
+          "creator": "Naresh Chandra",
+          "caption": "Nanda Devi and Valley of Flowers National Parks",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Naresh Chandra via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-07-091": {
+      "primaryCategoryId": "cultural",
+      "summary": "Red Fort Complex (2007): Shah Jahan's 17th-century Mughal palace fortress of Shahjahanabad in Old Delhi.",
+      "tags": [
+        "Red Fort Complex"
+      ],
+      "keywords": [
+        "red fort complex"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Red Fort Complex",
+        "inscriptionYears": "2007",
+        "categories": "cultural",
+        "historyAndLegend": "The Red Fort is a historic Mughal fort located in the Old Delhi area of Delhi, India. Serving as the main residence of the Mughal emperors, it was commissioned by Emperor Shah Jahan on the 12th of May 1639; the fort was constructed following his decision to shift the Mughal capital from Agra to Delhi."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07-094": {
+      "primaryCategoryId": "cultural",
+      "summary": "Humayun's Tomb (1993): 1570 charbagh garden tomb pioneering monumental Mughal tomb architecture.",
+      "tags": [
+        "Humayun's Tomb"
+      ],
+      "keywords": [
+        "humayun's tomb"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Humayun's Tomb",
+        "inscriptionYears": "1993",
+        "categories": "cultural",
+        "historyAndLegend": "Humayun's tomb is the tomb of the Mughal Emperor Humayun located in Delhi, India. The tomb was commissioned by Humayun's first wife and chief consort, Empress Bega Begum, under her patronage in 1558, and designed by the Persian architects Mirak Mirza Ghiyas and his son, Sayyid Muhammad, whom she personally chose."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-07-098": {
+      "primaryCategoryId": "cultural",
+      "summary": "Qutb Minar and its Monuments (1993): 72.5m victory minaret, Quwwat-ul-Islam Mosque, and Gupta-era Iron Pillar at Mehrauli.",
+      "tags": [
+        "Qutb Minar and its Monuments"
+      ],
+      "keywords": [
+        "qutb minar and its monuments"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Qutb Minar and its Monuments",
+        "inscriptionYears": "1993",
+        "categories": "cultural"
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-105": {
+      "primaryCategoryId": "natural",
+      "summary": "Keoladeo National Park (1985): Historic wetland bird sanctuary hosting hundreds of resident and migratory species.",
+      "tags": [
+        "Keoladeo National Park"
+      ],
+      "keywords": [
+        "keoladeo national park"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Keoladeo National Park",
+        "inscriptionYears": "1985",
+        "categories": "natural",
+        "historyAndLegend": "Keoladeo National Park, or Keoladeo Ghana National Park, is a national park in Rajasthan, India. The national park hosts thousands of native, resident and migratory birds, especially during the winter season, when many different species fly to the Indian subcontinent to escape harsh winters further north in Eurasia."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-08-105",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg/960px-004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg",
+          "creator": "Giles Laurent",
+          "caption": "Keoladeo National Park",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Giles Laurent via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-08-108": {
+      "primaryCategoryId": "cultural",
+      "summary": "Hill Forts of Rajasthan (Ranthambore Fort) (2013): Strategic hill fortress inside Ranthambore; part of the 6-fort serial inscription.",
+      "tags": [
+        "Hill Forts of Rajasthan (Ranthambore Fort)"
+      ],
+      "keywords": [
+        "hill forts of rajasthan (ranthambore fort)"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Hill Forts of Rajasthan (Ranthambore Fort)",
+        "inscriptionYears": "2013",
+        "categories": "cultural",
+        "historyAndLegend": "The Hill Forts of Rajasthan are a group of six historic forts located across Rajasthan state in northwestern India. They have been clustered as a series and designated as a UNESCO World Heritage Site in 2013."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-110": {
+      "primaryCategoryId": "cultural",
+      "summary": "The Jantar Mantar, Jaipur (2010): 18th-century astronomical observatory with the world's largest stone sundial. Jaipur City (2019): 1727 planned Pink City designed by Vidyadhar Bhattacharya on Vastu principles. Hill Forts of Rajasthan (Amber Fort) (2013): Part of the 6-fort serial UNESCO Hill Forts of Rajasthan inscription.",
+      "tags": [
+        "The Jantar Mantar, Jaipur",
+        "Jaipur City",
+        "Hill Forts of Rajasthan (Amber Fort)"
+      ],
+      "keywords": [
+        "the jantar mantar, jaipur",
+        "jaipur city",
+        "hill forts of rajasthan (amber fort)"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 3,
+        "unescoSites": "The Jantar Mantar, Jaipur; Jaipur City; Hill Forts of Rajasthan (Amber Fort)",
+        "inscriptionYears": "2010, 2013, 2019",
+        "categories": "cultural",
+        "historyAndLegend": "The Jantar Mantar is a collection of 19 astronomical instruments built by the Rajput king Sawai Jai Singh, the founder of Jaipur, Rajasthan, India. The monument was completed in 1734."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-114": {
+      "primaryCategoryId": "cultural",
+      "summary": "Hill Forts of Rajasthan (Jaisalmer Fort) (2013): Living golden sandstone desert fort; part of the 6-fort serial inscription.",
+      "tags": [
+        "Hill Forts of Rajasthan (Jaisalmer Fort)"
+      ],
+      "keywords": [
+        "hill forts of rajasthan (jaisalmer fort)"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Hill Forts of Rajasthan (Jaisalmer Fort)",
+        "inscriptionYears": "2013",
+        "categories": "cultural",
+        "historyAndLegend": "The Hill Forts of Rajasthan are a group of six historic forts located across Rajasthan state in northwestern India. They have been clustered as a series and designated as a UNESCO World Heritage Site in 2013."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-08-123": {
+      "primaryCategoryId": "cultural",
+      "summary": "Hill Forts of Rajasthan (Kumbhalgarh Fort) (2013): Mewar fortress with 36 km defensive walls; part of the 6-fort serial inscription.",
+      "tags": [
+        "Hill Forts of Rajasthan (Kumbhalgarh Fort)"
+      ],
+      "keywords": [
+        "hill forts of rajasthan (kumbhalgarh fort)"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Hill Forts of Rajasthan (Kumbhalgarh Fort)",
+        "inscriptionYears": "2013",
+        "categories": "cultural",
+        "historyAndLegend": "The Hill Forts of Rajasthan are a group of six historic forts located across Rajasthan state in northwestern India. They have been clustered as a series and designated as a UNESCO World Heritage Site in 2013."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-08-123",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Wall_of_Amber_fort.jpg/960px-Wall_of_Amber_fort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wall_of_Amber_fort.jpg",
+          "creator": "CR Shelare",
+          "caption": "Hill Forts of Rajasthan (Kumbhalgarh Fort)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "CR Shelare via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-08-126": {
+      "primaryCategoryId": "cultural",
+      "summary": "Hill Forts of Rajasthan (Chittorgarh Fort) (2013): India's largest fort complex; part of the 6-fort serial UNESCO inscription.",
+      "tags": [
+        "Hill Forts of Rajasthan (Chittorgarh Fort)"
+      ],
+      "keywords": [
+        "hill forts of rajasthan (chittorgarh fort)"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Hill Forts of Rajasthan (Chittorgarh Fort)",
+        "inscriptionYears": "2013",
+        "categories": "cultural",
+        "historyAndLegend": "The Hill Forts of Rajasthan are a group of six historic forts located across Rajasthan state in northwestern India. They have been clustered as a series and designated as a UNESCO World Heritage Site in 2013."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-08-126",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Wall_of_Amber_fort.jpg/960px-Wall_of_Amber_fort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wall_of_Amber_fort.jpg",
+          "creator": "CR Shelare",
+          "caption": "Hill Forts of Rajasthan (Chittorgarh Fort)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "CR Shelare via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-08-129": {
+      "primaryCategoryId": "cultural",
+      "summary": "Hill Forts of Rajasthan (Gagron Fort) (2013): Hill-and-water fort surrounded by rivers; part of the 6-fort serial inscription.",
+      "tags": [
+        "Hill Forts of Rajasthan (Gagron Fort)"
+      ],
+      "keywords": [
+        "hill forts of rajasthan (gagron fort)"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Hill Forts of Rajasthan (Gagron Fort)",
+        "inscriptionYears": "2013",
+        "categories": "cultural",
+        "historyAndLegend": "The Hill Forts of Rajasthan are a group of six historic forts located across Rajasthan state in northwestern India. They have been clustered as a series and designated as a UNESCO World Heritage Site in 2013."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-08-129",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Wall_of_Amber_fort.jpg/960px-Wall_of_Amber_fort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wall_of_Amber_fort.jpg",
+          "creator": "CR Shelare",
+          "caption": "Hill Forts of Rajasthan (Gagron Fort)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "CR Shelare via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-09-146": {
+      "primaryCategoryId": "cultural",
+      "summary": "Agra Fort (1983): 16th-century Mughal red-sandstone fortress and imperial city along the Yamuna. Taj Mahal (1983): White-marble Mughal mausoleum built by Shah Jahan for Mumtaz Mahal (1631–1648). Fatehpur Sikri (1986): Akbar's fortified Mughal capital uniting Persian, Rajput, and Sultanate architecture.",
+      "tags": [
+        "Agra Fort",
+        "Taj Mahal",
+        "Fatehpur Sikri"
+      ],
+      "keywords": [
+        "agra fort",
+        "taj mahal",
+        "fatehpur sikri"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 3,
+        "unescoSites": "Agra Fort; Taj Mahal; Fatehpur Sikri",
+        "inscriptionYears": "1983, 1986",
+        "categories": "cultural",
+        "historyAndLegend": "Agra Fort, also known as the Red Fort of Agra (Lal-Qila) or Qila-i-Akbari, is a historic fort in the city of Agra in Uttar Pradesh, India. A brick fortification on the site, noted as early as 1080 and later known as Badalgarh, was extensively rebuilt in red sandstone by the Mughal emperor Akbar from 1565 to 1573."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-09-146",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/20191204_Diwan-i-Khas%2C_Agra_Fort_0945_6642.jpg/960px-20191204_Diwan-i-Khas%2C_Agra_Fort_0945_6642.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20191204_Diwan-i-Khas,_Agra_Fort_0945_6642.jpg",
+          "creator": "Jakub Hałun",
+          "caption": "Agra Fort",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Jakub Hałun via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-09-197": {
+      "primaryCategoryId": "cultural",
+      "summary": "Ancient Buddhist Site of Sarnath (2026): India's 45th UNESCO site (July 25, 2026): Chaukhandi Stupa and Archaeological Remains incl. Dhamek & Dharmarajika Stupas.",
+      "tags": [
+        "Ancient Buddhist Site of Sarnath"
+      ],
+      "keywords": [
+        "ancient buddhist site of sarnath"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Ancient Buddhist Site of Sarnath",
+        "inscriptionYears": "2026",
+        "categories": "cultural"
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-09-197",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Buddhist_site_of_Sarnath_Map.jpg/960px-Buddhist_site_of_Sarnath_Map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buddhist_site_of_Sarnath_Map.jpg",
+          "creator": "Grusantigone",
+          "caption": "Ancient Buddhist Site of Sarnath",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Grusantigone via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-10-229": {
+      "primaryCategoryId": "cultural",
+      "summary": "Archaeological Site of Nalanda Mahavihara (2016): Ancient residential monastic university flourishing from the 5th to 12th century CE.",
+      "tags": [
+        "Archaeological Site of Nalanda Mahavihara"
+      ],
+      "keywords": [
+        "archaeological site of nalanda mahavihara"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Archaeological Site of Nalanda Mahavihara",
+        "inscriptionYears": "2016",
+        "categories": "cultural"
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-10-236": {
+      "primaryCategoryId": "cultural",
+      "summary": "Mahabodhi Temple Complex at Bodh Gaya (2002): Sacred Buddhist site marking where Siddhartha Gautama attained enlightenment.",
+      "tags": [
+        "Mahabodhi Temple Complex at Bodh Gaya"
+      ],
+      "keywords": [
+        "mahabodhi temple complex at bodh gaya"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Mahabodhi Temple Complex at Bodh Gaya",
+        "inscriptionYears": "2002",
+        "categories": "cultural",
+        "historyAndLegend": "The Mahabodhi Temple or the Mahābodhi Mahāvihāra, is a restored Buddhist temple in Bodh Gaya, Bihar, India, marking the location where the Buddha is said to have attained enlightenment, according to the Buddhist faith. A UNESCO World Heritage Site, the site contains a tree believed to be a descendant of the Bodhi Tree "
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-11-241": {
+      "primaryCategoryId": "mixed",
+      "summary": "Khangchendzonga National Park (2016): India's sole Mixed UNESCO site linking sacred Lepcha/Buddhist mythology with Mt. Khangchendzonga.",
+      "tags": [
+        "Khangchendzonga National Park"
+      ],
+      "keywords": [
+        "khangchendzonga national park"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Khangchendzonga National Park",
+        "inscriptionYears": "2016",
+        "categories": "mixed",
+        "historyAndLegend": "Khangchendzonga National Park is a national park and part of the Khangchendzonga Biosphere Reserve in Sikkim, India. It was inscribed to the UNESCO World Heritage Sites list in July 2016, becoming the first \"Mixed Heritage\" site of India."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-11-241",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Himalayan_Cutia_Khangchendzonga_National_Park_West_Sikkim_India_29.10.2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himalayan_Cutia_Khangchendzonga_National_Park_West_Sikkim_India_29.10.2015.jpg",
+          "creator": "Dibyendu Ash",
+          "caption": "Khangchendzonga National Park",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Dibyendu Ash via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-18-303": {
+      "primaryCategoryId": "natural",
+      "summary": "Manas Wildlife Sanctuary (1985): Eastern Himalayan foothill sanctuary rich in rare endemic wildlife (spans five districts).",
+      "tags": [
+        "Manas Wildlife Sanctuary"
+      ],
+      "keywords": [
+        "manas wildlife sanctuary"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Manas Wildlife Sanctuary",
+        "inscriptionYears": "1985",
+        "categories": "natural",
+        "historyAndLegend": "Manas National Park is a national park, Project Tiger reserve, and an elephant reserve in Assam, India. Located in the Himalayan foothills, it borders the Royal Manas National Park in Bhutan."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-18-305": {
+      "primaryCategoryId": "natural",
+      "summary": "Kaziranga National Park (Nagaon sector) (1985): Western range of Kaziranga spanning Nagaon district.",
+      "tags": [
+        "Kaziranga National Park (Nagaon sector)"
+      ],
+      "keywords": [
+        "kaziranga national park (nagaon sector)"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Kaziranga National Park (Nagaon sector)",
+        "inscriptionYears": "1985",
+        "categories": "natural",
+        "historyAndLegend": "Kaziranga National Park is a national park and World Heritage Site in the Golaghat, Sonitpur, Biswanath and Nagaon districts of the Indian state of Assam. Located on the edge of the Brahmaputra River, it encompasses dense tropical moist broadleaf forests interspersed with tall elephant grass and marshland surrounding n"
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-18-305",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Asian_Barred_Owlet_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_01.jpg/960px-Asian_Barred_Owlet_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asian_Barred_Owlet_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_01.jpg",
+          "creator": "Tisha Mukherjee",
+          "caption": "Kaziranga National Park (Nagaon sector)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Tisha Mukherjee via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-18-311": {
+      "primaryCategoryId": "cultural",
+      "summary": "Moidams – Mound-Burial System of the Ahom Dynasty (2024): Royal vaulted earthen burial mounds of the Ahom dynasty in Charaideo (modern Charaideo).",
+      "tags": [
+        "Moidams – Mound-Burial System of the Ahom Dynasty"
+      ],
+      "keywords": [
+        "moidams – mound-burial system of the ahom dynasty"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Moidams – Mound-Burial System of the Ahom Dynasty",
+        "inscriptionYears": "2024",
+        "categories": "cultural"
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-18-311",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Charaideo_Moidams_photo%2CAssam.jpg/960px-Charaideo_Moidams_photo%2CAssam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charaideo_Moidams_photo,Assam.jpg",
+          "creator": "Sarangakrishnachetia",
+          "caption": "Moidams – Mound-Burial System of the Ahom Dynasty",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Sarangakrishnachetia via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-18-313": {
+      "primaryCategoryId": "natural",
+      "summary": "Kaziranga National Park (1985): Floodplain grassland biosphere sheltering the world's largest population of greater one-horned rhinoceros.",
+      "tags": [
+        "Kaziranga National Park"
+      ],
+      "keywords": [
+        "kaziranga national park"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Kaziranga National Park",
+        "inscriptionYears": "1985",
+        "categories": "natural",
+        "historyAndLegend": "Kaziranga National Park is a national park and World Heritage Site in the Golaghat, Sonitpur, Biswanath and Nagaon districts of the Indian state of Assam. Located on the edge of the Brahmaputra River, it encompasses dense tropical moist broadleaf forests interspersed with tall elephant grass and marshland surrounding n"
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-18-313",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Asian_Barred_Owlet_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_01.jpg/960px-Asian_Barred_Owlet_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asian_Barred_Owlet_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_01.jpg",
+          "creator": "Tisha Mukherjee",
+          "caption": "Kaziranga National Park",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Tisha Mukherjee via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-19-327": {
+      "primaryCategoryId": "cultural",
+      "summary": "Mountain Railways of India (Darjeeling Himalayan) (1999): Narrow-gauge Himalayan heritage railway inscribed in 1999.",
+      "tags": [
+        "Mountain Railways of India (Darjeeling Himalayan)"
+      ],
+      "keywords": [
+        "mountain railways of india (darjeeling himalayan)"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Mountain Railways of India (Darjeeling Himalayan)",
+        "inscriptionYears": "1999",
+        "categories": "cultural",
+        "historyAndLegend": "The Mountain railways of India refer to railway lines operating in the mountainous regions of India. These include narrow-gauge railways that connect to select hill stations, and some of the broad-gauge lines running across mountainous terrain."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-19-327",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Darjeeling%2C_India%2C_Darjeeling_Himalayan_Railway%2C_Mountain_railways_of_India.jpg/960px-Darjeeling%2C_India%2C_Darjeeling_Himalayan_Railway%2C_Mountain_railways_of_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Darjeeling,_India,_Darjeeling_Himalayan_Railway,_Mountain_railways_of_India.jpg",
+          "creator": "Vyacheslav Argenberg",
+          "caption": "Mountain Railways of India (Darjeeling Himalayan)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Vyacheslav Argenberg via Wikimedia Commons (CC-BY-4.0)",
+            "shareAlikeRequired": false
+          }
+        }
+      ]
+    },
+    "IN-19-334": {
+      "primaryCategoryId": "cultural",
+      "summary": "Santiniketan (2023): Rabindranath Tagore's open-air university town and cultural sanctuary in Birbhum.",
+      "tags": [
+        "Santiniketan"
+      ],
+      "keywords": [
+        "santiniketan"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Santiniketan",
+        "inscriptionYears": "2023",
+        "categories": "cultural",
+        "historyAndLegend": "Santiniketan is a neighbourhood of Bolpur town in the Bolpur subdivision of Birbhum district in West Bengal, India, approximately 152 km north of Kolkata. It was established by Debendranath Tagore, and later expanded by his son, Rabindranath Tagore whose vision became what is now a university town with the creation of "
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-19-334",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Illuminated_tree-Santiniketan-West_Bengal-MA11.jpg/960px-Illuminated_tree-Santiniketan-West_Bengal-MA11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Illuminated_tree-Santiniketan-West_Bengal-MA11.jpg",
+          "creator": "Rajeeb Dutta",
+          "caption": "Santiniketan",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Rajeeb Dutta via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-19-343": {
+      "primaryCategoryId": "natural",
+      "summary": "Sundarbans National Park (1987): World's largest tidal halophytic mangrove forest and Royal Bengal tiger habitat.",
+      "tags": [
+        "Sundarbans National Park"
+      ],
+      "keywords": [
+        "sundarbans national park"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Sundarbans National Park",
+        "inscriptionYears": "1987",
+        "categories": "natural",
+        "historyAndLegend": "Sundarbans National Park is a national park in West Bengal, India, and core part of tiger reserve and biosphere reserve. It is part of the Sundarbans on the Ganges Delta and adjacent to the Sundarban Reserve Forest in Bangladesh."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-21-387": {
+      "primaryCategoryId": "cultural",
+      "summary": "Sun Temple, Konark (1984): 13th-century Kalinga sandstone chariot temple of Surya with 24 sculpted stone wheels.",
+      "tags": [
+        "Sun Temple, Konark"
+      ],
+      "keywords": [
+        "sun temple, konark"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Sun Temple, Konark",
+        "inscriptionYears": "1984",
+        "categories": "cultural"
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-21-387",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/13th_Century_sculptures_at_Konark_Sun_Temple_Puri_district%2C_Odisha%2C_India.jpg/960px-13th_Century_sculptures_at_Konark_Sun_Temple_Puri_district%2C_Odisha%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:13th_Century_sculptures_at_Konark_Sun_Temple_Puri_district,_Odisha,_India.jpg",
+          "creator": "Joydeep",
+          "caption": "Sun Temple, Konark",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Joydeep via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-23-425": {
+      "primaryCategoryId": "cultural",
+      "summary": "Khajuraho Group of Monuments (1986): Chandela dynasty Hindu and Jain temples celebrated for Nagara spires and narrative sculpture.",
+      "tags": [
+        "Khajuraho Group of Monuments"
+      ],
+      "keywords": [
+        "khajuraho group of monuments"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Khajuraho Group of Monuments",
+        "inscriptionYears": "1986",
+        "categories": "cultural",
+        "historyAndLegend": "The Khajuraho Group of Monuments are a group of Hindu and Digambara Jain temples in Chhatarpur district, Madhya Pradesh, India. They are about 46 km from Chhatarpur city, the district headquarters, 283 km from Gwalior, 175 kilometres (109 mi) southeast of Jhansi, 10 kilometres (6.2 mi) from Khajwa and 9 kilometres (5.6"
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-23-425",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Khajuraho_group_of_monuments_3.jpg/960px-Khajuraho_group_of_monuments_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khajuraho_group_of_monuments_3.jpg",
+          "creator": "Dudva",
+          "caption": "Khajuraho Group of Monuments",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC0-1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attribution": "Dudva via Wikimedia Commons (CC0-1.0)",
+            "shareAlikeRequired": false
+          }
+        }
+      ]
+    },
+    "IN-23-446": {
+      "primaryCategoryId": "cultural",
+      "summary": "Buddhist Monuments at Sanchi (1989): Great Stupa commissioned by Ashoka (3rd c. BCE) with intricately carved toranas. Rock Shelters of Bhimbetka (2003): Paleolithic and Mesolithic rock-art shelters spanning 10,000+ years of human expression.",
+      "tags": [
+        "Buddhist Monuments at Sanchi",
+        "Rock Shelters of Bhimbetka"
+      ],
+      "keywords": [
+        "buddhist monuments at sanchi",
+        "rock shelters of bhimbetka"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 2,
+        "unescoSites": "Buddhist Monuments at Sanchi; Rock Shelters of Bhimbetka",
+        "inscriptionYears": "1989, 2003",
+        "categories": "cultural",
+        "historyAndLegend": "Sanchi Stupa is a Buddhist complex, famous for its Great Stupa, on a hilltop at Sanchi Town in Raisen District of the State of Madhya Pradesh, India. It is located about 23 kilometres from Raisen town, the district headquarters and 46 kilometres (29 mi) northeast of Bhopal, capital of Madhya Pradesh."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-468": {
+      "primaryCategoryId": "cultural",
+      "summary": "Dholavira: a Harappan City (2021): Bronze Age Indus Valley metropolis featuring monumental reservoirs and water-harvesting.",
+      "tags": [
+        "Dholavira: a Harappan City"
+      ],
+      "keywords": [
+        "dholavira: a harappan city"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Dholavira: a Harappan City",
+        "inscriptionYears": "2021",
+        "categories": "cultural"
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-470": {
+      "primaryCategoryId": "cultural",
+      "summary": "Rani-ki-Vav (the Queen's Stepwell) (2014): 11th-century inverted temple stepwell built by Queen Udayamati along the Saraswati.",
+      "tags": [
+        "Rani-ki-Vav (the Queen's Stepwell)"
+      ],
+      "keywords": [
+        "rani-ki-vav (the queen's stepwell)"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Rani-ki-Vav (the Queen's Stepwell)",
+        "inscriptionYears": "2014",
+        "categories": "cultural"
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-474": {
+      "primaryCategoryId": "cultural",
+      "summary": "Historic City of Ahmadabad (2017): India's first UNESCO World Heritage City with historic pols and carved wooden architecture.",
+      "tags": [
+        "Historic City of Ahmadabad"
+      ],
+      "keywords": [
+        "historic city of ahmadabad"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Historic City of Ahmadabad",
+        "inscriptionYears": "2017",
+        "categories": "cultural",
+        "historyAndLegend": "The Historic City of Ahmadabad or Old Ahmedabad, the walled city of Ahmedabad in India, was founded by Ahmad Shah I of the Gujarat Sultanate in 1411. It remained the capital of the state of Gujarat for six centuries and later became the important political and commercial centre of Gujarat."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-24-484": {
+      "primaryCategoryId": "cultural",
+      "summary": "Champaner-Pavagadh Archaeological Park (2004): 16th-century Gujarat Sultanate capital alongside hilltop Hindu shrines.",
+      "tags": [
+        "Champaner-Pavagadh Archaeological Park"
+      ],
+      "keywords": [
+        "champaner-pavagadh archaeological park"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Champaner-Pavagadh Archaeological Park",
+        "inscriptionYears": "2004",
+        "categories": "cultural",
+        "historyAndLegend": "Champaner-Pavagadh Archaeological Park, a UNESCO World Heritage Site, is located in Panchmahal district in Gujarat, India. It is centered around the historic city of Champaner, which was founded by Vanraj Chavda, the most prominent king of the Chavda Dynasty, in the eighth century."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-24-484",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Helical_Stepped_Well_-_Champaner-Pavagadh_Archaeological_Park_-_Gujarat_-_DSC004.jpg/960px-Helical_Stepped_Well_-_Champaner-Pavagadh_Archaeological_Park_-_Gujarat_-_DSC004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Helical_Stepped_Well_-_Champaner-Pavagadh_Archaeological_Park_-_Gujarat_-_DSC004.jpg",
+          "creator": "Snehrashmi",
+          "caption": "Champaner-Pavagadh Archaeological Park",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Snehrashmi via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-27-515": {
+      "primaryCategoryId": "cultural",
+      "summary": "Ajanta Caves (1983): 29 rock-cut Buddhist cave monuments (2nd c. BCE–6th c. CE) famed for murals and frescoes. Ellora Caves (1983): 34 Buddhist, Hindu, and Jain rock-cut temples anchored by the monolithic Kailasa Temple.",
+      "tags": [
+        "Ajanta Caves",
+        "Ellora Caves"
+      ],
+      "keywords": [
+        "ajanta caves",
+        "ellora caves"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 2,
+        "unescoSites": "Ajanta Caves; Ellora Caves",
+        "inscriptionYears": "1983",
+        "categories": "cultural",
+        "historyAndLegend": "The Ajanta Caves are 30 rock-cut Buddhist cave monuments dating from the second century BCE to about 480 CE in Aurangabad district of Maharashtra state in India. Ajanta Caves are a UNESCO World Heritage Site."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-27-515",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Ajanta_caves_panorama_2010.jpg/960px-Ajanta_caves_panorama_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ajanta_caves_panorama_2010.jpg",
+          "creator": "Marcin Białek",
+          "caption": "Ajanta Caves",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Marcin Białek via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-27-516": {
+      "primaryCategoryId": "cultural",
+      "summary": "Maratha Military Landscapes (Salher) (2025): Serial inscription of 12 forts (2025): highest fort in the Sahyadris (1672 battle).",
+      "tags": [
+        "Maratha Military Landscapes (Salher)"
+      ],
+      "keywords": [
+        "maratha military landscapes (salher)"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Maratha Military Landscapes (Salher)",
+        "inscriptionYears": "2025",
+        "categories": "cultural"
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-27-516",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg",
+          "creator": "Jigyasa kakwani",
+          "caption": "Maratha Military Landscapes (Salher)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jigyasa kakwani via Wikimedia Commons (CC-BY-4.0)",
+            "shareAlikeRequired": false
+          }
+        }
+      ]
+    },
+    "IN-27-519": {
+      "primaryCategoryId": "cultural",
+      "summary": "Elephanta Caves (1987): Rock-cut Shaiva cave sculptures including the colossal Trimurti in Mumbai Harbour. Chhatrapati Shivaji Terminus (2004): 1888 Victorian Gothic Revival railway station blending Indian architectural motifs. Victorian Gothic and Art Deco Ensembles of Mumbai (2018): Civic ensemble across Oval Maidan linking 19th-century Gothic and 20th-century Art Deco.",
+      "tags": [
+        "Elephanta Caves",
+        "Chhatrapati Shivaji Terminus",
+        "Victorian Gothic and Art Deco Ensembles of Mumbai"
+      ],
+      "keywords": [
+        "elephanta caves",
+        "chhatrapati shivaji terminus",
+        "victorian gothic and art deco ensembles of mumbai"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 3,
+        "unescoSites": "Elephanta Caves; Chhatrapati Shivaji Terminus; Victorian Gothic and Art Deco Ensembles of Mumbai",
+        "inscriptionYears": "1987, 2004, 2018",
+        "categories": "cultural",
+        "historyAndLegend": "The Elephanta Caves form a collection of cave temples predominantly dedicated to the Hindu god Shiva; UNESCO has designated them as a World Heritage Site. They are located on Elephanta Island, or Gharapuri, in Mumbai Harbour, 10 kilometres (6.2 mi) east of Mumbai in the Indian state of Maharashtra."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-27-519",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Elephanta_Caves%2C_India.jpg/960px-Elephanta_Caves%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elephanta_Caves,_India.jpg",
+          "creator": "Vyacheslav Argenberg",
+          "caption": "Elephanta Caves",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Vyacheslav Argenberg via Wikimedia Commons (CC-BY-4.0)",
+            "shareAlikeRequired": false
+          }
+        }
+      ]
+    },
+    "IN-27-520": {
+      "primaryCategoryId": "cultural",
+      "summary": "Maratha Military Landscapes (Raigad & Khanderi) (2025): Serial inscription of 12 forts (2025): Raigad imperial capital and Khanderi sea fort.",
+      "tags": [
+        "Maratha Military Landscapes (Raigad & Khanderi)"
+      ],
+      "keywords": [
+        "maratha military landscapes (raigad & khanderi)"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Maratha Military Landscapes (Raigad & Khanderi)",
+        "inscriptionYears": "2025",
+        "categories": "cultural"
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-27-520",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg",
+          "creator": "Jigyasa kakwani",
+          "caption": "Maratha Military Landscapes (Raigad & Khanderi)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jigyasa kakwani via Wikimedia Commons (CC-BY-4.0)",
+            "shareAlikeRequired": false
+          }
+        }
+      ]
+    },
+    "IN-27-521": {
+      "primaryCategoryId": "cultural",
+      "summary": "Maratha Military Landscapes (Rajgad, Shivneri & Lohagad) (2025): Serial inscription of 12 forts (2025): birthplace Shivneri, early capital Rajgad, and Lohagad.",
+      "tags": [
+        "Maratha Military Landscapes (Rajgad, Shivneri & Lohagad)"
+      ],
+      "keywords": [
+        "maratha military landscapes (rajgad, shivneri & lohagad)"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Maratha Military Landscapes (Rajgad, Shivneri & Lohagad)",
+        "inscriptionYears": "2025",
+        "categories": "cultural"
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-27-521",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg",
+          "creator": "Jigyasa kakwani",
+          "caption": "Maratha Military Landscapes (Rajgad, Shivneri & Lohagad)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jigyasa kakwani via Wikimedia Commons (CC-BY-4.0)",
+            "shareAlikeRequired": false
+          }
+        }
+      ]
+    },
+    "IN-27-527": {
+      "primaryCategoryId": "cultural",
+      "summary": "Maratha Military Landscapes (Pratapgad) (2025): Serial inscription of 12 forts (2025): hill fort associated with the 1659 Battle of Pratapgad.",
+      "tags": [
+        "Maratha Military Landscapes (Pratapgad)"
+      ],
+      "keywords": [
+        "maratha military landscapes (pratapgad)"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Maratha Military Landscapes (Pratapgad)",
+        "inscriptionYears": "2025",
+        "categories": "cultural"
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-27-527",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg",
+          "creator": "Jigyasa kakwani",
+          "caption": "Maratha Military Landscapes (Pratapgad)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jigyasa kakwani via Wikimedia Commons (CC-BY-4.0)",
+            "shareAlikeRequired": false
+          }
+        }
+      ]
+    },
+    "IN-27-528": {
+      "primaryCategoryId": "cultural",
+      "summary": "Maratha Military Landscapes (Suvarnadurg) (2025): Serial inscription of 12 forts (2025): island sea fort off Dapoli coast.",
+      "tags": [
+        "Maratha Military Landscapes (Suvarnadurg)"
+      ],
+      "keywords": [
+        "maratha military landscapes (suvarnadurg)"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Maratha Military Landscapes (Suvarnadurg)",
+        "inscriptionYears": "2025",
+        "categories": "cultural"
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-27-528",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg",
+          "creator": "Jigyasa kakwani",
+          "caption": "Maratha Military Landscapes (Suvarnadurg)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jigyasa kakwani via Wikimedia Commons (CC-BY-4.0)",
+            "shareAlikeRequired": false
+          }
+        }
+      ]
+    },
+    "IN-27-529": {
+      "primaryCategoryId": "cultural",
+      "summary": "Maratha Military Landscapes (Vijaydurg & Sindhudurg) (2025): Serial inscription of 12 forts (2025): twin Konkan naval sea fortresses.",
+      "tags": [
+        "Maratha Military Landscapes (Vijaydurg & Sindhudurg)"
+      ],
+      "keywords": [
+        "maratha military landscapes (vijaydurg & sindhudurg)"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Maratha Military Landscapes (Vijaydurg & Sindhudurg)",
+        "inscriptionYears": "2025",
+        "categories": "cultural"
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-27-529",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg",
+          "creator": "Jigyasa kakwani",
+          "caption": "Maratha Military Landscapes (Vijaydurg & Sindhudurg)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jigyasa kakwani via Wikimedia Commons (CC-BY-4.0)",
+            "shareAlikeRequired": false
+          }
+        }
+      ]
+    },
+    "IN-27-530": {
+      "primaryCategoryId": "cultural",
+      "summary": "Maratha Military Landscapes (Panhala) (2025): Serial inscription of 12 forts (2025): strategic Sahyadri citadel near Kolhapur.",
+      "tags": [
+        "Maratha Military Landscapes (Panhala)"
+      ],
+      "keywords": [
+        "maratha military landscapes (panhala)"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Maratha Military Landscapes (Panhala)",
+        "inscriptionYears": "2025",
+        "categories": "cultural"
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-27-530",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg",
+          "creator": "Jigyasa kakwani",
+          "caption": "Maratha Military Landscapes (Panhala)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jigyasa kakwani via Wikimedia Commons (CC-BY-4.0)",
+            "shareAlikeRequired": false
+          }
+        }
+      ]
+    },
+    "IN-28-540": {
+      "primaryCategoryId": "cultural",
+      "summary": "Kakatiya Rudreshwara (Ramappa) Temple (2021): 13th-century Kakatiya star-plan temple built with lightweight floating bricks (modern Mulugu).",
+      "tags": [
+        "Kakatiya Rudreshwara (Ramappa) Temple"
+      ],
+      "keywords": [
+        "kakatiya rudreshwara (ramappa) temple"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Kakatiya Rudreshwara (Ramappa) Temple",
+        "inscriptionYears": "2021",
+        "categories": "cultural"
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-556": {
+      "primaryCategoryId": "cultural",
+      "summary": "Group of Monuments at Pattadakal (1987): Early Chalukya coronation temple complex blending Nagara and Dravidian styles.",
+      "tags": [
+        "Group of Monuments at Pattadakal"
+      ],
+      "keywords": [
+        "group of monuments at pattadakal"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Group of Monuments at Pattadakal",
+        "inscriptionYears": "1987",
+        "categories": "cultural",
+        "historyAndLegend": "Pattadakal (Pattadakallu), also called Raktapura, is a complex of 7th and 8th century CE Hindu and Jain temples in northern Karnataka, India. Located on the west bank of the Malaprabha River in Bagalkot district, this UNESCO World Heritage Site is 23 kilometres (14 mi) from Badami and about 9.7 kilometres (6 mi) from A"
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-565": {
+      "primaryCategoryId": "cultural",
+      "summary": "Group of Monuments at Hampi (1986): Imperial ruins of the Vijayanagara Empire along the Tungabhadra (modern Vijayanagara).",
+      "tags": [
+        "Group of Monuments at Hampi"
+      ],
+      "keywords": [
+        "group of monuments at hampi"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Group of Monuments at Hampi",
+        "inscriptionYears": "1986",
+        "categories": "cultural",
+        "historyAndLegend": "Hampi or Hampe, also referred to as the Group of Monuments at Hampi, is a UNESCO World Heritage Site located in the town of Hampi in Vijayanagara district, east-central Karnataka, India. Hampi predates the Vijayanagara Empire; it is mentioned in the Ramayana and the Puranas of Hinduism as Pampa Devi Tirtha Kshetra."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-574": {
+      "primaryCategoryId": "cultural",
+      "summary": "Sacred Ensembles of the Hoysalas (Belur & Halebidu) (2023): 12th–13th c. Hoysala soapstone temples celebrated for sculptural precision.",
+      "tags": [
+        "Sacred Ensembles of the Hoysalas (Belur & Halebidu)"
+      ],
+      "keywords": [
+        "sacred ensembles of the hoysalas (belur & halebidu)"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Sacred Ensembles of the Hoysalas (Belur & Halebidu)",
+        "inscriptionYears": "2023",
+        "categories": "cultural",
+        "historyAndLegend": "The Sacred Ensembles of the Hoysalas is a group of three Hoysala-style temples in South India recognized as a World Heritage Site. These temples at Somanathapura, Belur and Halebidu, were built between the 12th and 13th centuries under the Hoysala Empire."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-29-574",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Channakeshava_Temple%2C_Belur_2026.jpg/960px-Channakeshava_Temple%2C_Belur_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Channakeshava_Temple,_Belur_2026.jpg",
+          "creator": "Basavaraj M",
+          "caption": "Sacred Ensembles of the Hoysalas (Belur & Halebidu)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Basavaraj M via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-29-576": {
+      "primaryCategoryId": "natural",
+      "summary": "Western Ghats (Kodagu / Karnataka cluster) (2012): Global biodiversity hotspot older than the Himalaya; 39+ protected clusters across MH, KA, KL, TN.",
+      "tags": [
+        "Western Ghats (Kodagu / Karnataka cluster)"
+      ],
+      "keywords": [
+        "western ghats (kodagu / karnataka cluster)"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Western Ghats (Kodagu / Karnataka cluster)",
+        "inscriptionYears": "2012",
+        "categories": "natural",
+        "historyAndLegend": "The Western Ghats, also known as the Sahyadri, is a mountain range that stretches 1,600 km (990 mi) along the west coast of India. Covering an area of 160,000 km2 (62,000 sq mi), it traverses the Indian states of Gujarat, Maharashtra, Goa, Karnataka, Kerala, and Tamil Nadu."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-29-577": {
+      "primaryCategoryId": "cultural",
+      "summary": "Sacred Ensembles of the Hoysalas (Somanathapura) (2023): Keshava Temple at Somanathapura completing the 3-temple Hoysala serial inscription.",
+      "tags": [
+        "Sacred Ensembles of the Hoysalas (Somanathapura)"
+      ],
+      "keywords": [
+        "sacred ensembles of the hoysalas (somanathapura)"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Sacred Ensembles of the Hoysalas (Somanathapura)",
+        "inscriptionYears": "2023",
+        "categories": "cultural",
+        "historyAndLegend": "The Sacred Ensembles of the Hoysalas is a group of three Hoysala-style temples in South India recognized as a World Heritage Site. These temples at Somanathapura, Belur and Halebidu, were built between the 12th and 13th centuries under the Hoysala Empire."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-29-577",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Channakeshava_Temple%2C_Belur_2026.jpg/960px-Channakeshava_Temple%2C_Belur_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Channakeshava_Temple,_Belur_2026.jpg",
+          "creator": "Basavaraj M",
+          "caption": "Sacred Ensembles of the Hoysalas (Somanathapura)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Basavaraj M via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-30-585": {
+      "primaryCategoryId": "cultural",
+      "summary": "Churches and Convents of Goa (1986): Renaissance and Baroque Christian monuments of Old Goa including Basilica of Bom Jesus.",
+      "tags": [
+        "Churches and Convents of Goa"
+      ],
+      "keywords": [
+        "churches and convents of goa"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Churches and Convents of Goa",
+        "inscriptionYears": "1986",
+        "categories": "cultural",
+        "historyAndLegend": "Churches and Convents of Goa is the name given by UNESCO to a set of religious monuments located in Goa Velha, in the state of Goa, India, which were declared a World Heritage Site in 1986."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-30-585",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Churches_and_Convents_of_Goa_vrvbgoa2k24_%282%29.jpg/960px-Churches_and_Convents_of_Goa_vrvbgoa2k24_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Churches_and_Convents_of_Goa_vrvbgoa2k24_(2).jpg",
+          "creator": "Vinayaraj",
+          "caption": "Churches and Convents of Goa",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Vinayaraj via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-32-596": {
+      "primaryCategoryId": "natural",
+      "summary": "Western Ghats (Periyar / Kerala cluster) (2012): Core Western Ghats serial reserve spanning tropical evergreen and shola forests.",
+      "tags": [
+        "Western Ghats (Periyar / Kerala cluster)"
+      ],
+      "keywords": [
+        "western ghats (periyar / kerala cluster)"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Western Ghats (Periyar / Kerala cluster)",
+        "inscriptionYears": "2012",
+        "categories": "natural",
+        "historyAndLegend": "The Western Ghats, also known as the Sahyadri, is a mountain range that stretches 1,600 km (990 mi) along the west coast of India. Covering an area of 160,000 km2 (62,000 sq mi), it traverses the Indian states of Gujarat, Maharashtra, Goa, Karnataka, Kerala, and Tamil Nadu."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-604": {
+      "primaryCategoryId": "cultural",
+      "summary": "Group of Monuments at Mahabalipuram (1984): 7th–8th c. Pallava rock-cut rathas, Shore Temple, and Descent of the Ganges relief (modern Chengalpattu).",
+      "tags": [
+        "Group of Monuments at Mahabalipuram"
+      ],
+      "keywords": [
+        "group of monuments at mahabalipuram"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Group of Monuments at Mahabalipuram",
+        "inscriptionYears": "1984",
+        "categories": "cultural",
+        "historyAndLegend": "The Group of Monuments at Mahabalipuram is a collection of 7th- and 8th-century CE religious monuments in the coastal resort town of Mahabalipuram, Tamil Nadu, India and is a UNESCO World Heritage Site. It is on the Coromandel Coast of the Bay of Bengal, about 60 kilometres (37 mi) south of Chennai."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-33-604",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Elephant_Reliefs_at_the_Group_of_Monuments_at_Mahabalipuram.jpg/960px-Elephant_Reliefs_at_the_Group_of_Monuments_at_Mahabalipuram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elephant_Reliefs_at_the_Group_of_Monuments_at_Mahabalipuram.jpg",
+          "creator": "Matthew T Rader",
+          "caption": "Group of Monuments at Mahabalipuram",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Matthew T Rader via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    },
+    "IN-33-607": {
+      "primaryCategoryId": "cultural",
+      "summary": "Maratha Military Landscapes (Gingee Fort) (2025): Serial inscription of 12 forts (2025): citadel in Tamil Nadu dubbed the Troy of the East.",
+      "tags": [
+        "Maratha Military Landscapes (Gingee Fort)"
+      ],
+      "keywords": [
+        "maratha military landscapes (gingee fort)"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Maratha Military Landscapes (Gingee Fort)",
+        "inscriptionYears": "2025",
+        "categories": "cultural"
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-33-607",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg",
+          "creator": "Jigyasa kakwani",
+          "caption": "Maratha Military Landscapes (Gingee Fort)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Jigyasa kakwani via Wikimedia Commons (CC-BY-4.0)",
+            "shareAlikeRequired": false
+          }
+        }
+      ]
+    },
+    "IN-33-611": {
+      "primaryCategoryId": "cultural",
+      "summary": "Mountain Railways of India (Nilgiri) (2005): Rack-and-pinion mountain railway in the Nilgiris inscribed in 2005.",
+      "tags": [
+        "Mountain Railways of India (Nilgiri)"
+      ],
+      "keywords": [
+        "mountain railways of india (nilgiri)"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Mountain Railways of India (Nilgiri)",
+        "inscriptionYears": "2005",
+        "categories": "cultural",
+        "historyAndLegend": "The Mountain railways of India refer to railway lines operating in the mountainous regions of India. These include narrow-gauge railways that connect to select hill stations, and some of the broad-gauge lines running across mountainous terrain."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-33-611",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Darjeeling%2C_India%2C_Darjeeling_Himalayan_Railway%2C_Mountain_railways_of_India.jpg/960px-Darjeeling%2C_India%2C_Darjeeling_Himalayan_Railway%2C_Mountain_railways_of_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Darjeeling,_India,_Darjeeling_Himalayan_Railway,_Mountain_railways_of_India.jpg",
+          "creator": "Vyacheslav Argenberg",
+          "caption": "Mountain Railways of India (Nilgiri)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "attribution": "Vyacheslav Argenberg via Wikimedia Commons (CC-BY-4.0)",
+            "shareAlikeRequired": false
+          }
+        }
+      ]
+    },
+    "IN-33-616": {
+      "primaryCategoryId": "cultural",
+      "summary": "Great Living Chola Temples (Gangaikondacholapuram) (2004): Imperial Chola temple built by Rajendra Chola I (1035 CE).",
+      "tags": [
+        "Great Living Chola Temples (Gangaikondacholapuram)"
+      ],
+      "keywords": [
+        "great living chola temples (gangaikondacholapuram)"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Great Living Chola Temples (Gangaikondacholapuram)",
+        "inscriptionYears": "2004",
+        "categories": "cultural",
+        "historyAndLegend": "The Great Living Chola Temples is a UNESCO World Heritage Site designation for a group of three Chola dynasty era Hindu temples in the Indian state of Tamil Nadu. The temple at Thanjavur was added in the list in 1987, while the other two temples were added in 2004."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ]
+    },
+    "IN-33-620": {
+      "primaryCategoryId": "cultural",
+      "summary": "Great Living Chola Temples (Brihadisvara & Airavatesvara) (1987): Chola imperial temples at Thanjavur (1987) and Darasuram (2004).",
+      "tags": [
+        "Great Living Chola Temples (Brihadisvara & Airavatesvara)"
+      ],
+      "keywords": [
+        "great living chola temples (brihadisvara & airavatesvara)"
+      ],
+      "reviewStatus": "community-verified",
+      "details": {
+        "siteCount": 1,
+        "unescoSites": "Great Living Chola Temples (Brihadisvara & Airavatesvara)",
+        "inscriptionYears": "1987",
+        "categories": "cultural",
+        "historyAndLegend": "The Great Living Chola Temples is a UNESCO World Heritage Site designation for a group of three Chola dynasty era Hindu temples in the Indian state of Tamil Nadu. The temple at Thanjavur was added in the list in 1987, while the other two temples were added in 2004."
+      },
+      "sources": [
+        {
+          "sourceId": "unesco-whc",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "asi-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        },
+        {
+          "sourceId": "pib-india",
+          "pageOrSection": "Official list / factual reference",
+          "confidence": "high"
+        }
+      ],
+      "media": [
+        {
+          "assetId": "unesco-in-33-620",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/A_collage_of_Great_living_Chola_temples_UNESCO_heritage_site.jpg/960px-A_collage_of_Great_living_Chola_temples_UNESCO_heritage_site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_collage_of_Great_living_Chola_temples_UNESCO_heritage_site.jpg",
+          "creator": "Ms Sarah Welch",
+          "caption": "Great Living Chola Temples (Brihadisvara & Airavatesvara)",
+          "mimeType": "image/jpeg",
+          "license": {
+            "licenseCode": "CC-BY-SA-4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Ms Sarah Welch via Wikimedia Commons (CC-BY-SA-4.0)",
+            "shareAlikeRequired": true
+          }
+        }
+      ]
+    }
+  }
+}

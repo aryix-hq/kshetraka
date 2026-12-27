@@ -1,0 +1,43 @@
+{
+  "id": "temples-and-shrines",
+  "domain": "temples-and-shrines",
+  "temporalMode": "evergreen",
+  "name": "Temples & Sacred Shrines of India",
+  "description": "Pan-Indian pilgrimage circuits (12 Jyotirlingas, Char Dham, Himalayan Char Dham, Pancha Bhoota Sthalams, Arupadai Veedu, Ashtavinayak) and regional Hindu, Jain, Buddhist, and Sikh sacred sites with history, legends, and folktales.",
+  "cardLayout": "thematic-landmarks",
+  "keywords": [
+    "temples",
+    "shrines",
+    "jyotirlinga",
+    "char dham",
+    "shakti peetha",
+    "pilgrimage",
+    "pancha bhoota",
+    "arupadai veedu",
+    "ashtavinayak",
+    "sacred"
+  ],
+  "licenseMetadata": {
+    "licenseCode": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kshetraka Atlas Curators (factual references: UNESCO WHC, ASI, PIB India, NCERT History)",
+    "shareAlikeRequired": false
+  },
+  "sources": [
+    {
+      "sourceId": "unesco-whc",
+      "pageOrSection": "Sacred Heritage Monuments",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "asi-india",
+      "pageOrSection": "Protected Historic Temples",
+      "confidence": "high"
+    },
+    {
+      "sourceId": "ncert-history",
+      "pageOrSection": "Temple Architecture & Pilgrimage Traditions",
+      "confidence": "high"
+    }
+  ]
+}

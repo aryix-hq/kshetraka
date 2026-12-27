@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "audioCount": 2225,
-  "externalImageCount": 144,
+  "audioCount": 2468,
+  "externalImageCount": 232,
   "localAudio": [
     {
       "path": "/audio/stories/centre-elections-1952.m4a",
@@ -5566,6 +5566,222 @@
       "mime": "audio/mp4"
     },
     {
+      "path": "/audio/stories/state-temples-and-shrines-IN-01.m4a",
+      "sha256": "8225f8b08f9fe9fe012312471397e8132fd06770759573ecd35c8f9e9c4e6e10",
+      "bytes": 42516,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-02.m4a",
+      "sha256": "94f472c1115b76090bb2b2e1d8f4bd5ff4e1cc90c33d2281a22402efb65e608c",
+      "bytes": 39733,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-03.m4a",
+      "sha256": "5cfb1b42e1a30fbdf9f738ab1a69cf45a00a0464c3a470cf5284ea15538d7e60",
+      "bytes": 37256,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-04.m4a",
+      "sha256": "9a17539b66f4ddca1bd7e797d82ace82cb82a7fa79402d190ba41956d60ca60c",
+      "bytes": 38038,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-05.m4a",
+      "sha256": "62a1f793fc1c2c12b6db70db3de18058fd63e6702ad385843d800cb83c763b25",
+      "bytes": 41752,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-06.m4a",
+      "sha256": "c22f2eec4477e72f37dbc1e0a1bacad7bdcd6ace0634b58df354d1e10bb5024b",
+      "bytes": 42541,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-07.m4a",
+      "sha256": "9499a309451fa5f8064f6616cbf71ad12d1cf23064184b36bc66c0cf2ea25e6e",
+      "bytes": 37085,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-08.m4a",
+      "sha256": "a7028039f36b8d71944b5c3936208bf4130043781c582c5f5e3b5057ccac749b",
+      "bytes": 35270,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-09.m4a",
+      "sha256": "6ba7e39998dbbd5bc0ee029c89fed5c420fd80dfffe9ef1eadb02a0e15d28603",
+      "bytes": 41894,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-10.m4a",
+      "sha256": "0700db93f5aefe53f226046951b87c5079e054c7f8a6ec1d51fe7cb101194698",
+      "bytes": 33322,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-11.m4a",
+      "sha256": "19fe23f3bd122d11fd9974db7b5e914e2dcf3acf4beeb7c773091947d9c421e1",
+      "bytes": 38248,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-12.m4a",
+      "sha256": "49242da6028a1ec6053cb4e2c46229aceb874bc6f32c27909a829bb602932f1d",
+      "bytes": 38149,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-13.m4a",
+      "sha256": "000b1699c914de9d98ae1a91dddf3cf360c60c3f9900a400e2d4ce531cdf92e8",
+      "bytes": 38279,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-14.m4a",
+      "sha256": "b5626ce0754c6207800a64ea5e3b09f790a4d51789d87faca13348f61512b465",
+      "bytes": 36267,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-15.m4a",
+      "sha256": "06a18ac6ad38af22d1f2b2dfd9dc101b0602c6c3907c7d6d5df4b096995893e0",
+      "bytes": 38390,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-16.m4a",
+      "sha256": "3768bb071c54c3a9ecc69f1b0664efd6b1a40e5ffbc16eb3a494ff2b8c9bb37d",
+      "bytes": 37295,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-17.m4a",
+      "sha256": "1948bb39ce995c81871a41e45b3fbda1bd9002adbb12c7d3889bd997af690006",
+      "bytes": 38575,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-18.m4a",
+      "sha256": "682b270958953088544c63befdb10e3ee3d6a9e899802419f2df9843fe573b15",
+      "bytes": 42347,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-19.m4a",
+      "sha256": "0122233aed2a44e507ae2843b9a20fa0ee5bde5d4a947b6e2346945825eed1c8",
+      "bytes": 29861,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-20.m4a",
+      "sha256": "f145bff1c7f84e15c7e76d26240e473fcdfbd8ed08bb10ae95a478b7fd78f3ba",
+      "bytes": 33159,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-21.m4a",
+      "sha256": "3d196469390b6edd353fe1b7a2ef48dc1f44cee9bbe4c6fa28e5a553a3415931",
+      "bytes": 34527,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-22.m4a",
+      "sha256": "2551033c27663cc4b7f6981a3bafdae515e3389f617f4dad27aa14af55ae0a79",
+      "bytes": 35468,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-23.m4a",
+      "sha256": "f7a1b5211198f324cd4ba9723be29957764a9d6a980488e1b775ea35868caf68",
+      "bytes": 33035,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-24.m4a",
+      "sha256": "d2a9af7a2ec2f3e8d20f5b4abe4cbf3207345424c84884f825edca85c4863891",
+      "bytes": 28829,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-25.m4a",
+      "sha256": "47433c9a4012b4bfe39ec92da305b2748d82f5d043ff94eed13585aeb07ab19a",
+      "bytes": 38363,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-26.m4a",
+      "sha256": "eb0b140cce60409292eefc26cd7d2cb29a4a7177850bff9bb5c3695e3c0f6284",
+      "bytes": 38587,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-27.m4a",
+      "sha256": "7099db222b3a3d08f14fbe0ef5f05939ba9f9798301621545f96f414f4fbb038",
+      "bytes": 33999,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-28.m4a",
+      "sha256": "0968d7d756524fd9e5ec2e484680ce71c4279c09b17f88535b9d8ddf44e2082b",
+      "bytes": 35639,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-29.m4a",
+      "sha256": "497a6d14e115e10063845e90bc1abef52c63ce3fe2245a550f2d490b467b34ea",
+      "bytes": 42236,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-30.m4a",
+      "sha256": "969da0b39f10935bb94d1d129ac9c971a18081d5d6f6499524904f6f2fc55332",
+      "bytes": 33450,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-31.m4a",
+      "sha256": "a01d25303648d243bcc7120a5add7a194b65beafca7e60e079db00285280c7a5",
+      "bytes": 38064,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-32.m4a",
+      "sha256": "3e2b37f879edfc0b6464c545fff1707a31e3ad9ed9e2f9ab09073c10fdab4e62",
+      "bytes": 32099,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-33.m4a",
+      "sha256": "b101b7de867148ff258caca052cd555c0e60b453e6f482a4c8dfbf0bb688c43e",
+      "bytes": 40809,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-34.m4a",
+      "sha256": "c9f0dce12c677bbad9e08c6c86cef01c693682235521dbddfcf0b04c2393d728",
+      "bytes": 38479,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-35.m4a",
+      "sha256": "d33c32ad5cb79519f0ebb091ed457efb0c1150e6c842c5360aabc61f4bdc3bd3",
+      "bytes": 39113,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-temples-and-shrines-IN-99.m4a",
+      "sha256": "ae3190544decc95574263ba1b30607f6c20e24d0e353d2c770ccc4211e26b154",
+      "bytes": 38480,
+      "mime": "audio/mp4"
+    },
+    {
       "path": "/audio/stories/state-textiles-IN-01.m4a",
       "sha256": "38b9ce27b74f5ffec8ccc27c2c27b6f6e10bf2c721f0f5918c47f120147f1e9c",
       "bytes": 56223,
@@ -5779,6 +5995,222 @@
       "path": "/audio/stories/state-textiles-IN-99.m4a",
       "sha256": "c0f0fd41ddfb1eb906bcb9ac20ce3634df727bec6fcfbbe12693a85de2f51fca",
       "bytes": 55832,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-01.m4a",
+      "sha256": "7238444a92f21fb721aa7024383b59e0976a34ce3bf4aa9acd44ffafaef890f8",
+      "bytes": 33139,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-02.m4a",
+      "sha256": "b2aad87a3cf4cc5af3ae74adbc3b9c5b61ec0129a1cc38d67351ade866302733",
+      "bytes": 43297,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-03.m4a",
+      "sha256": "d8e709f96a7b536a992c44a8d34b14b4b22fc44c7ade1c1407e3cac97800c4ac",
+      "bytes": 33096,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-04.m4a",
+      "sha256": "413884458631237bf9ee61cc00ba539d3bfd235ce121cddcc6de18acf3cc84d1",
+      "bytes": 45458,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-05.m4a",
+      "sha256": "7720b5e05405f52192bbd7bbe242d692a79c1e25b00dca8983e5658e5f63bbc4",
+      "bytes": 42130,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-06.m4a",
+      "sha256": "e33d69171189e560e1d7b534fb1aa5eb0cc945142915b6e309182a9db4ae7bb4",
+      "bytes": 33430,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-07.m4a",
+      "sha256": "6349c5314acfb8706b14f3ce34869385c39057b26b5987d3501126e1df767d3b",
+      "bytes": 29678,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-08.m4a",
+      "sha256": "225fdd0d48a66f8285b927cdc10083438f6cfa440756bd1c04ec7117781b19d1",
+      "bytes": 32434,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-09.m4a",
+      "sha256": "57571a1593c4958069896521e8b6399438ced8a780c6e72ce29b9afddf4ba79d",
+      "bytes": 39242,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-10.m4a",
+      "sha256": "ad967022a3198b25d4c3db37ef7da0cc91ae1e9f6a544fdfae9b59fed52ae17f",
+      "bytes": 41090,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-11.m4a",
+      "sha256": "63b761fcbe838a2ac62c11902f760f276a586f9803c21f491e77077e54efac17",
+      "bytes": 33378,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-12.m4a",
+      "sha256": "e734e1bd6bf213c8361ef7086add5d749eb649d65ec6a4c961fa7b9670fa1949",
+      "bytes": 33138,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-13.m4a",
+      "sha256": "dd5ed754575fd660670cef5586bf15a8cc30c33d7db342c2ff152cc2f8357a1d",
+      "bytes": 32677,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-14.m4a",
+      "sha256": "d0e840c30c80b4627942114ac38ce9438621a133ab3caa1bbbac54a0c57758a1",
+      "bytes": 33467,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-15.m4a",
+      "sha256": "b5190c3b8f0c2f99989163e25a8acabdbc593964793b8ac90d2c722efd07d3d2",
+      "bytes": 33444,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-16.m4a",
+      "sha256": "539d7f3a9c7a044d793057a305d2dd44d6cba4a4ad14a73df5e4c4dfa60c9519",
+      "bytes": 33359,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-17.m4a",
+      "sha256": "1960316760747c54566b6e4db6885a1f99eec685707d87e898ce5569dbbcf6a4",
+      "bytes": 32659,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-18.m4a",
+      "sha256": "7266d7b61e087803a71ea76095757cf17fd3bebbe9e966740eb324bde5aea69e",
+      "bytes": 34292,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-19.m4a",
+      "sha256": "f025812cc164abfa7bc41df793e618117cd3c3b630889e3c8f61caa6d37a2044",
+      "bytes": 42701,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-20.m4a",
+      "sha256": "208eb1c81a1dc83e9ed5fca3a62763a45c066571d765df2c6fb0881655783856",
+      "bytes": 33226,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-21.m4a",
+      "sha256": "851a28c53779cdecfd555e9f0e2d6e2403fda40875af9ac36ee9286e9414237c",
+      "bytes": 31542,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-22.m4a",
+      "sha256": "99cb51cdb5968e90b813829f0d3b2bf55c11e1a21ba123e3e5fb49cbc17ce107",
+      "bytes": 32710,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-23.m4a",
+      "sha256": "0932e918ae2ed6b5d5283e45dc54f1b407d6385ed6c86c5cdb0a292346eb9ac6",
+      "bytes": 35745,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-24.m4a",
+      "sha256": "6692d75383cb4e80f2d42c630cf08ca88d6120c770f1a211dc371ba137e3ff3b",
+      "bytes": 33325,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-25.m4a",
+      "sha256": "2a0a694a06c6c53efa4704f29b6b9bc90c1e36131c9950ad28364a6207fc19c7",
+      "bytes": 32554,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-26.m4a",
+      "sha256": "a0cc2532ff431f141e23cc243e8cec64bd6513e5a9f17c5aa50d7f45853c42a4",
+      "bytes": 33092,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-27.m4a",
+      "sha256": "b95fc4a024ba781032c727873454239cd9ad102853ef92836bd31f43a70f80a1",
+      "bytes": 33946,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-28.m4a",
+      "sha256": "dd7e710953260eac80e2821095eec328420f9192e9961f6bba7d00899e0e0178",
+      "bytes": 37549,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-29.m4a",
+      "sha256": "fa889aac5c591ddf219b20c114d98af4eeed9a0e5d61bc9c331bc81c769ce133",
+      "bytes": 35786,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-30.m4a",
+      "sha256": "3846f7a8a37e77cbbf3fdc4da73ce36a21f13bc239266bd184d847a64131ea5d",
+      "bytes": 33772,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-31.m4a",
+      "sha256": "c10c62d71352e08aba8e024908cd0795d79a5499e731814587bfa632afb66ea2",
+      "bytes": 33354,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-32.m4a",
+      "sha256": "f409b6c004a76374e4254b2fd9aed746c9f980c501d43d08608d06cbfe2862aa",
+      "bytes": 41300,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-33.m4a",
+      "sha256": "a3594d12b6071b92dc105633877cebb74c9dee4caa07dd4eaf5d32e52f9c62b6",
+      "bytes": 37926,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-34.m4a",
+      "sha256": "5bb58f2569dc3f6c47d8fc8569ccf0c7bb4a02131089197f82b6fdbea31ec1dc",
+      "bytes": 33809,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-35.m4a",
+      "sha256": "07c3565ca78674ab191002f5b629320313438bfe9eaefd5fdbc040ac8aa76b84",
+      "bytes": 32517,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/state-unesco-heritage-IN-99.m4a",
+      "sha256": "cac106bcb5cf1fb69c8a4e40938b160bbb6dfa968c00ab22d6708616c248852e",
+      "bytes": 32740,
       "mime": "audio/mp4"
     },
     {
@@ -12538,6 +12970,702 @@
       "mime": "audio/mp4"
     },
     {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-01-010.m4a",
+      "sha256": "cfa92015f6536a510c8bc8a9e341e214111aafe9b3e1e7b8d51a2a314984fb92",
+      "bytes": 46632,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-01-011.m4a",
+      "sha256": "0ad6e092a05d18c1e81d5829a1005bfa066fe660bf89c5d5d686ddb17dd7de9a",
+      "bytes": 40372,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-01-014.m4a",
+      "sha256": "151e08004468301490b2102ce39b2fdede314f154de6e7db98fc9e0ef894e59f",
+      "bytes": 56411,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-01-020.m4a",
+      "sha256": "8d8b34377397ad6f77476d794513217f8e44d6ddee30b05bddf2d2bcc4f0534d",
+      "bytes": 48677,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-01-021.m4a",
+      "sha256": "808286d1e0313377a881a7e4b01384fcd3a6a277eff18f20ff8e611783a2374e",
+      "bytes": 39987,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-02-023.m4a",
+      "sha256": "89b84f245c600a3a59e79405b886f11460b34f629bbc8b5777cd94617e19da41",
+      "bytes": 45909,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-02-024.m4a",
+      "sha256": "b8a9269269a362b282e9cebb33bccee58f593e53290514b8c7f9c239990ee5ce",
+      "bytes": 64170,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-02-026.m4a",
+      "sha256": "ca3438aaa4d292a05c6a69efb66d725c282ebaa39bc68fc41e1cfd34d71aba46",
+      "bytes": 61482,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-02-029.m4a",
+      "sha256": "046a7974018b69949e62318f11ced88ca4c33c647ff43f715eaa3c46b748196e",
+      "bytes": 31323,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-02-030.m4a",
+      "sha256": "cc7a0efd58831e444686b6036eaea0fde5b8f28a6b4c99ba35e32c28ac26cccc",
+      "bytes": 35407,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-02-031.m4a",
+      "sha256": "e9bfa8d4389807466f604ae3677018e16d824d3f1ed6c86c067b1808efad1a7b",
+      "bytes": 38923,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-02-033.m4a",
+      "sha256": "9c80ff48b36a19ec2df5c3fa3edd72c2e9abe36615395e185c19c07732a2b031",
+      "bytes": 52579,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-03-049.m4a",
+      "sha256": "065334a9b4069343a2f9ba79176ec16af8f933a8122a3ab070a419566b827f48",
+      "bytes": 50786,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-05-056.m4a",
+      "sha256": "13e639230341ad35243fe5acbbf9f3baddd0eef1167abbf51785c6803c4804b5",
+      "bytes": 59405,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-05-057.m4a",
+      "sha256": "4f924cf010af7154b4621508286c8c4a8f1f7ff2e0573756a097265b6e36b33d",
+      "bytes": 45280,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-05-058.m4a",
+      "sha256": "36fc81f4090483397edec5fcf0f4e6a95223b9a85fcbec5d9f34de90ac9086a9",
+      "bytes": 58467,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-05-068.m4a",
+      "sha256": "2d433f125f0ce9ce69a6b47dbeb5e7e9348b0e542f891db5babf15ebbbfd61ac",
+      "bytes": 39330,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-06-069.m4a",
+      "sha256": "445afebade86b8f90a0650ae8e8edb8b498fe0a2b3df6e3b33478d3618fa15b3",
+      "bytes": 44452,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-07-093.m4a",
+      "sha256": "140a0da1d6f24015fe8eaee1f49ac1b683b9d5804b3b4f26f4955789ed44a544",
+      "bytes": 48077,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-07-094.m4a",
+      "sha256": "e73526214930bd26288e24e7326aa7b5110207c19545a946a1f246a7455459d0",
+      "bytes": 58573,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-08-117.m4a",
+      "sha256": "4008baca61d27e6c0d522e39e379e9a8b041156e06d54a9bd087257fed585647",
+      "bytes": 56378,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-08-118.m4a",
+      "sha256": "ec2f54334566a168b733d60a1478d426cd5fb0db315a54f8a2a094f3198b467b",
+      "bytes": 60828,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-08-119.m4a",
+      "sha256": "410d0995132e8b52866f33724b73bac197b27f2aae5a385cac6ad7e4366fad8c",
+      "bytes": 36768,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-08-130.m4a",
+      "sha256": "78d0b3d35b9c16d1b34baf332e456941587182a207e10f3d6408724147311c1c",
+      "bytes": 43239,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-09-145.m4a",
+      "sha256": "87191ffcfd80df2709467a4042056b0b6dfb426ec8f864edd99e27cda98952ee",
+      "bytes": 69493,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-09-177.m4a",
+      "sha256": "f31e87d726798b3696497a902c7d18dc5fd039f8ee68a24ce4bfb6cee2b0dbb0",
+      "bytes": 59073,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-09-197.m4a",
+      "sha256": "3ab77981429652bc30628c3e830c83ae96d43ed3a7725a5cbe1a4cbbc54080b3",
+      "bytes": 46190,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-10-220.m4a",
+      "sha256": "67488501cfd4587626fe6b99acac692200122254e73dd7282f39eddf46fbc079",
+      "bytes": 38706,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-10-224.m4a",
+      "sha256": "9d0d254d4fc35d363b9558fffe6709b67df9eaa47f977de1b1a8641eb165a34f",
+      "bytes": 28311,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-10-230.m4a",
+      "sha256": "3993d01f0eba4093eee7e8d2ed88e07ec49087b70f6ecdad1bb4ba96e9db110e",
+      "bytes": 49026,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-10-236.m4a",
+      "sha256": "7e9df35c49de76fa7ba86216be29509120854d5b5ac0f1542c4285597cdd074f",
+      "bytes": 54942,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-14-278.m4a",
+      "sha256": "586994a6491878a609dc0cccfac617c08daaa47eab5f021e82b15a53c1a23dd1",
+      "bytes": 40138,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-16-290.m4a",
+      "sha256": "505bc2c0cfac529782c18019af2c67a780344821f836142c31a5633dcbf70bf8",
+      "bytes": 63547,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-18-306.m4a",
+      "sha256": "4f01dacef54c98d8c0962be33c63e587d7778fa20d2b3a3a8fe3b81446777b27",
+      "bytes": 43529,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-18-311.m4a",
+      "sha256": "d806538a168d7fd74071d5003c5192959690457cd90bbf98cf598ba9194e856f",
+      "bytes": 44470,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-18-313.m4a",
+      "sha256": "928bf5f1570d3d64e984d8c4ef1e598e1ae032e94993c0dc7828423bf44b109c",
+      "bytes": 43262,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-18-322.m4a",
+      "sha256": "b0eb39e01f3bbeb9b481ac9352b7a2675690d15a8b31e0091fa0ba0589def2c5",
+      "bytes": 68686,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-19-334.m4a",
+      "sha256": "aaa4933110cf6371aa123474afd3b8c5ac6c19f4f10bd70255666d2ab30a6bf2",
+      "bytes": 33364,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-19-342.m4a",
+      "sha256": "1232b6df122aa6a72056f331278f127467c052dcf1ba23cff68b1cdfde9f079e",
+      "bytes": 64789,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-20-350.m4a",
+      "sha256": "7557b559191bdfbf1d594993d13949666f33b2e9679e84398158fdc2a35fd511",
+      "bytes": 40527,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-20-362.m4a",
+      "sha256": "1172e233c61b9f0faf77a762e60ccb0fc54c0152bf0f5c627888dc2dde1d3edc",
+      "bytes": 38205,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-21-386.m4a",
+      "sha256": "54e91d7ccc8b8cfb78657e7efc2cfa376a3a934c5fc110a78c5465741b2f5b9f",
+      "bytes": 48333,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-21-387.m4a",
+      "sha256": "9a01c7583f8d4d1cac99ffc5ecce5c89bbf8dd2ded7a7a89095cd6b529b8c827",
+      "bytes": 58780,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-22-401.m4a",
+      "sha256": "819e2a43df2204c9a87d6d03a1d8b637e98bee943db31750104a775f41b4f88f",
+      "bytes": 34618,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-22-404.m4a",
+      "sha256": "505d55a2c78bfe68f92e9c2fa8f7ae5c85457c1d08434d52d20979c79fa182dd",
+      "bytes": 32309,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-22-406.m4a",
+      "sha256": "3adf38352d4fa35c187f0d56a6c742e279c14eef324f9a2b010fcd91458571cd",
+      "bytes": 38285,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-22-408.m4a",
+      "sha256": "cb2c91cc02b6c8ec971f69517cfa0ab0444ee6a0c98182a3b72ee4df897983ee",
+      "bytes": 38220,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-22-410.m4a",
+      "sha256": "7ed793fab203cae05943c08ca5231bb71e25004e5ace84d0997c4641b9fa077d",
+      "bytes": 45826,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-22-416.m4a",
+      "sha256": "b6ded0f4bb46e2eb6445206dc30c0bdff9add3efd8afce0ae5dcb4ca57ff0bc3",
+      "bytes": 50110,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-23-421.m4a",
+      "sha256": "91715d76acab15ca84f73fab86101eef99508e6900fd197ed9449f4bd125ac1f",
+      "bytes": 48058,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-23-422.m4a",
+      "sha256": "ec0005022e7d0ada109775d67b8260637709a6e65d4374a0b39981cf49d3bb74",
+      "bytes": 39377,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-23-424.m4a",
+      "sha256": "52776d06c3644b1d898f6da2a89b30acc61190f2d70a3afd7ee7c45047a27c6e",
+      "bytes": 44295,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-23-425.m4a",
+      "sha256": "ad51e34f63f2dc739bf845f0a41f8035ada22e46d6948becc58db0f5c6f856ef",
+      "bytes": 52668,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-23-429.m4a",
+      "sha256": "ab445ea5a95db287f6e3eedeee03aa201a2467b4ca1bf7aa62fb86a06f3468c0",
+      "bytes": 36045,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-23-433.m4a",
+      "sha256": "46b096992107f8efbf2c6662d1e3a6549fe347e040ccd0d151f352d2efdb121a",
+      "bytes": 39652,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-23-435.m4a",
+      "sha256": "55bc8744255aa4dd9c1e4824eb1910a64aeb0740a9430e0e7fb64f7fc843a6ee",
+      "bytes": 54147,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-23-439.m4a",
+      "sha256": "34c5dd278a5542c73d7aad3687b1f4ac57230540446dc1a00519151892d0f6ef",
+      "bytes": 37503,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-23-444.m4a",
+      "sha256": "e4e89779d88d909703fc28544487d0fa38a8615946f82922b5cd3b1e5940829e",
+      "bytes": 41504,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-23-466.m4a",
+      "sha256": "022f4c3b3caa6e960df1fa4bff3b3c486fb3c78ff8db3229c854e494744f2363",
+      "bytes": 44750,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-24-469.m4a",
+      "sha256": "ee317569796e4fc96aa202782f0a8361f16b39583bac6340741ce8584ed9b49d",
+      "bytes": 31583,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-24-471.m4a",
+      "sha256": "d9393ed23e0d38fd2437bee922c09f413cce1a67c83e8dc82563303d4f58e4f1",
+      "bytes": 45596,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-24-477.m4a",
+      "sha256": "320d6ff247ca4f982f5fd57a2433f475c8b8668d97201d7d958854a5ff4ef95a",
+      "bytes": 64634,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-24-479.m4a",
+      "sha256": "1305c32731501509e2822753fa975789022b569178425f5ecb100102eceb0403",
+      "bytes": 65971,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-24-481.m4a",
+      "sha256": "046d0920d302fe7d462d5204b346635a359e03dba9da5e22b23c2852e170b6f0",
+      "bytes": 46700,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-24-484.m4a",
+      "sha256": "1b066536d774788521461ef79240f3e8acf1cbaeabe7fd072230d63552285227",
+      "bytes": 52158,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-27-511.m4a",
+      "sha256": "cead7922ab60f2d458c95649d680b58c6047b3a4f2df83aeea7878e4cc0cb192",
+      "bytes": 35276,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-27-512.m4a",
+      "sha256": "381d776f4913a86a72f69f93d28ec03f3c2ef55069f4d55bd529d6facede0620",
+      "bytes": 47921,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-27-515.m4a",
+      "sha256": "6603582da1346ab29dd5fbbc82353217814d8c86f17f935a383754bec485003e",
+      "bytes": 58869,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-27-516.m4a",
+      "sha256": "e9a488126d612b3ef166b478dc47cb0b02e97d44cb78b7872ef40429e9640cf9",
+      "bytes": 57437,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-27-519.m4a",
+      "sha256": "601e66e78f032f714c1e6ac53c44ae2d7c4c0b00cb277c890b0dd9bdee678409",
+      "bytes": 47337,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-27-520.m4a",
+      "sha256": "301b235c9c3ccb3ea6a5956cb129c7b7f1f3edb545bbdc565147f710e2db59ac",
+      "bytes": 50456,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-27-521.m4a",
+      "sha256": "a733930c5cbc09eadd9d8f44a9e55df169c819501d63e02dc4d9bf67e25421f1",
+      "bytes": 83780,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-27-522.m4a",
+      "sha256": "20be2e22d29547abc8e51e7a0503a9beb0422b2dafc6813b0e49238be720b062",
+      "bytes": 53097,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-27-530.m4a",
+      "sha256": "bc454cdbc5de9450afd049c6b02685e3bd40d58a464b0c16817348e26f011e26",
+      "bytes": 36385,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-28-532.m4a",
+      "sha256": "9a6cd635b93f9c2ee4daf6f84e42ad8bc9af5c6e783548d95f88a2fb957aa19f",
+      "bytes": 56463,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-28-539.m4a",
+      "sha256": "810ed741a1c3c1a6b39900ec6a3cc401932a0db43e8ea14368fefaf7b707a202",
+      "bytes": 42477,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-28-540.m4a",
+      "sha256": "d2d5bdc3736bcdcb676fb7096a5b78ffb25819f92586fd01bcca2091bde69019",
+      "bytes": 70674,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-28-542.m4a",
+      "sha256": "047bceea15aa82655311d09680fe24312950e99c14dc1ea5a52b51b6c90e4166",
+      "bytes": 68425,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-28-544.m4a",
+      "sha256": "ac31f0412b7581edb102ee3e2b847fdf4b4a3395f03c838caf18bab381fa1aec",
+      "bytes": 59697,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-28-545.m4a",
+      "sha256": "7d8442b79efbdbf4281456eac8895641813d1d64540cf0262824dd2dca70ca26",
+      "bytes": 48727,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-28-546.m4a",
+      "sha256": "28beaa55f3174860bf63e5d44d37e6d3deff475c12719e2c0ad7a54b455ddf72",
+      "bytes": 43903,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-28-547.m4a",
+      "sha256": "f2b7c64d23f464aa9bb29f94e683f9fa0a7e22bb86c97e32deccb23fec5d19ae",
+      "bytes": 51298,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-28-548.m4a",
+      "sha256": "145e164ce39576c9ea22d8abd5881b2ca1abbad581f31193fcef42a6ab3ea4b6",
+      "bytes": 54254,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-28-552.m4a",
+      "sha256": "7bcde7eeab193133085c226aae060af666a265e0ee57ed0a7e4b86158294d5a4",
+      "bytes": 103688,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-28-553.m4a",
+      "sha256": "65b9e68a6dc1631a80f2ef6349f0101b504b784ff479143ad60c04ce76a9f8d3",
+      "bytes": 112871,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-28-554.m4a",
+      "sha256": "8523e5709c43106568e5c4b1a5b9ca800b623655f8caca02a65d5b87942d0d9e",
+      "bytes": 170618,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-29-556.m4a",
+      "sha256": "71a07b5e87ca282c1dadd0da785acffcd06c4532342d4bf7fb92250433889835",
+      "bytes": 58982,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-29-563.m4a",
+      "sha256": "6fdc55407ae833a26f25df756ff913182c2e3575712b011cad45a238df50bedb",
+      "bytes": 70559,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-29-565.m4a",
+      "sha256": "0fb316832cab297a37f7cd46f875d9883670458e87605eabc61e73f4b0570e4b",
+      "bytes": 52797,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-29-569.m4a",
+      "sha256": "1821f31efb6dab406c076f0361b8fe305ca2fba6c7586ba747ba176fe5ee59fb",
+      "bytes": 62966,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-29-570.m4a",
+      "sha256": "55eec755f22f5427753bbdf412648b37f46bedd3f87979f072264a122778e2c3",
+      "bytes": 60537,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-29-572.m4a",
+      "sha256": "3bb624903f7d9a86c83a4deb8c0b40d0a937c06cea21bdc55020492de6ccc388",
+      "bytes": 72052,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-29-573.m4a",
+      "sha256": "d0a1aa945a63a303b03e5493c7f26cf70f55015e0cfc5c8e7d1c77294d79cb5e",
+      "bytes": 51636,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-29-574.m4a",
+      "sha256": "ad6558b309f8c888f8e77fdbbf2a881b3b43fca24f66469b202a7933be77aca0",
+      "bytes": 56117,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-29-575.m4a",
+      "sha256": "39a64d5faa1b8b5bb4bf87ed435d294cbd2964a696bac8449266d2b349086fd0",
+      "bytes": 59477,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-29-577.m4a",
+      "sha256": "c1d14a1b148bdb945fa639f4d4b95342aac56a1bd7b246de92c41d42aee01108",
+      "bytes": 55706,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-29-578.m4a",
+      "sha256": "88d1d03ff0af68f912c724503ca7a1aeb40c4459c8731cbb2be77ecc7ce138b2",
+      "bytes": 42859,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-30-585.m4a",
+      "sha256": "0835519418d90efef8f6444dd5855eedb272543f42e09243c7b7a1c97a5e6149",
+      "bytes": 48388,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-32-588.m4a",
+      "sha256": "d24a72cdb7a19672c1176de4370cb2b41af1dd5de694bd494c4184f543e38b92",
+      "bytes": 37350,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-32-594.m4a",
+      "sha256": "9cf2b6d908220f3a7ee4dc96af49d3c5764ad1bfb5327564512e124c53e73959",
+      "bytes": 72935,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-32-595.m4a",
+      "sha256": "e54411c1a0eb5191b33db888266e5e6692272efba3046424ac246442d7742649",
+      "bytes": 31132,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-32-598.m4a",
+      "sha256": "42e5699e3c5be8ab79484aadbdaddfa49da7f8f50e8b2f4df2a41578bcdbdba4",
+      "bytes": 44225,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-32-599.m4a",
+      "sha256": "cd51c63bdf3f7bafca43224e385d8e70e4d0f7537a1bf9ead8f5253c233645aa",
+      "bytes": 51044,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-32-601.m4a",
+      "sha256": "ba675fc4ff149000e5223fc42f317fb721408f2b48b5e0fe09a5eb7cd673e46d",
+      "bytes": 67296,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-33-602.m4a",
+      "sha256": "39391469b62c141cf9845d9b59dd2533ac9e6251c92e2acb8164cd88196734bf",
+      "bytes": 42393,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-33-604.m4a",
+      "sha256": "89415806608b46308ec8f9ec4c92a1de7d991c6f90444368fc43e877016e4407",
+      "bytes": 70401,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-33-606.m4a",
+      "sha256": "a5802a90ebffefce8c3e207fdf28b9c59de8eb9059efe14b91507c30713e5fc1",
+      "bytes": 55293,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-33-612.m4a",
+      "sha256": "aa996b9c8158e34e2788d19ffd4a6d353303102cbca26ab78213160f712d756b",
+      "bytes": 47590,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-33-614.m4a",
+      "sha256": "6412bc5bce8639fd819124b61662297441daf33ee84d924e7e13afe8ba1fce80",
+      "bytes": 72783,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-33-616.m4a",
+      "sha256": "09ad57be6325dd0dae1f824dc89a7e54c995b9246096896f7fede19116b34371",
+      "bytes": 61523,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-33-617.m4a",
+      "sha256": "5e4ef8b7f60c767f775d6b359feb763e39af3680a06d7cb72d5482ab69bf0ffd",
+      "bytes": 62050,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-33-620.m4a",
+      "sha256": "04ec32228af47ee0b82653a66cc7eee3ab278b5f489cf99a62f26dd81505d8c4",
+      "bytes": 69255,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-33-623.m4a",
+      "sha256": "807fcf9588126da4aca591ab5d1d447344d738862116054b1bc1fb590845e554",
+      "bytes": 109019,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-33-626.m4a",
+      "sha256": "c1a65b17651e07be343961756deb370502a4550348fc85d9f9f47c5d202becec",
+      "bytes": 55990,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-33-627.m4a",
+      "sha256": "a93e4758c0a1c80ea1e35059930b9b780d0d705f118af8c80c86d1813526b260",
+      "bytes": 51069,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-temples-and-shrines-IN-33-629.m4a",
+      "sha256": "f495b51e7e210d6be2a8747cccd84b38d1888ecae24846ab0fd350019efaa069",
+      "bytes": 51047,
+      "mime": "audio/mp4"
+    },
+    {
       "path": "/audio/stories/stop-textiles-IN-01-010.m4a",
       "sha256": "eed6843bcb237ba14b376977b698b9fec8f9ba7c43c6ccd807f4223347bc5259",
       "bytes": 51562,
@@ -12769,6 +13897,336 @@
       "path": "/audio/stories/stop-textiles-IN-99-000.m4a",
       "sha256": "8767749504d653573a68db87a31ccece1e3b46ac0398c323fdf64234aa45e364",
       "bytes": 73700,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-02-026.m4a",
+      "sha256": "d186d84ea6b639a8db2bb481cd7fd45dbcd412881e7143aa29beaab5030c06ea",
+      "bytes": 58225,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-02-033.m4a",
+      "sha256": "23da8dcbce9505f54210be6df0cf873ca7aefa7f686ffcd1b9767071905c12a8",
+      "bytes": 69426,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-04-055.m4a",
+      "sha256": "18059c54271f4ef2f3071957fface443d9a50b264846456d7080b8724532b2fd",
+      "bytes": 66711,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-05-057.m4a",
+      "sha256": "76cf02ba33020fe46667af06d5b8275b72a390e148c1e468cd6b5b9ec4f063c9",
+      "bytes": 76744,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-07-091.m4a",
+      "sha256": "284e51668ef1d44145badfce48a5f0e0653efeebc2a408500be2908a93dd3731",
+      "bytes": 56317,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-07-094.m4a",
+      "sha256": "9f431dafaef5ee0133bf0bc6d8fdafd42fd30ea73ff03e89f12b5c875e68c30d",
+      "bytes": 57156,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-07-098.m4a",
+      "sha256": "c32792747c37911db343bf3673f6eda1b74aa2219139dfcb50fe7c36549c6c09",
+      "bytes": 68456,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-08-105.m4a",
+      "sha256": "e2dba6a4e02d80828c618cef8f5392e1d7012885aab566838052f7154322e5fc",
+      "bytes": 58611,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-08-108.m4a",
+      "sha256": "3a3692ff901207e140df09c65c14c6f05a9b9ccf032fbbe73b64917f5bf7aa4b",
+      "bytes": 63896,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-08-110.m4a",
+      "sha256": "3bde0905a10d488607dbe302d35a7f7acd748bd7e2d442e39fc4489e76fd395a",
+      "bytes": 160720,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-08-114.m4a",
+      "sha256": "1afba3e4feed6f21d35cb4ea4b22acc574aa9f6189d91e340ec87471dfc1451d",
+      "bytes": 60376,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-08-123.m4a",
+      "sha256": "7bf7eb3e190a9b4ffb5b3c4ebe10630d48b4201f217d74ad74cedfeaa8cb1c37",
+      "bytes": 68703,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-08-126.m4a",
+      "sha256": "fe6d724412277621541e0601244e71028b552d4b8ea57eaaf89c0e368a89b531",
+      "bytes": 61497,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-08-129.m4a",
+      "sha256": "345784894dd869d855d5952f39bc94b86c639ce3297c447b06f03bcf93740558",
+      "bytes": 58903,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-09-146.m4a",
+      "sha256": "bab84d17dfc544af3627d39c6b2feded870226c822aada29dac5917e7885ee36",
+      "bytes": 171558,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-09-197.m4a",
+      "sha256": "2907babb78b5052e44a74627fda9d0a5977db654b3431dabc6b22b19b001bccc",
+      "bytes": 93636,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-10-229.m4a",
+      "sha256": "e71525a1666462eec0dfd10969a702b3aa14b65af658f0267244fcafe1bc10e1",
+      "bytes": 66816,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-10-236.m4a",
+      "sha256": "d5c0107b2935c362d0778fef8781d0c4ece0853f30e56de0a195d9c59b44dca9",
+      "bytes": 58505,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-11-241.m4a",
+      "sha256": "1935575f4cc9663b38c9f3fc5b80552cb1ec3e2ac935035922677bbe41e711f0",
+      "bytes": 66955,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-18-303.m4a",
+      "sha256": "8e2b12dce37924776fbd346a32235a3b421dec36aeb033e40fe487797aeccb31",
+      "bytes": 61982,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-18-305.m4a",
+      "sha256": "c7c05d59d279207a1802d13f93d601943d8069de62e3157bc83dfc2a3213bdf8",
+      "bytes": 54087,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-18-311.m4a",
+      "sha256": "36762407f3b495e9a5bf52c73174184a283e672a00dd9cdd8fe138024430bc27",
+      "bytes": 71807,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-18-313.m4a",
+      "sha256": "44f493586280f9d3f33e9561a4397812b524da24366e69a641ba9dc4d2d292cd",
+      "bytes": 67492,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-19-327.m4a",
+      "sha256": "7bfea96f23a2721517419d7afc93837db8bf6fc414b9872baec340f32d34fb3a",
+      "bytes": 63969,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-19-334.m4a",
+      "sha256": "2dbc4d95a91a8dbbe21f71bab209973a654619caf09adc47a6fd6a4b7d92cf50",
+      "bytes": 52379,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-19-343.m4a",
+      "sha256": "8850d946ec3b17a2a3bf855408497d8819262c0534c3d8175c03043b1c7755d8",
+      "bytes": 60609,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-21-387.m4a",
+      "sha256": "95ec5803e9b2b3542969f07837c8581a4ebf829456e754f5bb75b83bc7e9e22b",
+      "bytes": 62337,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-23-425.m4a",
+      "sha256": "6de38e1f0fdd51d460cbd351e78b0a58c4d7bbb943d0318cde2c6cc78adf2d31",
+      "bytes": 65872,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-23-446.m4a",
+      "sha256": "52f028ebaaa4b528b34dc1e3d4ada882345021980e62a341e47a635823882703",
+      "bytes": 124100,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-24-468.m4a",
+      "sha256": "532ea0798ea0c19900c993c19b126256368ca20b27ef4018f7b47303e564b8e6",
+      "bytes": 59490,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-24-470.m4a",
+      "sha256": "0c81223e5bfa0846ded6a72dadcb2686af87626ca029b43602e621b63afe2cb7",
+      "bytes": 63726,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-24-474.m4a",
+      "sha256": "22f18bd3238e711c2bdcb8301aab9257e85fe56d9e92472bfb8aeb61a861496f",
+      "bytes": 62936,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-24-484.m4a",
+      "sha256": "ba26889c4cf76cbba32a3826e130ca232199ef69729fc3859b3edef8be280b47",
+      "bytes": 61061,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-27-515.m4a",
+      "sha256": "b561e5302eb8f3383400517e137d85cfab4654937a0894346e8f2b27a68e6d7b",
+      "bytes": 124097,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-27-516.m4a",
+      "sha256": "65f44054a5fffbb00430a900132c1342e532bbe3ed5f9b97bc28180d44885a97",
+      "bytes": 73962,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-27-519.m4a",
+      "sha256": "b5dc426af235a17646081fc9ae990e3076b70a0331b87e229c1f0cd8ece69a2c",
+      "bytes": 185718,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-27-520.m4a",
+      "sha256": "b4879f3331e9c22fc4aacad2da42c2a747b397016cee1fd4579bb1bff6a55f67",
+      "bytes": 77056,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-27-521.m4a",
+      "sha256": "706964bb522c72d528732a21d31c43d06d193b3395f5053150511c3cbad9ff6c",
+      "bytes": 89592,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-27-527.m4a",
+      "sha256": "e9a74640657cc57f9f449d43ac54d5ecb6720d991996c4bdf4a36eef1c340cc8",
+      "bytes": 82803,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-27-528.m4a",
+      "sha256": "9ab6cf5e7ddc5016141a01787aada2efecd2d6c52c0ffbacd1efcb6072a856fe",
+      "bytes": 67685,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-27-529.m4a",
+      "sha256": "29a9416227b49edae8491cdd7af082da7590d7dd2e2bab5a89493f574c4b6680",
+      "bytes": 72812,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-27-530.m4a",
+      "sha256": "acbe1dcb4d0adbede51e02c48f51feeb94d642b288ffc6da15aa5ad581e45853",
+      "bytes": 71748,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-28-540.m4a",
+      "sha256": "41495fa70ee2bc0666409afc05e5e1467e0422a00ea79b616b9429609d28d6e4",
+      "bytes": 68953,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-29-556.m4a",
+      "sha256": "282a398a4208f874adb46aeff9a41c28b57822305a584e087e5549a2de9b4a64",
+      "bytes": 62275,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-29-565.m4a",
+      "sha256": "0283c286cd93fa813e1b94e8824ab1cd913ebc7791e4baddabdf7aec037acd70",
+      "bytes": 63419,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-29-574.m4a",
+      "sha256": "f12fe86b885b4622faa3b086d7e65fb4a44a378730b66409f275e0461b75afb1",
+      "bytes": 69095,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-29-576.m4a",
+      "sha256": "24c1f55a5c344da64bac430b1067ee228113d321d67a22622997acbf1b47b31a",
+      "bytes": 92169,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-29-577.m4a",
+      "sha256": "a58f661c89a33ef87c789294d6d2315482448084c60df063c790fb794d81fec2",
+      "bytes": 71273,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-30-585.m4a",
+      "sha256": "3ca828c557d823b86e8345f6d720157e263f545273d28cf2bf9e31a7aa02a15e",
+      "bytes": 61690,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-32-596.m4a",
+      "sha256": "297ef44dcc07a907f1500b9888c0c069b2b948becb214e2aa032dd714faa9090",
+      "bytes": 60950,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-33-604.m4a",
+      "sha256": "e7455007b917f6d16a172b3cf7487403b55367fd1ab9383d2a82a9ad69e1e2e3",
+      "bytes": 75192,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-33-607.m4a",
+      "sha256": "b1389f85fcdb2ca3d7113af17d5ed3393746d494345c0cc012e9986f03e17f99",
+      "bytes": 74160,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-33-611.m4a",
+      "sha256": "5d6c2747d60deb9e12ef591a790b8c769e4d61364140f58f278e823c1243d910",
+      "bytes": 59614,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-33-616.m4a",
+      "sha256": "ccf2a61a99bf94c2e2b2900693f2985a2e85bbc5565e2d8ff8d975e473753ea7",
+      "bytes": 66581,
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "/audio/stories/stop-unesco-heritage-IN-33-620.m4a",
+      "sha256": "5f4d01c6c0355d56aa046fa4b2ae89c33363a47c07ad527f43ac7e9a1c917f0f",
+      "bytes": 76861,
       "mime": "audio/mp4"
     },
     {
@@ -14472,6 +15930,492 @@
       "status": "external-unmirrored"
     },
     {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-01-010",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Shankaracharya_Temple_in_Srinagar%2C_India%2C_under_snow.jpg/960px-Shankaracharya_Temple_in_Srinagar%2C_India%2C_under_snow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shankaracharya_Temple_in_Srinagar,_India,_under_snow.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Didier Lamouche",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-01-014",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Cave_Temple_of_Lord_Amarnath.jpg/960px-Cave_Temple_of_Lord_Amarnath.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cave_Temple_of_Lord_Amarnath.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "Gktambe at English Wikipedia",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-01-020",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Banganga_%28Shri_Mata_Vaishno_Devi%29.jpg/960px-Banganga_%28Shri_Mata_Vaishno_Devi%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banganga_(Shri_Mata_Vaishno_Devi).jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Thenipunanand",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-02-030",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Maa_Naina_Devi_Temple%2C_Mallital%2C_Nainital%2C_Uttarakhand%2C_India.jpg/960px-Maa_Naina_Devi_Temple%2C_Mallital%2C_Nainital%2C_Uttarakhand%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maa_Naina_Devi_Temple,_Mallital,_Nainital,_Uttarakhand,_India.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Photographer Praveen Singh Bisht",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-02-031",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Solan_collage.jpg/960px-Solan_collage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solan_collage.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Bhanu Sharma Solan",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-03-049",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Hamandir_Sahib_%28Golden_Temple%29.jpg/960px-Hamandir_Sahib_%28Golden_Temple%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamandir_Sahib_(Golden_Temple).jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "This picture has been taken by Oleg Yunakov. Contact e-mail: yunakovgmail.com. Image can be used in accordance with the ",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-05-056",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Gangotri_Glacier%2C_retreat_from_1780_to_2001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gangotri_Glacier,_retreat_from_1780_to_2001.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "NASA Earth Observatory",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-05-057",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Badrinath_Temple%2C_Uttarakhand_%28Photo-_Vishwanath_Negi%29.jpg/960px-Badrinath_Temple%2C_Uttarakhand_%28Photo-_Vishwanath_Negi%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Badrinath_Temple,_Uttarakhand_(Photo-_Vishwanath_Negi).jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Vishwanath Negi",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-05-058",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Kedarnath_Temple.jpg/960px-Kedarnath_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kedarnath_Temple.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "Shaq774 at en.wikipedia",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-07-093",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/020_UN_Robbinsville_Oct07_23.jpg/960px-020_UN_Robbinsville_Oct07_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:020_UN_Robbinsville_Oct07_23.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "BAPS Swaminarayan Sanstha",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-08-117",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/1851_One_of_the_Jain_temples_in_Dilwara_Mount_Abu_Rajasthan.jpg/960px-1851_One_of_the_Jain_temples_in_Dilwara_Mount_Abu_Rajasthan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1851_One_of_the_Jain_temples_in_Dilwara_Mount_Abu_Rajasthan.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "William Carpenter (painter)",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-08-130",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Eklingji_%282002%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eklingji_(2002)_01.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "LBM1948",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-10-220",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ram_Charan.jpg/960px-Ram_Charan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ram_Charan.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Abhishek Singh",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-10-224",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/2025-12-45sdvgfff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-12-45sdvgfff.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "Harshyadavji",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-14-278",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/FB7A9290.jpg/960px-FB7A9290.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FB7A9290.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Bimal thongam",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-16-290",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/004232023_Tripura_Sundari_temple%2C_Naggar_Himachal_Pradesh_022.jpg/960px-004232023_Tripura_Sundari_temple%2C_Naggar_Himachal_Pradesh_022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:004232023_Tripura_Sundari_temple,_Naggar_Himachal_Pradesh_022.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "Ms Sarah Welch",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-18-311",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Gaurisagar_Shiva_dol.jpg/960px-Gaurisagar_Shiva_dol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gaurisagar_Shiva_dol.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "ComparingQuantities",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-18-322",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Kamakhya_Temple_on_the_Ambubachi_Mela%2C_2023.jpg/960px-Kamakhya_Temple_on_the_Ambubachi_Mela%2C_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kamakhya_Temple_on_the_Ambubachi_Mela,_2023.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Hrishikeskashyap",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-19-342",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Kalighat_Kali_Temple.jpg/960px-Kalighat_Kali_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalighat_Kali_Temple.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Bernard Gagnon",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-22-401",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/MAHAMAYA_DEVI_TEMPLE_%2C_RATANPUR%2C_BILASPUR_%2C_CHHATISGARH_%2CINDIA.jpg/960px-MAHAMAYA_DEVI_TEMPLE_%2C_RATANPUR%2C_BILASPUR_%2C_CHHATISGARH_%2CINDIA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MAHAMAYA_DEVI_TEMPLE_,_RATANPUR,_BILASPUR_,_CHHATISGARH_,INDIA.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Singhonkarnath",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-22-406",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/MAHAMAYA_DEVI_TEMPLE_%2C_RATANPUR%2C_BILASPUR_%2C_CHHATISGARH_%2CINDIA.jpg/960px-MAHAMAYA_DEVI_TEMPLE_%2C_RATANPUR%2C_BILASPUR_%2C_CHHATISGARH_%2CINDIA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MAHAMAYA_DEVI_TEMPLE_,_RATANPUR,_BILASPUR_,_CHHATISGARH_,INDIA.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Singhonkarnath",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-22-408",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Arieal_View_from_Maa_Bamleshwari_Devi_Temple_on_a_hilltop.JPG/960px-Arieal_View_from_Maa_Bamleshwari_Devi_Temple_on_a_hilltop.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arieal_View_from_Maa_Bamleshwari_Devi_Temple_on_a_hilltop.JPG",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Sandeep shrivastava102",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-22-416",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/0011122_Dantewada_Danteswari_Mata_Mandir_Chattisgarh_060.jpg/960px-0011122_Dantewada_Danteswari_Mata_Mandir_Chattisgarh_060.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:0011122_Dantewada_Danteswari_Mata_Mandir_Chattisgarh_060.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "Ms Sarah Welch",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-23-424",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Raja_ram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raja_ram.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Penfish",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-23-425",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Kandariya_Mahadeva_Temple%2C_Khajuraho%2C_Madhya_Pradesh%2C_India_002.jpg/960px-Kandariya_Mahadeva_Temple%2C_Khajuraho%2C_Madhya_Pradesh%2C_India_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kandariya_Mahadeva_Temple,_Khajuraho,_Madhya_Pradesh,_India_002.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "WarmaFiesta",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-23-429",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Mehar_Devi_Mata_Mandir_Hill_View.jpg/960px-Mehar_Devi_Mata_Mandir_Hill_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mehar_Devi_Mata_Mandir_Hill_View.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Sandic1985",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-23-444",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Lakshmi_Narayan_Temple_01.jpg/960px-Lakshmi_Narayan_Temple_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lakshmi_Narayan_Temple_01.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Bernard Gagnon",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-24-469",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Aarasuri-Ambaji-Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aarasuri-Ambaji-Temple.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Tulsimali",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-24-471",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Sun_Temple%2C_Modhera_-_Guda_Mandap_02.jpg/960px-Sun_Temple%2C_Modhera_-_Guda_Mandap_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sun_Temple,_Modhera_-_Guda_Mandap_02.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Bernard Gagnon",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-24-477",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/DWARKADHISH_SHRI_KRISHNA_MANDIR.jpg/960px-DWARKADHISH_SHRI_KRISHNA_MANDIR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DWARKADHISH_SHRI_KRISHNA_MANDIR.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Abhi1901",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-24-479",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Sujay_Chatterjee_at_Somnath_Temple%2C_2024.jpg/960px-Sujay_Chatterjee_at_Somnath_Temple%2C_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sujay_Chatterjee_at_Somnath_Temple,_2024.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "Sujay2026",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-24-481",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/General_Plan_of_Jain_temples_on_Mount_Shatrunjaya_Palitana.jpg/960px-General_Plan_of_Jain_temples_on_Mount_Shatrunjaya_Palitana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:General_Plan_of_Jain_temples_on_Mount_Shatrunjaya_Palitana.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "Henry Cousens (1854-1933)",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-27-511",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Sonai_Renuka_devi_temple_entrance.jpg/960px-Sonai_Renuka_devi_temple_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sonai_Renuka_devi_temple_entrance.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Booradleyp1",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-27-512",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Aundha_Nagnath_Shiva_Temple_Jyotirlinga_Maharashtra_India.jpg/960px-Aundha_Nagnath_Shiva_Temple_Jyotirlinga_Maharashtra_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aundha_Nagnath_Shiva_Temple_Jyotirlinga_Maharashtra_India.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "vijay chennupati from sydney, australia",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-27-515",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Grishneshwar_Mosque.jpg/960px-Grishneshwar_Mosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grishneshwar_Mosque.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Shishirdasika",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-27-516",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Close-up_of_the_shikhara_of_Trimbakeshwar_Shiva_Temple%2C_Trimbak%2C_Maharashtra%2C_India.jpg/960px-Close-up_of_the_shikhara_of_Trimbakeshwar_Shiva_Temple%2C_Trimbak%2C_Maharashtra%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Close-up_of_the_shikhara_of_Trimbakeshwar_Shiva_Temple,_Trimbak,_Maharashtra,_India.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Mr. Debapriya Hore",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-27-522",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Shirdi_Sai_Mandir_Namchi_Sikkim.jpg/960px-Shirdi_Sai_Mandir_Namchi_Sikkim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shirdi_Sai_Mandir_Namchi_Sikkim.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Prof Ranga Sai",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-28-532",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Basara_Saraswathi_Temple_India.jpg/960px-Basara_Saraswathi_Temple_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basara_Saraswathi_Temple_India.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Kiran Kollepalli from Bangalore, India",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-28-539",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Sri_Lakshminarasimha_Swamy_Temple_Yadagirigutta_Yadadri_Telangana_10.jpg/960px-Sri_Lakshminarasimha_Swamy_Temple_Yadagirigutta_Yadadri_Telangana_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_Lakshminarasimha_Swamy_Temple_Yadagirigutta_Yadadri_Telangana_10.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Ravindraoudeptling",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-28-540",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Beautifully_carved_gate_of_the_Kakatiya_Rudreshwara_Ramappa_Temple.jpg/960px-Beautifully_carved_gate_of_the_Kakatiya_Rudreshwara_Ramappa_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beautifully_carved_gate_of_the_Kakatiya_Rudreshwara_Ramappa_Temple.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Sharvarism",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-28-542",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/700_CE_Mukhalingeswara_Temples_Group%2C_Kalinga_architecture%2C_Mukhalingam%2C_Andhra_Pradesh_-_13.jpg/960px-700_CE_Mukhalingeswara_Temples_Group%2C_Kalinga_architecture%2C_Mukhalingam%2C_Andhra_Pradesh_-_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:700_CE_Mukhalingeswara_Temples_Group,_Kalinga_architecture,_Mukhalingam,_Andhra_Pradesh_-_13.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "G.N. Subrahmanyam",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-28-552",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Basaralu_Mallikarjuna_Temple.jpg/960px-Basaralu_Mallikarjuna_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basaralu_Mallikarjuna_Temple.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Aranyaparva",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-28-553",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Hampi_-_Uddana_Veerabhadra_Temple_-_Hanuman_-_2.jpg/960px-Hampi_-_Uddana_Veerabhadra_Temple_-_Hanuman_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi_-_Uddana_Veerabhadra_Temple_-_Hanuman_-_2.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Ingo Mehling",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-28-554",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Dasavataralu_-_Krishna_avatar_of_Lord_Vishnu_on_Sri_Venkateshwara_temple%2C_Guntur.jpg/960px-Dasavataralu_-_Krishna_avatar_of_Lord_Vishnu_on_Sri_Venkateshwara_temple%2C_Guntur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dasavataralu_-_Krishna_avatar_of_Lord_Vishnu_on_Sri_Venkateshwara_temple,_Guntur.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "iMahesh",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-29-565",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Hampi_-_Hemakuta_Hill%2C_Virupaksha_Temple.jpg/960px-Hampi_-_Hemakuta_Hill%2C_Virupaksha_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hampi_-_Hemakuta_Hill,_Virupaksha_Temple.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Ingo Mehling",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-29-573",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Gopura_and_prakara_of_Sri_Ranganathaswamy_temple_on_the_island_of_Srirangapatna_near_Mysore_in_India.jpg/960px-Gopura_and_prakara_of_Sri_Ranganathaswamy_temple_on_the_island_of_Srirangapatna_near_Mysore_in_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gopura_and_prakara_of_Sri_Ranganathaswamy_temple_on_the_island_of_Srirangapatna_near_Mysore_in_India.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Adam Jones Adam63",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-29-574",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Lord_Bishnu-Shesh_Narayan.JPG/960px-Lord_Bishnu-Shesh_Narayan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lord_Bishnu-Shesh_Narayan.JPG",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Ksssshl",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-29-575",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Dharmasthala_Temple.jpg/960px-Dharmasthala_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dharmasthala_Temple.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Vedamurthy J",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-29-577",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Chamundeshwari_Temple.jpg/960px-Chamundeshwari_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamundeshwari_Temple.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Sanjay Acharya",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-32-588",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Ananthapura-Temple-01.jpg/960px-Ananthapura-Temple-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ananthapura-Temple-01.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Pavanaja",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-32-601",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Padmanabhaswamy_Temple_Thiruvananthapuram.jpg/960px-Padmanabhaswamy_Temple_Thiruvananthapuram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Padmanabhaswamy_Temple_Thiruvananthapuram.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Shishirdasika",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-33-606",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/ARUNACHALESWARAR_-_panoramio.jpg/960px-ARUNACHALESWARAR_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ARUNACHALESWARAR_-_panoramio.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "raguleo",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-33-626",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Ramanathaswamy_Temple.jpg/960px-Ramanathaswamy_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramanathaswamy_Temple.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Saral Shots",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "temples-and-shrines",
+      "regionId": "IN-33-629",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Suchindram_Thanumalayan_Temple_2014_%2823%29.jpg/960px-Suchindram_Thanumalayan_Temple_2014_%2823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suchindram_Thanumalayan_Temple_2014_(23).jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Vinayaraj",
+      "status": "external-unmirrored"
+    },
+    {
       "pluginId": "textiles",
       "regionId": "IN-01-010",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Mandala_Chandar%2C_Kashmir_1840.jpg/330px-Mandala_Chandar%2C_Kashmir_1840.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -14559,6 +16503,312 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanchipuram_sarees_(7642282772).jpg",
       "licenseCode": "CC-BY-4.0",
       "creator": "Kamal Venkit",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-02-026",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Butterflies_in_GHNP-2.jpg/960px-Butterflies_in_GHNP-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Butterflies_in_GHNP-2.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Ankitwadhwa10",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-02-033",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Darjeeling%2C_India%2C_Darjeeling_Himalayan_Railway%2C_Mountain_railways_of_India.jpg/960px-Darjeeling%2C_India%2C_Darjeeling_Himalayan_Railway%2C_Mountain_railways_of_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Darjeeling,_India,_Darjeeling_Himalayan_Railway,_Mountain_railways_of_India.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Vyacheslav Argenberg",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-05-057",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Flowers_Blossom_at_Nanda_Devi_Valley_of_flowers_National_Park_and_Hemkund_Sahib%2C_India_in_The_month_of_May_and_June.jpg/960px-Flowers_Blossom_at_Nanda_Devi_Valley_of_flowers_National_Park_and_Hemkund_Sahib%2C_India_in_The_month_of_May_and_June.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flowers_Blossom_at_Nanda_Devi_Valley_of_flowers_National_Park_and_Hemkund_Sahib,_India_in_The_month_of_May_and_June.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Naresh Chandra",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-08-105",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg/960px-004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Giles Laurent",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-08-123",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Wall_of_Amber_fort.jpg/960px-Wall_of_Amber_fort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wall_of_Amber_fort.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "CR Shelare",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-08-126",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Wall_of_Amber_fort.jpg/960px-Wall_of_Amber_fort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wall_of_Amber_fort.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "CR Shelare",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-08-129",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Wall_of_Amber_fort.jpg/960px-Wall_of_Amber_fort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wall_of_Amber_fort.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "CR Shelare",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-09-146",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/20191204_Diwan-i-Khas%2C_Agra_Fort_0945_6642.jpg/960px-20191204_Diwan-i-Khas%2C_Agra_Fort_0945_6642.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20191204_Diwan-i-Khas,_Agra_Fort_0945_6642.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Jakub Hałun",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-09-197",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Buddhist_site_of_Sarnath_Map.jpg/960px-Buddhist_site_of_Sarnath_Map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buddhist_site_of_Sarnath_Map.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Grusantigone",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-11-241",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Himalayan_Cutia_Khangchendzonga_National_Park_West_Sikkim_India_29.10.2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himalayan_Cutia_Khangchendzonga_National_Park_West_Sikkim_India_29.10.2015.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Dibyendu Ash",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-18-305",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Asian_Barred_Owlet_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_01.jpg/960px-Asian_Barred_Owlet_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asian_Barred_Owlet_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_01.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Tisha Mukherjee",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-18-311",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Charaideo_Moidams_photo%2CAssam.jpg/960px-Charaideo_Moidams_photo%2CAssam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charaideo_Moidams_photo,Assam.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Sarangakrishnachetia",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-18-313",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Asian_Barred_Owlet_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_01.jpg/960px-Asian_Barred_Owlet_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asian_Barred_Owlet_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_01.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Tisha Mukherjee",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-19-327",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Darjeeling%2C_India%2C_Darjeeling_Himalayan_Railway%2C_Mountain_railways_of_India.jpg/960px-Darjeeling%2C_India%2C_Darjeeling_Himalayan_Railway%2C_Mountain_railways_of_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Darjeeling,_India,_Darjeeling_Himalayan_Railway,_Mountain_railways_of_India.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Vyacheslav Argenberg",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-19-334",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Illuminated_tree-Santiniketan-West_Bengal-MA11.jpg/960px-Illuminated_tree-Santiniketan-West_Bengal-MA11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Illuminated_tree-Santiniketan-West_Bengal-MA11.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Rajeeb Dutta",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-21-387",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/13th_Century_sculptures_at_Konark_Sun_Temple_Puri_district%2C_Odisha%2C_India.jpg/960px-13th_Century_sculptures_at_Konark_Sun_Temple_Puri_district%2C_Odisha%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:13th_Century_sculptures_at_Konark_Sun_Temple_Puri_district,_Odisha,_India.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Joydeep",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-23-425",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Khajuraho_group_of_monuments_3.jpg/960px-Khajuraho_group_of_monuments_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khajuraho_group_of_monuments_3.jpg",
+      "licenseCode": "CC0-1.0",
+      "creator": "Dudva",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-24-484",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Helical_Stepped_Well_-_Champaner-Pavagadh_Archaeological_Park_-_Gujarat_-_DSC004.jpg/960px-Helical_Stepped_Well_-_Champaner-Pavagadh_Archaeological_Park_-_Gujarat_-_DSC004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Helical_Stepped_Well_-_Champaner-Pavagadh_Archaeological_Park_-_Gujarat_-_DSC004.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Snehrashmi",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-27-515",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Ajanta_caves_panorama_2010.jpg/960px-Ajanta_caves_panorama_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ajanta_caves_panorama_2010.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Marcin Białek",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-27-516",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Jigyasa kakwani",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-27-519",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Elephanta_Caves%2C_India.jpg/960px-Elephanta_Caves%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elephanta_Caves,_India.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Vyacheslav Argenberg",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-27-520",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Jigyasa kakwani",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-27-521",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Jigyasa kakwani",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-27-527",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Jigyasa kakwani",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-27-528",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Jigyasa kakwani",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-27-529",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Jigyasa kakwani",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-27-530",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Jigyasa kakwani",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-29-574",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Channakeshava_Temple%2C_Belur_2026.jpg/960px-Channakeshava_Temple%2C_Belur_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Channakeshava_Temple,_Belur_2026.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Basavaraj M",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-29-577",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Channakeshava_Temple%2C_Belur_2026.jpg/960px-Channakeshava_Temple%2C_Belur_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Channakeshava_Temple,_Belur_2026.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Basavaraj M",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-30-585",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Churches_and_Convents_of_Goa_vrvbgoa2k24_%282%29.jpg/960px-Churches_and_Convents_of_Goa_vrvbgoa2k24_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Churches_and_Convents_of_Goa_vrvbgoa2k24_(2).jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Vinayaraj",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-33-604",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Elephant_Reliefs_at_the_Group_of_Monuments_at_Mahabalipuram.jpg/960px-Elephant_Reliefs_at_the_Group_of_Monuments_at_Mahabalipuram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elephant_Reliefs_at_the_Group_of_Monuments_at_Mahabalipuram.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Matthew T Rader",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-33-607",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:8pha4r9c_maratha-landscapes_625x300_09_July_25.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Jigyasa kakwani",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-33-611",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Darjeeling%2C_India%2C_Darjeeling_Himalayan_Railway%2C_Mountain_railways_of_India.jpg/960px-Darjeeling%2C_India%2C_Darjeeling_Himalayan_Railway%2C_Mountain_railways_of_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Darjeeling,_India,_Darjeeling_Himalayan_Railway,_Mountain_railways_of_India.jpg",
+      "licenseCode": "CC-BY-4.0",
+      "creator": "Vyacheslav Argenberg",
+      "status": "external-unmirrored"
+    },
+    {
+      "pluginId": "unesco-heritage",
+      "regionId": "IN-33-620",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/A_collage_of_Great_living_Chola_temples_UNESCO_heritage_site.jpg/960px-A_collage_of_Great_living_Chola_temples_UNESCO_heritage_site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_collage_of_Great_living_Chola_temples_UNESCO_heritage_site.jpg",
+      "licenseCode": "CC-BY-SA-4.0",
+      "creator": "Ms Sarah Welch",
       "status": "external-unmirrored"
     },
     {
