@@ -1,0 +1,92 @@
+id,name,domain,temporalMode,year,license,dataUrl
+crops,Agro-Climatic Zones & Major Crops,crops,evergreen,,CC-BY-4.0,/data/plugins/crops.json
+archaeological-sites,Archaeological & Historical Sites of India,archaeological-sites,evergreen,,CC-BY-4.0,/data/plugins/archaeological-sites.json
+biodiversity,Biosphere Reserves & Ramsar Wetlands,biodiversity,evergreen,,CC-BY-4.0,/data/plugins/biodiversity.json
+birds-of-india,Birds & Avian Sanctuaries (MoEFCC),birds-of-india,evergreen,,CC-BY-4.0,/data/plugins/birds-of-india.json
+climate-and-monsoon,"Climate, Monsoon Belts & Rain Shadows",climate-and-monsoon,evergreen,,CC-BY-4.0,/data/plugins/climate-and-monsoon.json
+dams-and-hydro,Dams & Hydroelectric Projects,dams-and-hydro,evergreen,,CC-BY-4.0,/data/plugins/dams-and-hydro.json
+stones-and-rocks,"Geological Formations, Stones & Rocks",stones-and-rocks,evergreen,,CC-BY-4.0,/data/plugins/stones-and-rocks.json
+gi-tags,GI-Tagged Products of India,gi-tags,evergreen,,CC-BY-4.0,/data/plugins/gi-tags.json
+textiles,"Handloom, Silk & GI Textiles of India",textiles,evergreen,,CC-BY-4.0,/data/plugins/textiles.json
+landmarks,Heritage Sites & Landmarks,landmarks,evergreen,,CC-BY-4.0,/data/plugins/landmarks.json
+historic-battles,Historic Battles & Wars of India,historic-battles,evergreen,,CC-BY-4.0,/data/plugins/historic-battles.json
+ports-and-trade-routes,Historic Ports & Maritime Trade Gateways,ports-and-trade-routes,evergreen,,CC-BY-4.0,/data/plugins/ports-and-trade-routes.json
+major-factories,Major Factories & Industrial Plants,major-factories,evergreen,,CC-BY-4.0,/data/plugins/major-factories.json
+major-mines,Major Mineral Mines of India,major-mines,evergreen,,CC-BY-4.0,/data/plugins/major-mines.json
+rivers,Major Rivers & River Basins,rivers,evergreen,,CC-BY-4.0,/data/plugins/rivers.json
+mines-and-minerals,Mines & Mineral Belts of India,mines-and-minerals,evergreen,,CC-BY-4.0,/data/plugins/mines-and-minerals.json
+physiography-and-passes,"Mountain Ranges, Peaks & Passes of India",physiography-and-passes,evergreen,,CC-BY-4.0,/data/plugins/physiography-and-passes.json
+power-plants,"Nuclear, Thermal & Solar Power Plants",power-plants,evergreen,,CC-BY-4.0,/data/plugins/power-plants.json
+rajya-sabha,Rajya Sabha: Council of States (1952–2026),rajya-sabha,evergreen,,CC-BY-4.0,/data/plugins/rajya-sabha.json
+art-forms,Regional Art Forms & Performing Arts,art-forms,evergreen,,CC-BY-4.0,/data/plugins/art-forms.json
+food,Regional Culinary Heritage & GI Dishes,food,evergreen,,CC-BY-4.0,/data/plugins/food.json
+temples-and-shrines,Temples & Sacred Shrines of India,temples-and-shrines,evergreen,,CC-BY-4.0,/data/plugins/temples-and-shrines.json
+industries-of-india,Types of Industries & Corridors (DPIIT),industries-of-india,evergreen,,CC-BY-4.0,/data/plugins/industries-of-india.json
+soils-of-india,Types of Soil of India (ICAR),soils-of-india,evergreen,,CC-BY-4.0,/data/plugins/soils-of-india.json
+unesco-heritage,UNESCO World Heritage Sites in India (45),unesco-heritage,evergreen,,CC-BY-4.0,/data/plugins/unesco-heritage.json
+vegetation-and-forests,Vegetation & Forest Types (FSI),vegetation-and-forests,evergreen,,CC-BY-4.0,/data/plugins/vegetation-and-forests.json
+wildlife-and-fauna,Wildlife & Endemic Animals (WII / MoEFCC),wildlife-and-fauna,evergreen,,CC-BY-4.0,/data/plugins/wildlife-and-fauna.json
+polities-300,Polities & States: 300 CE,polities,time-series,300,CC-BY-4.0,/data/plugins/polities-300.json
+polities-500,Polities & States: 500 CE,polities,time-series,500,CC-BY-4.0,/data/plugins/polities-500.json
+polities-750,Polities & States: 750 CE,polities,time-series,750,CC-BY-4.0,/data/plugins/polities-750.json
+polities-1025,Polities & States: 1025 CE,polities,time-series,1025,CC-BY-4.0,/data/plugins/polities-1025.json
+polities-1250,Polities & States: 1250 CE,polities,time-series,1250,CC-BY-4.0,/data/plugins/polities-1250.json
+polities-1526,Polities & States: 1526 CE,polities,time-series,1526,CC-BY-4.0,/data/plugins/polities-1526.json
+polities-1600,Polities & States: 1600 CE,polities,time-series,1600,CC-BY-4.0,/data/plugins/polities-1600.json
+polities-1700,Polities & States: 1700,polities,time-series,1700,CC-BY-4.0,/data/plugins/polities-1700.json
+polities-1800,Polities & States: 1800 CE,polities,time-series,1800,CC-BY-4.0,/data/plugins/polities-1800.json
+polities-1857,Polities & States: 1857,polities,time-series,1857,CC-BY-4.0,/data/plugins/polities-1857.json
+polities-1905,Polities & States: 1905 CE,polities,time-series,1905,CC-BY-4.0,/data/plugins/polities-1905.json
+polities-1947,Dominion of India & Princely Accessions (1947),polities,time-series,1947,CC-BY-4.0,/data/plugins/polities-1947.json
+polities-1950,Republic of India Constitution (1950),polities,time-series,1950,CC-BY-4.0,/data/plugins/polities-1950.json
+centre-elections-1952,Centre Elections: 1st Lok Sabha (1952),centre-elections,time-series,1952,CC-BY-4.0,/data/plugins/centre-elections-1952.json
+state-elections-1952,State Elections: Inaugural Vidhan Sabhas (1952),state-elections,time-series,1952,CC-BY-4.0,/data/plugins/state-elections-1952.json
+polities-1953,Creation of Andhra State (1953),polities,time-series,1953,CC-BY-4.0,/data/plugins/polities-1953.json
+polities-1954,Pondicherry & Dadra Integration (1954),polities,time-series,1954,CC-BY-4.0,/data/plugins/polities-1954.json
+polities-1956,States Reorganisation (1956),polities,time-series,1956,CC-BY-4.0,/data/plugins/polities-1956.json
+centre-elections-1957,Centre Elections: 2nd Lok Sabha (1957),centre-elections,time-series,1957,CC-BY-4.0,/data/plugins/centre-elections-1957.json
+state-elections-1957,State Elections: 1957 Vidhan Sabhas — Kerala CPI Milestone,state-elections,time-series,1957,CC-BY-4.0,/data/plugins/state-elections-1957.json
+polities-1960,Bifurcation of Bombay State (1960),polities,time-series,1960,CC-BY-4.0,/data/plugins/polities-1960.json
+centre-elections-1962,Centre Elections: 3rd Lok Sabha (1962),centre-elections,time-series,1962,CC-BY-4.0,/data/plugins/centre-elections-1962.json
+polities-1962,"Goa, Daman & Diu & Puducherry (1961–1962)",polities,time-series,1962,CC-BY-4.0,/data/plugins/polities-1962.json
+polities-1963,Statehood of Nagaland (1963),polities,time-series,1963,CC-BY-4.0,/data/plugins/polities-1963.json
+polities-1966,Punjab Reorganisation Act (1966),polities,time-series,1966,CC-BY-4.0,/data/plugins/polities-1966.json
+centre-elections-1967,Centre Elections: 4th Lok Sabha (1967),centre-elections,time-series,1967,CC-BY-4.0,/data/plugins/centre-elections-1967.json
+state-elections-1967,State Elections: 1967 Vidhan Sabhas — Non-Congress Wave,state-elections,time-series,1967,CC-BY-4.0,/data/plugins/state-elections-1967.json
+centre-elections-1971,Centre Elections: 5th Lok Sabha (1971),centre-elections,time-series,1971,CC-BY-4.0,/data/plugins/centre-elections-1971.json
+polities-1971,Himachal Pradesh Statehood (1971),polities,time-series,1971,CC-BY-4.0,/data/plugins/polities-1971.json
+polities-1972,North-Eastern Reorganisation (1972),polities,time-series,1972,CC-BY-4.0,/data/plugins/polities-1972.json
+polities-1975,Sikkim Becomes 22nd State (1975),polities,time-series,1975,CC-BY-4.0,/data/plugins/polities-1975.json
+centre-elections-1977,Centre Elections: 6th Lok Sabha (1977),centre-elections,time-series,1977,CC-BY-4.0,/data/plugins/centre-elections-1977.json
+state-elections-1977,State Elections: 1977 Vidhan Sabhas — Janata & Left Front,state-elections,time-series,1977,CC-BY-4.0,/data/plugins/state-elections-1977.json
+centre-elections-1980,Centre Elections: 7th Lok Sabha (1980),centre-elections,time-series,1980,CC-BY-4.0,/data/plugins/centre-elections-1980.json
+centre-elections-1984,Centre Elections: 8th Lok Sabha (1984),centre-elections,time-series,1984,CC-BY-4.0,/data/plugins/centre-elections-1984.json
+polities-1987,"Goa, Mizoram & Arunachal Statehood (1987)",polities,time-series,1987,CC-BY-4.0,/data/plugins/polities-1987.json
+centre-elections-1989,Centre Elections: 9th Lok Sabha (1989),centre-elections,time-series,1989,CC-BY-4.0,/data/plugins/centre-elections-1989.json
+state-elections-1989,State Elections: 1989–1991 Vidhan Sabhas — Regional Pluralism,state-elections,time-series,1989,CC-BY-4.0,/data/plugins/state-elections-1989.json
+centre-elections-1991,Centre Elections: 10th Lok Sabha (1991),centre-elections,time-series,1991,CC-BY-4.0,/data/plugins/centre-elections-1991.json
+centre-elections-1996,Centre Elections: 11th Lok Sabha (1996),centre-elections,time-series,1996,CC-BY-4.0,/data/plugins/centre-elections-1996.json
+centre-elections-1998,Centre Elections: 12th Lok Sabha (1998),centre-elections,time-series,1998,CC-BY-4.0,/data/plugins/centre-elections-1998.json
+centre-elections-1999,Centre Elections: 13th Lok Sabha (1999),centre-elections,time-series,1999,CC-BY-4.0,/data/plugins/centre-elections-1999.json
+state-elections-1999,State Elections: 1999–2000 Vidhan Sabhas & New States,state-elections,time-series,1999,CC-BY-4.0,/data/plugins/state-elections-1999.json
+polities-2000,"Creation of Chhattisgarh, Uttarakhand & Jharkhand (2000)",polities,time-series,2000,CC-BY-4.0,/data/plugins/polities-2000.json
+centre-elections-2004,Centre Elections: 14th Lok Sabha (2004),centre-elections,time-series,2004,CC-BY-4.0,/data/plugins/centre-elections-2004.json
+centre-elections-2009,Centre Elections: 15th Lok Sabha (2009),centre-elections,time-series,2009,CC-BY-4.0,/data/plugins/centre-elections-2009.json
+state-elections-2009,State Elections: 2009–2010 Vidhan Sabhas,state-elections,time-series,2009,CC-BY-4.0,/data/plugins/state-elections-2009.json
+languages-2011,Major Spoken Languages (2011 Census),languages,time-series,2011,CC-BY-4.0,/data/plugins/languages-2011.json
+state-elections-2011,"State Elections: 2011 Vidhan Sabhas — WB, TN, KL, AS, PY",state-elections,time-series,2011,CC-BY-4.0,/data/plugins/state-elections-2011.json
+centre-elections-2014,Centre Elections: 16th Lok Sabha (2014),centre-elections,time-series,2014,CC-BY-4.0,/data/plugins/centre-elections-2014.json
+polities-2014,Formation of Telangana (2014),polities,time-series,2014,CC-BY-4.0,/data/plugins/polities-2014.json
+state-elections-2014,"State Elections: 2014–2015 Vidhan Sabhas — Telangana, MH, HR, DL",state-elections,time-series,2014,CC-BY-4.0,/data/plugins/state-elections-2014.json
+state-elections-2016,"State Elections: 2016 Vidhan Sabhas — AS, WB, TN, KL, PY",state-elections,time-series,2016,CC-BY-4.0,/data/plugins/state-elections-2016.json
+state-elections-2018,"State Elections: 2018 Vidhan Sabhas — KA, MP, RJ, CG, TS, NE",state-elections,time-series,2018,CC-BY-4.0,/data/plugins/state-elections-2018.json
+centre-elections-2019,Centre Elections: 17th Lok Sabha (2019),centre-elections,time-series,2019,CC-BY-4.0,/data/plugins/centre-elections-2019.json
+state-elections-2019,"State Elections: 2019–2020 Vidhan Sabhas — AP, OD, MH, HR, JH, DL",state-elections,time-series,2019,CC-BY-4.0,/data/plugins/state-elections-2019.json
+polities-2020,"J&K, Ladakh & UT Merger (2019–2020)",polities,time-series,2020,CC-BY-4.0,/data/plugins/polities-2020.json
+state-elections-2021,"State Elections: 2021 Vidhan Sabhas — WB, TN, KL, AS, PY",state-elections,time-series,2021,CC-BY-4.0,/data/plugins/state-elections-2021.json
+state-elections-2022,"State Elections: 2022 Vidhan Sabhas — UP, PB, GJ, HP, UK, GA, MN",state-elections,time-series,2022,CC-BY-4.0,/data/plugins/state-elections-2022.json
+state-elections-2023,"State Elections: 2023 Vidhan Sabhas — KA, MP, RJ, CG, TS, NE",state-elections,time-series,2023,CC-BY-4.0,/data/plugins/state-elections-2023.json
+centre-elections-2024,Centre Elections: 18th Lok Sabha (2024),centre-elections,time-series,2024,CC-BY-4.0,/data/plugins/centre-elections-2024.json
+state-elections-2024,"State Elections: 2024 Vidhan Sabhas — AP, OD, MH, HR, JH, J&K",state-elections,time-series,2024,CC-BY-4.0,/data/plugins/state-elections-2024.json
+polities-2026,Republic of India (2026),polities,time-series,2026,CC-BY-4.0,/data/plugins/polities-2026.json
+state-elections-2026,State Elections: 2026 Current State Vidhan Sabhas (All 31 Legislatures),state-elections,time-series,2026,CC-BY-4.0,/data/plugins/state-elections-2026.json

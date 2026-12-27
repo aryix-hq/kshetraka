@@ -89,3 +89,18 @@ test("Era Compare toggle highlights changed districts and swaps eras", async ({ 
   await page.getByRole("button", { name: "Exit compare mode" }).click();
   await expect(status).toBeHidden();
 });
+
+test("MCP docs advertise rank_districts and open CSV exports return 200", async ({ page, request }) => {
+  await page.goto("/mcp");
+  const dialog = page.getByRole("dialog");
+  await expect(dialog.getByText("Available Tools (5)")).toBeVisible();
+  await expect(dialog.getByText("rank_districts")).toBeVisible();
+  await expect(dialog.getByText("Open Data Downloads (CSV & JSON)")).toBeVisible();
+
+  for (const csvPath of ["/data/exports/catalog.csv", "/data/exports/gi-tags.csv", "/data/exports/unesco-heritage.csv"]) {
+    const res = await request.get(csvPath);
+    expect(res.status()).toBe(200);
+    const text = await res.text();
+    expect(text.split("\n").length).toBeGreaterThan(20);
+  }
+});

@@ -52,6 +52,73 @@ function validateTopologyGeometry(filePath: string): {
   return { features, unclosed, tinyRings, maxJump };
 }
 
+function validateHeroSvgs(): number {
+  const heroDir = path.join(ROOT, "public", "hero");
+  if (!fs.existsSync(heroDir)) return 0;
+  const svgFiles = fs.readdirSync(heroDir).filter((f) => f.endsWith(".svg"));
+  for (const file of svgFiles) {
+    const fullPath = path.join(heroDir, file);
+    const size = fs.statSync(fullPath).size;
+    if (size > 100 * 1024) {
+      throw new Error(`Hero SVG budget exceeded (${file}: ${size} bytes > 102400)`);
+    }
+    const svg = fs.readFileSync(fullPath, "utf-8");
+    const dMatches = Array.from(svg.matchAll(/d="([^"]+)"/g));
+    if (dMatches.length === 0) {
+      throw new Error(`Hero SVG has no paths: ${file}`);
+    }
+    let maxJump = 0;
+    for (const m of dMatches) {
+      const subpaths = m[1].split("M").slice(1);
+      for (const sp of subpaths) {
+        const isClosed = sp.includes("Z");
+        const clean = sp.replace(/Z/g, "");
+        const tokens = clean.match(/[Ll]?-?\d+(?:\.\d+)?,-?\d+(?:\.\d+)?/g) ?? [];
+        const coords: Array<[number, number]> = [];
+        let curX = 0;
+        let curY = 0;
+        for (let idx = 0; idx < tokens.length; idx++) {
+          const tok = tokens[idx];
+          const isRel = tok.startsWith("l");
+          const numStr = tok.replace(/^[Ll]/, "");
+          const [x, y] = numStr.split(",").map(Number);
+          if (!Number.isFinite(x) || !Number.isFinite(y)) {
+            throw new Error(`Non-finite vertex in hero SVG ${file}`);
+          }
+          if (idx === 0) {
+            curX = x;
+            curY = y;
+          } else if (isRel) {
+            curX += x;
+            curY += y;
+          } else {
+            curX = x;
+            curY = y;
+          }
+          coords.push([curX, curY]);
+        }
+        for (let i = 1; i < coords.length; i++) {
+          const d = Math.hypot(coords[i][0] - coords[i - 1][0], coords[i][1] - coords[i - 1][1]);
+          if (d > maxJump) maxJump = d;
+        }
+        if (isClosed && coords.length >= 2) {
+          const d = Math.hypot(
+            coords[0][0] - coords[coords.length - 1][0],
+            coords[0][1] - coords[coords.length - 1][1]
+          );
+          if (d > maxJump) maxJump = d;
+        }
+      }
+    }
+    if (maxJump > 50) {
+      throw new Error(
+        `Broken polygon / spike detected in hero SVG ${file}: maxJump=${maxJump.toFixed(1)}px > 50px`
+      );
+    }
+  }
+  return svgFiles.length;
+}
+
 function main() {
   const geoDir = path.join(ROOT, "public", "geo");
   if (!fs.existsSync(geoDir)) {
@@ -80,7 +147,10 @@ function main() {
       );
     }
   }
-  console.log(`verify:geo passed (${files.length} TopoJSON files geometry-checked, 0 unclosed/spikes)`);
+  const heroCount = validateHeroSvgs();
+  console.log(
+    `verify:geo passed (${files.length} TopoJSON files + ${heroCount} hero SVGs geometry-checked, 0 unclosed/spikes)`
+  );
 }
 
 main();
