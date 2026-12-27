@@ -660,20 +660,31 @@ export function App() {
     ) {
       return null;
     }
+    const normalizeEntity = (raw: string): string =>
+      raw
+        .toLowerCase()
+        .replace(/\([^)]*\)/g, " ")
+        .replace(/\b(state of|union territory of|province of|chief commissioner's province|province|state|part [a-d]|territory|islands|and)\b/g, " ")
+        .replace(/&/g, " ")
+        .replace(/[^a-z0-9]+/g, " ")
+        .trim();
+
     const primaryOf = (ds: LoadedDataset, rid: string): string | null => {
       if (!("stateDefaults" in ds) || !("records" in ds)) return null;
       const sc = regionsIndex.regions[rid]?.stateCode ?? rid.slice(0, 5);
       const recs = (ds.records as Record<string, unknown>)[rid];
       const defs = (ds.stateDefaults as Record<string, unknown>)[sc];
       const arr = (Array.isArray(recs) ? recs : Array.isArray(defs) ? defs : null) as
-        | Array<{ polityId?: string; areaShareBps?: number }>
+        | Array<{ polityId?: string; rulingEntity?: string; areaShareBps?: number }>
         | null;
       if (!arr || arr.length === 0) return null;
       let best = arr[0];
       for (const a of arr) {
         if ((a.areaShareBps ?? 0) > (best.areaShareBps ?? 0)) best = a;
       }
-      return best.polityId ?? null;
+      const politiesMap = "polities" in ds ? (ds.polities as Record<string, { name?: string }>) : {};
+      const label = politiesMap[best.polityId ?? ""]?.name ?? best.rulingEntity ?? best.polityId;
+      return label ? normalizeEntity(label) : null;
     };
     const changed = new Set<string>();
     for (const rid of Object.keys(regionsIndex.regions)) {
@@ -1051,6 +1062,9 @@ export function App() {
             >
               <span className="font-mono font-semibold text-accent">
                 {activeManifest.year} vs {compareManifest.year}
+              </span>
+              <span aria-hidden="true" className="text-muted">
+                ·
               </span>
               <span className="text-secondary">
                 {compareDiffIds.size} districts changed

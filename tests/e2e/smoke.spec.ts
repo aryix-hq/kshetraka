@@ -81,7 +81,12 @@ test("Era Compare toggle highlights changed districts and swaps eras", async ({ 
   const status = page.getByRole("status", { name: "Era comparison summary" });
   await expect(status).toBeVisible();
   await expect(status).toContainText(/1947 vs 2026/);
-  await expect(status).toContainText(/districts changed/);
+  const statusText = (await status.textContent()) ?? "";
+  const match = statusText.match(/(\d+)\s+districts changed/);
+  expect(match).not.toBeNull();
+  const changedCount = Number(match?.[1] ?? 0);
+  expect(changedCount).toBeGreaterThan(100);
+  expect(changedCount).toBeLessThan(641);
 
   await page.getByRole("button", { name: "Swap", exact: true }).click();
   await expect(status).toContainText(/2026 vs 1947/);
